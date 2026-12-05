@@ -429,6 +429,78 @@
       "archived": "docs/history/evidence/frontend-tests.txt"
     },
     {
+      "path": "test-results/gecko-mouth-review/gecko-manual-15-mouth-tongue-review.blend",
+      "bytes": 39363389,
+      "sha256": "55718c7c2ad1ee2d2ddf12b7e9a395c91672ee7ddfbdd1f6aec26cfe084fde1f",
+      "archived": false
+    },
+    {
+      "path": "test-results/gecko-mouth-review/gecko-mouth-path.npz",
+      "bytes": 3535564,
+      "sha256": "926ec6d9d482775219b05cf86757902ea49083c5f2c02f7592d3922ff87789c8",
+      "archived": false
+    },
+    {
+      "path": "test-results/gecko-mouth-review/gecko-mouth14.npz",
+      "bytes": 2253601,
+      "sha256": "ffc9a05c2079447e0083d7b39d9d0926fa277e82dcc40ac6b1a593d00807e54d",
+      "archived": false
+    },
+    {
+      "path": "test-results/gecko-mouth-review/mouth-cut-plan.json",
+      "bytes": 560,
+      "sha256": "f3682262fe896314947367e0581190c341f8734559687ae616feab1e912e1c6d",
+      "archived": "docs/history/evidence/gecko-mouth-review/mouth-cut-plan.json"
+    },
+    {
+      "path": "test-results/gecko-mouth-review/mouth-structure-inspection.json",
+      "bytes": 20027,
+      "sha256": "457b24e8e7b81a153160195f729c2f0d28d5ccf6afd6ba29af52988ffdae2bce",
+      "archived": "docs/history/evidence/gecko-mouth-review/mouth-structure-inspection.json"
+    },
+    {
+      "path": "test-results/gecko-mouth-review/mouth-tongue-closed-front.png",
+      "bytes": 1080489,
+      "sha256": "8708db8ac03515f84c504f5397d3da112a714fa8984f17ed2661460f58153f30",
+      "archived": "docs/history/evidence/gecko-mouth-review/mouth-tongue-closed-front.png"
+    },
+    {
+      "path": "test-results/gecko-mouth-review/mouth-tongue-open-front.png",
+      "bytes": 1105353,
+      "sha256": "f9e2c96e2fd6253e2e95b3abad5b7f187a9a3e99ba5053b49b93e10a9d7f55b8",
+      "archived": "docs/history/evidence/gecko-mouth-review/mouth-tongue-open-front.png"
+    },
+    {
+      "path": "test-results/gecko-mouth-review/mouth-tongue-open-oblique.png",
+      "bytes": 1081049,
+      "sha256": "0f78597b112734ff6620813666858facb130877cb71ce78ccd62c932c7026af5",
+      "archived": "docs/history/evidence/gecko-mouth-review/mouth-tongue-open-oblique.png"
+    },
+    {
+      "path": "test-results/gecko-mouth-review/mouth-tongue-reload-validation.json",
+      "bytes": 1753,
+      "sha256": "75d127737c98588de4564d50fcfe68ebb8de794f75baeeb9b5edf4566473c04f",
+      "archived": "docs/history/evidence/gecko-mouth-review/mouth-tongue-reload-validation.json"
+    },
+    {
+      "path": "test-results/gecko-mouth-review/mouth-tongue-tongue-side.png",
+      "bytes": 853899,
+      "sha256": "c79c8582ef6ffb30cdb876224384a3418c3e6629f8252d3e72f103b89ba32afc",
+      "archived": "docs/history/evidence/gecko-mouth-review/mouth-tongue-tongue-side.png"
+    },
+    {
+      "path": "test-results/gecko-mouth-review/mouth-tongue-validation.json",
+      "bytes": 1216,
+      "sha256": "4040c4712524db6d0be61b8624b10fd0f9ef5bf80c5771487ece2856005858bc",
+      "archived": "docs/history/evidence/gecko-mouth-review/mouth-tongue-validation.json"
+    },
+    {
+      "path": "test-results/gecko-mouth-review/mouth15-validation-reference.npz",
+      "bytes": 1077899,
+      "sha256": "332a277aab2c783abff8601d7484f115c8236a272ca1503a9624abe5bcd8c62f",
+      "archived": false
+    },
+    {
       "path": "test-results/home-2026-12-02/architecture-tests.txt",
       "bytes": 98,
       "sha256": "59907462a8d5fd93406cdf4c7d1eb2f7b7a96664ae85c4ec202693d419cd019e",
@@ -1450,14 +1522,14 @@
     },
     {
       "path": "test-results/meshy-rig-review-2026-12-05/gecko-manual-15-mouth-tongue-review.blend",
-      "bytes": 39363406,
-      "sha256": "7910898a0f12801059455739f62f508d77686b38b10ed954192bda0604191431",
+      "bytes": 39363389,
+      "sha256": "8c778c1ac53f9009fd2cfc891c501e21fc7cdc7990e9a1899db068abb3d63311",
       "archived": false
     },
     {
       "path": "test-results/meshy-rig-review-2026-12-05/gecko-manual-15-mouth-tongue-review.blend1",
-      "bytes": 39363404,
-      "sha256": "c04f735b9361c2d20c793f48e6fba8ced88b276e3594fc84432fe2eecb05ff6f",
+      "bytes": 39363406,
+      "sha256": "7910898a0f12801059455739f62f508d77686b38b10ed954192bda0604191431",
       "archived": false
     },
     {
@@ -1588,32 +1660,32 @@
     },
     {
       "path": "test-results/meshy-rig-review-2026-12-05/mouth-tongue-closed-front.png",
-      "bytes": 1080643,
-      "sha256": "d1be53f21a5615628da9b1d80f6bb05df2cc75cbd8fd9c60fc9e1fe5b71701ec",
+      "bytes": 1080884,
+      "sha256": "5c83853f282765ffeb150e72feb0be341bdb2bb80bf6f33e713ca4aff58e53c6",
       "archived": false
     },
     {
       "path": "test-results/meshy-rig-review-2026-12-05/mouth-tongue-open-front.png",
-      "bytes": 1117524,
-      "sha256": "0a9090c1c1c638ccb164e85b6f79798207c69034e1348c73aadd499148e815dc",
+      "bytes": 1105145,
+      "sha256": "8ce7f867ef5a1da226c20cd84998c333a9c5364d334b16e3dc01d04ac21381c7",
       "archived": false
     },
     {
       "path": "test-results/meshy-rig-review-2026-12-05/mouth-tongue-open-oblique.png",
-      "bytes": 1088529,
-      "sha256": "0a186cf2509dcec171e17137875db86ee805e59e87af22f40b6b053ad1ada73f",
+      "bytes": 1080725,
+      "sha256": "9ee4b432c9d828db7df3ac4e3165dccfc3a1cc125a7af9292f260a542c0c91b4",
       "archived": false
     },
     {
       "path": "test-results/meshy-rig-review-2026-12-05/mouth-tongue-tongue-side.png",
-      "bytes": 855231,
-      "sha256": "b5604e14bb7f196eb93539abd5df34fd8532bea11f6f522bbb7570c8d2f85bfc",
+      "bytes": 853808,
+      "sha256": "4e340ccd75ac711b8c32f5aa5de7aff305e130953a8e3d03af4c5df978126dcf",
       "archived": false
     },
     {
       "path": "test-results/meshy-rig-review-2026-12-05/mouth-tongue-validation.json",
-      "bytes": 1216,
-      "sha256": "3a3367f628fe91dbbd47e9d9e3b63090cc9b4d7d315fe576b0ebaf8564cf8f91",
+      "bytes": 1254,
+      "sha256": "ad453d274964d48c32d21951c5d31363df95190cf7431e524e5e359546d2a99c",
       "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/mouth-tongue-validation.json"
     },
     {
@@ -1716,25 +1788,25 @@
       "path": "test-results/meshy-rig-review-2026-12-05/round-iris-isolated-L.png",
       "bytes": 574418,
       "sha256": "108a310993e59c3603fdca2c0532a8695626bc058d1d82f83c4cff2569330cab",
-      "archived": false
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/round-iris-isolated-L.png"
     },
     {
       "path": "test-results/meshy-rig-review-2026-12-05/round-iris-isolated-R.png",
       "bytes": 563809,
       "sha256": "aaa201bf4a64b96e7f0c1e81fde6d981cbfdda3799d57b8978c2da7845b9ec17",
-      "archived": false
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/round-iris-isolated-R.png"
     },
     {
       "path": "test-results/meshy-rig-review-2026-12-05/round-iris-isolated-pair-pitch-15.png",
       "bytes": 571649,
       "sha256": "304296bad5fd71da2698978e8b8207530787a6100b0aa8be38f08bf53e0d863b",
-      "archived": false
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/round-iris-isolated-pair-pitch-15.png"
     },
     {
       "path": "test-results/meshy-rig-review-2026-12-05/round-iris-isolated-pair-yaw25.png",
       "bytes": 569756,
       "sha256": "72b1a5981da90edf39b3d7256b02e423460f6171298561f4651e6a41a16eca9b",
-      "archived": false
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/round-iris-isolated-pair-yaw25.png"
     },
     {
       "path": "test-results/meshy-rig-review-2026-12-05/round-iris-isolated-pair.png",
@@ -1752,7 +1824,7 @@
       "path": "test-results/meshy-rig-review-2026-12-05/round-iris-oblique.png",
       "bytes": 754682,
       "sha256": "e44a9edb47b547eb2bbd4366bc5fb417c2e6d837259e9f167fe1af5aba28e960",
-      "archived": false
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/round-iris-oblique.png"
     },
     {
       "path": "test-results/meshy-rig-review-2026-12-05/round-iris-pitch-15.png",

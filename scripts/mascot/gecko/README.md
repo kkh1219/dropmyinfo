@@ -1,0 +1,7 @@
+# Meshy 캐릭터 입·혀 검토본 재생성
+
+입력은 보존된 `assets/mascot/checkpoints/gecko-14-round-iris.blend`다. 원본을 덮어쓰지 않고 `test-results/gecko-mouth-review/`에 15번 검토본·검증 JSON·렌더를 만든다. Blender 5.3과 Blender에 포함된 NumPy를 사용한다.
+
+저장소 최상위 폴더에서 `python3 scripts/mascot/gecko/rebuild.py`를 실행한다. macOS 기본 Blender 경로를 사용하며 다른 설치는 `BLENDER_BIN` 환경 변수로 지정할 수 있다. 출력은 Git에서 제외된 작업 폴더이고, 검토 후 주요 결과만 checkpoints와 evidence에 별도로 보관한다.
+
+순서는 표면 검사 → 기존 웃는 곡선의 연결된 모서리 경로 선택 → 입 경계 분리/가중치/입 안쪽/혀/관절 생성 → 저장 파일 재로딩 검사 → 정면/사선/혀 확장 렌더다. 실제 사용자 미관 승인과 앱 통합은 자동 검사와 별개다. 이 스크립트는 특정 승인 모델의 좌표에 맞춘 제작 도구이며 임의 캐릭터용 범용 리깅 도구가 아니다.

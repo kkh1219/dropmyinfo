@@ -4,7 +4,7 @@
 
 아래 손을 모은 이전 모델과 별도 계열이다. `source/gecko-apose-rigged.glb`는 사용자가 제공한 Meshy 원본 사본이며 덮어쓰지 않는다. `checkpoints/gecko-14-round-iris.blend`는 사용자 검토를 통과한 원형 홍채/구체 눈알·눈 관절·꼬리 연결 상태다. 뼈 35개(원래 몸 24개·꼬리 9개·눈 2개)를 유지한다. 원래 텍스처가 보이는 눈 경계에 맞춰 잘리던 문제를 완전한 원형 홍채와 동공으로 보완했다.
 
-입·혀는 15번 별도 검토본으로 제작한다. 현재 운영 앱과 예전 브라우저 review 모델에 자동 적용하지 않았다. 최신 이력은 `docs/history/DEVELOPMENT_LOG.md`를 확인한다. 아래 기록은 이전 시안 당시 상태로 보존한다.
+`checkpoints/gecko-15-mouth-tongue.blend`는 입·혀의 별도 검토본이다. 1–48프레임 재생으로 입 열기·혀 발사·회수·닫힘을 확인할 수 있다. 사용자 미관 승인은 아직 받지 않았다. 재생성 도구는 `scripts/mascot/gecko/`, 검토 결과는 `docs/reviews/2026-12-06/gecko-mouth-tongue.md`에 있다. 현재 운영 앱과 예전 브라우저 review 모델에 자동 적용하지 않았다. 최신 이력은 `docs/history/DEVELOPMENT_LOG.md`를 확인한다. 아래 기록은 이전 시안 당시 상태로 보존한다.
 
 - source/mascot-original.glb: 사용자가 제공한 원본. 덮어쓰지 않는다.
 - work/mascot-rig.blend: Blender 5.3에서 만든 기본 관절 작업본. 원본과 별도이며 텍스처가 포함돼 있다.
