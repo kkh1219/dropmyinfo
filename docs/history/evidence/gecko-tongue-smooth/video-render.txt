@@ -1,0 +1,73 @@
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/jonas/blender-dev-deps/build_darwin/deps_arm64/build/usd/src/external_usd/pxr/base/arch/assumptions.cpp
+     Line: 140
+00:00.170  blend            | Read blend: "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-tongue-smooth/gecko-manual-18-smooth-tongue-review.blend"
+00:01.216  render           | Video append frame 2
+00:02.093  render           | Video append frame 3
+00:02.978  render           | Video append frame 4
+00:03.859  render           | Video append frame 5
+00:04.732  render           | Video append frame 6
+00:05.605  render           | Video append frame 7
+00:06.491  render           | Video append frame 8
+00:07.426  render           | Video append frame 9
+00:08.337  render           | Video append frame 10
+00:09.248  render           | Video append frame 11
+00:10.153  render           | Video append frame 12
+00:11.059  render           | Video append frame 13
+00:11.987  render           | Video append frame 14
+00:12.907  render           | Video append frame 15
+00:13.825  render           | Video append frame 16
+00:14.743  render           | Video append frame 17
+00:15.659  render           | Video append frame 18
+00:16.582  render           | Video append frame 19
+00:17.499  render           | Video append frame 20
+00:18.468  render           | Video append frame 21
+00:19.400  render           | Video append frame 22
+00:20.318  render           | Video append frame 23
+00:21.235  render           | Video append frame 24
+00:22.154  render           | Video append frame 25
+00:23.071  render           | Video append frame 26
+00:23.987  render           | Video append frame 27
+00:24.914  render           | Video append frame 28
+00:25.822  render           | Video append frame 29
+00:26.733  render           | Video append frame 30
+00:27.637  render           | Video append frame 31
+00:28.545  render           | Video append frame 32
+00:29.453  render           | Video append frame 33
+00:30.360  render           | Video append frame 34
+00:31.267  render           | Video append frame 35
+00:32.172  render           | Video append frame 36
+00:33.073  render           | Video append frame 37
+00:33.983  render           | Video append frame 38
+00:34.906  render           | Video append frame 39
+00:35.823  render           | Video append frame 40
+00:36.740  render           | Video append frame 41
+00:37.669  render           | Video append frame 42
+00:38.616  render           | Video append frame 43
+00:39.550  render           | Video append frame 44
+00:40.457  render           | Video append frame 45
+00:41.359  render           | Video append frame 46
+00:42.271  render           | Video append frame 47
+00:43.167  render           | Video append frame 48
+00:44.065  render           | Video append frame 49
+00:44.978  render           | Video append frame 50
+00:45.880  render           | Video append frame 51
+00:46.810  render           | Video append frame 52
+00:47.703  render           | Video append frame 53
+00:48.598  render           | Video append frame 54
+00:49.506  render           | Video append frame 55
+00:50.430  render           | Video append frame 56
+00:51.362  render           | Video append frame 57
+00:52.252  render           | Video append frame 58
+00:53.142  render           | Video append frame 59
+00:54.058  render           | Video append frame 60
+00:54.981  render           | Video append frame 61
+00:55.872  render           | Video append frame 62
+00:56.775  render           | Video append frame 63
+00:57.662  render           | Video append frame 64
+00:58.570  render           | Video append frame 65
+00:59.480  render           | Video append frame 66
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

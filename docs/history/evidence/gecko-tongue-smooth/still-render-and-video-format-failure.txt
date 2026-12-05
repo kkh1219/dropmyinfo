@@ -1,0 +1,20 @@
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/jonas/blender-dev-deps/build_darwin/deps_arm64/build/usd/src/external_usd/pxr/base/arch/assumptions.cpp
+     Line: 140
+00:00.224  blend            | Read blend: "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-tongue-smooth/gecko-manual-18-smooth-tongue-review.blend"
+00:03.739  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-tongue-smooth/half-open.png'
+00:07.067  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-tongue-smooth/overlap.png'
+00:09.381  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-tongue-smooth/full-launch.png'
+00:12.711  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-tongue-smooth/returned.png'
+00:15.748  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-tongue-smooth/closed.png'
+Traceback (most recent call last):
+  File "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/scripts/mascot/gecko/render_smooth_tongue.py", line 65, in <module>
+    scene.render.image_settings.file_format='FFMPEG'
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: bpy_struct: item.attr = val: enum "FFMPEG" not found in ('AVIF', 'JPEG', 'OPEN_EXR', 'PNG', 'WEBP', 'BMP', 'CINEON', 'DPX', 'IRIS', 'JPEG2000', 'HDR', 'TARGA', 'TARGA_RAW', 'TIFF')
+
+Error: script failed, file: 'scripts/mascot/gecko/render_smooth_tongue.py', exiting.
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

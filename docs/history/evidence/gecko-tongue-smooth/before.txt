@@ -1,0 +1,17 @@
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/jonas/blender-dev-deps/build_darwin/deps_arm64/build/usd/src/external_usd/pxr/base/arch/assumptions.cpp
+     Line: 140
+00:00.204  blend            | Read blend: "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/checkpoints/gecko-17-whole-tongue.blend"
+00:00.548  blend            | Read blend: "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/checkpoints/gecko-17-whole-tongue.blend"
+Traceback (most recent call last):
+  File "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/scripts/mascot/gecko/validate_smooth_tongue.py", line 59, in <module>
+    assert all(checks.values()), "Failed: " + ", ".join(key for key, passed in checks.items() if not passed)
+           ~~~^^^^^^^^^^^^^^^^^
+AssertionError: Failed: emerges_near_half_open, launch_overlaps_mouth_opening, launch_is_a_little_slower
+SMOOTH_TIMING_CHECKS {"before": {"first_out_frame": 6.800000000000005, "first_out_mouth_fraction": 0.7106392201651135, "launch_start_frame": 18.200000000000017, "launch_end_frame": 19.900000000000016, "mouth_fraction_when_launch_starts": 0.9999999709092922, "peak_launch_speed_per_frame": 0.7475027171048279}, "after": {"first_out_frame": 6.800000000000005, "first_out_mouth_fraction": 0.7106392201651135, "launch_start_frame": 18.200000000000017, "launch_end_frame": 19.900000000000016, "mouth_fraction_when_launch_starts": 0.9999999709092922, "peak_launch_speed_per_frame": 0.7475027171048279}, "peak_speed_ratio": 1.0, "checks": {"emerges_near_half_open": false, "launch_overlaps_mouth_opening": false, "launch_is_a_little_slower": false, "extension_and_return_controls_in_range": true, "source_unchanged": true}}
+
+Error: script failed, file: 'scripts/mascot/gecko/validate_smooth_tongue.py', exiting.
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

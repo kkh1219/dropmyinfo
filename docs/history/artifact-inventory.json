@@ -3031,6 +3031,66 @@
       "bytes": 2348,
       "sha256": "fb3117218b0822eaf1d4db491823007d5f9b9572eb1bba3e297ea3afa5c9a28e",
       "archived": "docs/history/evidence/gecko-tongue-taper/validation.json"
+    },
+    {
+      "path": "test-results/gecko-tongue-smooth/before.json",
+      "bytes": 66253,
+      "sha256": "2e4d19ac6ce01dd21341bf39c37cbe2bb61d7edcc14b4dd76350783a998a5ac5",
+      "archived": "docs/history/evidence/gecko-tongue-smooth/before.json"
+    },
+    {
+      "path": "test-results/gecko-tongue-smooth/build.json",
+      "bytes": 966,
+      "sha256": "52e3a011301a3499010a7623ab8a909b441bfd36179fb55ad8e81ee03c427123",
+      "archived": "docs/history/evidence/gecko-tongue-smooth/build.json"
+    },
+    {
+      "path": "test-results/gecko-tongue-smooth/closed.png",
+      "bytes": 1081118,
+      "sha256": "97446261cd636f00ab786dc9c39986c7ccb2e96ec59926491783fd18c17c65b8",
+      "archived": "docs/history/evidence/gecko-tongue-smooth/closed.png"
+    },
+    {
+      "path": "test-results/gecko-tongue-smooth/full-launch.png",
+      "bytes": 903475,
+      "sha256": "5e333cb89a68edec0052d499b12246c3b739ce9cbaf414035387062b22344fbf",
+      "archived": "docs/history/evidence/gecko-tongue-smooth/full-launch.png"
+    },
+    {
+      "path": "test-results/gecko-tongue-smooth/gecko-manual-18-smooth-tongue-review.blend",
+      "bytes": 39706522,
+      "sha256": "dcb4d90e32f11bfa50b5b6adbeb248970bdde21f65468a551d1923a4a18106e3",
+      "archived": false
+    },
+    {
+      "path": "test-results/gecko-tongue-smooth/half-open.png",
+      "bytes": 1080400,
+      "sha256": "5ffbb70a001d47894140513b3c88b2cc2a82d708c707eb18a95f0ceaddfdf547",
+      "archived": "docs/history/evidence/gecko-tongue-smooth/half-open.png"
+    },
+    {
+      "path": "test-results/gecko-tongue-smooth/motion-preview.mp4",
+      "bytes": 56032,
+      "sha256": "7fa49cd237c1a686e7e10520216bd3d9d2e669c574bdf5880409e97711bc6dab",
+      "archived": "docs/history/evidence/gecko-tongue-smooth/motion-preview.mp4"
+    },
+    {
+      "path": "test-results/gecko-tongue-smooth/overlap.png",
+      "bytes": 1093601,
+      "sha256": "d3088ea1169e997cdb4509afbbcc24b1ec58e5da4bce426087248931d82de86e",
+      "archived": "docs/history/evidence/gecko-tongue-smooth/overlap.png"
+    },
+    {
+      "path": "test-results/gecko-tongue-smooth/returned.png",
+      "bytes": 1096027,
+      "sha256": "33987aebfaf9156f3bb893fb82f74712293fba5f37b4fb9964a0bf71f3c3c627",
+      "archived": "docs/history/evidence/gecko-tongue-smooth/returned.png"
+    },
+    {
+      "path": "test-results/gecko-tongue-smooth/validation.json",
+      "bytes": 67007,
+      "sha256": "b2974236820686ed98133557ff0692401221ef78b85b74abfcdc6ecbb774465d",
+      "archived": "docs/history/evidence/gecko-tongue-smooth/validation.json"
     }
   ]
 }

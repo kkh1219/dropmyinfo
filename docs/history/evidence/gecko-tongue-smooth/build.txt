@@ -1,0 +1,11 @@
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/jonas/blender-dev-deps/build_darwin/deps_arm64/build/usd/src/external_usd/pxr/base/arch/assumptions.cpp
+     Line: 140
+00:00.508  blend            | Read blend: "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/checkpoints/gecko-17-whole-tongue.blend"
+00:00.592  image.write      | ERROR OpenImageIO write failed: Could not open file "/Users/kimkyunghan/.thumbnails/large/blender_74597_3442efb559d19642e28ea050ff760774.png.png"
+정보: 저장함: "gecko-manual-18-smooth-tongue-review.blend"임
+SMOOTH_TONGUE_READY {"source": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/checkpoints/gecko-17-whole-tongue.blend", "source_sha256": "dfe2cb7aea080fd2546acfa4fc985167a1d0d5279ac126f712595f3f2cf92b51", "output": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-tongue-smooth/gecko-manual-18-smooth-tongue-review.blend", "launch_frames_before": [18, 20], "launch_frames_after": [7, 10], "launch_duration_before_ms": 66.66666666666667, "launch_duration_after_ms": 100, "return_frames": [11, 15], "mouth_open_frames": [1, 10], "mouth_close_frames": [18, 29], "method": "C2 eased overlapping trajectories; subframe Bezier handles use analytic slopes. Lift the tongue during emergence, then blend back to its original curve.", "original_tongue_end_shapes_preserved": true, "screen_changes": false, "web_integration": false, "source_unchanged": true}
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

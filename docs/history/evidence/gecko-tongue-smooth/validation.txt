@@ -1,0 +1,12 @@
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/jonas/blender-dev-deps/build_darwin/deps_arm64/build/usd/src/external_usd/pxr/base/arch/assumptions.cpp
+     Line: 140
+00:00.600  blend            | Read blend: "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/checkpoints/gecko-17-whole-tongue.blend"
+00:00.960  blend            | Read blend: "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-tongue-smooth/gecko-manual-18-smooth-tongue-review.blend"
+00:01.358  blend            | Read blend: "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/checkpoints/gecko-17-whole-tongue.blend"
+00:01.422  blend            | Read blend: "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-tongue-smooth/gecko-manual-18-smooth-tongue-review.blend"
+SMOOTH_TIMING_CHECKS {"before": {"first_out_frame": 6.800000000000005, "first_out_mouth_fraction": 0.7106392201651135, "launch_start_frame": 18.200000000000017, "launch_end_frame": 19.900000000000016, "mouth_fraction_when_launch_starts": 0.9999999709092922, "peak_launch_speed_per_frame": 0.7475027171048279, "longest_visible_pause_before_launch_frames": 8.000000000000007}, "after": {"first_out_frame": 5.400000000000004, "first_out_mouth_fraction": 0.47917358608085475, "launch_start_frame": 7.500000000000005, "launch_end_frame": 9.600000000000009, "mouth_fraction_when_launch_starts": 0.8650484956466278, "peak_launch_speed_per_frame": 0.6231199611316995, "longest_visible_pause_before_launch_frames": 0.0}, "peak_speed_ratio": 0.8336022690929092, "checks": {"emerges_near_half_open": true, "launch_overlaps_mouth_opening": true, "no_visible_pause_before_launch": true, "launch_is_a_little_slower": true, "extension_and_return_controls_in_range": true, "source_unchanged": true, "original_end_shapes_and_mouth_preserved": true}}
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

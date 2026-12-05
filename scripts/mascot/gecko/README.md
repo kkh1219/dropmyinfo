@@ -13,3 +13,7 @@
 ## 16→17: 혀 전체 늘이기와 좁아지는 끝
 
 16번의 삽 모양을 수정하는 후속 단계다. `python3 scripts/mascot/gecko/rebuild_whole_tongue.py`는 보존된 16번에서 혀 표면만 바꾸고 `test-results/gecko-tongue-taper/`에 17번 검토본·검사·렌더를 만든다. 새 형태는 노출된 혀 전체가 늘어나며 짧을 때와 길 때 모두 끝으로 좁아진다. 기존 입·눈·몸·뼈 동작은 유지한다. 입 절반 열림부터 혀가 나오는 웹 타이밍은 후속 작업이다.
+
+## 17→18: 입과 혀의 연속 동작
+
+`python3 scripts/mascot/gecko/rebuild_smooth_tongue.py`는 17번의 형태를 보존하면서 입 벌림·혀 펼치기·발사를 겹치고 발사 최고 속도를 약 17% 낮춘다. 결과는 `test-results/gecko-tongue-smooth/`다. `tongue_timing.py`에 궤적과 기울기를 두며, 실제 프레임 사이의 연속성도 유지한다. 미리보기 영상은 같은 동작을 실제 속도 60fps로 출력하고 검토 파일은 30fps로 유지한다. Blender에서 반개방 연동을 준비한 것이며 실제 웹 연결은 별도다.

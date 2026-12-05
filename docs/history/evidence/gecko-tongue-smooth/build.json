@@ -1,0 +1,32 @@
+{
+  "source": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/checkpoints/gecko-17-whole-tongue.blend",
+  "source_sha256": "dfe2cb7aea080fd2546acfa4fc985167a1d0d5279ac126f712595f3f2cf92b51",
+  "output": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-tongue-smooth/gecko-manual-18-smooth-tongue-review.blend",
+  "launch_frames_before": [
+    18,
+    20
+  ],
+  "launch_frames_after": [
+    7,
+    10
+  ],
+  "launch_duration_before_ms": 66.66666666666667,
+  "launch_duration_after_ms": 100,
+  "return_frames": [
+    11,
+    15
+  ],
+  "mouth_open_frames": [
+    1,
+    10
+  ],
+  "mouth_close_frames": [
+    18,
+    29
+  ],
+  "method": "C2 eased overlapping trajectories; subframe Bezier handles use analytic slopes. Lift the tongue during emergence, then blend back to its original curve.",
+  "original_tongue_end_shapes_preserved": true,
+  "screen_changes": false,
+  "web_integration": false,
+  "source_unchanged": true
+}
