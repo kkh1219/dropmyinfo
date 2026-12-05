@@ -1,0 +1,24 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+___________ test_confirmed_calendar_survives_full_backup_and_restore ___________
+
+owner = <starlette.testclient.TestClient object at 0x10dfc8b00>
+
+    def test_confirmed_calendar_survives_full_backup_and_restore(owner):
+        from dropmyinfo.application.calendar import CalendarService
+        d = capture(owner, '회의 일정 2026-12-18')
+        view = owner.get('/api/v1/calendar?month=2026-12').json()
+        assert owner.post('/api/v1/calendar/entries', json={'document_id': d['id'], 'candidate_id': view['items'][0]['id'], 'state':'saved', 'title':'내가 확인한 회의', 'date':'2026-12-19', 'expected_version':view['version']}).status_code == 200
+        c = owner.app_container
+        backup = c.backups.create()
+        c.backups.build(backup['id'])
+        _, snapshot = c.backups.validate(c.backups.root / (backup['id'] + '.zip'))
+        saved = {row['id']:row['value'] for row in snapshot['settings_and_operations']}
+>       assert saved['calendar-state:v1']['items'][view['items'][0]['id']]['title'] == '내가 확인한 회의'
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'calendar-state:v1'
+
+tests/test_calendar.py:86: KeyError
+=========================== short test summary info ============================
+FAILED tests/test_calendar.py::test_confirmed_calendar_survives_full_backup_and_restore
+1 failed in 0.72s

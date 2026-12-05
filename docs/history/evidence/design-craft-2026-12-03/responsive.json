@@ -1,0 +1,2322 @@
+[
+  {
+    "scenario": "normal",
+    "expected": {
+      "width": 320,
+      "height": 740
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 740,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 490.0859680175781,
+        "width": 288,
+        "x": 16,
+        "y": 418.8599548339844
+      },
+      {
+        "height": 483.6953125,
+        "width": 288,
+        "x": 16,
+        "y": 924.9459228515624
+      }
+    ],
+    "scrollWidth": 320,
+    "small": [],
+    "width": 320
+  },
+  {
+    "scenario": "normal",
+    "expected": {
+      "width": 375,
+      "height": 812
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 812,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 418.2890625,
+        "width": 343,
+        "x": 16,
+        "y": 380.0617065429687
+      },
+      {
+        "height": 483.69537353515625,
+        "width": 343,
+        "x": 16,
+        "y": 814.3507690429688
+      }
+    ],
+    "scrollWidth": 375,
+    "small": [],
+    "width": 375
+  },
+  {
+    "scenario": "normal",
+    "expected": {
+      "width": 390,
+      "height": 844
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 844,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 418.2890625,
+        "width": 358,
+        "x": 16,
+        "y": 379.100341796875
+      },
+      {
+        "height": 483.6953125,
+        "width": 358,
+        "x": 16,
+        "y": 813.389404296875
+      }
+    ],
+    "scrollWidth": 390,
+    "small": [],
+    "width": 390
+  },
+  {
+    "scenario": "normal",
+    "expected": {
+      "width": 768,
+      "height": 1024
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 1024,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 400.5937194824219,
+        "width": 722,
+        "x": 23,
+        "y": 313.5151672363281
+      },
+      {
+        "height": 491.6953125,
+        "width": 722,
+        "x": 23,
+        "y": 730.10888671875
+      }
+    ],
+    "scrollWidth": 768,
+    "small": [],
+    "width": 768
+  },
+  {
+    "scenario": "normal",
+    "expected": {
+      "width": 1024,
+      "height": 768
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 768,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 491.6953125,
+        "width": 510.2734375,
+        "x": 23,
+        "y": 284.1875
+      },
+      {
+        "height": 491.6953125,
+        "width": 443.71875,
+        "x": 557.2734375,
+        "y": 284.1875
+      }
+    ],
+    "scrollWidth": 1024,
+    "small": [],
+    "width": 1024
+  },
+  {
+    "scenario": "normal",
+    "expected": {
+      "width": 1440,
+      "height": 900
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 900,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 491.6953125,
+        "width": 629.015625,
+        "x": 120,
+        "y": 287.1875
+      },
+      {
+        "height": 491.6953125,
+        "width": 546.984375,
+        "x": 773.015625,
+        "y": 287.1875
+      }
+    ],
+    "scrollWidth": 1440,
+    "small": [],
+    "width": 1440
+  },
+  {
+    "scenario": "normal",
+    "expected": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 1080,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 491.6953125,
+        "width": 629.015625,
+        "x": 360,
+        "y": 287.1875
+      },
+      {
+        "height": 491.6953125,
+        "width": 546.984375,
+        "x": 1013.015625,
+        "y": 287.1875
+      }
+    ],
+    "scrollWidth": 1920,
+    "small": [],
+    "width": 1920
+  },
+  {
+    "scenario": "normal",
+    "expected": {
+      "width": 844,
+      "height": 390
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 390,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 400.59375,
+        "width": 798,
+        "x": 23,
+        "y": 313.390625
+      },
+      {
+        "height": 491.6953125,
+        "width": 798,
+        "x": 23,
+        "y": 729.984375
+      }
+    ],
+    "scrollWidth": 844,
+    "small": [],
+    "width": 844
+  },
+  {
+    "scenario": "empty",
+    "expected": {
+      "width": 320,
+      "height": 740
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 740,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 490.0859375,
+        "width": 288,
+        "x": 16,
+        "y": 84.1875
+      },
+      {
+        "height": 483.6953125,
+        "width": 288,
+        "x": 16,
+        "y": 590.2734375
+      }
+    ],
+    "scrollWidth": 320,
+    "small": [],
+    "width": 320
+  },
+  {
+    "scenario": "empty",
+    "expected": {
+      "width": 375,
+      "height": 812
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 812,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 418.2890625,
+        "width": 343,
+        "x": 16,
+        "y": 46.390625
+      },
+      {
+        "height": 483.6953125,
+        "width": 343,
+        "x": 16,
+        "y": 480.6796875
+      }
+    ],
+    "scrollWidth": 375,
+    "small": [],
+    "width": 375
+  },
+  {
+    "scenario": "empty",
+    "expected": {
+      "width": 390,
+      "height": 844
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 844,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 418.2890625,
+        "width": 358,
+        "x": 16,
+        "y": 46.390625
+      },
+      {
+        "height": 483.6953125,
+        "width": 358,
+        "x": 16,
+        "y": 480.6796875
+      }
+    ],
+    "scrollWidth": 390,
+    "small": [],
+    "width": 390
+  },
+  {
+    "scenario": "empty",
+    "expected": {
+      "width": 768,
+      "height": 1024
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 1024,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 400.59375,
+        "width": 722,
+        "x": 23,
+        "y": -18.609375
+      },
+      {
+        "height": 491.6953125,
+        "width": 722,
+        "x": 23,
+        "y": 397.984375
+      }
+    ],
+    "scrollWidth": 768,
+    "small": [],
+    "width": 768
+  },
+  {
+    "scenario": "empty",
+    "expected": {
+      "width": 1024,
+      "height": 768
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 768,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 491.6953125,
+        "width": 510.2734375,
+        "x": 23,
+        "y": -47.8125
+      },
+      {
+        "height": 491.6953125,
+        "width": 443.71875,
+        "x": 557.2734375,
+        "y": -47.8125
+      }
+    ],
+    "scrollWidth": 1024,
+    "small": [],
+    "width": 1024
+  },
+  {
+    "scenario": "empty",
+    "expected": {
+      "width": 1440,
+      "height": 900
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 900,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 491.6953125,
+        "width": 629.015625,
+        "x": 120,
+        "y": -44.8125
+      },
+      {
+        "height": 491.6953125,
+        "width": 546.984375,
+        "x": 773.015625,
+        "y": -44.8125
+      }
+    ],
+    "scrollWidth": 1440,
+    "small": [],
+    "width": 1440
+  },
+  {
+    "scenario": "empty",
+    "expected": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 1080,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 491.6953125,
+        "width": 629.015625,
+        "x": 360,
+        "y": -44.8125
+      },
+      {
+        "height": 491.6953125,
+        "width": 546.984375,
+        "x": 1013.015625,
+        "y": -44.8125
+      }
+    ],
+    "scrollWidth": 1920,
+    "small": [],
+    "width": 1920
+  },
+  {
+    "scenario": "empty",
+    "expected": {
+      "width": 844,
+      "height": 390
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 390,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 400.59375,
+        "width": 798,
+        "x": 23,
+        "y": -18.609375
+      },
+      {
+        "height": 491.6953125,
+        "width": 798,
+        "x": 23,
+        "y": 397.984375
+      }
+    ],
+    "scrollWidth": 844,
+    "small": [],
+    "width": 844
+  },
+  {
+    "scenario": "loading",
+    "expected": {
+      "width": 320,
+      "height": 740
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 740,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 490.0859375,
+        "width": 288,
+        "x": 16,
+        "y": 83.1875
+      },
+      {
+        "height": 483.6953125,
+        "width": 288,
+        "x": 16,
+        "y": 589.2734375
+      }
+    ],
+    "scrollWidth": 320,
+    "small": [],
+    "width": 320
+  },
+  {
+    "scenario": "loading",
+    "expected": {
+      "width": 375,
+      "height": 812
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 812,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 418.2890625,
+        "width": 343,
+        "x": 16,
+        "y": 45.390625
+      },
+      {
+        "height": 483.6953125,
+        "width": 343,
+        "x": 16,
+        "y": 479.6796875
+      }
+    ],
+    "scrollWidth": 375,
+    "small": [],
+    "width": 375
+  },
+  {
+    "scenario": "loading",
+    "expected": {
+      "width": 390,
+      "height": 844
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 844,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 418.2890625,
+        "width": 358,
+        "x": 16,
+        "y": 45.390625
+      },
+      {
+        "height": 483.6953125,
+        "width": 358,
+        "x": 16,
+        "y": 479.6796875
+      }
+    ],
+    "scrollWidth": 390,
+    "small": [],
+    "width": 390
+  },
+  {
+    "scenario": "loading",
+    "expected": {
+      "width": 768,
+      "height": 1024
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 1024,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 400.59375,
+        "width": 722,
+        "x": 23,
+        "y": -19.609375
+      },
+      {
+        "height": 491.6953125,
+        "width": 722,
+        "x": 23,
+        "y": 396.984375
+      }
+    ],
+    "scrollWidth": 768,
+    "small": [],
+    "width": 768
+  },
+  {
+    "scenario": "loading",
+    "expected": {
+      "width": 1024,
+      "height": 768
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 768,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 491.6953125,
+        "width": 510.2734375,
+        "x": 23,
+        "y": -48.8125
+      },
+      {
+        "height": 491.6953125,
+        "width": 443.71875,
+        "x": 557.2734375,
+        "y": -48.8125
+      }
+    ],
+    "scrollWidth": 1024,
+    "small": [],
+    "width": 1024
+  },
+  {
+    "scenario": "loading",
+    "expected": {
+      "width": 1440,
+      "height": 900
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 900,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 491.6953125,
+        "width": 629.015625,
+        "x": 120,
+        "y": -45.8125
+      },
+      {
+        "height": 491.6953125,
+        "width": 546.984375,
+        "x": 773.015625,
+        "y": -45.8125
+      }
+    ],
+    "scrollWidth": 1440,
+    "small": [],
+    "width": 1440
+  },
+  {
+    "scenario": "loading",
+    "expected": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 1080,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 491.6953125,
+        "width": 629.015625,
+        "x": 360,
+        "y": 101.6875
+      },
+      {
+        "height": 491.6953125,
+        "width": 546.984375,
+        "x": 1013.015625,
+        "y": 101.6875
+      }
+    ],
+    "scrollWidth": 1920,
+    "small": [],
+    "width": 1920
+  },
+  {
+    "scenario": "loading",
+    "expected": {
+      "width": 844,
+      "height": 390
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 390,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 400.59375,
+        "width": 798,
+        "x": 23,
+        "y": 127.890625
+      },
+      {
+        "height": 491.6953125,
+        "width": 798,
+        "x": 23,
+        "y": 544.484375
+      }
+    ],
+    "scrollWidth": 844,
+    "small": [],
+    "width": 844
+  },
+  {
+    "scenario": "error",
+    "expected": {
+      "width": 320,
+      "height": 740
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 740,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 631.4765625,
+        "width": 288,
+        "x": 16,
+        "y": 83.6875
+      },
+      {
+        "height": 483.6953125,
+        "width": 288,
+        "x": 16,
+        "y": 731.1640625
+      }
+    ],
+    "scrollWidth": 320,
+    "small": [],
+    "width": 320
+  },
+  {
+    "scenario": "error",
+    "expected": {
+      "width": 375,
+      "height": 812
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 812,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 559.6796875,
+        "width": 343,
+        "x": 16,
+        "y": 45.890625
+      },
+      {
+        "height": 483.6953125,
+        "width": 343,
+        "x": 16,
+        "y": 621.5703125
+      }
+    ],
+    "scrollWidth": 375,
+    "small": [],
+    "width": 375
+  },
+  {
+    "scenario": "error",
+    "expected": {
+      "width": 390,
+      "height": 844
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 844,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 559.6796875,
+        "width": 358,
+        "x": 16,
+        "y": 45.890625
+      },
+      {
+        "height": 483.6953125,
+        "width": 358,
+        "x": 16,
+        "y": 621.5703125
+      }
+    ],
+    "scrollWidth": 390,
+    "small": [],
+    "width": 390
+  },
+  {
+    "scenario": "error",
+    "expected": {
+      "width": 768,
+      "height": 1024
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 1024,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 520.2890625,
+        "width": 722,
+        "x": 23,
+        "y": -19.109375
+      },
+      {
+        "height": 491.6953125,
+        "width": 722,
+        "x": 23,
+        "y": 517.1796875
+      }
+    ],
+    "scrollWidth": 768,
+    "small": [],
+    "width": 768
+  },
+  {
+    "scenario": "error",
+    "expected": {
+      "width": 1024,
+      "height": 768
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 768,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 540.2890625,
+        "width": 510.2734375,
+        "x": 23,
+        "y": -48.3125
+      },
+      {
+        "height": 540.2890625,
+        "width": 443.71875,
+        "x": 557.2734375,
+        "y": -48.3125
+      }
+    ],
+    "scrollWidth": 1024,
+    "small": [],
+    "width": 1024
+  },
+  {
+    "scenario": "error",
+    "expected": {
+      "width": 1440,
+      "height": 900
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 900,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 540.2890625,
+        "width": 629.015625,
+        "x": 120,
+        "y": -13.8125
+      },
+      {
+        "height": 540.2890625,
+        "width": 546.984375,
+        "x": 773.015625,
+        "y": -13.8125
+      }
+    ],
+    "scrollWidth": 1440,
+    "small": [],
+    "width": 1440
+  },
+  {
+    "scenario": "error",
+    "expected": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 1080,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 540.2890625,
+        "width": 629.015625,
+        "x": 360,
+        "y": 166.1875
+      },
+      {
+        "height": 540.2890625,
+        "width": 546.984375,
+        "x": 1013.015625,
+        "y": 166.1875
+      }
+    ],
+    "scrollWidth": 1920,
+    "small": [],
+    "width": 1920
+  },
+  {
+    "scenario": "error",
+    "expected": {
+      "width": 844,
+      "height": 390
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 390,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 520.2890625,
+        "width": 798,
+        "x": 23,
+        "y": 192.390625
+      },
+      {
+        "height": 491.6953125,
+        "width": 798,
+        "x": 23,
+        "y": 728.6796875
+      }
+    ],
+    "scrollWidth": 844,
+    "small": [],
+    "width": 844
+  },
+  {
+    "scenario": "long",
+    "expected": {
+      "width": 320,
+      "height": 740
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 740,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 490.0859375,
+        "width": 288,
+        "x": 16,
+        "y": 84.1875
+      },
+      {
+        "height": 483.6953125,
+        "width": 288,
+        "x": 16,
+        "y": 590.2734375
+      }
+    ],
+    "scrollWidth": 320,
+    "small": [],
+    "width": 320
+  },
+  {
+    "scenario": "long",
+    "expected": {
+      "width": 375,
+      "height": 812
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 812,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 418.2890625,
+        "width": 343,
+        "x": 16,
+        "y": 46.390625
+      },
+      {
+        "height": 483.6953125,
+        "width": 343,
+        "x": 16,
+        "y": 480.6796875
+      }
+    ],
+    "scrollWidth": 375,
+    "small": [],
+    "width": 375
+  },
+  {
+    "scenario": "long",
+    "expected": {
+      "width": 390,
+      "height": 844
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 844,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 418.2890625,
+        "width": 358,
+        "x": 16,
+        "y": 46.390625
+      },
+      {
+        "height": 483.6953125,
+        "width": 358,
+        "x": 16,
+        "y": 480.6796875
+      }
+    ],
+    "scrollWidth": 390,
+    "small": [],
+    "width": 390
+  },
+  {
+    "scenario": "long",
+    "expected": {
+      "width": 768,
+      "height": 1024
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 1024,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 400.59375,
+        "width": 722,
+        "x": 23,
+        "y": -18.609375
+      },
+      {
+        "height": 491.6953125,
+        "width": 722,
+        "x": 23,
+        "y": 397.984375
+      }
+    ],
+    "scrollWidth": 768,
+    "small": [],
+    "width": 768
+  },
+  {
+    "scenario": "long",
+    "expected": {
+      "width": 1024,
+      "height": 768
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 768,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 491.6953125,
+        "width": 510.2734375,
+        "x": 23,
+        "y": -47.8125
+      },
+      {
+        "height": 491.6953125,
+        "width": 443.71875,
+        "x": 557.2734375,
+        "y": -47.8125
+      }
+    ],
+    "scrollWidth": 1024,
+    "small": [],
+    "width": 1024
+  },
+  {
+    "scenario": "long",
+    "expected": {
+      "width": 1440,
+      "height": 900
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 900,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 491.6953125,
+        "width": 629.015625,
+        "x": 120,
+        "y": -44.8125
+      },
+      {
+        "height": 491.6953125,
+        "width": 546.984375,
+        "x": 773.015625,
+        "y": -44.8125
+      }
+    ],
+    "scrollWidth": 1440,
+    "small": [],
+    "width": 1440
+  },
+  {
+    "scenario": "long",
+    "expected": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 1080,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 491.6953125,
+        "width": 629.015625,
+        "x": 360,
+        "y": -44.8125
+      },
+      {
+        "height": 491.6953125,
+        "width": 546.984375,
+        "x": 1013.015625,
+        "y": -44.8125
+      }
+    ],
+    "scrollWidth": 1920,
+    "small": [],
+    "width": 1920
+  },
+  {
+    "scenario": "long",
+    "expected": {
+      "width": 844,
+      "height": 390
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 390,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 400.59375,
+        "width": 798,
+        "x": 23,
+        "y": -18.609375
+      },
+      {
+        "height": 491.6953125,
+        "width": 798,
+        "x": 23,
+        "y": 397.984375
+      }
+    ],
+    "scrollWidth": 844,
+    "small": [],
+    "width": 844
+  },
+  {
+    "scenario": "dark",
+    "expected": {
+      "width": 320,
+      "height": 740
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 740,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 490.0859069824219,
+        "width": 288,
+        "x": 16,
+        "y": 418.6456604003906
+      },
+      {
+        "height": 483.6953125,
+        "width": 288,
+        "x": 16,
+        "y": 924.7315673828124
+      }
+    ],
+    "scrollWidth": 320,
+    "small": [],
+    "width": 320
+  },
+  {
+    "scenario": "dark",
+    "expected": {
+      "width": 375,
+      "height": 812
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 812,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 418.2890930175781,
+        "width": 343,
+        "x": 16,
+        "y": 380.0583190917969
+      },
+      {
+        "height": 483.6953125,
+        "width": 343,
+        "x": 16,
+        "y": 814.347412109375
+      }
+    ],
+    "scrollWidth": 375,
+    "small": [],
+    "width": 375
+  },
+  {
+    "scenario": "dark",
+    "expected": {
+      "width": 390,
+      "height": 844
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 844,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 418.2890625,
+        "width": 358,
+        "x": 16,
+        "y": 379.4176025390625
+      },
+      {
+        "height": 483.6953125,
+        "width": 358,
+        "x": 16,
+        "y": 813.7066650390625
+      }
+    ],
+    "scrollWidth": 390,
+    "small": [],
+    "width": 390
+  },
+  {
+    "scenario": "dark",
+    "expected": {
+      "width": 768,
+      "height": 1024
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 1024,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 400.59375,
+        "width": 722,
+        "x": 23,
+        "y": 313.85833740234375
+      },
+      {
+        "height": 491.69537353515625,
+        "width": 722,
+        "x": 23,
+        "y": 730.4520874023438
+      }
+    ],
+    "scrollWidth": 768,
+    "small": [],
+    "width": 768
+  },
+  {
+    "scenario": "dark",
+    "expected": {
+      "width": 1024,
+      "height": 768
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 768,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 491.6953430175781,
+        "width": 510.2734375,
+        "x": 23,
+        "y": 284.3815612792969
+      },
+      {
+        "height": 491.6953430175781,
+        "width": 443.71875,
+        "x": 557.2734375,
+        "y": 284.3815612792969
+      }
+    ],
+    "scrollWidth": 1024,
+    "small": [],
+    "width": 1024
+  },
+  {
+    "scenario": "dark",
+    "expected": {
+      "width": 1440,
+      "height": 900
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 900,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 491.6953430175781,
+        "width": 629.015625,
+        "x": 120,
+        "y": 287.2118835449219
+      },
+      {
+        "height": 491.6953430175781,
+        "width": 546.984375,
+        "x": 773.015625,
+        "y": 287.2118835449219
+      }
+    ],
+    "scrollWidth": 1440,
+    "small": [],
+    "width": 1440
+  },
+  {
+    "scenario": "dark",
+    "expected": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 1080,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 491.6953125,
+        "width": 629.015625,
+        "x": 360,
+        "y": 287.1875
+      },
+      {
+        "height": 491.6953125,
+        "width": 546.984375,
+        "x": 1013.015625,
+        "y": 287.1875
+      }
+    ],
+    "scrollWidth": 1920,
+    "small": [],
+    "width": 1920
+  },
+  {
+    "scenario": "dark",
+    "expected": {
+      "width": 844,
+      "height": 390
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 390,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 400.59375,
+        "width": 798,
+        "x": 23,
+        "y": 313.390625
+      },
+      {
+        "height": 491.6953125,
+        "width": 798,
+        "x": 23,
+        "y": 729.984375
+      }
+    ],
+    "scrollWidth": 844,
+    "small": [],
+    "width": 844
+  },
+  {
+    "scenario": "reduce",
+    "expected": {
+      "width": 320,
+      "height": 740
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 740,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 490.0859375,
+        "width": 288,
+        "x": 16,
+        "y": 416.1875
+      },
+      {
+        "height": 483.6953125,
+        "width": 288,
+        "x": 16,
+        "y": 922.2734375
+      }
+    ],
+    "scrollWidth": 320,
+    "small": [],
+    "width": 320
+  },
+  {
+    "scenario": "reduce",
+    "expected": {
+      "width": 375,
+      "height": 812
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 812,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 418.2890625,
+        "width": 343,
+        "x": 16,
+        "y": 378.390625
+      },
+      {
+        "height": 483.6953125,
+        "width": 343,
+        "x": 16,
+        "y": 812.6796875
+      }
+    ],
+    "scrollWidth": 375,
+    "small": [],
+    "width": 375
+  },
+  {
+    "scenario": "reduce",
+    "expected": {
+      "width": 390,
+      "height": 844
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 844,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 418.2890625,
+        "width": 358,
+        "x": 16,
+        "y": 378.390625
+      },
+      {
+        "height": 483.6953125,
+        "width": 358,
+        "x": 16,
+        "y": 812.6796875
+      }
+    ],
+    "scrollWidth": 390,
+    "small": [],
+    "width": 390
+  },
+  {
+    "scenario": "reduce",
+    "expected": {
+      "width": 768,
+      "height": 1024
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 1024,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 400.59375,
+        "width": 722,
+        "x": 23,
+        "y": 313.390625
+      },
+      {
+        "height": 491.6953125,
+        "width": 722,
+        "x": 23,
+        "y": 729.984375
+      }
+    ],
+    "scrollWidth": 768,
+    "small": [],
+    "width": 768
+  },
+  {
+    "scenario": "reduce",
+    "expected": {
+      "width": 1024,
+      "height": 768
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 768,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 491.6953125,
+        "width": 510.2734375,
+        "x": 23,
+        "y": 284.1875
+      },
+      {
+        "height": 491.6953125,
+        "width": 443.71875,
+        "x": 557.2734375,
+        "y": 284.1875
+      }
+    ],
+    "scrollWidth": 1024,
+    "small": [],
+    "width": 1024
+  },
+  {
+    "scenario": "reduce",
+    "expected": {
+      "width": 1440,
+      "height": 900
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 900,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 491.6953125,
+        "width": 629.015625,
+        "x": 120,
+        "y": 287.1875
+      },
+      {
+        "height": 491.6953125,
+        "width": 546.984375,
+        "x": 773.015625,
+        "y": 287.1875
+      }
+    ],
+    "scrollWidth": 1440,
+    "small": [],
+    "width": 1440
+  },
+  {
+    "scenario": "reduce",
+    "expected": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 1080,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 491.6953125,
+        "width": 629.015625,
+        "x": 360,
+        "y": 287.1875
+      },
+      {
+        "height": 491.6953125,
+        "width": 546.984375,
+        "x": 1013.015625,
+        "y": 287.1875
+      }
+    ],
+    "scrollWidth": 1920,
+    "small": [],
+    "width": 1920
+  },
+  {
+    "scenario": "reduce",
+    "expected": {
+      "width": 844,
+      "height": 390
+    },
+    "fonts": [
+      {
+        "label": "home-query",
+        "size": 16
+      },
+      {
+        "label": "링크 또는 메모",
+        "size": 16
+      }
+    ],
+    "height": 390,
+    "overflow": false,
+    "panels": [
+      {
+        "height": 400.59375,
+        "width": 798,
+        "x": 23,
+        "y": 313.390625
+      },
+      {
+        "height": 491.6953125,
+        "width": 798,
+        "x": 23,
+        "y": 729.984375
+      }
+    ],
+    "scrollWidth": 844,
+    "small": [],
+    "width": 844
+  },
+  {
+    "scenario": "login",
+    "expected": {
+      "width": 320,
+      "height": 740
+    },
+    "fonts": [
+      {
+        "label": "",
+        "size": 16
+      }
+    ],
+    "height": 740,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 320,
+    "small": [],
+    "width": 320
+  },
+  {
+    "scenario": "login",
+    "expected": {
+      "width": 375,
+      "height": 812
+    },
+    "fonts": [
+      {
+        "label": "",
+        "size": 16
+      }
+    ],
+    "height": 812,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 375,
+    "small": [],
+    "width": 375
+  },
+  {
+    "scenario": "login",
+    "expected": {
+      "width": 390,
+      "height": 844
+    },
+    "fonts": [
+      {
+        "label": "",
+        "size": 16
+      }
+    ],
+    "height": 844,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 390,
+    "small": [],
+    "width": 390
+  },
+  {
+    "scenario": "login",
+    "expected": {
+      "width": 768,
+      "height": 1024
+    },
+    "fonts": [
+      {
+        "label": "",
+        "size": 16
+      }
+    ],
+    "height": 1024,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 768,
+    "small": [],
+    "width": 768
+  },
+  {
+    "scenario": "login",
+    "expected": {
+      "width": 1024,
+      "height": 768
+    },
+    "fonts": [
+      {
+        "label": "",
+        "size": 16
+      }
+    ],
+    "height": 844,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 390,
+    "small": [],
+    "width": 390
+  },
+  {
+    "scenario": "login",
+    "expected": {
+      "width": 1440,
+      "height": 900
+    },
+    "fonts": [
+      {
+        "label": "",
+        "size": 16
+      }
+    ],
+    "height": 1024,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 768,
+    "small": [],
+    "width": 768
+  },
+  {
+    "scenario": "login",
+    "expected": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fonts": [
+      {
+        "label": "",
+        "size": 14
+      }
+    ],
+    "height": 768,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 1024,
+    "small": [],
+    "width": 1024
+  },
+  {
+    "scenario": "login",
+    "expected": {
+      "width": 844,
+      "height": 390
+    },
+    "fonts": [
+      {
+        "label": "",
+        "size": 14
+      }
+    ],
+    "height": 900,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 1440,
+    "small": [],
+    "width": 1440
+  },
+  {
+    "scenario": "ask",
+    "expected": {
+      "width": 320,
+      "height": 740
+    },
+    "fonts": [
+      {
+        "label": "자료에 질문",
+        "size": 16
+      }
+    ],
+    "height": 740,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 320,
+    "small": [],
+    "width": 320
+  },
+  {
+    "scenario": "ask",
+    "expected": {
+      "width": 375,
+      "height": 812
+    },
+    "fonts": [
+      {
+        "label": "자료에 질문",
+        "size": 16
+      }
+    ],
+    "height": 812,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 375,
+    "small": [],
+    "width": 375
+  },
+  {
+    "scenario": "ask",
+    "expected": {
+      "width": 390,
+      "height": 844
+    },
+    "fonts": [
+      {
+        "label": "자료에 질문",
+        "size": 16
+      }
+    ],
+    "height": 844,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 390,
+    "small": [],
+    "width": 390
+  },
+  {
+    "scenario": "ask",
+    "expected": {
+      "width": 768,
+      "height": 1024
+    },
+    "fonts": [
+      {
+        "label": "자료에 질문",
+        "size": 16
+      }
+    ],
+    "height": 1024,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 768,
+    "small": [],
+    "width": 768
+  },
+  {
+    "scenario": "ask",
+    "expected": {
+      "width": 1024,
+      "height": 768
+    },
+    "fonts": [
+      {
+        "label": "자료에 질문",
+        "size": 15.04
+      }
+    ],
+    "height": 768,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 1024,
+    "small": [],
+    "width": 1024
+  },
+  {
+    "scenario": "ask",
+    "expected": {
+      "width": 1440,
+      "height": 900
+    },
+    "fonts": [
+      {
+        "label": "자료에 질문",
+        "size": 15.04
+      }
+    ],
+    "height": 900,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 1440,
+    "small": [],
+    "width": 1440
+  },
+  {
+    "scenario": "ask",
+    "expected": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fonts": [
+      {
+        "label": "자료에 질문",
+        "size": 15.04
+      }
+    ],
+    "height": 1080,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 1920,
+    "small": [],
+    "width": 1920
+  },
+  {
+    "scenario": "ask",
+    "expected": {
+      "width": 844,
+      "height": 390
+    },
+    "fonts": [
+      {
+        "label": "자료에 질문",
+        "size": 16
+      }
+    ],
+    "height": 390,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 844,
+    "small": [],
+    "width": 844
+  }
+]

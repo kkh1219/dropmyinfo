@@ -1,0 +1,2562 @@
+[
+  {
+    "state": "repeat-save",
+    "expected": [
+      320,
+      740
+    ],
+    "beforeSurface": {
+      "b": 666,
+      "h": 480,
+      "w": 288,
+      "x": 16,
+      "y": 186
+    },
+    "beforeSearch": {
+      "b": 740,
+      "h": 74,
+      "w": 320,
+      "x": 0,
+      "y": 666
+    },
+    "blank": {
+      "b": 654,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 456,
+      "icons": 0,
+      "text": "",
+      "w": 288,
+      "x": 16,
+      "y": 198
+    },
+    "h": 740,
+    "notice": {
+      "b": 64,
+      "cw": 230,
+      "h": 56,
+      "position": "fixed",
+      "sw": 230,
+      "text": "검증용 메모 · 원본 저장 완료",
+      "w": 230.15625,
+      "x": 44.921875,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 740,
+      "h": 74,
+      "w": 320,
+      "x": 0,
+      "y": 666
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 666,
+      "h": 480,
+      "w": 288,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 320,
+    "w": 320,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 0
+    }
+  },
+  {
+    "state": "repeat-save",
+    "expected": [
+      375,
+      812
+    ],
+    "beforeSurface": {
+      "b": 738,
+      "h": 552,
+      "w": 343,
+      "x": 16,
+      "y": 186
+    },
+    "beforeSearch": {
+      "b": 812,
+      "h": 74,
+      "w": 375,
+      "x": 0,
+      "y": 738
+    },
+    "blank": {
+      "b": 726,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 528,
+      "icons": 0,
+      "text": "",
+      "w": 343,
+      "x": 16,
+      "y": 198
+    },
+    "h": 812,
+    "notice": {
+      "b": 64,
+      "cw": 230,
+      "h": 56,
+      "position": "fixed",
+      "sw": 230,
+      "text": "검증용 메모 · 원본 저장 완료",
+      "w": 230.15625,
+      "x": 72.421875,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 812,
+      "h": 74,
+      "w": 375,
+      "x": 0,
+      "y": 738
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 738,
+      "h": 552,
+      "w": 343,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 375,
+    "w": 375,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 0
+    }
+  },
+  {
+    "state": "repeat-save",
+    "expected": [
+      390,
+      844
+    ],
+    "beforeSurface": {
+      "b": 770,
+      "h": 584,
+      "w": 358,
+      "x": 16,
+      "y": 186
+    },
+    "beforeSearch": {
+      "b": 844,
+      "h": 74,
+      "w": 390,
+      "x": 0,
+      "y": 770
+    },
+    "blank": {
+      "b": 758,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 560,
+      "icons": 0,
+      "text": "",
+      "w": 358,
+      "x": 16,
+      "y": 198
+    },
+    "h": 844,
+    "notice": {
+      "b": 64,
+      "cw": 230,
+      "h": 56,
+      "position": "fixed",
+      "sw": 230,
+      "text": "검증용 메모 · 원본 저장 완료",
+      "w": 230.15625,
+      "x": 79.921875,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 844,
+      "h": 74,
+      "w": 390,
+      "x": 0,
+      "y": 770
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 770,
+      "h": 584,
+      "w": 358,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 390,
+    "w": 390,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 0
+    }
+  },
+  {
+    "state": "repeat-save",
+    "expected": [
+      768,
+      1024
+    ],
+    "beforeSurface": {
+      "b": 926,
+      "h": 784,
+      "w": 720,
+      "x": 24,
+      "y": 142
+    },
+    "beforeSearch": {
+      "b": 1024,
+      "h": 98,
+      "w": 768,
+      "x": 0,
+      "y": 926
+    },
+    "blank": {
+      "b": 910,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 752,
+      "icons": 0,
+      "text": "",
+      "w": 720,
+      "x": 24,
+      "y": 158
+    },
+    "h": 1024,
+    "notice": {
+      "b": 64,
+      "cw": 230,
+      "h": 56,
+      "position": "fixed",
+      "sw": 230,
+      "text": "검증용 메모 · 원본 저장 완료",
+      "w": 230.15625,
+      "x": 268.921875,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 1024,
+      "h": 98,
+      "w": 768,
+      "x": 0,
+      "y": 926
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 926,
+      "h": 784,
+      "w": 720,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 768,
+    "w": 768,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 0
+    }
+  },
+  {
+    "state": "repeat-save",
+    "expected": [
+      1024,
+      768
+    ],
+    "beforeSurface": {
+      "b": 670,
+      "h": 528,
+      "w": 976,
+      "x": 24,
+      "y": 142
+    },
+    "beforeSearch": {
+      "b": 768,
+      "h": 98,
+      "w": 1024,
+      "x": 0,
+      "y": 670
+    },
+    "blank": {
+      "b": 654,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 496,
+      "icons": 0,
+      "text": "",
+      "w": 976,
+      "x": 24,
+      "y": 158
+    },
+    "h": 768,
+    "notice": {
+      "b": 64,
+      "cw": 230,
+      "h": 56,
+      "position": "fixed",
+      "sw": 230,
+      "text": "검증용 메모 · 원본 저장 완료",
+      "w": 230.15625,
+      "x": 396.921875,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 768,
+      "h": 98,
+      "w": 1024,
+      "x": 0,
+      "y": 670
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 670,
+      "h": 528,
+      "w": 976,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 1024,
+    "w": 1024,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 0
+    }
+  },
+  {
+    "state": "repeat-save",
+    "expected": [
+      1440,
+      900
+    ],
+    "beforeSurface": {
+      "b": 802,
+      "h": 660,
+      "w": 1040,
+      "x": 200,
+      "y": 142
+    },
+    "beforeSearch": {
+      "b": 900,
+      "h": 98,
+      "w": 1440,
+      "x": 0,
+      "y": 802
+    },
+    "blank": {
+      "b": 786,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 628,
+      "icons": 0,
+      "text": "",
+      "w": 1040,
+      "x": 200,
+      "y": 158
+    },
+    "h": 900,
+    "notice": {
+      "b": 64,
+      "cw": 230,
+      "h": 56,
+      "position": "fixed",
+      "sw": 230,
+      "text": "검증용 메모 · 원본 저장 완료",
+      "w": 230.15625,
+      "x": 604.921875,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 900,
+      "h": 98,
+      "w": 1440,
+      "x": 0,
+      "y": 802
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 802,
+      "h": 660,
+      "w": 1040,
+      "x": 200,
+      "y": 142
+    },
+    "sw": 1440,
+    "w": 1440,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 0
+    }
+  },
+  {
+    "state": "repeat-save",
+    "expected": [
+      1920,
+      1080
+    ],
+    "beforeSurface": {
+      "b": 982,
+      "h": 840,
+      "w": 1040,
+      "x": 440,
+      "y": 142
+    },
+    "beforeSearch": {
+      "b": 1080,
+      "h": 98,
+      "w": 1920,
+      "x": 0,
+      "y": 982
+    },
+    "blank": {
+      "b": 966,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 808,
+      "icons": 0,
+      "text": "",
+      "w": 1040,
+      "x": 440,
+      "y": 158
+    },
+    "h": 1080,
+    "notice": {
+      "b": 64,
+      "cw": 230,
+      "h": 56,
+      "position": "fixed",
+      "sw": 230,
+      "text": "검증용 메모 · 원본 저장 완료",
+      "w": 230.15625,
+      "x": 844.921875,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 1080,
+      "h": 98,
+      "w": 1920,
+      "x": 0,
+      "y": 982
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 982,
+      "h": 840,
+      "w": 1040,
+      "x": 440,
+      "y": 142
+    },
+    "sw": 1920,
+    "w": 1920,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 0
+    }
+  },
+  {
+    "state": "repeat-save",
+    "expected": [
+      844,
+      390
+    ],
+    "beforeSurface": {
+      "b": 292,
+      "h": 150,
+      "w": 796,
+      "x": 24,
+      "y": 142
+    },
+    "beforeSearch": {
+      "b": 390,
+      "h": 98,
+      "w": 844,
+      "x": 0,
+      "y": 292
+    },
+    "blank": {
+      "b": 276,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 118,
+      "icons": 0,
+      "text": "",
+      "w": 796,
+      "x": 24,
+      "y": 158
+    },
+    "h": 390,
+    "notice": {
+      "b": 64,
+      "cw": 230,
+      "h": 56,
+      "position": "fixed",
+      "sw": 230,
+      "text": "검증용 메모 · 원본 저장 완료",
+      "w": 230.15625,
+      "x": 306.921875,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 390,
+      "h": 98,
+      "w": 844,
+      "x": 0,
+      "y": 292
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 292,
+      "h": 150,
+      "w": 796,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 844,
+    "w": 844,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 0
+    }
+  },
+  {
+    "state": "save-loading",
+    "expected": [
+      320,
+      740
+    ],
+    "beforeSurface": {
+      "b": 666,
+      "h": 480,
+      "w": 288,
+      "x": 16,
+      "y": 186
+    },
+    "beforeSearch": {
+      "b": 740,
+      "h": 74,
+      "w": 320,
+      "x": 0,
+      "y": 666
+    },
+    "blank": {
+      "b": 654,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 456,
+      "icons": 0,
+      "text": "",
+      "w": 288,
+      "x": 16,
+      "y": 198
+    },
+    "h": 740,
+    "notice": null,
+    "receipts": 0,
+    "search": {
+      "b": 740,
+      "h": 74,
+      "w": 320,
+      "x": 0,
+      "y": 666
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 666,
+      "h": 480,
+      "w": 288,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 320,
+    "w": 320,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 8
+    }
+  },
+  {
+    "state": "save-loading",
+    "expected": [
+      375,
+      812
+    ],
+    "beforeSurface": {
+      "b": 738,
+      "h": 552,
+      "w": 343,
+      "x": 16,
+      "y": 186
+    },
+    "beforeSearch": {
+      "b": 812,
+      "h": 74,
+      "w": 375,
+      "x": 0,
+      "y": 738
+    },
+    "blank": {
+      "b": 726,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 528,
+      "icons": 0,
+      "text": "",
+      "w": 343,
+      "x": 16,
+      "y": 198
+    },
+    "h": 812,
+    "notice": null,
+    "receipts": 0,
+    "search": {
+      "b": 812,
+      "h": 74,
+      "w": 375,
+      "x": 0,
+      "y": 738
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 738,
+      "h": 552,
+      "w": 343,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 375,
+    "w": 375,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 8
+    }
+  },
+  {
+    "state": "save-loading",
+    "expected": [
+      390,
+      844
+    ],
+    "beforeSurface": {
+      "b": 770,
+      "h": 584,
+      "w": 358,
+      "x": 16,
+      "y": 186
+    },
+    "beforeSearch": {
+      "b": 844,
+      "h": 74,
+      "w": 390,
+      "x": 0,
+      "y": 770
+    },
+    "blank": {
+      "b": 758,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 560,
+      "icons": 0,
+      "text": "",
+      "w": 358,
+      "x": 16,
+      "y": 198
+    },
+    "h": 844,
+    "notice": null,
+    "receipts": 0,
+    "search": {
+      "b": 844,
+      "h": 74,
+      "w": 390,
+      "x": 0,
+      "y": 770
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 770,
+      "h": 584,
+      "w": 358,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 390,
+    "w": 390,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 8
+    }
+  },
+  {
+    "state": "save-loading",
+    "expected": [
+      768,
+      1024
+    ],
+    "beforeSurface": {
+      "b": 926,
+      "h": 784,
+      "w": 720,
+      "x": 24,
+      "y": 142
+    },
+    "beforeSearch": {
+      "b": 1024,
+      "h": 98,
+      "w": 768,
+      "x": 0,
+      "y": 926
+    },
+    "blank": {
+      "b": 910,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 752,
+      "icons": 0,
+      "text": "",
+      "w": 720,
+      "x": 24,
+      "y": 158
+    },
+    "h": 1024,
+    "notice": null,
+    "receipts": 0,
+    "search": {
+      "b": 1024,
+      "h": 98,
+      "w": 768,
+      "x": 0,
+      "y": 926
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 926,
+      "h": 784,
+      "w": 720,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 768,
+    "w": 768,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 8
+    }
+  },
+  {
+    "state": "save-loading",
+    "expected": [
+      1024,
+      768
+    ],
+    "beforeSurface": {
+      "b": 670,
+      "h": 528,
+      "w": 976,
+      "x": 24,
+      "y": 142
+    },
+    "beforeSearch": {
+      "b": 768,
+      "h": 98,
+      "w": 1024,
+      "x": 0,
+      "y": 670
+    },
+    "blank": {
+      "b": 654,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 496,
+      "icons": 0,
+      "text": "",
+      "w": 976,
+      "x": 24,
+      "y": 158
+    },
+    "h": 768,
+    "notice": null,
+    "receipts": 0,
+    "search": {
+      "b": 768,
+      "h": 98,
+      "w": 1024,
+      "x": 0,
+      "y": 670
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 670,
+      "h": 528,
+      "w": 976,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 1024,
+    "w": 1024,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 8
+    }
+  },
+  {
+    "state": "save-loading",
+    "expected": [
+      1440,
+      900
+    ],
+    "beforeSurface": {
+      "b": 802,
+      "h": 660,
+      "w": 1040,
+      "x": 200,
+      "y": 142
+    },
+    "beforeSearch": {
+      "b": 900,
+      "h": 98,
+      "w": 1440,
+      "x": 0,
+      "y": 802
+    },
+    "blank": {
+      "b": 786,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 628,
+      "icons": 0,
+      "text": "",
+      "w": 1040,
+      "x": 200,
+      "y": 158
+    },
+    "h": 900,
+    "notice": null,
+    "receipts": 0,
+    "search": {
+      "b": 900,
+      "h": 98,
+      "w": 1440,
+      "x": 0,
+      "y": 802
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 802,
+      "h": 660,
+      "w": 1040,
+      "x": 200,
+      "y": 142
+    },
+    "sw": 1440,
+    "w": 1440,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 8
+    }
+  },
+  {
+    "state": "save-loading",
+    "expected": [
+      1920,
+      1080
+    ],
+    "beforeSurface": {
+      "b": 982,
+      "h": 840,
+      "w": 1040,
+      "x": 440,
+      "y": 142
+    },
+    "beforeSearch": {
+      "b": 1080,
+      "h": 98,
+      "w": 1920,
+      "x": 0,
+      "y": 982
+    },
+    "blank": {
+      "b": 966,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 808,
+      "icons": 0,
+      "text": "",
+      "w": 1040,
+      "x": 440,
+      "y": 158
+    },
+    "h": 1080,
+    "notice": null,
+    "receipts": 0,
+    "search": {
+      "b": 1080,
+      "h": 98,
+      "w": 1920,
+      "x": 0,
+      "y": 982
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 982,
+      "h": 840,
+      "w": 1040,
+      "x": 440,
+      "y": 142
+    },
+    "sw": 1920,
+    "w": 1920,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 8
+    }
+  },
+  {
+    "state": "save-loading",
+    "expected": [
+      844,
+      390
+    ],
+    "beforeSurface": {
+      "b": 292,
+      "h": 150,
+      "w": 796,
+      "x": 24,
+      "y": 142
+    },
+    "beforeSearch": {
+      "b": 390,
+      "h": 98,
+      "w": 844,
+      "x": 0,
+      "y": 292
+    },
+    "blank": {
+      "b": 276,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 118,
+      "icons": 0,
+      "text": "",
+      "w": 796,
+      "x": 24,
+      "y": 158
+    },
+    "h": 390,
+    "notice": null,
+    "receipts": 0,
+    "search": {
+      "b": 390,
+      "h": 98,
+      "w": 844,
+      "x": 0,
+      "y": 292
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 292,
+      "h": 150,
+      "w": 796,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 844,
+    "w": 844,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 8
+    }
+  },
+  {
+    "state": "save-error",
+    "expected": [
+      320,
+      740
+    ],
+    "beforeSurface": {
+      "b": 666,
+      "h": 480,
+      "w": 288,
+      "x": 16,
+      "y": 186
+    },
+    "beforeSearch": {
+      "b": 740,
+      "h": 74,
+      "w": 320,
+      "x": 0,
+      "y": 666
+    },
+    "blank": {
+      "b": 654,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 456,
+      "icons": 0,
+      "text": "",
+      "w": 288,
+      "x": 16,
+      "y": 198
+    },
+    "h": 740,
+    "notice": {
+      "b": 65.5,
+      "cw": 296,
+      "h": 57.5,
+      "position": "fixed",
+      "sw": 296,
+      "text": "저장 실패 · 저장 연결 오류입니다. 입력한 내용은 유지됩니다.",
+      "w": 296,
+      "x": 12,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 740,
+      "h": 74,
+      "w": 320,
+      "x": 0,
+      "y": 666
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 666,
+      "h": 480,
+      "w": 288,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 320,
+    "w": 320,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 8
+    }
+  },
+  {
+    "state": "save-error",
+    "expected": [
+      375,
+      812
+    ],
+    "beforeSurface": {
+      "b": 738,
+      "h": 552,
+      "w": 343,
+      "x": 16,
+      "y": 186
+    },
+    "beforeSearch": {
+      "b": 812,
+      "h": 74,
+      "w": 375,
+      "x": 0,
+      "y": 738
+    },
+    "blank": {
+      "b": 726,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 528,
+      "icons": 0,
+      "text": "",
+      "w": 343,
+      "x": 16,
+      "y": 198
+    },
+    "h": 812,
+    "notice": {
+      "b": 65.5,
+      "cw": 351,
+      "h": 57.5,
+      "position": "fixed",
+      "sw": 351,
+      "text": "저장 실패 · 저장 연결 오류입니다. 입력한 내용은 유지됩니다.",
+      "w": 351,
+      "x": 12,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 812,
+      "h": 74,
+      "w": 375,
+      "x": 0,
+      "y": 738
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 738,
+      "h": 552,
+      "w": 343,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 375,
+    "w": 375,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 8
+    }
+  },
+  {
+    "state": "save-error",
+    "expected": [
+      390,
+      844
+    ],
+    "beforeSurface": {
+      "b": 770,
+      "h": 584,
+      "w": 358,
+      "x": 16,
+      "y": 186
+    },
+    "beforeSearch": {
+      "b": 844,
+      "h": 74,
+      "w": 390,
+      "x": 0,
+      "y": 770
+    },
+    "blank": {
+      "b": 758,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 560,
+      "icons": 0,
+      "text": "",
+      "w": 358,
+      "x": 16,
+      "y": 198
+    },
+    "h": 844,
+    "notice": {
+      "b": 65.5,
+      "cw": 366,
+      "h": 57.5,
+      "position": "fixed",
+      "sw": 366,
+      "text": "저장 실패 · 저장 연결 오류입니다. 입력한 내용은 유지됩니다.",
+      "w": 366,
+      "x": 12,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 844,
+      "h": 74,
+      "w": 390,
+      "x": 0,
+      "y": 770
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 770,
+      "h": 584,
+      "w": 358,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 390,
+    "w": 390,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 8
+    }
+  },
+  {
+    "state": "save-error",
+    "expected": [
+      768,
+      1024
+    ],
+    "beforeSurface": {
+      "b": 926,
+      "h": 784,
+      "w": 720,
+      "x": 24,
+      "y": 142
+    },
+    "beforeSearch": {
+      "b": 1024,
+      "h": 98,
+      "w": 768,
+      "x": 0,
+      "y": 926
+    },
+    "blank": {
+      "b": 910,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 752,
+      "icons": 0,
+      "text": "",
+      "w": 720,
+      "x": 24,
+      "y": 158
+    },
+    "h": 1024,
+    "notice": {
+      "b": 64,
+      "cw": 407,
+      "h": 56,
+      "position": "fixed",
+      "sw": 407,
+      "text": "저장 실패 · 저장 연결 오류입니다. 입력한 내용은 유지됩니다.",
+      "w": 406.9609375,
+      "x": 180.51953125,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 1024,
+      "h": 98,
+      "w": 768,
+      "x": 0,
+      "y": 926
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 926,
+      "h": 784,
+      "w": 720,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 768,
+    "w": 768,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 8
+    }
+  },
+  {
+    "state": "save-error",
+    "expected": [
+      1024,
+      768
+    ],
+    "beforeSurface": {
+      "b": 670,
+      "h": 528,
+      "w": 976,
+      "x": 24,
+      "y": 142
+    },
+    "beforeSearch": {
+      "b": 768,
+      "h": 98,
+      "w": 1024,
+      "x": 0,
+      "y": 670
+    },
+    "blank": {
+      "b": 654,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 496,
+      "icons": 0,
+      "text": "",
+      "w": 976,
+      "x": 24,
+      "y": 158
+    },
+    "h": 768,
+    "notice": {
+      "b": 64,
+      "cw": 407,
+      "h": 56,
+      "position": "fixed",
+      "sw": 407,
+      "text": "저장 실패 · 저장 연결 오류입니다. 입력한 내용은 유지됩니다.",
+      "w": 406.9609375,
+      "x": 308.51953125,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 768,
+      "h": 98,
+      "w": 1024,
+      "x": 0,
+      "y": 670
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 670,
+      "h": 528,
+      "w": 976,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 1024,
+    "w": 1024,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 8
+    }
+  },
+  {
+    "state": "save-error",
+    "expected": [
+      1440,
+      900
+    ],
+    "beforeSurface": {
+      "b": 802,
+      "h": 660,
+      "w": 1040,
+      "x": 200,
+      "y": 142
+    },
+    "beforeSearch": {
+      "b": 900,
+      "h": 98,
+      "w": 1440,
+      "x": 0,
+      "y": 802
+    },
+    "blank": {
+      "b": 786,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 628,
+      "icons": 0,
+      "text": "",
+      "w": 1040,
+      "x": 200,
+      "y": 158
+    },
+    "h": 900,
+    "notice": {
+      "b": 64,
+      "cw": 407,
+      "h": 56,
+      "position": "fixed",
+      "sw": 407,
+      "text": "저장 실패 · 저장 연결 오류입니다. 입력한 내용은 유지됩니다.",
+      "w": 406.9609375,
+      "x": 516.51953125,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 900,
+      "h": 98,
+      "w": 1440,
+      "x": 0,
+      "y": 802
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 802,
+      "h": 660,
+      "w": 1040,
+      "x": 200,
+      "y": 142
+    },
+    "sw": 1440,
+    "w": 1440,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 8
+    }
+  },
+  {
+    "state": "save-error",
+    "expected": [
+      1920,
+      1080
+    ],
+    "beforeSurface": {
+      "b": 982,
+      "h": 840,
+      "w": 1040,
+      "x": 440,
+      "y": 142
+    },
+    "beforeSearch": {
+      "b": 1080,
+      "h": 98,
+      "w": 1920,
+      "x": 0,
+      "y": 982
+    },
+    "blank": {
+      "b": 966,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 808,
+      "icons": 0,
+      "text": "",
+      "w": 1040,
+      "x": 440,
+      "y": 158
+    },
+    "h": 1080,
+    "notice": {
+      "b": 64,
+      "cw": 407,
+      "h": 56,
+      "position": "fixed",
+      "sw": 407,
+      "text": "저장 실패 · 저장 연결 오류입니다. 입력한 내용은 유지됩니다.",
+      "w": 406.9609375,
+      "x": 756.51953125,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 1080,
+      "h": 98,
+      "w": 1920,
+      "x": 0,
+      "y": 982
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 982,
+      "h": 840,
+      "w": 1040,
+      "x": 440,
+      "y": 142
+    },
+    "sw": 1920,
+    "w": 1920,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 8
+    }
+  },
+  {
+    "state": "save-error",
+    "expected": [
+      844,
+      390
+    ],
+    "beforeSurface": {
+      "b": 292,
+      "h": 150,
+      "w": 796,
+      "x": 24,
+      "y": 142
+    },
+    "beforeSearch": {
+      "b": 390,
+      "h": 98,
+      "w": 844,
+      "x": 0,
+      "y": 292
+    },
+    "blank": {
+      "b": 276,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 118,
+      "icons": 0,
+      "text": "",
+      "w": 796,
+      "x": 24,
+      "y": 158
+    },
+    "h": 390,
+    "notice": {
+      "b": 64,
+      "cw": 407,
+      "h": 56,
+      "position": "fixed",
+      "sw": 407,
+      "text": "저장 실패 · 저장 연결 오류입니다. 입력한 내용은 유지됩니다.",
+      "w": 406.9609375,
+      "x": 218.51953125,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 390,
+      "h": 98,
+      "w": 844,
+      "x": 0,
+      "y": 292
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 292,
+      "h": 150,
+      "w": 796,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 844,
+    "w": 844,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 8
+    }
+  },
+  {
+    "state": "long-memo",
+    "expected": [
+      320,
+      740
+    ],
+    "beforeSurface": {
+      "b": 666,
+      "h": 480,
+      "w": 288,
+      "x": 16,
+      "y": 186
+    },
+    "beforeSearch": {
+      "b": 740,
+      "h": 74,
+      "w": 320,
+      "x": 0,
+      "y": 666
+    },
+    "blank": {
+      "b": 654,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 312.8046875,
+      "icons": 0,
+      "text": "",
+      "w": 288,
+      "x": 16,
+      "y": 341.1953125
+    },
+    "h": 740,
+    "notice": null,
+    "receipts": 0,
+    "search": {
+      "b": 740,
+      "h": 74,
+      "w": 320,
+      "x": 0,
+      "y": 666
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 666,
+      "h": 336.8046875,
+      "w": 288,
+      "x": 16,
+      "y": 329.1953125
+    },
+    "sw": 320,
+    "w": 320,
+    "memo": {
+      "height": 207.1953125,
+      "overflow": "auto",
+      "valueLength": 3040
+    }
+  },
+  {
+    "state": "long-memo",
+    "expected": [
+      375,
+      812
+    ],
+    "beforeSurface": {
+      "b": 738,
+      "h": 388.640625,
+      "w": 343,
+      "x": 16,
+      "y": 349.359375
+    },
+    "beforeSearch": {
+      "b": 812,
+      "h": 74,
+      "w": 375,
+      "x": 0,
+      "y": 738
+    },
+    "blank": {
+      "b": 726,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 364.640625,
+      "icons": 0,
+      "text": "",
+      "w": 343,
+      "x": 16,
+      "y": 361.359375
+    },
+    "h": 812,
+    "notice": null,
+    "receipts": 0,
+    "search": {
+      "b": 812,
+      "h": 74,
+      "w": 375,
+      "x": 0,
+      "y": 738
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 738,
+      "h": 388.640625,
+      "w": 343,
+      "x": 16,
+      "y": 349.359375
+    },
+    "sw": 375,
+    "w": 375,
+    "memo": {
+      "height": 227.359375,
+      "overflow": "auto",
+      "valueLength": 3040
+    }
+  },
+  {
+    "state": "long-memo",
+    "expected": [
+      390,
+      844
+    ],
+    "beforeSurface": {
+      "b": 770,
+      "h": 411.6875,
+      "w": 358,
+      "x": 16,
+      "y": 358.3125
+    },
+    "beforeSearch": {
+      "b": 844,
+      "h": 74,
+      "w": 390,
+      "x": 0,
+      "y": 770
+    },
+    "blank": {
+      "b": 758,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 387.6875,
+      "icons": 0,
+      "text": "",
+      "w": 358,
+      "x": 16,
+      "y": 370.3125
+    },
+    "h": 844,
+    "notice": null,
+    "receipts": 0,
+    "search": {
+      "b": 844,
+      "h": 74,
+      "w": 390,
+      "x": 0,
+      "y": 770
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 770,
+      "h": 411.6875,
+      "w": 358,
+      "x": 16,
+      "y": 358.3125
+    },
+    "sw": 390,
+    "w": 390,
+    "memo": {
+      "height": 236.3125,
+      "overflow": "auto",
+      "valueLength": 3040
+    }
+  },
+  {
+    "state": "long-memo",
+    "expected": [
+      768,
+      1024
+    ],
+    "beforeSurface": {
+      "b": 926,
+      "h": 588,
+      "w": 720,
+      "x": 24,
+      "y": 338
+    },
+    "beforeSearch": {
+      "b": 1024,
+      "h": 98,
+      "w": 768,
+      "x": 0,
+      "y": 926
+    },
+    "blank": {
+      "b": 910,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 556,
+      "icons": 0,
+      "text": "",
+      "w": 720,
+      "x": 24,
+      "y": 354
+    },
+    "h": 1024,
+    "notice": null,
+    "receipts": 0,
+    "search": {
+      "b": 1024,
+      "h": 98,
+      "w": 768,
+      "x": 0,
+      "y": 926
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 926,
+      "h": 588,
+      "w": 720,
+      "x": 24,
+      "y": 338
+    },
+    "sw": 768,
+    "w": 768,
+    "memo": {
+      "height": 260,
+      "overflow": "auto",
+      "valueLength": 3040
+    }
+  },
+  {
+    "state": "long-memo",
+    "expected": [
+      1024,
+      768
+    ],
+    "beforeSurface": {
+      "b": 670,
+      "h": 376.9609375,
+      "w": 976,
+      "x": 24,
+      "y": 293.0390625
+    },
+    "beforeSearch": {
+      "b": 768,
+      "h": 98,
+      "w": 1024,
+      "x": 0,
+      "y": 670
+    },
+    "blank": {
+      "b": 654,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 344.9609375,
+      "icons": 0,
+      "text": "",
+      "w": 976,
+      "x": 24,
+      "y": 309.0390625
+    },
+    "h": 768,
+    "notice": null,
+    "receipts": 0,
+    "search": {
+      "b": 768,
+      "h": 98,
+      "w": 1024,
+      "x": 0,
+      "y": 670
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 670,
+      "h": 376.9609375,
+      "w": 976,
+      "x": 24,
+      "y": 293.0390625
+    },
+    "sw": 1024,
+    "w": 1024,
+    "memo": {
+      "height": 215.0390625,
+      "overflow": "auto",
+      "valueLength": 3040
+    }
+  },
+  {
+    "state": "long-memo",
+    "expected": [
+      1440,
+      900
+    ],
+    "beforeSurface": {
+      "b": 802,
+      "h": 472,
+      "w": 1040,
+      "x": 200,
+      "y": 330
+    },
+    "beforeSearch": {
+      "b": 900,
+      "h": 98,
+      "w": 1440,
+      "x": 0,
+      "y": 802
+    },
+    "blank": {
+      "b": 786,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 440,
+      "icons": 0,
+      "text": "",
+      "w": 1040,
+      "x": 200,
+      "y": 346
+    },
+    "h": 900,
+    "notice": null,
+    "receipts": 0,
+    "search": {
+      "b": 900,
+      "h": 98,
+      "w": 1440,
+      "x": 0,
+      "y": 802
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 802,
+      "h": 472,
+      "w": 1040,
+      "x": 200,
+      "y": 330
+    },
+    "sw": 1440,
+    "w": 1440,
+    "memo": {
+      "height": 252,
+      "overflow": "auto",
+      "valueLength": 3040
+    }
+  },
+  {
+    "state": "long-memo",
+    "expected": [
+      1920,
+      1080
+    ],
+    "beforeSurface": {
+      "b": 982,
+      "h": 644,
+      "w": 1040,
+      "x": 440,
+      "y": 338
+    },
+    "beforeSearch": {
+      "b": 1080,
+      "h": 98,
+      "w": 1920,
+      "x": 0,
+      "y": 982
+    },
+    "blank": {
+      "b": 966,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 612,
+      "icons": 0,
+      "text": "",
+      "w": 1040,
+      "x": 440,
+      "y": 354
+    },
+    "h": 1080,
+    "notice": null,
+    "receipts": 0,
+    "search": {
+      "b": 1080,
+      "h": 98,
+      "w": 1920,
+      "x": 0,
+      "y": 982
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 982,
+      "h": 644,
+      "w": 1040,
+      "x": 440,
+      "y": 338
+    },
+    "sw": 1920,
+    "w": 1920,
+    "memo": {
+      "height": 260,
+      "overflow": "auto",
+      "valueLength": 3040
+    }
+  },
+  {
+    "state": "long-memo",
+    "expected": [
+      844,
+      390
+    ],
+    "beforeSurface": {
+      "b": 292,
+      "h": 104.8046875,
+      "w": 796,
+      "x": 24,
+      "y": 187.1953125
+    },
+    "beforeSearch": {
+      "b": 390,
+      "h": 98,
+      "w": 844,
+      "x": 0,
+      "y": 292
+    },
+    "blank": {
+      "b": 276,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 72.8046875,
+      "icons": 0,
+      "text": "",
+      "w": 796,
+      "x": 24,
+      "y": 203.1953125
+    },
+    "h": 390,
+    "notice": null,
+    "receipts": 0,
+    "search": {
+      "b": 390,
+      "h": 98,
+      "w": 844,
+      "x": 0,
+      "y": 292
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 292,
+      "h": 104.8046875,
+      "w": 796,
+      "x": 24,
+      "y": 187.1953125
+    },
+    "sw": 844,
+    "w": 844,
+    "memo": {
+      "height": 109.1953125,
+      "overflow": "auto",
+      "valueLength": 3040
+    }
+  },
+  {
+    "state": "long-notice",
+    "expected": [
+      320,
+      740
+    ],
+    "beforeSurface": {
+      "b": 666,
+      "h": 480,
+      "w": 288,
+      "x": 16,
+      "y": 186
+    },
+    "beforeSearch": {
+      "b": 740,
+      "h": 74,
+      "w": 320,
+      "x": 0,
+      "y": 666
+    },
+    "blank": {
+      "b": 654,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 456,
+      "icons": 0,
+      "text": "",
+      "w": 288,
+      "x": 16,
+      "y": 198
+    },
+    "h": 740,
+    "notice": {
+      "b": 180,
+      "cw": 296,
+      "h": 172,
+      "position": "fixed",
+      "sw": 296,
+      "text": "아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name- · 원본 저장 완료",
+      "w": 296,
+      "x": 12,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 740,
+      "h": 74,
+      "w": 320,
+      "x": 0,
+      "y": 666
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 666,
+      "h": 480,
+      "w": 288,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 320,
+    "w": 320,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 0
+    }
+  },
+  {
+    "state": "long-notice",
+    "expected": [
+      375,
+      812
+    ],
+    "beforeSurface": {
+      "b": 738,
+      "h": 552,
+      "w": 343,
+      "x": 16,
+      "y": 186
+    },
+    "beforeSearch": {
+      "b": 812,
+      "h": 74,
+      "w": 375,
+      "x": 0,
+      "y": 738
+    },
+    "blank": {
+      "b": 726,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 528,
+      "icons": 0,
+      "text": "",
+      "w": 343,
+      "x": 16,
+      "y": 198
+    },
+    "h": 812,
+    "notice": {
+      "b": 180,
+      "cw": 351,
+      "h": 172,
+      "position": "fixed",
+      "sw": 351,
+      "text": "아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name- · 원본 저장 완료",
+      "w": 351,
+      "x": 12,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 812,
+      "h": 74,
+      "w": 375,
+      "x": 0,
+      "y": 738
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 738,
+      "h": 552,
+      "w": 343,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 375,
+    "w": 375,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 0
+    }
+  },
+  {
+    "state": "long-notice",
+    "expected": [
+      390,
+      844
+    ],
+    "beforeSurface": {
+      "b": 770,
+      "h": 584,
+      "w": 358,
+      "x": 16,
+      "y": 186
+    },
+    "beforeSearch": {
+      "b": 844,
+      "h": 74,
+      "w": 390,
+      "x": 0,
+      "y": 770
+    },
+    "blank": {
+      "b": 758,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 560,
+      "icons": 0,
+      "text": "",
+      "w": 358,
+      "x": 16,
+      "y": 198
+    },
+    "h": 844,
+    "notice": {
+      "b": 180,
+      "cw": 366,
+      "h": 172,
+      "position": "fixed",
+      "sw": 366,
+      "text": "아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name- · 원본 저장 완료",
+      "w": 366,
+      "x": 12,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 844,
+      "h": 74,
+      "w": 390,
+      "x": 0,
+      "y": 770
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 770,
+      "h": 584,
+      "w": 358,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 390,
+    "w": 390,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 0
+    }
+  },
+  {
+    "state": "long-notice",
+    "expected": [
+      768,
+      1024
+    ],
+    "beforeSurface": {
+      "b": 926,
+      "h": 784,
+      "w": 720,
+      "x": 24,
+      "y": 142
+    },
+    "beforeSearch": {
+      "b": 1024,
+      "h": 98,
+      "w": 768,
+      "x": 0,
+      "y": 926
+    },
+    "blank": {
+      "b": 910,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 752,
+      "icons": 0,
+      "text": "",
+      "w": 720,
+      "x": 24,
+      "y": 158
+    },
+    "h": 1024,
+    "notice": {
+      "b": 180,
+      "cw": 560,
+      "h": 172,
+      "position": "fixed",
+      "sw": 560,
+      "text": "아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name- · 원본 저장 완료",
+      "w": 560,
+      "x": 104,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 1024,
+      "h": 98,
+      "w": 768,
+      "x": 0,
+      "y": 926
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 926,
+      "h": 784,
+      "w": 720,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 768,
+    "w": 768,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 0
+    }
+  },
+  {
+    "state": "long-notice",
+    "expected": [
+      1024,
+      768
+    ],
+    "beforeSurface": {
+      "b": 670,
+      "h": 528,
+      "w": 976,
+      "x": 24,
+      "y": 142
+    },
+    "beforeSearch": {
+      "b": 768,
+      "h": 98,
+      "w": 1024,
+      "x": 0,
+      "y": 670
+    },
+    "blank": {
+      "b": 654,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 496,
+      "icons": 0,
+      "text": "",
+      "w": 976,
+      "x": 24,
+      "y": 158
+    },
+    "h": 768,
+    "notice": {
+      "b": 180,
+      "cw": 560,
+      "h": 172,
+      "position": "fixed",
+      "sw": 560,
+      "text": "아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name- · 원본 저장 완료",
+      "w": 560,
+      "x": 232,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 768,
+      "h": 98,
+      "w": 1024,
+      "x": 0,
+      "y": 670
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 670,
+      "h": 528,
+      "w": 976,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 1024,
+    "w": 1024,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 0
+    }
+  },
+  {
+    "state": "long-notice",
+    "expected": [
+      1440,
+      900
+    ],
+    "beforeSurface": {
+      "b": 802,
+      "h": 660,
+      "w": 1040,
+      "x": 200,
+      "y": 142
+    },
+    "beforeSearch": {
+      "b": 900,
+      "h": 98,
+      "w": 1440,
+      "x": 0,
+      "y": 802
+    },
+    "blank": {
+      "b": 786,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 628,
+      "icons": 0,
+      "text": "",
+      "w": 1040,
+      "x": 200,
+      "y": 158
+    },
+    "h": 900,
+    "notice": {
+      "b": 180,
+      "cw": 560,
+      "h": 172,
+      "position": "fixed",
+      "sw": 560,
+      "text": "아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name- · 원본 저장 완료",
+      "w": 560,
+      "x": 440,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 900,
+      "h": 98,
+      "w": 1440,
+      "x": 0,
+      "y": 802
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 802,
+      "h": 660,
+      "w": 1040,
+      "x": 200,
+      "y": 142
+    },
+    "sw": 1440,
+    "w": 1440,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 0
+    }
+  },
+  {
+    "state": "long-notice",
+    "expected": [
+      1920,
+      1080
+    ],
+    "beforeSurface": {
+      "b": 982,
+      "h": 840,
+      "w": 1040,
+      "x": 440,
+      "y": 142
+    },
+    "beforeSearch": {
+      "b": 1080,
+      "h": 98,
+      "w": 1920,
+      "x": 0,
+      "y": 982
+    },
+    "blank": {
+      "b": 966,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 808,
+      "icons": 0,
+      "text": "",
+      "w": 1040,
+      "x": 440,
+      "y": 158
+    },
+    "h": 1080,
+    "notice": {
+      "b": 180,
+      "cw": 560,
+      "h": 172,
+      "position": "fixed",
+      "sw": 560,
+      "text": "아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name- · 원본 저장 완료",
+      "w": 560,
+      "x": 680,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 1080,
+      "h": 98,
+      "w": 1920,
+      "x": 0,
+      "y": 982
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 982,
+      "h": 840,
+      "w": 1040,
+      "x": 440,
+      "y": 142
+    },
+    "sw": 1920,
+    "w": 1920,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 0
+    }
+  },
+  {
+    "state": "long-notice",
+    "expected": [
+      844,
+      390
+    ],
+    "beforeSurface": {
+      "b": 292,
+      "h": 150,
+      "w": 796,
+      "x": 24,
+      "y": 142
+    },
+    "beforeSearch": {
+      "b": 390,
+      "h": 98,
+      "w": 844,
+      "x": 0,
+      "y": 292
+    },
+    "blank": {
+      "b": 276,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 118,
+      "icons": 0,
+      "text": "",
+      "w": 796,
+      "x": 24,
+      "y": 158
+    },
+    "h": 390,
+    "notice": {
+      "b": 113.59375,
+      "cw": 560,
+      "h": 105.59375,
+      "position": "fixed",
+      "sw": 560,
+      "text": "아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name-long-unbroken-name- · 원본 저장 완료",
+      "w": 560,
+      "x": 142,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 390,
+      "h": 98,
+      "w": 844,
+      "x": 0,
+      "y": 292
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 292,
+      "h": 150,
+      "w": 796,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 844,
+    "w": 844,
+    "memo": {
+      "height": 64,
+      "overflow": "hidden",
+      "valueLength": 0
+    }
+  }
+]

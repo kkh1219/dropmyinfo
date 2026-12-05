@@ -1,0 +1,16 @@
+
+> dropmyinfo-web@0.1.0 build
+> tsc -b && vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 1607 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                        0.42 kB │ gzip:   0.31 kB
+dist/assets/index-gUQTm-O4.css        58.51 kB │ gzip:  12.37 kB
+dist/assets/MapPage-DzIBHFo7.js        3.02 kB │ gzip:   1.55 kB
+dist/assets/Experiments-JRu4v0gu.js    7.71 kB │ gzip:   3.48 kB
+dist/assets/index-0o6M9bef.js        286.02 kB │ gzip:  88.69 kB
+dist/assets/Space-72wForHD.js        492.48 kB │ gzip: 123.77 kB
+✓ built in 1.01s

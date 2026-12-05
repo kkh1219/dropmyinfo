@@ -1,0 +1,40 @@
+............F..F                                                         [100%]
+=================================== FAILURES ===================================
+____ test_map_reduction_is_hierarchical_and_bounded_for_many_part_summaries ____
+
+owner = <starlette.testclient.TestClient object at 0x115d88ec0>
+
+    def test_map_reduction_is_hierarchical_and_bounded_for_many_part_summaries(owner):
+        c,d,job=source(owner,count=80,size=100)
+        fake=SyntheticAI()
+        def long_result(instructions,context,question,*args):
+            fake.calls.append(context)
+            return json.dumps({'summary':'핵심 내용 설명. '*150,'topics':['네트워크 보안']},ensure_ascii=False)
+        fake.generate=long_result;c.maintenance.ai=fake;c.maintenance.run_once()
+        checkpoint=c.repo.kv_get('summary-checkpoint:v1:'+job['id'])
+>       assert any(k.startswith('r:1:') for k in checkpoint['nodes'])
+E       assert False
+E        +  where False = any(<generator object test_map_reduction_is_hierarchical_and_bounded_for_many_part_summaries.<locals>.<genexpr> at 0x115dee5a0>)
+
+tests/test_long_summary.py:155: AssertionError
+_________________ test_permanent_delete_removes_analysis_cache _________________
+
+owner = <starlette.testclient.TestClient object at 0x116eafbc0>
+
+    def test_permanent_delete_removes_analysis_cache(owner):
+        c,d,job=source(owner,count=1,size=1)
+        c.maintenance.ai=SyntheticAI();c.maintenance.run_once()
+        current=c.library.document(d['id']);c.library.trash(d['id'],current['version'])
+        c.library.purge(d['id'],c.repo.get('documents',d['id'])['version'])
+        assert c.maintenance.run_once()
+>       assert c.repo.kv_get('summary-checkpoint:v1:'+job['id']) is None
+E       AssertionError: assert {'nodes': {'m:0': {'result': {'topics': ['네트워크 보안'], 'summary': '문서 핵심 내용의 한국어 요약입니다. TLS_FINAL_PRESENT'}, 'input_hash...42', 'document_id': '8cf180ca-ab1b-492b-a5df-72bc4497605c', 'revision_id': '6978d6f8-194f-4aa5-9b33-c3446498418c', ...} is None
+E        +  where {'nodes': {'m:0': {'result': {'topics': ['네트워크 보안'], 'summary': '문서 핵심 내용의 한국어 요약입니다. TLS_FINAL_PRESENT'}, 'input_hash...42', 'document_id': '8cf180ca-ab1b-492b-a5df-72bc4497605c', 'revision_id': '6978d6f8-194f-4aa5-9b33-c3446498418c', ...} = kv_get(('summary-checkpoint:v1:' + 'd614435f-f2db-407a-aae3-a2c6b2d6b0ed'))
+E        +    where kv_get = <dropmyinfo.adapters.postgres.PostgresRepository object at 0x116ec4290>.kv_get
+E        +      where <dropmyinfo.adapters.postgres.PostgresRepository object at 0x116ec4290> = Container(repo=<dropmyinfo.adapters.postgres.PostgresRepository object at 0x116ec4290>, library=<dropmyinfo.applicatio...rAG9dpF59F3_Vp3VUj4Ubf3-uveMkuKCeDAw5Z50=', model_dir=PosixPath('/models/e5'), embeddings_enabled=True, testing=False)).repo
+
+tests/test_long_summary.py:203: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_long_summary.py::test_map_reduction_is_hierarchical_and_bounded_for_many_part_summaries
+FAILED tests/test_long_summary.py::test_permanent_delete_removes_analysis_cache
+2 failed, 14 passed in 6.59s

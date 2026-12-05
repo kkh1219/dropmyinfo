@@ -1,0 +1,80 @@
+{
+  "bytes": 35250800,
+  "sha256": "17f499b8268786fac67ef584fb43a384921b4b6547d890bd1fef345f401e2eba",
+  "asset": {
+    "generator": "pygltflib@v1.16.5",
+    "version": "2.0"
+  },
+  "extensionsUsed": [],
+  "node_count": 1,
+  "nodes": [
+    {
+      "name": null,
+      "mesh": 0,
+      "skin": null,
+      "children": [],
+      "translation": null,
+      "rotation": null,
+      "scale": null
+    }
+  ],
+  "skin_count": 0,
+  "animation_count": 0,
+  "meshes": [
+    {
+      "mesh": 0,
+      "name": null,
+      "vertices": 591607,
+      "triangles": 1115642,
+      "attributes": [
+        "POSITION",
+        "NORMAL",
+        "TEXCOORD_0"
+      ],
+      "targets": 0,
+      "min": [
+        -0.4666450023651123,
+        -0.8290809988975525,
+        -0.9518579840660095
+      ],
+      "max": [
+        0.4665209949016571,
+        0.8284720182418823,
+        0.9510669708251953
+      ],
+      "material": 0
+    }
+  ],
+  "materials": [
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.8,
+        "baseColorTexture": {
+          "index": 0,
+          "texCoord": 0
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    }
+  ],
+  "images": [
+    {
+      "mimeType": "image/jpeg",
+      "bufferView": 4
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+FFFFFFFFFFF.                                                             [100%]
+=================================== FAILURES ===================================
+__________ test_text_preview_reads_original_without_ai_or_pdf[utf-8] ___________
+
+owner = <starlette.testclient.TestClient object at 0x10af6fec0>
+encoding = 'utf-8'
+
+    @pytest.mark.parametrize('encoding',['utf-8','cp949','utf-16'])
+    def test_text_preview_reads_original_without_ai_or_pdf(owner,encoding):
+        text='김치찌개 레시피\r\n\r\n  김치와 두부\t넣기\n<script>alert(1)</script>'
+        raw=text.encode(encoding);d=upload(owner,raw)
+        ai=owner.app_container.ai
+        ai.generate=lambda *a,**kw:pytest.fail('Preview must not call AI')
+        r=owner.get(f"/api/v1/documents/{d['id']}/preview-info")
+>       assert r.status_code==200,r.text
+E       AssertionError: {"detail":"Not Found"}
+E       assert 404 == 200
+E        +  where 404 = <Response [404 Not Found]>.status_code
+
+tests/test_preview.py:20: AssertionError
+__________ test_text_preview_reads_original_without_ai_or_pdf[cp949] ___________
+
+owner = <starlette.testclient.TestClient object at 0x111239010>
+encoding = 'cp949'
+
+    @pytest.mark.parametrize('encoding',['utf-8','cp949','utf-16'])
+    def test_text_preview_reads_original_without_ai_or_pdf(owner,encoding):
+        text='김치찌개 레시피\r\n\r\n  김치와 두부\t넣기\n<script>alert(1)</script>'
+        raw=text.encode(encoding);d=upload(owner,raw)
+        ai=owner.app_container.ai
+        ai.generate=lambda *a,**kw:pytest.fail('Preview must not call AI')
+        r=owner.get(f"/api/v1/documents/{d['id']}/preview-info")
+>       assert r.status_code==200,r.text
+E       AssertionError: {"detail":"Not Found"}
+E       assert 404 == 200
+E        +  where 404 = <Response [404 Not Found]>.status_code
+
+tests/test_preview.py:20: AssertionError
+__________ test_text_preview_reads_original_without_ai_or_pdf[utf-16] __________
+
+owner = <starlette.testclient.TestClient object at 0x11135d580>
+encoding = 'utf-16'
+
+    @pytest.mark.parametrize('encoding',['utf-8','cp949','utf-16'])
+    def test_text_preview_reads_original_without_ai_or_pdf(owner,encoding):
+        text='김치찌개 레시피\r\n\r\n  김치와 두부\t넣기\n<script>alert(1)</script>'
+        raw=text.encode(encoding);d=upload(owner,raw)
+        ai=owner.app_container.ai
+        ai.generate=lambda *a,**kw:pytest.fail('Preview must not call AI')
+        r=owner.get(f"/api/v1/documents/{d['id']}/preview-info")
+>       assert r.status_code==200,r.text
+E       AssertionError: {"detail":"Not Found"}
+E       assert 404 == 200
+E        +  where 404 = <Response [404 Not Found]>.status_code
+
+tests/test_preview.py:20: AssertionError
+________________ test_empty_text_preview_and_bounded_large_text ________________
+
+owner = <starlette.testclient.TestClient object at 0x11145d1f0>
+
+    def test_empty_text_preview_and_bounded_large_text(owner):
+        d=upload(owner,b'','empty.txt')
+>       assert owner.get(f"/api/v1/documents/{d['id']}/preview-info").json()=={'kind':'text','text':'','truncated':False}
+E       AssertionError: assert {'detail': 'Not Found'} == {'kind': 'tex...cated': False}
+E         
+E         Left contains 1 more item:
+E         {'detail': 'Not Found'}
+E         Right contains 3 more items:
+E         {'kind': 'text', 'text': '', 'truncated': False}
+E         Use -v to get more diff
+
+tests/test_preview.py:29: AssertionError
+_________ test_unavailable_preview_returns_guidance_instead_of_raw_404 _________
+
+owner = <starlette.testclient.TestClient object at 0x11156d9a0>
+
+    def test_unavailable_preview_returns_guidance_instead_of_raw_404(owner):
+        d=upload(owner,b'unsupported','unknown.bin')
+        r=owner.get(f"/api/v1/documents/{d['id']}/preview-info")
+>       assert r.status_code==200 and r.json()['kind']=='unavailable'
+E       assert (404 == 200)
+E        +  where 404 = <Response [404 Not Found]>.status_code
+
+tests/test_preview.py:42: AssertionError
+_________ test_preview_kind_matches_source_type[file.pdf-%PDF-1.4-pdf] _________
+
+owner = <starlette.testclient.TestClient object at 0x111689b50>
+name = 'file.pdf', raw = b'%PDF-1.4', kind = 'pdf'
+
+    @pytest.mark.parametrize('name,raw,kind',[('file.pdf',b'%PDF-1.4','pdf'),('file.png',b'png','image'),('file.md',b'# heading\n','text'),('file.csv',b'a,b\n1,2','text')])
+    def test_preview_kind_matches_source_type(owner,name,raw,kind):
+        d=upload(owner,raw,name)
+>       assert owner.get(f"/api/v1/documents/{d['id']}/preview-info").json()['kind']==kind
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'kind'
+
+tests/test_preview.py:54: KeyError
+__________ test_preview_kind_matches_source_type[file.png-png-image] ___________
+
+owner = <starlette.testclient.TestClient object at 0x1117b1a30>
+name = 'file.png', raw = b'png', kind = 'image'
+
+    @pytest.mark.parametrize('name,raw,kind',[('file.pdf',b'%PDF-1.4','pdf'),('file.png',b'png','image'),('file.md',b'# heading\n','text'),('file.csv',b'a,b\n1,2','text')])
+    def test_preview_kind_matches_source_type(owner,name,raw,kind):
+        d=upload(owner,raw,name)
+>       assert owner.get(f"/api/v1/documents/{d['id']}/preview-info").json()['kind']==kind
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'kind'
+
+tests/test_preview.py:54: KeyError
+_______ test_preview_kind_matches_source_type[file.md-# heading\n-text] ________
+
+owner = <starlette.testclient.TestClient object at 0x1118bd2e0>
+name = 'file.md', raw = b'# heading\n', kind = 'text'
+
+    @pytest.mark.parametrize('name,raw,kind',[('file.pdf',b'%PDF-1.4','pdf'),('file.png',b'png','image'),('file.md',b'# heading\n','text'),('file.csv',b'a,b\n1,2','text')])
+    def test_preview_kind_matches_source_type(owner,name,raw,kind):
+        d=upload(owner,raw,name)
+>       assert owner.get(f"/api/v1/documents/{d['id']}/preview-info").json()['kind']==kind
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'kind'
+
+tests/test_preview.py:54: KeyError
+________ test_preview_kind_matches_source_type[file.csv-a,b\n1,2-text] _________
+
+owner = <starlette.testclient.TestClient object at 0x1117d57c0>
+name = 'file.csv', raw = b'a,b\n1,2', kind = 'text'
+
+    @pytest.mark.parametrize('name,raw,kind',[('file.pdf',b'%PDF-1.4','pdf'),('file.png',b'png','image'),('file.md',b'# heading\n','text'),('file.csv',b'a,b\n1,2','text')])
+    def test_preview_kind_matches_source_type(owner,name,raw,kind):
+        d=upload(owner,raw,name)
+>       assert owner.get(f"/api/v1/documents/{d['id']}/preview-info").json()['kind']==kind
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'kind'
+
+tests/test_preview.py:54: KeyError
+_______ test_preview_uses_selected_revision_and_rejects_foreign_revision _______
+
+owner = <starlette.testclient.TestClient object at 0x111720950>
+
+    def test_preview_uses_selected_revision_and_rejects_foreign_revision(owner):
+        d=upload(owner,b'original','first.txt');other=upload(owner,b'other','other.txt')
+        r=owner.post(f"/api/v1/documents/{d['id']}/revisions",files={'file':('new.txt',b'new','text/plain')},data={'expected_version':d['version'],'idempotency_key':'revision'})
+        assert r.status_code==201,r.text
+>       assert owner.get(f"/api/v1/documents/{d['id']}/preview-info").json()['text']=='new'
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'text'
+
+tests/test_preview.py:61: KeyError
+_____________ test_missing_original_reports_error_without_writing ______________
+
+owner = <starlette.testclient.TestClient object at 0x1114e24e0>
+
+    def test_missing_original_reports_error_without_writing(owner):
+        d=upload(owner,b'text');owner.app_container.library.blobs.path(d['sha256']).unlink()
+        r=owner.get(f"/api/v1/documents/{d['id']}/preview-info")
+>       assert r.status_code==503 and r.json()['code']=='MISSING_ORIGINAL'
+E       assert (404 == 503)
+E        +  where 404 = <Response [404 Not Found]>.status_code
+
+tests/test_preview.py:69: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_preview.py::test_text_preview_reads_original_without_ai_or_pdf[utf-8]
+FAILED tests/test_preview.py::test_text_preview_reads_original_without_ai_or_pdf[cp949]
+FAILED tests/test_preview.py::test_text_preview_reads_original_without_ai_or_pdf[utf-16]
+FAILED tests/test_preview.py::test_empty_text_preview_and_bounded_large_text
+FAILED tests/test_preview.py::test_unavailable_preview_returns_guidance_instead_of_raw_404
+FAILED tests/test_preview.py::test_preview_kind_matches_source_type[file.pdf-%PDF-1.4-pdf]
+FAILED tests/test_preview.py::test_preview_kind_matches_source_type[file.png-png-image]
+FAILED tests/test_preview.py::test_preview_kind_matches_source_type[file.md-# heading\n-text]
+FAILED tests/test_preview.py::test_preview_kind_matches_source_type[file.csv-a,b\n1,2-text]
+FAILED tests/test_preview.py::test_preview_uses_selected_revision_and_rejects_foreign_revision
+FAILED tests/test_preview.py::test_missing_original_reports_error_without_writing
+11 failed, 1 passed in 1.93s

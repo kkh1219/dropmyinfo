@@ -1,0 +1,2214 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run src/screens/AISettings.test.tsx
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/screens/AISettings.test.tsx (5 tests | 5 failed) 4099ms
+   × 실제 저장된 Low·2048·50과 비용 미확인 차단 상태를 표시한다 1022ms
+     → Unable to find a label with the text of: 추론 강도
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0mChatGPT 연결[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0m나의 Plus 구독을 연결하여 자료 요약과 근거 기반 질문에 사용합니다.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"settings-grid"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"big-icon"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33mclass[39m=[32m"lucide lucide-shield-check"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"24"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"24"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m9 12 2 2 4-4"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</div>[39m
+        [36m<h2>[39m
+          [0m계정 연결됨[0m
+        [36m</h2>[39m
+        [36m<p>[39m
+          [0m맥북에서 연결을 시작하세요.[0m
+        [36m</p>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"tag"[39m
+        [36m>[39m
+          [0mCOST_POLICY_UNVERIFIED[0m
+        [36m</span>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"notice"[39m
+        [36m>[39m
+          [0mAPI 키와 유료 대체 경로는 사용하지 않습니다. 구독 포함 사용량만 사용하는 조건이 확인되기 전에는 AI 요청을 보내지 않습니다.[0m
+        [36m</div>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn primary"[39m
+        [36m>[39m
+          [0m맥북에서 ChatGPT 연결[0m
+        [36m</button>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"micro muted"[39m
+        [36m>[39m
+          [0m이 버튼은 서버가 실행 중인 맥북에서 사용하세요. 새 창이 차단되면 브라우저의 팝업 설정을 확인하세요.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m연결 해제[0m
+        [36m</button>[39m
+      [36m</section>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<h3>[39m
+          [0m운영 조건[0m
+        [36m</h3>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m비용 정책[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mUNVERIFIED[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m선택 모델[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mgpt-6-luna[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"btn"[39m
+          [33mhref[39m=[32m"https://chatgpt.com/settings/usage"[39m
+          [33mrel[39m=[32m"noreferrer"[39m
+          [33mtarget[39m=[32m"_blank"[39m
+        [36m>[39m
+          [0mChatGPT 사용량·한도 확인 ↗[0m
+        [36m</a>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"muted micro"[39m
+        [36m>[39m
+          [0mPlus 사용량 한도와 모델 제공 여부는 계정 상태에 따라 달라집니다. 추가 크레딧 및 자동 결제를 끈 상태를 확인한 뒤 맥북에서 비용 조건을 등록하세요. 명령은 README에 있습니다.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m사용 가능한 모델 확인[0m
+        [36m</button>[39m
+      [36m</section>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0mChatGPT 연결[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0m나의 Plus 구독을 연결하여 자료 요약과 근거 기반 질문에 사용합니다.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"settings-grid"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"big-icon"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33mclass[39m=[32m"lucide lucide-shield-check"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"24"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"24"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m9 12 2 2 4-4"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</div>[39m
+        [36m<h2>[39m
+          [0m계정 연결됨[0m
+        [36m</h2>[39m
+        [36m<p>[39m
+          [0m맥북에서 연결을 시작하세요.[0m
+        [36m</p>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"tag"[39m
+        [36m>[39m
+          [0mCOST_POLICY_UNVERIFIED[0m
+        [36m</span>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"notice"[39m
+        [36m>[39m
+          [0mAPI 키와 유료 대체 경로는 사용하지 않습니다. 구독 포함 사용량만 사용하는 조건이 확인되기 전에는 AI 요청을 보내지 않습니다.[0m
+        [36m</div>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn primary"[39m
+        [36m>[39m
+          [0m맥북에서 ChatGPT 연결[0m
+        [36m</button>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"micro muted"[39m
+        [36m>[39m
+          [0m이 버튼은 서버가 실행 중인 맥북에서 사용하세요. 새 창이 차단되면 브라우저의 팝업 설정을 확인하세요.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m연결 해제[0m
+        [36m</button>[39m
+      [36m</section>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<h3>[39m
+          [0m운영 조건[0m
+        [36m</h3>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m비용 정책[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mUNVERIFIED[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m선택 모델[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mgpt-6-luna[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"btn"[39m
+          [33mhref[39m=[32m"https://chatgpt.com/settings/usage"[39m
+          [33mrel[39m=[32m"noreferrer"[39m
+          [33mtarget[39m=[32m"_blank"[39m
+        [36m>[39m
+          [0mChatGPT 사용량·한도 확인 ↗[0m
+        [36m</a>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"muted micro"[39m
+        [36m>[39m
+          [0mPlus 사용량 한도와 모델 제공 여부는 계정 상태에 따라 달라집니다. 추가 크레딧 및 자동 결제를 끈 상태를 확인한 뒤 맥북에서 비용 조건을 등록하세요. 명령은 README에 있습니다.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m사용 가능한 모델 확인[0m
+        [36m</button>[39m
+      [36m</section>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+   × 추론 옵션 저장은 버전을 전달하며 비용 승인을 요청하지 않는다 1008ms
+     → Unable to find a label with the text of: 추론 강도
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0mChatGPT 연결[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0m나의 Plus 구독을 연결하여 자료 요약과 근거 기반 질문에 사용합니다.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"settings-grid"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"big-icon"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33mclass[39m=[32m"lucide lucide-shield-check"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"24"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"24"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m9 12 2 2 4-4"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</div>[39m
+        [36m<h2>[39m
+          [0m계정 연결됨[0m
+        [36m</h2>[39m
+        [36m<p>[39m
+          [0m맥북에서 연결을 시작하세요.[0m
+        [36m</p>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"tag"[39m
+        [36m>[39m
+          [0mCOST_POLICY_UNVERIFIED[0m
+        [36m</span>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"notice"[39m
+        [36m>[39m
+          [0mAPI 키와 유료 대체 경로는 사용하지 않습니다. 구독 포함 사용량만 사용하는 조건이 확인되기 전에는 AI 요청을 보내지 않습니다.[0m
+        [36m</div>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn primary"[39m
+        [36m>[39m
+          [0m맥북에서 ChatGPT 연결[0m
+        [36m</button>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"micro muted"[39m
+        [36m>[39m
+          [0m이 버튼은 서버가 실행 중인 맥북에서 사용하세요. 새 창이 차단되면 브라우저의 팝업 설정을 확인하세요.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m연결 해제[0m
+        [36m</button>[39m
+      [36m</section>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<h3>[39m
+          [0m운영 조건[0m
+        [36m</h3>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m비용 정책[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mUNVERIFIED[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m선택 모델[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mgpt-6-luna[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"btn"[39m
+          [33mhref[39m=[32m"https://chatgpt.com/settings/usage"[39m
+          [33mrel[39m=[32m"noreferrer"[39m
+          [33mtarget[39m=[32m"_blank"[39m
+        [36m>[39m
+          [0mChatGPT 사용량·한도 확인 ↗[0m
+        [36m</a>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"muted micro"[39m
+        [36m>[39m
+          [0mPlus 사용량 한도와 모델 제공 여부는 계정 상태에 따라 달라집니다. 추가 크레딧 및 자동 결제를 끈 상태를 확인한 뒤 맥북에서 비용 조건을 등록하세요. 명령은 README에 있습니다.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m사용 가능한 모델 확인[0m
+        [36m</button>[39m
+      [36m</section>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0mChatGPT 연결[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0m나의 Plus 구독을 연결하여 자료 요약과 근거 기반 질문에 사용합니다.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"settings-grid"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"big-icon"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33mclass[39m=[32m"lucide lucide-shield-check"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"24"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"24"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m9 12 2 2 4-4"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</div>[39m
+        [36m<h2>[39m
+          [0m계정 연결됨[0m
+        [36m</h2>[39m
+        [36m<p>[39m
+          [0m맥북에서 연결을 시작하세요.[0m
+        [36m</p>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"tag"[39m
+        [36m>[39m
+          [0mCOST_POLICY_UNVERIFIED[0m
+        [36m</span>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"notice"[39m
+        [36m>[39m
+          [0mAPI 키와 유료 대체 경로는 사용하지 않습니다. 구독 포함 사용량만 사용하는 조건이 확인되기 전에는 AI 요청을 보내지 않습니다.[0m
+        [36m</div>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn primary"[39m
+        [36m>[39m
+          [0m맥북에서 ChatGPT 연결[0m
+        [36m</button>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"micro muted"[39m
+        [36m>[39m
+          [0m이 버튼은 서버가 실행 중인 맥북에서 사용하세요. 새 창이 차단되면 브라우저의 팝업 설정을 확인하세요.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m연결 해제[0m
+        [36m</button>[39m
+      [36m</section>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<h3>[39m
+          [0m운영 조건[0m
+        [36m</h3>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m비용 정책[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mUNVERIFIED[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m선택 모델[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mgpt-6-luna[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"btn"[39m
+          [33mhref[39m=[32m"https://chatgpt.com/settings/usage"[39m
+          [33mrel[39m=[32m"noreferrer"[39m
+          [33mtarget[39m=[32m"_blank"[39m
+        [36m>[39m
+          [0mChatGPT 사용량·한도 확인 ↗[0m
+        [36m</a>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"muted micro"[39m
+        [36m>[39m
+          [0mPlus 사용량 한도와 모델 제공 여부는 계정 상태에 따라 달라집니다. 추가 크레딧 및 자동 결제를 끈 상태를 확인한 뒤 맥북에서 비용 조건을 등록하세요. 명령은 README에 있습니다.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m사용 가능한 모델 확인[0m
+        [36m</button>[39m
+      [36m</section>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+   × 모델 목록에서 실제 선택된 Luna를 표시하고 모델 선택만 요청한다 49ms
+     → expected null to be 'true' // Object.is equality
+   × 옵션 조회 실패시 기본값이 저장된 것처럼 보이지 않고 재시도를 제공한다 1008ms
+     → Unable to find an element with the text: 설정 조회 실패. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0mChatGPT 연결[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0m나의 Plus 구독을 연결하여 자료 요약과 근거 기반 질문에 사용합니다.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"settings-grid"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"big-icon"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33mclass[39m=[32m"lucide lucide-shield-check"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"24"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"24"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m9 12 2 2 4-4"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</div>[39m
+        [36m<h2>[39m
+          [0m계정 연결됨[0m
+        [36m</h2>[39m
+        [36m<p>[39m
+          [0m맥북에서 연결을 시작하세요.[0m
+        [36m</p>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"tag"[39m
+        [36m>[39m
+          [0m확인 중[0m
+        [36m</span>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"notice"[39m
+        [36m>[39m
+          [0mAPI 키와 유료 대체 경로는 사용하지 않습니다. 구독 포함 사용량만 사용하는 조건이 확인되기 전에는 AI 요청을 보내지 않습니다.[0m
+        [36m</div>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn primary"[39m
+        [36m>[39m
+          [0m맥북에서 ChatGPT 연결[0m
+        [36m</button>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"micro muted"[39m
+        [36m>[39m
+          [0m이 버튼은 서버가 실행 중인 맥북에서 사용하세요. 새 창이 차단되면 브라우저의 팝업 설정을 확인하세요.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m연결 해제[0m
+        [36m</button>[39m
+      [36m</section>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<h3>[39m
+          [0m운영 조건[0m
+        [36m</h3>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m비용 정책[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mUNVERIFIED[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m선택 모델[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0m미선택[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"btn"[39m
+          [33mhref[39m=[32m"https://chatgpt.com/settings/usage"[39m
+          [33mrel[39m=[32m"noreferrer"[39m
+          [33mtarget[39m=[32m"_blank"[39m
+        [36m>[39m
+          [0mChatGPT 사용량·한도 확인 ↗[0m
+        [36m</a>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"muted micro"[39m
+        [36m>[39m
+          [0mPlus 사용량 한도와 모델 제공 여부는 계정 상태에 따라 달라집니다. 추가 크레딧 및 자동 결제를 끈 상태를 확인한 뒤 맥북에서 비용 조건을 등록하세요. 명령은 README에 있습니다.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m사용 가능한 모델 확인[0m
+        [36m</button>[39m
+      [36m</section>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0mChatGPT 연결[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0m나의 Plus 구독을 연결하여 자료 요약과 근거 기반 질문에 사용합니다.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"settings-grid"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"big-icon"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33mclass[39m=[32m"lucide lucide-shield-check"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"24"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"24"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m9 12 2 2 4-4"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</div>[39m
+        [36m<h2>[39m
+          [0m계정 연결됨[0m
+        [36m</h2>[39m
+        [36m<p>[39m
+          [0m맥북에서 연결을 시작하세요.[0m
+        [36m</p>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"tag"[39m
+        [36m>[39m
+          [0m확인 중[0m
+        [36m</span>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"notice"[39m
+        [36m>[39m
+          [0mAPI 키와 유료 대체 경로는 사용하지 않습니다. 구독 포함 사용량만 사용하는 조건이 확인되기 전에는 AI 요청을 보내지 않습니다.[0m
+        [36m</div>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn primary"[39m
+        [36m>[39m
+          [0m맥북에서 ChatGPT 연결[0m
+        [36m</button>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"micro muted"[39m
+        [36m>[39m
+          [0m이 버튼은 서버가 실행 중인 맥북에서 사용하세요. 새 창이 차단되면 브라우저의 팝업 설정을 확인하세요.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m연결 해제[0m
+        [36m</button>[39m
+      [36m</section>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<h3>[39m
+          [0m운영 조건[0m
+        [36m</h3>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m비용 정책[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mUNVERIFIED[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m선택 모델[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0m미선택[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"btn"[39m
+          [33mhref[39m=[32m"https://chatgpt.com/settings/usage"[39m
+          [33mrel[39m=[32m"noreferrer"[39m
+          [33mtarget[39m=[32m"_blank"[39m
+        [36m>[39m
+          [0mChatGPT 사용량·한도 확인 ↗[0m
+        [36m</a>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"muted micro"[39m
+        [36m>[39m
+          [0mPlus 사용량 한도와 모델 제공 여부는 계정 상태에 따라 달라집니다. 추가 크레딧 및 자동 결제를 끈 상태를 확인한 뒤 맥북에서 비용 조건을 등록하세요. 명령은 README에 있습니다.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m사용 가능한 모델 확인[0m
+        [36m</button>[39m
+      [36m</section>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+   × 옵션 저장 실패시 서버 값을 유지하고 오류를 표시한다 1011ms
+     → Unable to find a label with the text of: 요청당 최대 생성 토큰
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0mChatGPT 연결[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0m나의 Plus 구독을 연결하여 자료 요약과 근거 기반 질문에 사용합니다.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"settings-grid"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"big-icon"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33mclass[39m=[32m"lucide lucide-shield-check"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"24"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"24"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m9 12 2 2 4-4"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</div>[39m
+        [36m<h2>[39m
+          [0m계정 연결됨[0m
+        [36m</h2>[39m
+        [36m<p>[39m
+          [0m맥북에서 연결을 시작하세요.[0m
+        [36m</p>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"tag"[39m
+        [36m>[39m
+          [0m확인 중[0m
+        [36m</span>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"notice"[39m
+        [36m>[39m
+          [0mAPI 키와 유료 대체 경로는 사용하지 않습니다. 구독 포함 사용량만 사용하는 조건이 확인되기 전에는 AI 요청을 보내지 않습니다.[0m
+        [36m</div>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn primary"[39m
+        [36m>[39m
+          [0m맥북에서 ChatGPT 연결[0m
+        [36m</button>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"micro muted"[39m
+        [36m>[39m
+          [0m이 버튼은 서버가 실행 중인 맥북에서 사용하세요. 새 창이 차단되면 브라우저의 팝업 설정을 확인하세요.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m연결 해제[0m
+        [36m</button>[39m
+      [36m</section>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<h3>[39m
+          [0m운영 조건[0m
+        [36m</h3>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m비용 정책[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mUNVERIFIED[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m선택 모델[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0m미선택[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"btn"[39m
+          [33mhref[39m=[32m"https://chatgpt.com/settings/usage"[39m
+          [33mrel[39m=[32m"noreferrer"[39m
+          [33mtarget[39m=[32m"_blank"[39m
+        [36m>[39m
+          [0mChatGPT 사용량·한도 확인 ↗[0m
+        [36m</a>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"muted micro"[39m
+        [36m>[39m
+          [0mPlus 사용량 한도와 모델 제공 여부는 계정 상태에 따라 달라집니다. 추가 크레딧 및 자동 결제를 끈 상태를 확인한 뒤 맥북에서 비용 조건을 등록하세요. 명령은 README에 있습니다.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m사용 가능한 모델 확인[0m
+        [36m</button>[39m
+      [36m</section>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0mChatGPT 연결[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0m나의 Plus 구독을 연결하여 자료 요약과 근거 기반 질문에 사용합니다.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"settings-grid"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"big-icon"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33mclass[39m=[32m"lucide lucide-shield-check"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"24"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"24"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m9 12 2 2 4-4"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</div>[39m
+        [36m<h2>[39m
+          [0m계정 연결됨[0m
+        [36m</h2>[39m
+        [36m<p>[39m
+          [0m맥북에서 연결을 시작하세요.[0m
+        [36m</p>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"tag"[39m
+        [36m>[39m
+          [0m확인 중[0m
+        [36m</span>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"notice"[39m
+        [36m>[39m
+          [0mAPI 키와 유료 대체 경로는 사용하지 않습니다. 구독 포함 사용량만 사용하는 조건이 확인되기 전에는 AI 요청을 보내지 않습니다.[0m
+        [36m</div>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn primary"[39m
+        [36m>[39m
+          [0m맥북에서 ChatGPT 연결[0m
+        [36m</button>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"micro muted"[39m
+        [36m>[39m
+          [0m이 버튼은 서버가 실행 중인 맥북에서 사용하세요. 새 창이 차단되면 브라우저의 팝업 설정을 확인하세요.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m연결 해제[0m
+        [36m</button>[39m
+      [36m</section>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<h3>[39m
+          [0m운영 조건[0m
+        [36m</h3>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m비용 정책[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mUNVERIFIED[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m선택 모델[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0m미선택[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"btn"[39m
+          [33mhref[39m=[32m"https://chatgpt.com/settings/usage"[39m
+          [33mrel[39m=[32m"noreferrer"[39m
+          [33mtarget[39m=[32m"_blank"[39m
+        [36m>[39m
+          [0mChatGPT 사용량·한도 확인 ↗[0m
+        [36m</a>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"muted micro"[39m
+        [36m>[39m
+          [0mPlus 사용량 한도와 모델 제공 여부는 계정 상태에 따라 달라집니다. 추가 크레딧 및 자동 결제를 끈 상태를 확인한 뒤 맥북에서 비용 조건을 등록하세요. 명령은 README에 있습니다.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m사용 가능한 모델 확인[0m
+        [36m</button>[39m
+      [36m</section>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 5 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/screens/AISettings.test.tsx > 실제 저장된 Low·2048·50과 비용 미확인 차단 상태를 표시한다
+TestingLibraryElementError: Unable to find a label with the text of: 추론 강도
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0mChatGPT 연결[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0m나의 Plus 구독을 연결하여 자료 요약과 근거 기반 질문에 사용합니다.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"settings-grid"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"big-icon"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33mclass[39m=[32m"lucide lucide-shield-check"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"24"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"24"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m9 12 2 2 4-4"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</div>[39m
+        [36m<h2>[39m
+          [0m계정 연결됨[0m
+        [36m</h2>[39m
+        [36m<p>[39m
+          [0m맥북에서 연결을 시작하세요.[0m
+        [36m</p>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"tag"[39m
+        [36m>[39m
+          [0mCOST_POLICY_UNVERIFIED[0m
+        [36m</span>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"notice"[39m
+        [36m>[39m
+          [0mAPI 키와 유료 대체 경로는 사용하지 않습니다. 구독 포함 사용량만 사용하는 조건이 확인되기 전에는 AI 요청을 보내지 않습니다.[0m
+        [36m</div>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn primary"[39m
+        [36m>[39m
+          [0m맥북에서 ChatGPT 연결[0m
+        [36m</button>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"micro muted"[39m
+        [36m>[39m
+          [0m이 버튼은 서버가 실행 중인 맥북에서 사용하세요. 새 창이 차단되면 브라우저의 팝업 설정을 확인하세요.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m연결 해제[0m
+        [36m</button>[39m
+      [36m</section>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<h3>[39m
+          [0m운영 조건[0m
+        [36m</h3>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m비용 정책[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mUNVERIFIED[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m선택 모델[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mgpt-6-luna[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"btn"[39m
+          [33mhref[39m=[32m"https://chatgpt.com/settings/usage"[39m
+          [33mrel[39m=[32m"noreferrer"[39m
+          [33mtarget[39m=[32m"_blank"[39m
+        [36m>[39m
+          [0mChatGPT 사용량·한도 확인 ↗[0m
+        [36m</a>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"muted micro"[39m
+        [36m>[39m
+          [0mPlus 사용량 한도와 모델 제공 여부는 계정 상태에 따라 달라집니다. 추가 크레딧 및 자동 결제를 끈 상태를 확인한 뒤 맥북에서 비용 조건을 등록하세요. 명령은 README에 있습니다.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m사용 가능한 모델 확인[0m
+        [36m</button>[39m
+      [36m</section>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0mChatGPT 연결[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0m나의 Plus 구독을 연결하여 자료 요약과 근거 기반 질문에 사용합니다.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"settings-grid"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"big-icon"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33mclass[39m=[32m"lucide lucide-shield-check"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"24"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"24"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m9 12 2 2 4-4"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</div>[39m
+        [36m<h2>[39m
+          [0m계정 연결됨[0m
+        [36m</h2>[39m
+        [36m<p>[39m
+          [0m맥북에서 연결을 시작하세요.[0m
+        [36m</p>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"tag"[39m
+        [36m>[39m
+          [0mCOST_POLICY_UNVERIFIED[0m
+        [36m</span>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"notice"[39m
+        [36m>[39m
+          [0mAPI 키와 유료 대체 경로는 사용하지 않습니다. 구독 포함 사용량만 사용하는 조건이 확인되기 전에는 AI 요청을 보내지 않습니다.[0m
+        [36m</div>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn primary"[39m
+        [36m>[39m
+          [0m맥북에서 ChatGPT 연결[0m
+        [36m</button>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"micro muted"[39m
+        [36m>[39m
+          [0m이 버튼은 서버가 실행 중인 맥북에서 사용하세요. 새 창이 차단되면 브라우저의 팝업 설정을 확인하세요.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m연결 해제[0m
+        [36m</button>[39m
+      [36m</section>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<h3>[39m
+          [0m운영 조건[0m
+        [36m</h3>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m비용 정책[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mUNVERIFIED[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m선택 모델[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mgpt-6-luna[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"btn"[39m
+          [33mhref[39m=[32m"https://chatgpt.com/settings/usage"[39m
+          [33mrel[39m=[32m"noreferrer"[39m
+          [33mtarget[39m=[32m"_blank"[39m
+        [36m>[39m
+          [0mChatGPT 사용량·한도 확인 ↗[0m
+        [36m</a>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"muted micro"[39m
+        [36m>[39m
+          [0mPlus 사용량 한도와 모델 제공 여부는 계정 상태에 따라 달라집니다. 추가 크레딧 및 자동 결제를 끈 상태를 확인한 뒤 맥북에서 비용 조건을 등록하세요. 명령은 README에 있습니다.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m사용 가능한 모델 확인[0m
+        [36m</button>[39m
+      [36m</section>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ waitForWrapper node_modules/@testing-library/dom/dist/wait-for.js:163:27
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:86:33
+ ❯ src/screens/AISettings.test.tsx:19:23
+     17| it('실제 저장된 Low·2048·50과 비용 미확인 차단 상태를 표시한다',async()=>{
+     18|  render(<AISettings/>);
+     19|  expect((await screen.findByLabelText('추론 강도') as HTMLSelectElement).v…
+       |                       ^
+     20|  expect((screen.getByLabelText('요청당 최대 생성 토큰') as HTMLSelectElement).v…
+     21|  expect((screen.getByLabelText('하루 AI 요청 제한') as HTMLSelectElement).va…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/5]⎯
+
+ FAIL  src/screens/AISettings.test.tsx > 추론 옵션 저장은 버전을 전달하며 비용 승인을 요청하지 않는다
+TestingLibraryElementError: Unable to find a label with the text of: 추론 강도
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0mChatGPT 연결[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0m나의 Plus 구독을 연결하여 자료 요약과 근거 기반 질문에 사용합니다.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"settings-grid"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"big-icon"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33mclass[39m=[32m"lucide lucide-shield-check"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"24"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"24"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m9 12 2 2 4-4"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</div>[39m
+        [36m<h2>[39m
+          [0m계정 연결됨[0m
+        [36m</h2>[39m
+        [36m<p>[39m
+          [0m맥북에서 연결을 시작하세요.[0m
+        [36m</p>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"tag"[39m
+        [36m>[39m
+          [0mCOST_POLICY_UNVERIFIED[0m
+        [36m</span>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"notice"[39m
+        [36m>[39m
+          [0mAPI 키와 유료 대체 경로는 사용하지 않습니다. 구독 포함 사용량만 사용하는 조건이 확인되기 전에는 AI 요청을 보내지 않습니다.[0m
+        [36m</div>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn primary"[39m
+        [36m>[39m
+          [0m맥북에서 ChatGPT 연결[0m
+        [36m</button>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"micro muted"[39m
+        [36m>[39m
+          [0m이 버튼은 서버가 실행 중인 맥북에서 사용하세요. 새 창이 차단되면 브라우저의 팝업 설정을 확인하세요.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m연결 해제[0m
+        [36m</button>[39m
+      [36m</section>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<h3>[39m
+          [0m운영 조건[0m
+        [36m</h3>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m비용 정책[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mUNVERIFIED[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m선택 모델[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mgpt-6-luna[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"btn"[39m
+          [33mhref[39m=[32m"https://chatgpt.com/settings/usage"[39m
+          [33mrel[39m=[32m"noreferrer"[39m
+          [33mtarget[39m=[32m"_blank"[39m
+        [36m>[39m
+          [0mChatGPT 사용량·한도 확인 ↗[0m
+        [36m</a>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"muted micro"[39m
+        [36m>[39m
+          [0mPlus 사용량 한도와 모델 제공 여부는 계정 상태에 따라 달라집니다. 추가 크레딧 및 자동 결제를 끈 상태를 확인한 뒤 맥북에서 비용 조건을 등록하세요. 명령은 README에 있습니다.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m사용 가능한 모델 확인[0m
+        [36m</button>[39m
+      [36m</section>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0mChatGPT 연결[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0m나의 Plus 구독을 연결하여 자료 요약과 근거 기반 질문에 사용합니다.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"settings-grid"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"big-icon"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33mclass[39m=[32m"lucide lucide-shield-check"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"24"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"24"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m9 12 2 2 4-4"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</div>[39m
+        [36m<h2>[39m
+          [0m계정 연결됨[0m
+        [36m</h2>[39m
+        [36m<p>[39m
+          [0m맥북에서 연결을 시작하세요.[0m
+        [36m</p>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"tag"[39m
+        [36m>[39m
+          [0mCOST_POLICY_UNVERIFIED[0m
+        [36m</span>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"notice"[39m
+        [36m>[39m
+          [0mAPI 키와 유료 대체 경로는 사용하지 않습니다. 구독 포함 사용량만 사용하는 조건이 확인되기 전에는 AI 요청을 보내지 않습니다.[0m
+        [36m</div>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn primary"[39m
+        [36m>[39m
+          [0m맥북에서 ChatGPT 연결[0m
+        [36m</button>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"micro muted"[39m
+        [36m>[39m
+          [0m이 버튼은 서버가 실행 중인 맥북에서 사용하세요. 새 창이 차단되면 브라우저의 팝업 설정을 확인하세요.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m연결 해제[0m
+        [36m</button>[39m
+      [36m</section>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<h3>[39m
+          [0m운영 조건[0m
+        [36m</h3>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m비용 정책[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mUNVERIFIED[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m선택 모델[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mgpt-6-luna[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"btn"[39m
+          [33mhref[39m=[32m"https://chatgpt.com/settings/usage"[39m
+          [33mrel[39m=[32m"noreferrer"[39m
+          [33mtarget[39m=[32m"_blank"[39m
+        [36m>[39m
+          [0mChatGPT 사용량·한도 확인 ↗[0m
+        [36m</a>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"muted micro"[39m
+        [36m>[39m
+          [0mPlus 사용량 한도와 모델 제공 여부는 계정 상태에 따라 달라집니다. 추가 크레딧 및 자동 결제를 끈 상태를 확인한 뒤 맥북에서 비용 조건을 등록하세요. 명령은 README에 있습니다.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m사용 가능한 모델 확인[0m
+        [36m</button>[39m
+      [36m</section>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ waitForWrapper node_modules/@testing-library/dom/dist/wait-for.js:163:27
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:86:33
+ ❯ src/screens/AISettings.test.tsx:27:32
+     25| it('추론 옵션 저장은 버전을 전달하며 비용 승인을 요청하지 않는다',async()=>{
+     26|  render(<AISettings/>);
+     27|  fireEvent.change(await screen.findByLabelText('추론 강도'),{target:{value…
+       |                                ^
+     28|  await waitFor(()=>expect(api).toHaveBeenCalledWith('/ai/options','PAT…
+     29|  expect(vi.mocked(api).mock.calls.some(([p])=>p.includes('verify')||p=…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/5]⎯
+
+ FAIL  src/screens/AISettings.test.tsx > 모델 목록에서 실제 선택된 Luna를 표시하고 모델 선택만 요청한다
+AssertionError: expected null to be 'true' // Object.is equality
+
+- Expected: 
+"true"
+
++ Received: 
+null
+
+ ❯ src/screens/AISettings.test.tsx:35:44
+     33|  fireEvent.click(await screen.findByRole('button',{name:'사용 가능한 모델 확인'…
+     34|  const luna=await screen.findByRole('button',{name:'GPT-6-Luna ✓'});
+     35|  expect(luna.getAttribute('aria-pressed')).toBe('true');
+       |                                            ^
+     36|  fireEvent.click(luna);
+     37|  await waitFor(()=>expect(api).toHaveBeenCalledWith('/ai/model','POST'…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/5]⎯
+
+ FAIL  src/screens/AISettings.test.tsx > 옵션 조회 실패시 기본값이 저장된 것처럼 보이지 않고 재시도를 제공한다
+TestingLibraryElementError: Unable to find an element with the text: 설정 조회 실패. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0mChatGPT 연결[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0m나의 Plus 구독을 연결하여 자료 요약과 근거 기반 질문에 사용합니다.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"settings-grid"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"big-icon"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33mclass[39m=[32m"lucide lucide-shield-check"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"24"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"24"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m9 12 2 2 4-4"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</div>[39m
+        [36m<h2>[39m
+          [0m계정 연결됨[0m
+        [36m</h2>[39m
+        [36m<p>[39m
+          [0m맥북에서 연결을 시작하세요.[0m
+        [36m</p>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"tag"[39m
+        [36m>[39m
+          [0m확인 중[0m
+        [36m</span>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"notice"[39m
+        [36m>[39m
+          [0mAPI 키와 유료 대체 경로는 사용하지 않습니다. 구독 포함 사용량만 사용하는 조건이 확인되기 전에는 AI 요청을 보내지 않습니다.[0m
+        [36m</div>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn primary"[39m
+        [36m>[39m
+          [0m맥북에서 ChatGPT 연결[0m
+        [36m</button>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"micro muted"[39m
+        [36m>[39m
+          [0m이 버튼은 서버가 실행 중인 맥북에서 사용하세요. 새 창이 차단되면 브라우저의 팝업 설정을 확인하세요.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m연결 해제[0m
+        [36m</button>[39m
+      [36m</section>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<h3>[39m
+          [0m운영 조건[0m
+        [36m</h3>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m비용 정책[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mUNVERIFIED[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m선택 모델[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0m미선택[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"btn"[39m
+          [33mhref[39m=[32m"https://chatgpt.com/settings/usage"[39m
+          [33mrel[39m=[32m"noreferrer"[39m
+          [33mtarget[39m=[32m"_blank"[39m
+        [36m>[39m
+          [0mChatGPT 사용량·한도 확인 ↗[0m
+        [36m</a>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"muted micro"[39m
+        [36m>[39m
+          [0mPlus 사용량 한도와 모델 제공 여부는 계정 상태에 따라 달라집니다. 추가 크레딧 및 자동 결제를 끈 상태를 확인한 뒤 맥북에서 비용 조건을 등록하세요. 명령은 README에 있습니다.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m사용 가능한 모델 확인[0m
+        [36m</button>[39m
+      [36m</section>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0mChatGPT 연결[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0m나의 Plus 구독을 연결하여 자료 요약과 근거 기반 질문에 사용합니다.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"settings-grid"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"big-icon"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33mclass[39m=[32m"lucide lucide-shield-check"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"24"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"24"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m9 12 2 2 4-4"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</div>[39m
+        [36m<h2>[39m
+          [0m계정 연결됨[0m
+        [36m</h2>[39m
+        [36m<p>[39m
+          [0m맥북에서 연결을 시작하세요.[0m
+        [36m</p>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"tag"[39m
+        [36m>[39m
+          [0m확인 중[0m
+        [36m</span>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"notice"[39m
+        [36m>[39m
+          [0mAPI 키와 유료 대체 경로는 사용하지 않습니다. 구독 포함 사용량만 사용하는 조건이 확인되기 전에는 AI 요청을 보내지 않습니다.[0m
+        [36m</div>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn primary"[39m
+        [36m>[39m
+          [0m맥북에서 ChatGPT 연결[0m
+        [36m</button>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"micro muted"[39m
+        [36m>[39m
+          [0m이 버튼은 서버가 실행 중인 맥북에서 사용하세요. 새 창이 차단되면 브라우저의 팝업 설정을 확인하세요.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m연결 해제[0m
+        [36m</button>[39m
+      [36m</section>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<h3>[39m
+          [0m운영 조건[0m
+        [36m</h3>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m비용 정책[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mUNVERIFIED[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m선택 모델[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0m미선택[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"btn"[39m
+          [33mhref[39m=[32m"https://chatgpt.com/settings/usage"[39m
+          [33mrel[39m=[32m"noreferrer"[39m
+          [33mtarget[39m=[32m"_blank"[39m
+        [36m>[39m
+          [0mChatGPT 사용량·한도 확인 ↗[0m
+        [36m</a>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"muted micro"[39m
+        [36m>[39m
+          [0mPlus 사용량 한도와 모델 제공 여부는 계정 상태에 따라 달라집니다. 추가 크레딧 및 자동 결제를 끈 상태를 확인한 뒤 맥북에서 비용 조건을 등록하세요. 명령은 README에 있습니다.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m사용 가능한 모델 확인[0m
+        [36m</button>[39m
+      [36m</section>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ waitForWrapper node_modules/@testing-library/dom/dist/wait-for.js:163:27
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:86:33
+ ❯ src/screens/AISettings.test.tsx:42:15
+     40|  vi.mocked(api).mockImplementation(async(path)=>{if(path==='/ai/option…
+     41|  render(<AISettings/>);
+     42|  await screen.findByText('설정 조회 실패');
+       |               ^
+     43|  expect(screen.queryByLabelText('추론 강도')).toBeNull();
+     44|  expect(screen.getByRole('button',{name:'AI 설정 다시 불러오기'})).toBeDefined…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/5]⎯
+
+ FAIL  src/screens/AISettings.test.tsx > 옵션 저장 실패시 서버 값을 유지하고 오류를 표시한다
+TestingLibraryElementError: Unable to find a label with the text of: 요청당 최대 생성 토큰
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0mChatGPT 연결[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0m나의 Plus 구독을 연결하여 자료 요약과 근거 기반 질문에 사용합니다.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"settings-grid"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"big-icon"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33mclass[39m=[32m"lucide lucide-shield-check"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"24"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"24"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m9 12 2 2 4-4"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</div>[39m
+        [36m<h2>[39m
+          [0m계정 연결됨[0m
+        [36m</h2>[39m
+        [36m<p>[39m
+          [0m맥북에서 연결을 시작하세요.[0m
+        [36m</p>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"tag"[39m
+        [36m>[39m
+          [0m확인 중[0m
+        [36m</span>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"notice"[39m
+        [36m>[39m
+          [0mAPI 키와 유료 대체 경로는 사용하지 않습니다. 구독 포함 사용량만 사용하는 조건이 확인되기 전에는 AI 요청을 보내지 않습니다.[0m
+        [36m</div>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn primary"[39m
+        [36m>[39m
+          [0m맥북에서 ChatGPT 연결[0m
+        [36m</button>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"micro muted"[39m
+        [36m>[39m
+          [0m이 버튼은 서버가 실행 중인 맥북에서 사용하세요. 새 창이 차단되면 브라우저의 팝업 설정을 확인하세요.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m연결 해제[0m
+        [36m</button>[39m
+      [36m</section>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<h3>[39m
+          [0m운영 조건[0m
+        [36m</h3>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m비용 정책[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mUNVERIFIED[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m선택 모델[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0m미선택[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"btn"[39m
+          [33mhref[39m=[32m"https://chatgpt.com/settings/usage"[39m
+          [33mrel[39m=[32m"noreferrer"[39m
+          [33mtarget[39m=[32m"_blank"[39m
+        [36m>[39m
+          [0mChatGPT 사용량·한도 확인 ↗[0m
+        [36m</a>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"muted micro"[39m
+        [36m>[39m
+          [0mPlus 사용량 한도와 모델 제공 여부는 계정 상태에 따라 달라집니다. 추가 크레딧 및 자동 결제를 끈 상태를 확인한 뒤 맥북에서 비용 조건을 등록하세요. 명령은 README에 있습니다.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m사용 가능한 모델 확인[0m
+        [36m</button>[39m
+      [36m</section>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0mChatGPT 연결[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0m나의 Plus 구독을 연결하여 자료 요약과 근거 기반 질문에 사용합니다.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"settings-grid"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"big-icon"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33mclass[39m=[32m"lucide lucide-shield-check"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"24"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"24"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m9 12 2 2 4-4"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</div>[39m
+        [36m<h2>[39m
+          [0m계정 연결됨[0m
+        [36m</h2>[39m
+        [36m<p>[39m
+          [0m맥북에서 연결을 시작하세요.[0m
+        [36m</p>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"tag"[39m
+        [36m>[39m
+          [0m확인 중[0m
+        [36m</span>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"notice"[39m
+        [36m>[39m
+          [0mAPI 키와 유료 대체 경로는 사용하지 않습니다. 구독 포함 사용량만 사용하는 조건이 확인되기 전에는 AI 요청을 보내지 않습니다.[0m
+        [36m</div>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn primary"[39m
+        [36m>[39m
+          [0m맥북에서 ChatGPT 연결[0m
+        [36m</button>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"micro muted"[39m
+        [36m>[39m
+          [0m이 버튼은 서버가 실행 중인 맥북에서 사용하세요. 새 창이 차단되면 브라우저의 팝업 설정을 확인하세요.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m연결 해제[0m
+        [36m</button>[39m
+      [36m</section>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<h3>[39m
+          [0m운영 조건[0m
+        [36m</h3>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m비용 정책[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mUNVERIFIED[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"setting-row"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m선택 모델[0m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0m미선택[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"btn"[39m
+          [33mhref[39m=[32m"https://chatgpt.com/settings/usage"[39m
+          [33mrel[39m=[32m"noreferrer"[39m
+          [33mtarget[39m=[32m"_blank"[39m
+        [36m>[39m
+          [0mChatGPT 사용량·한도 확인 ↗[0m
+        [36m</a>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"muted micro"[39m
+        [36m>[39m
+          [0mPlus 사용량 한도와 모델 제공 여부는 계정 상태에 따라 달라집니다. 추가 크레딧 및 자동 결제를 끈 상태를 확인한 뒤 맥북에서 비용 조건을 등록하세요. 명령은 README에 있습니다.[0m
+        [36m</p>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"btn"[39m
+        [36m>[39m
+          [0m사용 가능한 모델 확인[0m
+        [36m</button>[39m
+      [36m</section>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ waitForWrapper node_modules/@testing-library/dom/dist/wait-for.js:163:27
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:86:33
+ ❯ src/screens/AISettings.test.tsx:49:32
+     47|  vi.mocked(api).mockImplementation(async(path,method)=>{if(path==='/ai…
+     48|  render(<AISettings/>);
+     49|  fireEvent.change(await screen.findByLabelText('요청당 최대 생성 토큰'),{target…
+       |                                ^
+     50|  await screen.findByText('설정 저장 실패');
+     51|  expect((screen.getByLabelText('요청당 최대 생성 토큰') as HTMLSelectElement).v…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/5]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  5 failed (5)
+   Start at  02:59:27
+   Duration  4.58s (transform 35ms, setup 0ms, collect 127ms, tests 4.10s, environment 206ms, prepare 33ms)
+

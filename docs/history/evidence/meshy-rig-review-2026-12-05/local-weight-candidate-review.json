@@ -1,0 +1,9 @@
+{
+  "local_vertices": 1023,
+  "max_weight_change": 0.07951994901135699,
+  "geometry_changed": false,
+  "source": "/Users/kimkyunghan/Downloads/gecko-manual-03-weight-test.blend",
+  "preview_only": true,
+  "status": "rejected",
+  "reason": "Smoothing each split vertex separately produced visible seam gaps; use shared-weights review candidate instead."
+}

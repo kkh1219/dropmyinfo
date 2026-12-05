@@ -1,0 +1,13 @@
+.....................................F
+=================================== FAILURES ===================================
+___________ test_list_and_search_do_not_transfer_full_document_body ____________
+tests/test_library.py:259: in test_list_and_search_do_not_transfer_full_document_body
+    assert len(listing.get('search_text',''))<=300 and len(result.get('search_text',''))<=300
+E   AssertionError: assert (18010 <= 300)
+E    +  where 18010 = len('목록 경량화 검증\n\n원문에만 있어야 하는 긴 본문. 원문에만 있어야 하는 긴 본문. 원문에만 있어야 하는 긴 본문. 원문에만 있어야 하는 긴 본문. 원문에만 있어야 하는 긴 본문. 원문에만 있어야 하는 긴 ...야 하는 긴 본문. 원문에만 있어야 하는 긴 본문. 원문에만 있어야 하는 긴 본문. 원문에만 있어야 하는 긴 본문. 원문에만 있어야 하는 긴 본문. 원문에만 있어야 하는 긴 본문. 원문에만 있어야 하는 긴 본문.')
+E    +    where '목록 경량화 검증\n\n원문에만 있어야 하는 긴 본문. 원문에만 있어야 하는 긴 본문. 원문에만 있어야 하는 긴 본문. 원문에만 있어야 하는 긴 본문. 원문에만 있어야 하는 긴 본문. 원문에만 있어야 하는 긴 ...야 하는 긴 본문. 원문에만 있어야 하는 긴 본문. 원문에만 있어야 하는 긴 본문. 원문에만 있어야 하는 긴 본문. 원문에만 있어야 하는 긴 본문. 원문에만 있어야 하는 긴 본문. 원문에만 있어야 하는 긴 본문.' = <built-in method get of dict object at 0x12c4a4540>('search_text', '')
+E    +      where <built-in method get of dict object at 0x12c4a4540> = {'id': 'b230d3bc-f660-4386-9425-00ea7b76b3e6', 'version': 1, 'created_at': '2026-11-24T22:42:49.973665+00:00', 'title': '목록 경량화 검증', ...}.get
+=========================== short test summary info ============================
+FAILED tests/test_library.py::test_list_and_search_do_not_transfer_full_document_body
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 37 passed in 5.83s

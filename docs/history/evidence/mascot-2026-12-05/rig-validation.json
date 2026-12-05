@@ -1,0 +1,11 @@
+{
+  "required_bones_present": true,
+  "all_vertices_normalized": true,
+  "finite_geometry": true,
+  "triangles": 30000,
+  "head_motion": 0.0998642977271442,
+  "planted_foot_drift": 0.0,
+  "tail_motion": 0.1276968464127649,
+  "source_sha256": "17f499b8268786fac67ef584fb43a384921b4b6547d890bd1fef345f401e2eba",
+  "scope": "body/head/neck/tail deformation; face/arm articulation not certified"
+}

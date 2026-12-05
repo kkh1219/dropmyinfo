@@ -1,0 +1,2682 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run src/features/home/Sketch.test.tsx
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/features/home/Sketch.test.tsx (4 tests | 4 failed) 4068ms
+   × 스케치의 사이드바·캘린더·더보기 아이콘을 제공한다 1018ms
+     → Unable to find role="button" and name "자료함 사이드바 열기"
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"memory-app"[39m
+    [36m>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"memory-header"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"memory-brand"[39m
+          [33mhref[39m=[32m"#/capture"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"brand-dot"[39m
+          [36m>[39m
+            [0md[0m
+            [36m<span>[39m
+              [0m·[0m
+            [36m</span>[39m
+          [36m</span>[39m
+          [0mdropmyinfo[0m
+        [36m</a>[39m
+        [36m<nav[39m
+          [33mclass[39m=[32m"memory-navigation"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"active"[39m
+          [36m>[39m
+            [0m넣기[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m""[39m
+          [36m>[39m
+            [0m찾기[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m""[39m
+          [36m>[39m
+            [0m공간 3D[0m
+          [36m</button>[39m
+        [36m</nav>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-header-actions"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"records-button "[39m
+          [36m>[39m
+            [0m기록 [0m
+            [36m<span>[39m
+              [0m1[0m
+            [36m</span>[39m
+          [36m</button>[39m
+          [36m<details[39m
+            [33mclass[39m=[32m"more-menu"[39m
+          [36m>[39m
+            [36m<summary>[39m
+              [0m더보기 [0m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-ellipsis"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"12"[39m
+                  [33mcy[39m=[32m"12"[39m
+                  [33mr[39m=[32m"1"[39m
+                [36m/>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"19"[39m
+                  [33mcy[39m=[32m"12"[39m
+                  [33mr[39m=[32m"1"[39m
+                [36m/>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"5"[39m
+                  [33mcy[39m=[32m"12"[39m
+                  [33mr[39m=[32m"1"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</summary>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"more-popover"[39m
+            [36m>[39m
+              [36m<button>[39m
+                [0m자료에 질문[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m새 메모[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m주제 관리[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m처리 현황[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m휴지통[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0mChatGPT 연결[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m백업·복원[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m설정[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m기능 실험실[0m
+              [36m</button>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"more-divider"[39m
+              [36m/>[39m
+              [36m<button>[39m
+                [0m로그아웃[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</details>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<main[39m
+        [33mclass[39m=[32m"content"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-home home-hub"[39m
+        [36m>[39m
+          [36m<header[39m
+            [33mclass[39m=[32m"memory-hero home-hero"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"memory-eyebrow"[39m
+            [36m>[39m
+              [0mYOUR PERSONAL MEMORY[0m
+            [36m</div>[39m
+            [36m<h1>[39m
+              [0m모아둔 자료, [0m
+              [36m<span>[39m
+                [0m다시 꺼내 쓰세요.[0m
+              [36m</span>[39m
+            [36m</h1>[39m
+            [36m<p>[39m
+              [0m파일과 링크를 한곳에. 기억나는 내용으로 다시 찾아보세요.[0m
+            [36m</p>[39m
+            [36m<nav[39m
+              [33maria-label[39m=[32m"홈 빠른 이동"[39m
+              [33mclass[39m=[32m"home-mobile-shortcuts"[39m
+            [36m>[39m
+              [36m<button>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-search"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"16"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"16"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<circle[39m
+                    [33mcx[39m=[32m"11"[39m
+                    [33mcy[39m=[32m"11"[39m
+                    [33mr[39m=[32m"8"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+                [0m자료 찾기[0m
+              [36m</button>[39m
+              [36m<button[39m
+                [33maria-label[39m=[32m"파일 넣기로 바로 이동"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-upload"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"16"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"16"[39m
+       ...
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"memory-app"[39m
+    [36m>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"memory-header"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"memory-brand"[39m
+          [33mhref[39m=[32m"#/capture"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"brand-dot"[39m
+          [36m>[39m
+            [0md[0m
+            [36m<span>[39m
+              [0m·[0m
+            [36m</span>[39m
+          [36m</span>[39m
+          [0mdropmyinfo[0m
+        [36m</a>[39m
+        [36m<nav[39m
+          [33mclass[39m=[32m"memory-navigation"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"active"[39m
+          [36m>[39m
+            [0m넣기[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m""[39m
+          [36m>[39m
+            [0m찾기[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m""[39m
+          [36m>[39m
+            [0m공간 3D[0m
+          [36m</button>[39m
+        [36m</nav>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-header-actions"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"records-button "[39m
+          [36m>[39m
+            [0m기록 [0m
+            [36m<span>[39m
+              [0m1[0m
+            [36m</span>[39m
+          [36m</button>[39m
+          [36m<details[39m
+            [33mclass[39m=[32m"more-menu"[39m
+          [36m>[39m
+            [36m<summary>[39m
+              [0m더보기 [0m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-ellipsis"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"12"[39m
+                  [33mcy[39m=[32m"12"[39m
+                  [33mr[39m=[32m"1"[39m
+                [36m/>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"19"[39m
+                  [33mcy[39m=[32m"12"[39m
+                  [33mr[39m=[32m"1"[39m
+                [36m/>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"5"[39m
+                  [33mcy[39m=[32m"12"[39m
+                  [33mr[39m=[32m"1"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</summary>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"more-popover"[39m
+            [36m>[39m
+              [36m<button>[39m
+                [0m자료에 질문[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m새 메모[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m주제 관리[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m처리 현황[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m휴지통[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0mChatGPT 연결[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m백업·복원[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m설정[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m기능 실험실[0m
+              [36m</button>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"more-divider"[39m
+              [36m/>[39m
+              [36m<button>[39m
+                [0m로그아웃[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</details>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<main[39m
+        [33mclass[39m=[32m"content"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-home home-hub"[39m
+        [36m>[39m
+          [36m<header[39m
+            [33mclass[39m=[32m"memory-hero home-hero"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"memory-eyebrow"[39m
+            [36m>[39m
+              [0mYOUR PERSONAL MEMORY[0m
+            [36m</div>[39m
+            [36m<h1>[39m
+              [0m모아둔 자료, [0m
+              [36m<span>[39m
+                [0m다시 꺼내 쓰세요.[0m
+              [36m</span>[39m
+            [36m</h1>[39m
+            [36m<p>[39m
+              [0m파일과 링크를 한곳에. 기억나는 내용으로 다시 찾아보세요.[0m
+            [36m</p>[39m
+            [36m<nav[39m
+              [33maria-label[39m=[32m"홈 빠른 이동"[39m
+              [33mclass[39m=[32m"home-mobile-shortcuts"[39m
+            [36m>[39m
+              [36m<button>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-search"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"16"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"16"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<circle[39m
+                    [33mcx[39m=[32m"11"[39m
+                    [33mcy[39m=[32m"11"[39m
+                    [33mr[39m=[32m"8"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+                [0m자료 찾기[0m
+              [36m</button>[39m
+              [36m<button[39m
+                [33maria-label[39m=[32m"파일 넣기로 바로 이동"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-upload"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"16"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"16"[39m
+       ...
+   × 사이드바를 열어 자료와 AI 상태 탭을 사용하고 미제공 잔여량을 숫자로 꾸미지 않는다 1009ms
+     → Unable to find role="button" and name "자료함 사이드바 열기"
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"memory-app"[39m
+    [36m>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"memory-header"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"memory-brand"[39m
+          [33mhref[39m=[32m"#/capture"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"brand-dot"[39m
+          [36m>[39m
+            [0md[0m
+            [36m<span>[39m
+              [0m·[0m
+            [36m</span>[39m
+          [36m</span>[39m
+          [0mdropmyinfo[0m
+        [36m</a>[39m
+        [36m<nav[39m
+          [33mclass[39m=[32m"memory-navigation"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"active"[39m
+          [36m>[39m
+            [0m넣기[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m""[39m
+          [36m>[39m
+            [0m찾기[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m""[39m
+          [36m>[39m
+            [0m공간 3D[0m
+          [36m</button>[39m
+        [36m</nav>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-header-actions"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"records-button "[39m
+          [36m>[39m
+            [0m기록 [0m
+            [36m<span>[39m
+              [0m1[0m
+            [36m</span>[39m
+          [36m</button>[39m
+          [36m<details[39m
+            [33mclass[39m=[32m"more-menu"[39m
+          [36m>[39m
+            [36m<summary>[39m
+              [0m더보기 [0m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-ellipsis"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"12"[39m
+                  [33mcy[39m=[32m"12"[39m
+                  [33mr[39m=[32m"1"[39m
+                [36m/>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"19"[39m
+                  [33mcy[39m=[32m"12"[39m
+                  [33mr[39m=[32m"1"[39m
+                [36m/>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"5"[39m
+                  [33mcy[39m=[32m"12"[39m
+                  [33mr[39m=[32m"1"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</summary>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"more-popover"[39m
+            [36m>[39m
+              [36m<button>[39m
+                [0m자료에 질문[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m새 메모[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m주제 관리[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m처리 현황[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m휴지통[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0mChatGPT 연결[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m백업·복원[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m설정[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m기능 실험실[0m
+              [36m</button>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"more-divider"[39m
+              [36m/>[39m
+              [36m<button>[39m
+                [0m로그아웃[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</details>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<main[39m
+        [33mclass[39m=[32m"content"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-home home-hub"[39m
+        [36m>[39m
+          [36m<header[39m
+            [33mclass[39m=[32m"memory-hero home-hero"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"memory-eyebrow"[39m
+            [36m>[39m
+              [0mYOUR PERSONAL MEMORY[0m
+            [36m</div>[39m
+            [36m<h1>[39m
+              [0m모아둔 자료, [0m
+              [36m<span>[39m
+                [0m다시 꺼내 쓰세요.[0m
+              [36m</span>[39m
+            [36m</h1>[39m
+            [36m<p>[39m
+              [0m파일과 링크를 한곳에. 기억나는 내용으로 다시 찾아보세요.[0m
+            [36m</p>[39m
+            [36m<nav[39m
+              [33maria-label[39m=[32m"홈 빠른 이동"[39m
+              [33mclass[39m=[32m"home-mobile-shortcuts"[39m
+            [36m>[39m
+              [36m<button>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-search"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"16"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"16"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<circle[39m
+                    [33mcx[39m=[32m"11"[39m
+                    [33mcy[39m=[32m"11"[39m
+                    [33mr[39m=[32m"8"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+                [0m자료 찾기[0m
+              [36m</button>[39m
+              [36m<button[39m
+                [33maria-label[39m=[32m"파일 넣기로 바로 이동"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-upload"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"16"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"16"[39m
+       ...
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"memory-app"[39m
+    [36m>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"memory-header"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"memory-brand"[39m
+          [33mhref[39m=[32m"#/capture"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"brand-dot"[39m
+          [36m>[39m
+            [0md[0m
+            [36m<span>[39m
+              [0m·[0m
+            [36m</span>[39m
+          [36m</span>[39m
+          [0mdropmyinfo[0m
+        [36m</a>[39m
+        [36m<nav[39m
+          [33mclass[39m=[32m"memory-navigation"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"active"[39m
+          [36m>[39m
+            [0m넣기[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m""[39m
+          [36m>[39m
+            [0m찾기[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m""[39m
+          [36m>[39m
+            [0m공간 3D[0m
+          [36m</button>[39m
+        [36m</nav>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-header-actions"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"records-button "[39m
+          [36m>[39m
+            [0m기록 [0m
+            [36m<span>[39m
+              [0m1[0m
+            [36m</span>[39m
+          [36m</button>[39m
+          [36m<details[39m
+            [33mclass[39m=[32m"more-menu"[39m
+          [36m>[39m
+            [36m<summary>[39m
+              [0m더보기 [0m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-ellipsis"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"12"[39m
+                  [33mcy[39m=[32m"12"[39m
+                  [33mr[39m=[32m"1"[39m
+                [36m/>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"19"[39m
+                  [33mcy[39m=[32m"12"[39m
+                  [33mr[39m=[32m"1"[39m
+                [36m/>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"5"[39m
+                  [33mcy[39m=[32m"12"[39m
+                  [33mr[39m=[32m"1"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</summary>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"more-popover"[39m
+            [36m>[39m
+              [36m<button>[39m
+                [0m자료에 질문[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m새 메모[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m주제 관리[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m처리 현황[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m휴지통[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0mChatGPT 연결[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m백업·복원[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m설정[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m기능 실험실[0m
+              [36m</button>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"more-divider"[39m
+              [36m/>[39m
+              [36m<button>[39m
+                [0m로그아웃[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</details>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<main[39m
+        [33mclass[39m=[32m"content"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-home home-hub"[39m
+        [36m>[39m
+          [36m<header[39m
+            [33mclass[39m=[32m"memory-hero home-hero"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"memory-eyebrow"[39m
+            [36m>[39m
+              [0mYOUR PERSONAL MEMORY[0m
+            [36m</div>[39m
+            [36m<h1>[39m
+              [0m모아둔 자료, [0m
+              [36m<span>[39m
+                [0m다시 꺼내 쓰세요.[0m
+              [36m</span>[39m
+            [36m</h1>[39m
+            [36m<p>[39m
+              [0m파일과 링크를 한곳에. 기억나는 내용으로 다시 찾아보세요.[0m
+            [36m</p>[39m
+            [36m<nav[39m
+              [33maria-label[39m=[32m"홈 빠른 이동"[39m
+              [33mclass[39m=[32m"home-mobile-shortcuts"[39m
+            [36m>[39m
+              [36m<button>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-search"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"16"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"16"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<circle[39m
+                    [33mcx[39m=[32m"11"[39m
+                    [33mcy[39m=[32m"11"[39m
+                    [33mr[39m=[32m"8"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+                [0m자료 찾기[0m
+              [36m</button>[39m
+              [36m<button[39m
+                [33maria-label[39m=[32m"파일 넣기로 바로 이동"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-upload"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"16"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"16"[39m
+       ...
+   × 텍스트 드롭도 저장 API로 전달하며 성공 응답까지 입력을 보존한다 1017ms
+     → Unable to find an element with the text: 드롭한 내용. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home home-hub"[39m
+    [36m>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"memory-hero home-hero"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m모아둔 자료, [0m
+          [36m<span>[39m
+            [0m다시 꺼내 쓰세요.[0m
+          [36m</span>[39m
+        [36m</h1>[39m
+        [36m<p>[39m
+          [0m파일과 링크를 한곳에. 기억나는 내용으로 다시 찾아보세요.[0m
+        [36m</p>[39m
+        [36m<nav[39m
+          [33maria-label[39m=[32m"홈 빠른 이동"[39m
+          [33mclass[39m=[32m"home-mobile-shortcuts"[39m
+        [36m>[39m
+          [36m<button>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-search"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"16"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"16"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<circle[39m
+                [33mcx[39m=[32m"11"[39m
+                [33mcy[39m=[32m"11"[39m
+                [33mr[39m=[32m"8"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m21 21-4.3-4.3"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m자료 찾기[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"파일 넣기로 바로 이동"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-upload"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"16"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"16"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"3"[39m
+                [33my2[39m=[32m"15"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m파일 넣기[0m
+          [36m</button>[39m
+        [36m</nav>[39m
+      [36m</header>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"home-workspace"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33maria-labelledby[39m=[32m"home-search-title"[39m
+          [33mclass[39m=[32m"home-search-panel"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"home-panel-heading"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"home-symbol"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-search"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"11"[39m
+                  [33mcy[39m=[32m"11"[39m
+                  [33mr[39m=[32m"8"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</span>[39m
+            [36m<h2[39m
+              [33mid[39m=[32m"home-search-title"[39m
+            [36m>[39m
+              [0m내 자료 검색[0m
+            [36m</h2>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"home-scope-label"[39m
+            [36m>[39m
+              [0m저장한 자료만[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"home-panel-description"[39m
+          [36m>[39m
+            [0m제목이나 기억나는 내용으로 찾아보세요.[0m
+          [36m</p>[39m
+          [36m<form[39m
+            [33mclass[39m=[32m"home-search-form"[39m
+            [33mrole[39m=[32m"search"[39m
+          [36m>[39m
+            [36m<label[39m
+              [33mclass[39m=[32m"home-sr-only"[39m
+              [33mfor[39m=[32m"home-query"[39m
+            [36m>[39m
+              [0m내 저장 자료 검색[0m
+            [36m</label>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"home-query-box"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-search"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"20"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"11"[39m
+                  [33mcy[39m=[32m"11"[39m
+                  [33mr[39m=[32m"8"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<input[39m
+                [33maria-describedby[39m=[32m"home-search-help"[39m
+                [33mautocomplete[39m=[32m"off"[39m
+                [33mid[39m=[32m"home-query"[39m
+                [33mmaxlength[39m=[32m"2000"[39m
+                [33mplaceholder...
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home home-hub"[39m
+    [36m>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"memory-hero home-hero"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m모아둔 자료, [0m
+          [36m<span>[39m
+            [0m다시 꺼내 쓰세요.[0m
+          [36m</span>[39m
+        [36m</h1>[39m
+        [36m<p>[39m
+          [0m파일과 링크를 한곳에. 기억나는 내용으로 다시 찾아보세요.[0m
+        [36m</p>[39m
+        [36m<nav[39m
+          [33maria-label[39m=[32m"홈 빠른 이동"[39m
+          [33mclass[39m=[32m"home-mobile-shortcuts"[39m
+        [36m>[39m
+          [36m<button>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-search"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"16"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"16"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<circle[39m
+                [33mcx[39m=[32m"11"[39m
+                [33mcy[39m=[32m"11"[39m
+                [33mr[39m=[32m"8"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m21 21-4.3-4.3"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m자료 찾기[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"파일 넣기로 바로 이동"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-upload"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"16"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"16"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"3"[39m
+                [33my2[39m=[32m"15"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m파일 넣기[0m
+          [36m</button>[39m
+        [36m</nav>[39m
+      [36m</header>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"home-workspace"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33maria-labelledby[39m=[32m"home-search-title"[39m
+          [33mclass[39m=[32m"home-search-panel"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"home-panel-heading"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"home-symbol"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-search"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"11"[39m
+                  [33mcy[39m=[32m"11"[39m
+                  [33mr[39m=[32m"8"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</span>[39m
+            [36m<h2[39m
+              [33mid[39m=[32m"home-search-title"[39m
+            [36m>[39m
+              [0m내 자료 검색[0m
+            [36m</h2>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"home-scope-label"[39m
+            [36m>[39m
+              [0m저장한 자료만[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"home-panel-description"[39m
+          [36m>[39m
+            [0m제목이나 기억나는 내용으로 찾아보세요.[0m
+          [36m</p>[39m
+          [36m<form[39m
+            [33mclass[39m=[32m"home-search-form"[39m
+            [33mrole[39m=[32m"search"[39m
+          [36m>[39m
+            [36m<label[39m
+              [33mclass[39m=[32m"home-sr-only"[39m
+              [33mfor[39m=[32m"home-query"[39m
+            [36m>[39m
+              [0m내 저장 자료 검색[0m
+            [36m</label>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"home-query-box"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-search"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"20"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"11"[39m
+                  [33mcy[39m=[32m"11"[39m
+                  [33mr[39m=[32m"8"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<input[39m
+                [33maria-describedby[39m=[32m"home-search-help"[39m
+                [33mautocomplete[39m=[32m"off"[39m
+                [33mid[39m=[32m"home-query"[39m
+                [33mmaxlength[39m=[32m"2000"[39m
+                [33mplaceholder...
+   × 메모 입력은 최대 높이 이후 내부 스크롤하고 하단 검색창과 분리된다 1023ms
+     → expected '' to be 'auto' // Object.is equality
+
+Ignored nodes: comments, script, style
+[36m<html>[39m
+  [36m<head />[39m
+  [36m<body>[39m
+    [36m<div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"capture-home home-hub"[39m
+      [36m>[39m
+        [36m<header[39m
+          [33mclass[39m=[32m"memory-hero home-hero"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"memory-eyebrow"[39m
+          [36m>[39m
+            [0mYOUR PERSONAL MEMORY[0m
+          [36m</div>[39m
+          [36m<h1>[39m
+            [0m모아둔 자료, [0m
+            [36m<span>[39m
+              [0m다시 꺼내 쓰세요.[0m
+            [36m</span>[39m
+          [36m</h1>[39m
+          [36m<p>[39m
+            [0m파일과 링크를 한곳에. 기억나는 내용으로 다시 찾아보세요.[0m
+          [36m</p>[39m
+          [36m<nav[39m
+            [33maria-label[39m=[32m"홈 빠른 이동"[39m
+            [33mclass[39m=[32m"home-mobile-shortcuts"[39m
+          [36m>[39m
+            [36m<button>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-search"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"16"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"16"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"11"[39m
+                  [33mcy[39m=[32m"11"[39m
+                  [33mr[39m=[32m"8"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [0m자료 찾기[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"파일 넣기로 바로 이동"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-upload"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"16"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"16"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+                [36m/>[39m
+                [36m<polyline[39m
+                  [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+                [36m/>[39m
+                [36m<line[39m
+                  [33mx1[39m=[32m"12"[39m
+                  [33mx2[39m=[32m"12"[39m
+                  [33my1[39m=[32m"3"[39m
+                  [33my2[39m=[32m"15"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [0m파일 넣기[0m
+            [36m</button>[39m
+          [36m</nav>[39m
+        [36m</header>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"home-workspace"[39m
+        [36m>[39m
+          [36m<section[39m
+            [33maria-labelledby[39m=[32m"home-search-title"[39m
+            [33mclass[39m=[32m"home-search-panel"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"home-panel-heading"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"home-symbol"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33maria-hidden[39m=[32m"true"[39m
+                  [33mclass[39m=[32m"lucide lucide-search"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"24"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"24"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<circle[39m
+                    [33mcx[39m=[32m"11"[39m
+                    [33mcy[39m=[32m"11"[39m
+                    [33mr[39m=[32m"8"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+              [36m</span>[39m
+              [36m<h2[39m
+                [33mid[39m=[32m"home-search-title"[39m
+              [36m>[39m
+                [0m내 자료 검색[0m
+              [36m</h2>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"home-scope-label"[39m
+              [36m>[39m
+                [0m저장한 자료만[0m
+              [36m</span>[39m
+            [36m</div>[39m
+            [36m<p[39m
+              [33mclass[39m=[32m"home-panel-description"[39m
+            [36m>[39m
+              [0m제목이나 기억나는 내용으로 찾아보세요.[0m
+            [36m</p>[39m
+            [36m<form[39m
+              [33mclass[39m=[32m"home-search-form"[39m
+              [33mrole[39m=[32m"search"[39m
+            [36m>[39m
+              [36m<label[39m
+                [33mclass[39m=[32m"home-sr-only"[39m
+                [33mfor[39m=[32m"home-query"[39m
+              [36m>[39m
+                [0m내 저장 자료 검색[0m
+              [36m</label>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"home-query-box"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33maria-hidden[39m=[32m"true"[39m
+                  [33mclass[39m=[32m"lucide lucide-search"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"20"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"20"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<circle[39m
+                    [33mcx[39m=[32m"11"[39m
+                    [33mcy[39m=[32m"11"[39m
+                    [33mr[39m=[32m"8"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"m21 ...
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 4 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/home/Sketch.test.tsx > 스케치의 사이드바·캘린더·더보기 아이콘을 제공한다
+TestingLibraryElementError: Unable to find role="button" and name "자료함 사이드바 열기"
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"memory-app"[39m
+    [36m>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"memory-header"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"memory-brand"[39m
+          [33mhref[39m=[32m"#/capture"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"brand-dot"[39m
+          [36m>[39m
+            [0md[0m
+            [36m<span>[39m
+              [0m·[0m
+            [36m</span>[39m
+          [36m</span>[39m
+          [0mdropmyinfo[0m
+        [36m</a>[39m
+        [36m<nav[39m
+          [33mclass[39m=[32m"memory-navigation"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"active"[39m
+          [36m>[39m
+            [0m넣기[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m""[39m
+          [36m>[39m
+            [0m찾기[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m""[39m
+          [36m>[39m
+            [0m공간 3D[0m
+          [36m</button>[39m
+        [36m</nav>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-header-actions"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"records-button "[39m
+          [36m>[39m
+            [0m기록 [0m
+            [36m<span>[39m
+              [0m1[0m
+            [36m</span>[39m
+          [36m</button>[39m
+          [36m<details[39m
+            [33mclass[39m=[32m"more-menu"[39m
+          [36m>[39m
+            [36m<summary>[39m
+              [0m더보기 [0m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-ellipsis"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"12"[39m
+                  [33mcy[39m=[32m"12"[39m
+                  [33mr[39m=[32m"1"[39m
+                [36m/>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"19"[39m
+                  [33mcy[39m=[32m"12"[39m
+                  [33mr[39m=[32m"1"[39m
+                [36m/>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"5"[39m
+                  [33mcy[39m=[32m"12"[39m
+                  [33mr[39m=[32m"1"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</summary>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"more-popover"[39m
+            [36m>[39m
+              [36m<button>[39m
+                [0m자료에 질문[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m새 메모[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m주제 관리[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m처리 현황[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m휴지통[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0mChatGPT 연결[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m백업·복원[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m설정[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m기능 실험실[0m
+              [36m</button>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"more-divider"[39m
+              [36m/>[39m
+              [36m<button>[39m
+                [0m로그아웃[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</details>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<main[39m
+        [33mclass[39m=[32m"content"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-home home-hub"[39m
+        [36m>[39m
+          [36m<header[39m
+            [33mclass[39m=[32m"memory-hero home-hero"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"memory-eyebrow"[39m
+            [36m>[39m
+              [0mYOUR PERSONAL MEMORY[0m
+            [36m</div>[39m
+            [36m<h1>[39m
+              [0m모아둔 자료, [0m
+              [36m<span>[39m
+                [0m다시 꺼내 쓰세요.[0m
+              [36m</span>[39m
+            [36m</h1>[39m
+            [36m<p>[39m
+              [0m파일과 링크를 한곳에. 기억나는 내용으로 다시 찾아보세요.[0m
+            [36m</p>[39m
+            [36m<nav[39m
+              [33maria-label[39m=[32m"홈 빠른 이동"[39m
+              [33mclass[39m=[32m"home-mobile-shortcuts"[39m
+            [36m>[39m
+              [36m<button>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-search"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"16"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"16"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<circle[39m
+                    [33mcx[39m=[32m"11"[39m
+                    [33mcy[39m=[32m"11"[39m
+                    [33mr[39m=[32m"8"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+                [0m자료 찾기[0m
+              [36m</button>[39m
+              [36m<button[39m
+                [33maria-label[39m=[32m"파일 넣기로 바로 이동"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-upload"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"16"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"16"[39m
+       ...
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"memory-app"[39m
+    [36m>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"memory-header"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"memory-brand"[39m
+          [33mhref[39m=[32m"#/capture"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"brand-dot"[39m
+          [36m>[39m
+            [0md[0m
+            [36m<span>[39m
+              [0m·[0m
+            [36m</span>[39m
+          [36m</span>[39m
+          [0mdropmyinfo[0m
+        [36m</a>[39m
+        [36m<nav[39m
+          [33mclass[39m=[32m"memory-navigation"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"active"[39m
+          [36m>[39m
+            [0m넣기[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m""[39m
+          [36m>[39m
+            [0m찾기[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m""[39m
+          [36m>[39m
+            [0m공간 3D[0m
+          [36m</button>[39m
+        [36m</nav>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-header-actions"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"records-button "[39m
+          [36m>[39m
+            [0m기록 [0m
+            [36m<span>[39m
+              [0m1[0m
+            [36m</span>[39m
+          [36m</button>[39m
+          [36m<details[39m
+            [33mclass[39m=[32m"more-menu"[39m
+          [36m>[39m
+            [36m<summary>[39m
+              [0m더보기 [0m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-ellipsis"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"12"[39m
+                  [33mcy[39m=[32m"12"[39m
+                  [33mr[39m=[32m"1"[39m
+                [36m/>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"19"[39m
+                  [33mcy[39m=[32m"12"[39m
+                  [33mr[39m=[32m"1"[39m
+                [36m/>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"5"[39m
+                  [33mcy[39m=[32m"12"[39m
+                  [33mr[39m=[32m"1"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</summary>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"more-popover"[39m
+            [36m>[39m
+              [36m<button>[39m
+                [0m자료에 질문[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m새 메모[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m주제 관리[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m처리 현황[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m휴지통[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0mChatGPT 연결[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m백업·복원[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m설정[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m기능 실험실[0m
+              [36m</button>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"more-divider"[39m
+              [36m/>[39m
+              [36m<button>[39m
+                [0m로그아웃[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</details>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<main[39m
+        [33mclass[39m=[32m"content"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-home home-hub"[39m
+        [36m>[39m
+          [36m<header[39m
+            [33mclass[39m=[32m"memory-hero home-hero"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"memory-eyebrow"[39m
+            [36m>[39m
+              [0mYOUR PERSONAL MEMORY[0m
+            [36m</div>[39m
+            [36m<h1>[39m
+              [0m모아둔 자료, [0m
+              [36m<span>[39m
+                [0m다시 꺼내 쓰세요.[0m
+              [36m</span>[39m
+            [36m</h1>[39m
+            [36m<p>[39m
+              [0m파일과 링크를 한곳에. 기억나는 내용으로 다시 찾아보세요.[0m
+            [36m</p>[39m
+            [36m<nav[39m
+              [33maria-label[39m=[32m"홈 빠른 이동"[39m
+              [33mclass[39m=[32m"home-mobile-shortcuts"[39m
+            [36m>[39m
+              [36m<button>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-search"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"16"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"16"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<circle[39m
+                    [33mcx[39m=[32m"11"[39m
+                    [33mcy[39m=[32m"11"[39m
+                    [33mr[39m=[32m"8"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+                [0m자료 찾기[0m
+              [36m</button>[39m
+              [36m<button[39m
+                [33maria-label[39m=[32m"파일 넣기로 바로 이동"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-upload"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"16"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"16"[39m
+       ...
+ ❯ waitForWrapper node_modules/@testing-library/dom/dist/wait-for.js:163:27
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:86:33
+ ❯ src/features/home/Sketch.test.tsx:24:23
+     22| it('스케치의 사이드바·캘린더·더보기 아이콘을 제공한다', async () => {
+     23|   render(<App />);
+     24|   expect(await screen.findByRole('button', { name:'자료함 사이드바 열기' })).to…
+       |                       ^
+     25|   expect(screen.getByRole('button', { name:'캘린더 열기' })).toBeDefined();
+     26|   expect(screen.getByLabelText('더보기')).toBeDefined();
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/4]⎯
+
+ FAIL  src/features/home/Sketch.test.tsx > 사이드바를 열어 자료와 AI 상태 탭을 사용하고 미제공 잔여량을 숫자로 꾸미지 않는다
+TestingLibraryElementError: Unable to find role="button" and name "자료함 사이드바 열기"
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"memory-app"[39m
+    [36m>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"memory-header"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"memory-brand"[39m
+          [33mhref[39m=[32m"#/capture"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"brand-dot"[39m
+          [36m>[39m
+            [0md[0m
+            [36m<span>[39m
+              [0m·[0m
+            [36m</span>[39m
+          [36m</span>[39m
+          [0mdropmyinfo[0m
+        [36m</a>[39m
+        [36m<nav[39m
+          [33mclass[39m=[32m"memory-navigation"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"active"[39m
+          [36m>[39m
+            [0m넣기[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m""[39m
+          [36m>[39m
+            [0m찾기[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m""[39m
+          [36m>[39m
+            [0m공간 3D[0m
+          [36m</button>[39m
+        [36m</nav>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-header-actions"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"records-button "[39m
+          [36m>[39m
+            [0m기록 [0m
+            [36m<span>[39m
+              [0m1[0m
+            [36m</span>[39m
+          [36m</button>[39m
+          [36m<details[39m
+            [33mclass[39m=[32m"more-menu"[39m
+          [36m>[39m
+            [36m<summary>[39m
+              [0m더보기 [0m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-ellipsis"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"12"[39m
+                  [33mcy[39m=[32m"12"[39m
+                  [33mr[39m=[32m"1"[39m
+                [36m/>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"19"[39m
+                  [33mcy[39m=[32m"12"[39m
+                  [33mr[39m=[32m"1"[39m
+                [36m/>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"5"[39m
+                  [33mcy[39m=[32m"12"[39m
+                  [33mr[39m=[32m"1"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</summary>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"more-popover"[39m
+            [36m>[39m
+              [36m<button>[39m
+                [0m자료에 질문[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m새 메모[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m주제 관리[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m처리 현황[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m휴지통[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0mChatGPT 연결[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m백업·복원[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m설정[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m기능 실험실[0m
+              [36m</button>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"more-divider"[39m
+              [36m/>[39m
+              [36m<button>[39m
+                [0m로그아웃[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</details>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<main[39m
+        [33mclass[39m=[32m"content"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-home home-hub"[39m
+        [36m>[39m
+          [36m<header[39m
+            [33mclass[39m=[32m"memory-hero home-hero"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"memory-eyebrow"[39m
+            [36m>[39m
+              [0mYOUR PERSONAL MEMORY[0m
+            [36m</div>[39m
+            [36m<h1>[39m
+              [0m모아둔 자료, [0m
+              [36m<span>[39m
+                [0m다시 꺼내 쓰세요.[0m
+              [36m</span>[39m
+            [36m</h1>[39m
+            [36m<p>[39m
+              [0m파일과 링크를 한곳에. 기억나는 내용으로 다시 찾아보세요.[0m
+            [36m</p>[39m
+            [36m<nav[39m
+              [33maria-label[39m=[32m"홈 빠른 이동"[39m
+              [33mclass[39m=[32m"home-mobile-shortcuts"[39m
+            [36m>[39m
+              [36m<button>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-search"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"16"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"16"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<circle[39m
+                    [33mcx[39m=[32m"11"[39m
+                    [33mcy[39m=[32m"11"[39m
+                    [33mr[39m=[32m"8"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+                [0m자료 찾기[0m
+              [36m</button>[39m
+              [36m<button[39m
+                [33maria-label[39m=[32m"파일 넣기로 바로 이동"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-upload"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"16"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"16"[39m
+       ...
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"memory-app"[39m
+    [36m>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"memory-header"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"memory-brand"[39m
+          [33mhref[39m=[32m"#/capture"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"brand-dot"[39m
+          [36m>[39m
+            [0md[0m
+            [36m<span>[39m
+              [0m·[0m
+            [36m</span>[39m
+          [36m</span>[39m
+          [0mdropmyinfo[0m
+        [36m</a>[39m
+        [36m<nav[39m
+          [33mclass[39m=[32m"memory-navigation"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"active"[39m
+          [36m>[39m
+            [0m넣기[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m""[39m
+          [36m>[39m
+            [0m찾기[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m""[39m
+          [36m>[39m
+            [0m공간 3D[0m
+          [36m</button>[39m
+        [36m</nav>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-header-actions"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"records-button "[39m
+          [36m>[39m
+            [0m기록 [0m
+            [36m<span>[39m
+              [0m1[0m
+            [36m</span>[39m
+          [36m</button>[39m
+          [36m<details[39m
+            [33mclass[39m=[32m"more-menu"[39m
+          [36m>[39m
+            [36m<summary>[39m
+              [0m더보기 [0m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-ellipsis"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"12"[39m
+                  [33mcy[39m=[32m"12"[39m
+                  [33mr[39m=[32m"1"[39m
+                [36m/>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"19"[39m
+                  [33mcy[39m=[32m"12"[39m
+                  [33mr[39m=[32m"1"[39m
+                [36m/>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"5"[39m
+                  [33mcy[39m=[32m"12"[39m
+                  [33mr[39m=[32m"1"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</summary>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"more-popover"[39m
+            [36m>[39m
+              [36m<button>[39m
+                [0m자료에 질문[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m새 메모[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m주제 관리[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m처리 현황[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m휴지통[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0mChatGPT 연결[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m백업·복원[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m설정[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m기능 실험실[0m
+              [36m</button>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"more-divider"[39m
+              [36m/>[39m
+              [36m<button>[39m
+                [0m로그아웃[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</details>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<main[39m
+        [33mclass[39m=[32m"content"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-home home-hub"[39m
+        [36m>[39m
+          [36m<header[39m
+            [33mclass[39m=[32m"memory-hero home-hero"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"memory-eyebrow"[39m
+            [36m>[39m
+              [0mYOUR PERSONAL MEMORY[0m
+            [36m</div>[39m
+            [36m<h1>[39m
+              [0m모아둔 자료, [0m
+              [36m<span>[39m
+                [0m다시 꺼내 쓰세요.[0m
+              [36m</span>[39m
+            [36m</h1>[39m
+            [36m<p>[39m
+              [0m파일과 링크를 한곳에. 기억나는 내용으로 다시 찾아보세요.[0m
+            [36m</p>[39m
+            [36m<nav[39m
+              [33maria-label[39m=[32m"홈 빠른 이동"[39m
+              [33mclass[39m=[32m"home-mobile-shortcuts"[39m
+            [36m>[39m
+              [36m<button>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-search"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"16"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"16"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<circle[39m
+                    [33mcx[39m=[32m"11"[39m
+                    [33mcy[39m=[32m"11"[39m
+                    [33mr[39m=[32m"8"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+                [0m자료 찾기[0m
+              [36m</button>[39m
+              [36m<button[39m
+                [33maria-label[39m=[32m"파일 넣기로 바로 이동"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-upload"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"16"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"16"[39m
+       ...
+ ❯ waitForWrapper node_modules/@testing-library/dom/dist/wait-for.js:163:27
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:86:33
+ ❯ src/features/home/Sketch.test.tsx:31:32
+     29| it('사이드바를 열어 자료와 AI 상태 탭을 사용하고 미제공 잔여량을 숫자로 꾸미지 않는다', async () => {
+     30|   render(<App />);
+     31|   fireEvent.click(await screen.findByRole('button', { name:'자료함 사이드바 열…
+       |                                ^
+     32|   fireEvent.click(screen.getByRole('tab', { name:'AI 사용' }));
+     33|   expect(await screen.findByText('잔여 토큰 값이 제공되지 않았습니다.')).toBeDefined(…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/4]⎯
+
+ FAIL  src/features/home/Sketch.test.tsx > 텍스트 드롭도 저장 API로 전달하며 성공 응답까지 입력을 보존한다
+TestingLibraryElementError: Unable to find an element with the text: 드롭한 내용. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home home-hub"[39m
+    [36m>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"memory-hero home-hero"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m모아둔 자료, [0m
+          [36m<span>[39m
+            [0m다시 꺼내 쓰세요.[0m
+          [36m</span>[39m
+        [36m</h1>[39m
+        [36m<p>[39m
+          [0m파일과 링크를 한곳에. 기억나는 내용으로 다시 찾아보세요.[0m
+        [36m</p>[39m
+        [36m<nav[39m
+          [33maria-label[39m=[32m"홈 빠른 이동"[39m
+          [33mclass[39m=[32m"home-mobile-shortcuts"[39m
+        [36m>[39m
+          [36m<button>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-search"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"16"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"16"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<circle[39m
+                [33mcx[39m=[32m"11"[39m
+                [33mcy[39m=[32m"11"[39m
+                [33mr[39m=[32m"8"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m21 21-4.3-4.3"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m자료 찾기[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"파일 넣기로 바로 이동"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-upload"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"16"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"16"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"3"[39m
+                [33my2[39m=[32m"15"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m파일 넣기[0m
+          [36m</button>[39m
+        [36m</nav>[39m
+      [36m</header>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"home-workspace"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33maria-labelledby[39m=[32m"home-search-title"[39m
+          [33mclass[39m=[32m"home-search-panel"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"home-panel-heading"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"home-symbol"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-search"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"11"[39m
+                  [33mcy[39m=[32m"11"[39m
+                  [33mr[39m=[32m"8"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</span>[39m
+            [36m<h2[39m
+              [33mid[39m=[32m"home-search-title"[39m
+            [36m>[39m
+              [0m내 자료 검색[0m
+            [36m</h2>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"home-scope-label"[39m
+            [36m>[39m
+              [0m저장한 자료만[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"home-panel-description"[39m
+          [36m>[39m
+            [0m제목이나 기억나는 내용으로 찾아보세요.[0m
+          [36m</p>[39m
+          [36m<form[39m
+            [33mclass[39m=[32m"home-search-form"[39m
+            [33mrole[39m=[32m"search"[39m
+          [36m>[39m
+            [36m<label[39m
+              [33mclass[39m=[32m"home-sr-only"[39m
+              [33mfor[39m=[32m"home-query"[39m
+            [36m>[39m
+              [0m내 저장 자료 검색[0m
+            [36m</label>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"home-query-box"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-search"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"20"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"11"[39m
+                  [33mcy[39m=[32m"11"[39m
+                  [33mr[39m=[32m"8"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<input[39m
+                [33maria-describedby[39m=[32m"home-search-help"[39m
+                [33mautocomplete[39m=[32m"off"[39m
+                [33mid[39m=[32m"home-query"[39m
+                [33mmaxlength[39m=[32m"2000"[39m
+                [33mplaceholder...
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home home-hub"[39m
+    [36m>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"memory-hero home-hero"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m모아둔 자료, [0m
+          [36m<span>[39m
+            [0m다시 꺼내 쓰세요.[0m
+          [36m</span>[39m
+        [36m</h1>[39m
+        [36m<p>[39m
+          [0m파일과 링크를 한곳에. 기억나는 내용으로 다시 찾아보세요.[0m
+        [36m</p>[39m
+        [36m<nav[39m
+          [33maria-label[39m=[32m"홈 빠른 이동"[39m
+          [33mclass[39m=[32m"home-mobile-shortcuts"[39m
+        [36m>[39m
+          [36m<button>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-search"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"16"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"16"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<circle[39m
+                [33mcx[39m=[32m"11"[39m
+                [33mcy[39m=[32m"11"[39m
+                [33mr[39m=[32m"8"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m21 21-4.3-4.3"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m자료 찾기[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"파일 넣기로 바로 이동"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-upload"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"16"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"16"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"3"[39m
+                [33my2[39m=[32m"15"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m파일 넣기[0m
+          [36m</button>[39m
+        [36m</nav>[39m
+      [36m</header>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"home-workspace"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33maria-labelledby[39m=[32m"home-search-title"[39m
+          [33mclass[39m=[32m"home-search-panel"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"home-panel-heading"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"home-symbol"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-search"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"11"[39m
+                  [33mcy[39m=[32m"11"[39m
+                  [33mr[39m=[32m"8"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</span>[39m
+            [36m<h2[39m
+              [33mid[39m=[32m"home-search-title"[39m
+            [36m>[39m
+              [0m내 자료 검색[0m
+            [36m</h2>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"home-scope-label"[39m
+            [36m>[39m
+              [0m저장한 자료만[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"home-panel-description"[39m
+          [36m>[39m
+            [0m제목이나 기억나는 내용으로 찾아보세요.[0m
+          [36m</p>[39m
+          [36m<form[39m
+            [33mclass[39m=[32m"home-search-form"[39m
+            [33mrole[39m=[32m"search"[39m
+          [36m>[39m
+            [36m<label[39m
+              [33mclass[39m=[32m"home-sr-only"[39m
+              [33mfor[39m=[32m"home-query"[39m
+            [36m>[39m
+              [0m내 저장 자료 검색[0m
+            [36m</label>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"home-query-box"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-search"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"20"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"11"[39m
+                  [33mcy[39m=[32m"11"[39m
+                  [33mr[39m=[32m"8"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<input[39m
+                [33maria-describedby[39m=[32m"home-search-help"[39m
+                [33mautocomplete[39m=[32m"off"[39m
+                [33mid[39m=[32m"home-query"[39m
+                [33mmaxlength[39m=[32m"2000"[39m
+                [33mplaceholder...
+ ❯ waitForWrapper node_modules/@testing-library/dom/dist/wait-for.js:163:27
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:86:33
+ ❯ src/features/home/Sketch.test.tsx:43:16
+     41|   render(<Capture />);
+     42|   fireEvent.drop(screen.getByRole('region', { name:'자료 넣기' }), { dataT…
+     43|   await screen.findByText('드롭한 내용');
+       |                ^
+     44|   expect(api).toHaveBeenCalledWith('/captures','POST',expect.objectCon…
+     45| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/4]⎯
+
+ FAIL  src/features/home/Sketch.test.tsx > 메모 입력은 최대 높이 이후 내부 스크롤하고 하단 검색창과 분리된다
+AssertionError: expected '' to be 'auto' // Object.is equality
+
+Ignored nodes: comments, script, style
+[36m<html>[39m
+  [36m<head />[39m
+  [36m<body>[39m
+    [36m<div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"capture-home home-hub"[39m
+      [36m>[39m
+        [36m<header[39m
+          [33mclass[39m=[32m"memory-hero home-hero"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"memory-eyebrow"[39m
+          [36m>[39m
+            [0mYOUR PERSONAL MEMORY[0m
+          [36m</div>[39m
+          [36m<h1>[39m
+            [0m모아둔 자료, [0m
+            [36m<span>[39m
+              [0m다시 꺼내 쓰세요.[0m
+            [36m</span>[39m
+          [36m</h1>[39m
+          [36m<p>[39m
+            [0m파일과 링크를 한곳에. 기억나는 내용으로 다시 찾아보세요.[0m
+          [36m</p>[39m
+          [36m<nav[39m
+            [33maria-label[39m=[32m"홈 빠른 이동"[39m
+            [33mclass[39m=[32m"home-mobile-shortcuts"[39m
+          [36m>[39m
+            [36m<button>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-search"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"16"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"16"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"11"[39m
+                  [33mcy[39m=[32m"11"[39m
+                  [33mr[39m=[32m"8"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [0m자료 찾기[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"파일 넣기로 바로 이동"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-upload"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"16"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"16"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+                [36m/>[39m
+                [36m<polyline[39m
+                  [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+                [36m/>[39m
+                [36m<line[39m
+                  [33mx1[39m=[32m"12"[39m
+                  [33mx2[39m=[32m"12"[39m
+                  [33my1[39m=[32m"3"[39m
+                  [33my2[39m=[32m"15"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [0m파일 넣기[0m
+            [36m</button>[39m
+          [36m</nav>[39m
+        [36m</header>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"home-workspace"[39m
+        [36m>[39m
+          [36m<section[39m
+            [33maria-labelledby[39m=[32m"home-search-title"[39m
+            [33mclass[39m=[32m"home-search-panel"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"home-panel-heading"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"home-symbol"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33maria-hidden[39m=[32m"true"[39m
+                  [33mclass[39m=[32m"lucide lucide-search"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"24"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"24"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<circle[39m
+                    [33mcx[39m=[32m"11"[39m
+                    [33mcy[39m=[32m"11"[39m
+                    [33mr[39m=[32m"8"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+              [36m</span>[39m
+              [36m<h2[39m
+                [33mid[39m=[32m"home-search-title"[39m
+              [36m>[39m
+                [0m내 자료 검색[0m
+              [36m</h2>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"home-scope-label"[39m
+              [36m>[39m
+                [0m저장한 자료만[0m
+              [36m</span>[39m
+            [36m</div>[39m
+            [36m<p[39m
+              [33mclass[39m=[32m"home-panel-description"[39m
+            [36m>[39m
+              [0m제목이나 기억나는 내용으로 찾아보세요.[0m
+            [36m</p>[39m
+            [36m<form[39m
+              [33mclass[39m=[32m"home-search-form"[39m
+              [33mrole[39m=[32m"search"[39m
+            [36m>[39m
+              [36m<label[39m
+                [33mclass[39m=[32m"home-sr-only"[39m
+                [33mfor[39m=[32m"home-query"[39m
+              [36m>[39m
+                [0m내 저장 자료 검색[0m
+              [36m</label>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"home-query-box"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33maria-hidden[39m=[32m"true"[39m
+                  [33mclass[39m=[32m"lucide lucide-search"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"20"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"20"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<circle[39m
+                    [33mcx[39m=[32m"11"[39m
+                    [33mcy[39m=[32m"11"[39m
+                    [33mr[39m=[32m"8"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"m21 ...
+
+- Expected
++ Received
+
+- auto
+
+ ❯ src/features/home/Sketch.test.tsx:52:52
+     50|   Object.defineProperty(memo, 'scrollHeight', { configurable:true, val…
+     51|   fireEvent.change(memo, { target:{ value:'긴 메모\n'.repeat(100) } });
+     52|   await waitFor(() => expect(memo.style.overflowY).toBe('auto'));
+       |                                                    ^
+     53|   expect(screen.getByRole('button', { name:'내 자료 찾기' }).closest('.canv…
+     54| });
+ ❯ runWithExpensiveErrorDiagnosticsDisabled node_modules/@testing-library/dom/dist/config.js:47:12
+ ❯ checkCallback node_modules/@testing-library/dom/dist/wait-for.js:124:77
+ ❯ Timeout.checkRealTimersCallback node_modules/@testing-library/dom/dist/wait-for.js:118:16
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/4]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  4 failed (4)
+   Start at  01:16:29
+   Duration  4.67s (transform 92ms, setup 0ms, collect 212ms, tests 4.07s, environment 227ms, prepare 36ms)
+

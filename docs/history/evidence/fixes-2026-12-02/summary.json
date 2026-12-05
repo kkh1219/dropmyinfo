@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-02",
+  "resolved": [
+    "R1 backup restart recovery",
+    "R2 source-specific drafts and conflict base version",
+    "R3 revision response ordering",
+    "R4 find navigation",
+    "R5 complete lexical pagination",
+    "R6 verified backup retention",
+    "LAN address mismatch and restart-time detection"
+  ],
+  "backend_tests_passed": 125,
+  "frontend_tests_passed": 23,
+  "build": "PASSED",
+  "format": "PASSED",
+  "browser_verified": [
+    "notes tab to find",
+    "Korean search to reader",
+    "source draft isolation",
+    "original source draft restoration"
+  ],
+  "deployed_origin": "https://10.9.182.229:8443",
+  "deployment": {
+    "origin": "https://10.9.182.229:8443",
+    "tls_certificate_verified": true,
+    "source_parity": true,
+    "frontend_parity": true,
+    "owner_unconfigured": true,
+    "routes": {
+      "/": 200,
+      "/api/v1/app-state": 200,
+      "/api/v1/documents": 401,
+      "/local/ai/start": 403,
+      "/auth/callback": 403
+    },
+    "loopback_api_not_exposed": true
+  },
+  "backup": {
+    "state": "READY",
+    "backup_id": "6b483f7a-6c38-4c0c-bdbe-ba4c1a19e964",
+    "verified_at": "2026-12-02T02:34:07.978419+00:00",
+    "document_count": 0,
+    "archive_validation": "PASSED",
+    "maintenance": false,
+    "owner_configured": false,
+    "ai_state": "WAITING_AUTH",
+    "backup_hour_kst": 3,
+    "backup_retention": 7
+  },
+  "database_schema_version": 1,
+  "database_reset": false,
+  "added_features": false,
+  "external_ai_calls": 0,
+  "report": "docs/reviews/2026-12-02/fixes.md"
+}

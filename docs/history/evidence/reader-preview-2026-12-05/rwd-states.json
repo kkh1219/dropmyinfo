@@ -1,0 +1,810 @@
+[
+  {
+    "state": "normal",
+    "target": [
+      320,
+      740
+    ],
+    "frameCount": 0,
+    "height": 740,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "text": "김치찌개 레시피\n\n  김치와 두부를 넣습니다.\n<script>실행하지 않는 원문</script>",
+    "width": 320
+  },
+  {
+    "state": "normal",
+    "target": [
+      375,
+      812
+    ],
+    "frameCount": 0,
+    "height": 812,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "text": "김치찌개 레시피\n\n  김치와 두부를 넣습니다.\n<script>실행하지 않는 원문</script>",
+    "width": 375
+  },
+  {
+    "state": "normal",
+    "target": [
+      390,
+      844
+    ],
+    "frameCount": 0,
+    "height": 844,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "text": "김치찌개 레시피\n\n  김치와 두부를 넣습니다.\n<script>실행하지 않는 원문</script>",
+    "width": 390
+  },
+  {
+    "state": "normal",
+    "target": [
+      768,
+      1024
+    ],
+    "frameCount": 0,
+    "height": 1024,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "text": "김치찌개 레시피\n\n  김치와 두부를 넣습니다.\n<script>실행하지 않는 원문</script>",
+    "width": 768
+  },
+  {
+    "state": "normal",
+    "target": [
+      1024,
+      768
+    ],
+    "frameCount": 0,
+    "height": 768,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "text": "김치찌개 레시피\n\n  김치와 두부를 넣습니다.\n<script>실행하지 않는 원문</script>",
+    "width": 1024
+  },
+  {
+    "state": "normal",
+    "target": [
+      1440,
+      900
+    ],
+    "frameCount": 0,
+    "height": 900,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "text": "김치찌개 레시피\n\n  김치와 두부를 넣습니다.\n<script>실행하지 않는 원문</script>",
+    "width": 1440
+  },
+  {
+    "state": "normal",
+    "target": [
+      1920,
+      1080
+    ],
+    "frameCount": 0,
+    "height": 1080,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "text": "김치찌개 레시피\n\n  김치와 두부를 넣습니다.\n<script>실행하지 않는 원문</script>",
+    "width": 1920
+  },
+  {
+    "state": "normal",
+    "target": [
+      844,
+      390
+    ],
+    "frameCount": 0,
+    "height": 390,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "text": "김치찌개 레시피\n\n  김치와 두부를 넣습니다.\n<script>실행하지 않는 원문</script>",
+    "width": 844
+  },
+  {
+    "state": "empty",
+    "target": [
+      320,
+      740
+    ],
+    "frameCount": 0,
+    "height": 740,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 320
+  },
+  {
+    "state": "empty",
+    "target": [
+      375,
+      812
+    ],
+    "frameCount": 0,
+    "height": 812,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 375
+  },
+  {
+    "state": "empty",
+    "target": [
+      390,
+      844
+    ],
+    "frameCount": 0,
+    "height": 844,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 390
+  },
+  {
+    "state": "empty",
+    "target": [
+      768,
+      1024
+    ],
+    "frameCount": 0,
+    "height": 1024,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 768
+  },
+  {
+    "state": "empty",
+    "target": [
+      1024,
+      768
+    ],
+    "frameCount": 0,
+    "height": 768,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 1024
+  },
+  {
+    "state": "empty",
+    "target": [
+      1440,
+      900
+    ],
+    "frameCount": 0,
+    "height": 900,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 1440
+  },
+  {
+    "state": "empty",
+    "target": [
+      1920,
+      1080
+    ],
+    "frameCount": 0,
+    "height": 1080,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 1920
+  },
+  {
+    "state": "empty",
+    "target": [
+      844,
+      390
+    ],
+    "frameCount": 0,
+    "height": 390,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 844
+  },
+  {
+    "state": "loading",
+    "target": [
+      320,
+      740
+    ],
+    "frameCount": 0,
+    "height": 740,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 320
+  },
+  {
+    "state": "loading",
+    "target": [
+      375,
+      812
+    ],
+    "frameCount": 0,
+    "height": 812,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 375
+  },
+  {
+    "state": "loading",
+    "target": [
+      390,
+      844
+    ],
+    "frameCount": 0,
+    "height": 844,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 390
+  },
+  {
+    "state": "loading",
+    "target": [
+      768,
+      1024
+    ],
+    "frameCount": 0,
+    "height": 1024,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 768
+  },
+  {
+    "state": "loading",
+    "target": [
+      1024,
+      768
+    ],
+    "frameCount": 0,
+    "height": 768,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 1024
+  },
+  {
+    "state": "loading",
+    "target": [
+      1440,
+      900
+    ],
+    "frameCount": 0,
+    "height": 900,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 1440
+  },
+  {
+    "state": "loading",
+    "target": [
+      1920,
+      1080
+    ],
+    "frameCount": 0,
+    "height": 1080,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 1920
+  },
+  {
+    "state": "loading",
+    "target": [
+      844,
+      390
+    ],
+    "frameCount": 0,
+    "height": 390,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 844
+  },
+  {
+    "state": "error",
+    "target": [
+      320,
+      740
+    ],
+    "frameCount": 0,
+    "height": 740,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 320
+  },
+  {
+    "state": "error",
+    "target": [
+      375,
+      812
+    ],
+    "frameCount": 0,
+    "height": 812,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 375
+  },
+  {
+    "state": "error",
+    "target": [
+      390,
+      844
+    ],
+    "frameCount": 0,
+    "height": 844,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 390
+  },
+  {
+    "state": "error",
+    "target": [
+      768,
+      1024
+    ],
+    "frameCount": 0,
+    "height": 1024,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 768
+  },
+  {
+    "state": "error",
+    "target": [
+      1024,
+      768
+    ],
+    "frameCount": 0,
+    "height": 768,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 1024
+  },
+  {
+    "state": "error",
+    "target": [
+      1440,
+      900
+    ],
+    "frameCount": 0,
+    "height": 900,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 1440
+  },
+  {
+    "state": "error",
+    "target": [
+      1920,
+      1080
+    ],
+    "frameCount": 0,
+    "height": 1080,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 1920
+  },
+  {
+    "state": "error",
+    "target": [
+      844,
+      390
+    ],
+    "frameCount": 0,
+    "height": 390,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 844
+  },
+  {
+    "state": "long",
+    "target": [
+      320,
+      740
+    ],
+    "frameCount": 0,
+    "height": 740,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "text": "아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과",
+    "width": 320
+  },
+  {
+    "state": "long",
+    "target": [
+      375,
+      812
+    ],
+    "frameCount": 0,
+    "height": 812,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "text": "아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과",
+    "width": 375
+  },
+  {
+    "state": "long",
+    "target": [
+      390,
+      844
+    ],
+    "frameCount": 0,
+    "height": 844,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "text": "아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과",
+    "width": 390
+  },
+  {
+    "state": "long",
+    "target": [
+      768,
+      1024
+    ],
+    "frameCount": 0,
+    "height": 1024,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "text": "아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과",
+    "width": 768
+  },
+  {
+    "state": "long",
+    "target": [
+      1024,
+      768
+    ],
+    "frameCount": 0,
+    "height": 768,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "text": "아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과",
+    "width": 1024
+  },
+  {
+    "state": "long",
+    "target": [
+      1440,
+      900
+    ],
+    "frameCount": 0,
+    "height": 900,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "text": "아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과",
+    "width": 1440
+  },
+  {
+    "state": "long",
+    "target": [
+      1920,
+      1080
+    ],
+    "frameCount": 0,
+    "height": 1080,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "text": "아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과",
+    "width": 1920
+  },
+  {
+    "state": "long",
+    "target": [
+      844,
+      390
+    ],
+    "frameCount": 0,
+    "height": 390,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "text": "아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과",
+    "width": 844
+  },
+  {
+    "state": "unsupported",
+    "target": [
+      320,
+      740
+    ],
+    "frameCount": 0,
+    "height": 740,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 320
+  },
+  {
+    "state": "unsupported",
+    "target": [
+      375,
+      812
+    ],
+    "frameCount": 0,
+    "height": 812,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 375
+  },
+  {
+    "state": "unsupported",
+    "target": [
+      390,
+      844
+    ],
+    "frameCount": 0,
+    "height": 844,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 390
+  },
+  {
+    "state": "unsupported",
+    "target": [
+      768,
+      1024
+    ],
+    "frameCount": 0,
+    "height": 1024,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 768
+  },
+  {
+    "state": "unsupported",
+    "target": [
+      1024,
+      768
+    ],
+    "frameCount": 0,
+    "height": 768,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 1024
+  },
+  {
+    "state": "unsupported",
+    "target": [
+      1440,
+      900
+    ],
+    "frameCount": 0,
+    "height": 900,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 1440
+  },
+  {
+    "state": "unsupported",
+    "target": [
+      1920,
+      1080
+    ],
+    "frameCount": 0,
+    "height": 1080,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 1920
+  },
+  {
+    "state": "unsupported",
+    "target": [
+      844,
+      390
+    ],
+    "frameCount": 0,
+    "height": 390,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 844
+  },
+  {
+    "state": "dark-long-reduced",
+    "target": [
+      320,
+      740
+    ],
+    "frameCount": 0,
+    "height": 740,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "text": "아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과",
+    "width": 320
+  },
+  {
+    "state": "dark-long-reduced",
+    "target": [
+      375,
+      812
+    ],
+    "frameCount": 0,
+    "height": 812,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "text": "아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과",
+    "width": 375
+  },
+  {
+    "state": "dark-long-reduced",
+    "target": [
+      390,
+      844
+    ],
+    "frameCount": 0,
+    "height": 844,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "text": "아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과",
+    "width": 390
+  },
+  {
+    "state": "dark-long-reduced",
+    "target": [
+      768,
+      1024
+    ],
+    "frameCount": 0,
+    "height": 1024,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "text": "아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과",
+    "width": 768
+  },
+  {
+    "state": "dark-long-reduced",
+    "target": [
+      1024,
+      768
+    ],
+    "frameCount": 0,
+    "height": 768,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "text": "아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과",
+    "width": 1024
+  },
+  {
+    "state": "dark-long-reduced",
+    "target": [
+      1440,
+      900
+    ],
+    "frameCount": 0,
+    "height": 900,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "text": "아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과",
+    "width": 1440
+  },
+  {
+    "state": "dark-long-reduced",
+    "target": [
+      1920,
+      1080
+    ],
+    "frameCount": 0,
+    "height": 1080,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "text": "아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과",
+    "width": 1920
+  },
+  {
+    "state": "dark-long-reduced",
+    "target": [
+      844,
+      390
+    ],
+    "frameCount": 0,
+    "height": 390,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "text": "아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과검색질문아주긴자료이름과",
+    "width": 844
+  }
+]

@@ -1,0 +1,14 @@
+.....................................F.............                      [100%]
+=================================== FAILURES ===================================
+___________ test_list_and_search_do_not_transfer_full_document_body ____________
+tests/test_library.py:261: in test_list_and_search_do_not_transfer_full_document_body
+    assert owner.get('/api/v1/documents/'+d['id']).json()['search_text']==text
+E   AssertionError: assert '목록 경량화 검증\n\... 있어야 하는 긴 본문.' == '목록 경량화 검증\n\...있어야 하는 긴 본문. '
+E     
+E     Skipping 17999 identical leading characters in diff, use -v to show
+E     - 어야 하는 긴 본문. 
+E     ?            -
+E     + 어야 하는 긴 본문.
+=========================== short test summary info ============================
+FAILED tests/test_library.py::test_list_and_search_do_not_transfer_full_document_body
+1 failed, 50 passed in 7.68s

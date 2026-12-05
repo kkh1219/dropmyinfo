@@ -1,0 +1,7 @@
+............ssss........................................................ [ 81%]
+................                                                         [100%]
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.12.14-final-0 _______________
+
+Coverage JSON written to file test-results/coverage.json
+84 passed, 4 skipped in 23.14s

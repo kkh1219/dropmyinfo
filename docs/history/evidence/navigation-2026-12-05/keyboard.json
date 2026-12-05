@@ -1,0 +1,18 @@
+{
+  "viewport": [
+    844,
+    390
+  ],
+  "focused": [
+    "AI 사용량 닫기",
+    "ChatGPT 사용량·한도 확인 ↗",
+    "연결 설정"
+  ],
+  "lastActionBounds": {
+    "x": 485,
+    "y": 308.671875,
+    "width": 318,
+    "height": 44
+  },
+  "closedOnFocusExit": true
+}

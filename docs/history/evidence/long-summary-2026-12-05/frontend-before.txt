@@ -1,0 +1,36 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run --run src/screens/AnalysisPanel.test.tsx
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/screens/AnalysisPanel.test.tsx [ src/screens/AnalysisPanel.test.tsx ]
+Error: Failed to resolve import "../features/reader/SummaryPanel" from "src/screens/AnalysisPanel.test.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend/src/screens/AnalysisPanel.test.tsx:5:0
+  2  |  const __vi_import_0__ = await import("react/jsx-dev-runtime");
+  3  |  const __vi_import_1__ = await import("@testing-library/react");
+  4  |  const __vi_import_2__ = await import("../features/reader/SummaryPanel");
+     |                                       ^
+  5  |  const __vi_import_3__ = await import("../api");
+  6  |  
+ ❯ TransformPluginContext._formatLog ../../class%20dropmyinfo/frontend/node_modules/vite/dist/node/chunks/config.js:29250:43
+ ❯ TransformPluginContext.error ../../class%20dropmyinfo/frontend/node_modules/vite/dist/node/chunks/config.js:29247:14
+ ❯ normalizeUrl ../../class%20dropmyinfo/frontend/node_modules/vite/dist/node/chunks/config.js:27370:18
+ ❯ ../../class%20dropmyinfo/frontend/node_modules/vite/dist/node/chunks/config.js:27428:32
+ ❯ TransformPluginContext.transform ../../class%20dropmyinfo/frontend/node_modules/vite/dist/node/chunks/config.js:27396:4
+ ❯ EnvironmentPluginContainer.transform ../../class%20dropmyinfo/frontend/node_modules/vite/dist/node/chunks/config.js:29048:14
+ ❯ loadAndTransform ../../class%20dropmyinfo/frontend/node_modules/vite/dist/node/chunks/config.js:22914:26
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  no tests
+   Start at  06:51:38
+   Duration  445ms (transform 10ms, setup 0ms, collect 0ms, tests 0ms, environment 239ms, prepare 38ms)
+

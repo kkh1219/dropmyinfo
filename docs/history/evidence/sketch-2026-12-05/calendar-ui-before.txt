@@ -1,0 +1,517 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run src/screens/Calendar.test.tsx
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/screens/Calendar.test.tsx (2 tests | 1 failed) 93ms
+   × 일정 후보를 열면 확인 영역에 초점을 옮기고 확정시 버전과 출처를 전달한다 61ms
+     → expected <body><div>…(1)</div></body> to be <section …(2)>…(6)</section> // Object.is equality
+   ✓ 저장 실패시 입력과 출처를 유지하고 제외 항목은 선택해서 다시 조회한다 32ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/screens/Calendar.test.tsx > 일정 후보를 열면 확인 영역에 초점을 옮기고 확정시 버전과 출처를 전달한다
+AssertionError: expected <body><div>…(1)</div></body> to be <section …(2)>…(6)</section> // Object.is equality
+
+- Expected
++ Received
+
+@@ -1,5 +1,470 @@
++ <body>
++   <div>
++     <div
++       class="calendar-page"
++     >
++       <div
++         class="page-heading"
++       >
++         <div>
++           <div
++             class="eyebrow"
++           >
++             YOUR PERSONAL MEMORY
++           </div>
++           <h1>
++             자료 속 일정
++           </h1>
++           <p
++             class="page-description"
++           >
++             원문에서 찾은 날짜를 확인하고 일정으로 보관하세요.
++           </p>
++         </div>
++       </div>
++       <div
++         class="calendar-toolbar"
++       >
++         <button
++           aria-label="이전 달"
++           class="canvas-icon"
++         >
++           <svg
++             class="lucide lucide-chevron-left"
++             fill="none"
++             height="24"
++             stroke="currentColor"
++             stroke-linecap="round"
++             stroke-linejoin="round"
++             stroke-width="2"
++             viewBox="0 0 24 24"
++             width="24"
++             xmlns="http://www.w3.org/2000/svg"
++           >
++             <path
++               d="m15 18-6-6 6-6"
++             />
++           </svg>
++         </button>
++         <label>
++           <span
++             class="home-sr-only"
++           >
++             일정 월
++           </span>
++           <input
++             aria-label="일정 월"
++             type="month"
++             value="2026-12"
++           />
++         </label>
++         <button
++           aria-label="다음 달"
++           class="canvas-icon"
++         >
++           <svg
++             class="lucide lucide-chevron-right"
++             fill="none"
++             height="24"
++             stroke="currentColor"
++             stroke-linecap="round"
++             stroke-linejoin="round"
++             stroke-width="2"
++             viewBox="0 0 24 24"
++             width="24"
++             xmlns="http://www.w3.org/2000/svg"
++           >
++             <path
++               d="m9 18 6-6-6-6"
++             />
++           </svg>
++         </button>
++         <button
++           class="btn"
++         >
++           이번 달
++         </button>
++         <div
++           class="grow"
++         />
++         <span
++           class="calendar-key"
++         >
++           확인 전 후보 · 저장한 일정
++         </span>
++         <label
++           class="calendar-hidden-toggle"
++         >
++           <input
++             type="checkbox"
++           />
++           제외한 항목도 보기
++         </label>
++       </div>
++       <div
++         aria-label="2026-12 월간 일정"
++         class="calendar-grid"
++       >
++         <div
++           class="calendar-weekday"
++         >
++           일
++         </div>
++         <div
++           class="calendar-weekday"
++         >
++           월
++         </div>
++         <div
++           class="calendar-weekday"
++         >
++           화
++         </div>
++         <div
++           class="calendar-weekday"
++         >
++           수
++         </div>
++         <div
++           class="calendar-weekday"
++         >
++           목
++         </div>
++         <div
++           class="calendar-weekday"
++         >
++           금
++         </div>
++         <div
++           class="calendar-weekday"
++         >
++           토
++         </div>
++         <div
++           class="calendar-day is-padding"
++         />
++         <div
++           class="calendar-day is-padding"
++         />
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-01"
++           >
++             1
++           </time>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-02"
++           >
++             2
++           </time>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-03"
++           >
++             3
++           </time>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-04"
++           >
++             4
++           </time>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-05"
++           >
++             5
++           </time>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-06"
++           >
++             6
++           </time>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-07"
++           >
++             7
++           </time>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-08"
++           >
++             8
++           </time>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-09"
++           >
++             9
++           </time>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-10"
++           >
++             10
++           </time>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-11"
++           >
++             11
++           </time>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-12"
++           >
++             12
++           </time>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-13"
++           >
++             13
++           </time>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-14"
++           >
++             14
++           </time>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-15"
++           >
++             15
++           </time>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-16"
++           >
++             16
++           </time>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-17"
++           >
++             17
++           </time>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-18"
++           >
++             18
++           </time>
++           <button
++             class="calendar-event candidate"
++           >
++             <span
++               class="calendar-event-name"
++             >
++               발표 일정
++             </span>
++             <small>
++               확인 전
++             </small>
++           </button>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-19"
++           >
++             19
++           </time>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-20"
++           >
++             20
++           </time>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-21"
++           >
++             21
++           </time>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-22"
++           >
++             22
++           </time>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-23"
++           >
++             23
++           </time>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-24"
++           >
++             24
++           </time>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-25"
++           >
++             25
++           </time>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-26"
++           >
++             26
++           </time>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-27"
++           >
++             27
++           </time>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-28"
++           >
++             28
++           </time>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-29"
++           >
++             29
++           </time>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-30"
++           >
++             30
++           </time>
++         </div>
++         <div
++           class="calendar-day"
++         >
++           <time
++             datetime="2026-12-31"
++           >
++             31
++           </time>
++         </div>
++       </div>
++       <div
++         aria-label="이달의 일정 목록"
++         class="calendar-agenda"
++       >
++         <button
++           class="calendar-agenda-item"
++         >
++           <time
++             datetime="2026-12-18"
++           >
++             12-18
++           </time>
++           <span>
++             <strong>
++               발표 일정
++             </strong>
++             <small>
++               확인 전 후보
++                
++               · 
++               학교 메모
++             </small>
++           </span>
++         </button>
++       </div>
+        <section
+          aria-label="일정 확인"
+          class="panel calendar-detail stack"
+        >
+          <div
+@@ -77,5 +542,8 @@
+            >
+              후보 제외
+            </button>
+          </div>
+        </section>
++     </div>
++   </div>
++ </body>
+
+ ❯ src/screens/Calendar.test.tsx:13:33
+     11|  fireEvent.click((await screen.findAllByRole('button', {name:/발표 일정/})…
+     12|  const detail = screen.getByRole('region', {name:'일정 확인'});
+     13|  expect(document.activeElement).toBe(detail);
+       |                                 ^
+     14|  fireEvent.change(screen.getByLabelText('일정 이름'),{target:{value:'최종 발표…
+     15|  fireEvent.click(screen.getByRole('button',{name:'일정 저장'}));
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 1 passed (2)
+   Start at  01:36:06
+   Duration  526ms (transform 33ms, setup 0ms, collect 121ms, tests 93ms, environment 171ms, prepare 27ms)
+

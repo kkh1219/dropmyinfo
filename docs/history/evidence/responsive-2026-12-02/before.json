@@ -1,0 +1,445 @@
+[
+  {
+    "route": "/processing",
+    "documentWidth": 320,
+    "overflow": [
+      {
+        "cls": "data-table",
+        "tag": "TABLE",
+        "text": "작업단계상태오류·안내fc0f2e58MAPREADY—44727d6"
+      },
+      {
+        "cls": "",
+        "tag": "THEAD",
+        "text": "작업단계상태오류·안내"
+      },
+      {
+        "cls": "",
+        "tag": "TR",
+        "text": "작업단계상태오류·안내"
+      },
+      {
+        "cls": "",
+        "tag": "TH",
+        "text": "오류·안내"
+      },
+      {
+        "cls": "",
+        "tag": "TH",
+        "text": ""
+      },
+      {
+        "cls": "",
+        "tag": "TBODY",
+        "text": "fc0f2e58MAPREADY—44727d65MAPREADY—7"
+      },
+      {
+        "cls": "",
+        "tag": "TR",
+        "text": "fc0f2e58MAPREADY—"
+      },
+      {
+        "cls": "",
+        "tag": "TD",
+        "text": "—"
+      },
+      {
+        "cls": "",
+        "tag": "TD",
+        "text": ""
+      },
+      {
+        "cls": "",
+        "tag": "TR",
+        "text": "44727d65MAPREADY—"
+      }
+    ],
+    "smallTargets": [
+      {
+        "height": 40,
+        "name": "넣기"
+      },
+      {
+        "height": 40,
+        "name": "찾기"
+      },
+      {
+        "height": 40,
+        "name": "공간 3D"
+      },
+      {
+        "height": 36,
+        "name": "기록 4"
+      },
+      {
+        "height": 36,
+        "name": "더보기 "
+      },
+      {
+        "height": 42,
+        "name": "자료에 질문"
+      },
+      {
+        "height": 42,
+        "name": "새 메모"
+      },
+      {
+        "height": 42,
+        "name": "주제 관리"
+      },
+      {
+        "height": 42,
+        "name": "처리 현황"
+      },
+      {
+        "height": 42,
+        "name": "휴지통"
+      },
+      {
+        "height": 42,
+        "name": "ChatGPT 연결"
+      },
+      {
+        "height": 42,
+        "name": "백업·복원"
+      }
+    ],
+    "width": 320
+  },
+  {
+    "route": "/backups",
+    "documentWidth": 320,
+    "overflow": [],
+    "smallTargets": [
+      {
+        "height": 40,
+        "name": "넣기"
+      },
+      {
+        "height": 40,
+        "name": "찾기"
+      },
+      {
+        "height": 40,
+        "name": "공간 3D"
+      },
+      {
+        "height": 36,
+        "name": "기록 4"
+      },
+      {
+        "height": 36,
+        "name": "더보기 "
+      },
+      {
+        "height": 42,
+        "name": "자료에 질문"
+      },
+      {
+        "height": 42,
+        "name": "새 메모"
+      },
+      {
+        "height": 42,
+        "name": "주제 관리"
+      },
+      {
+        "height": 42,
+        "name": "처리 현황"
+      },
+      {
+        "height": 42,
+        "name": "휴지통"
+      },
+      {
+        "height": 42,
+        "name": "ChatGPT 연결"
+      },
+      {
+        "height": 42,
+        "name": "백업·복원"
+      }
+    ],
+    "width": 320
+  },
+  {
+    "route": "/settings",
+    "documentWidth": 320,
+    "overflow": [],
+    "smallTargets": [
+      {
+        "height": 40,
+        "name": "넣기"
+      },
+      {
+        "height": 40,
+        "name": "찾기"
+      },
+      {
+        "height": 40,
+        "name": "공간 3D"
+      },
+      {
+        "height": 36,
+        "name": "기록 4"
+      },
+      {
+        "height": 36,
+        "name": "더보기 "
+      },
+      {
+        "height": 42,
+        "name": "자료에 질문"
+      },
+      {
+        "height": 42,
+        "name": "새 메모"
+      },
+      {
+        "height": 42,
+        "name": "주제 관리"
+      },
+      {
+        "height": 42,
+        "name": "처리 현황"
+      },
+      {
+        "height": 42,
+        "name": "휴지통"
+      },
+      {
+        "height": 42,
+        "name": "ChatGPT 연결"
+      },
+      {
+        "height": 42,
+        "name": "백업·복원"
+      }
+    ],
+    "width": 320
+  },
+  {
+    "route": "/editor",
+    "documentWidth": 320,
+    "overflow": [],
+    "smallTargets": [
+      {
+        "height": 40,
+        "name": "넣기"
+      },
+      {
+        "height": 40,
+        "name": "찾기"
+      },
+      {
+        "height": 40,
+        "name": "공간 3D"
+      },
+      {
+        "height": 36,
+        "name": "기록 4"
+      },
+      {
+        "height": 36,
+        "name": "더보기 "
+      },
+      {
+        "height": 42,
+        "name": "자료에 질문"
+      },
+      {
+        "height": 42,
+        "name": "새 메모"
+      },
+      {
+        "height": 42,
+        "name": "주제 관리"
+      },
+      {
+        "height": 42,
+        "name": "처리 현황"
+      },
+      {
+        "height": 42,
+        "name": "휴지통"
+      },
+      {
+        "height": 42,
+        "name": "ChatGPT 연결"
+      },
+      {
+        "height": 42,
+        "name": "백업·복원"
+      }
+    ],
+    "width": 320
+  },
+  {
+    "route": "/organize",
+    "documentWidth": 320,
+    "overflow": [],
+    "smallTargets": [
+      {
+        "height": 40,
+        "name": "넣기"
+      },
+      {
+        "height": 40,
+        "name": "찾기"
+      },
+      {
+        "height": 40,
+        "name": "공간 3D"
+      },
+      {
+        "height": 36,
+        "name": "기록 4"
+      },
+      {
+        "height": 36,
+        "name": "더보기 "
+      },
+      {
+        "height": 42,
+        "name": "자료에 질문"
+      },
+      {
+        "height": 42,
+        "name": "새 메모"
+      },
+      {
+        "height": 42,
+        "name": "주제 관리"
+      },
+      {
+        "height": 42,
+        "name": "처리 현황"
+      },
+      {
+        "height": 42,
+        "name": "휴지통"
+      },
+      {
+        "height": 42,
+        "name": "ChatGPT 연결"
+      },
+      {
+        "height": 42,
+        "name": "백업·복원"
+      }
+    ],
+    "width": 320
+  },
+  {
+    "route": "/ai",
+    "documentWidth": 320,
+    "overflow": [],
+    "smallTargets": [
+      {
+        "height": 40,
+        "name": "넣기"
+      },
+      {
+        "height": 40,
+        "name": "찾기"
+      },
+      {
+        "height": 40,
+        "name": "공간 3D"
+      },
+      {
+        "height": 36,
+        "name": "기록 4"
+      },
+      {
+        "height": 36,
+        "name": "더보기 "
+      },
+      {
+        "height": 42,
+        "name": "자료에 질문"
+      },
+      {
+        "height": 42,
+        "name": "새 메모"
+      },
+      {
+        "height": 42,
+        "name": "주제 관리"
+      },
+      {
+        "height": 42,
+        "name": "처리 현황"
+      },
+      {
+        "height": 42,
+        "name": "휴지통"
+      },
+      {
+        "height": 42,
+        "name": "ChatGPT 연결"
+      },
+      {
+        "height": 42,
+        "name": "백업·복원"
+      }
+    ],
+    "width": 320
+  },
+  {
+    "route": "/space",
+    "documentWidth": 320,
+    "overflow": [],
+    "smallTargets": [
+      {
+        "height": 40,
+        "name": "넣기"
+      },
+      {
+        "height": 40,
+        "name": "찾기"
+      },
+      {
+        "height": 40,
+        "name": "공간 3D"
+      },
+      {
+        "height": 36,
+        "name": "기록 4"
+      },
+      {
+        "height": 36,
+        "name": "더보기 "
+      },
+      {
+        "height": 42,
+        "name": "자료에 질문"
+      },
+      {
+        "height": 42,
+        "name": "새 메모"
+      },
+      {
+        "height": 42,
+        "name": "주제 관리"
+      },
+      {
+        "height": 42,
+        "name": "처리 현황"
+      },
+      {
+        "height": 42,
+        "name": "휴지통"
+      },
+      {
+        "height": 42,
+        "name": "ChatGPT 연결"
+      },
+      {
+        "height": 42,
+        "name": "백업·복원"
+      }
+    ],
+    "width": 320
+  }
+]

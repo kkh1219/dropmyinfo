@@ -1,0 +1,1134 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run src/screens/Home.test.tsx
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/screens/Home.test.tsx (11 tests | 2 failed) 1198ms
+   × 홈에서 자료 검색과 파일 넣기를 함께 제공하고 검색은 생성 AI를 호출하지 않는다 68ms
+     → Unable to find an element with the text: 의미·본문 검색. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home home-hub"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"memory-hero home-hero"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m모아둔 기억을,[0m
+          [36m<br />[39m
+          [36m<span>[39m
+            [0m다시 꺼내 쓰는 곳.[0m
+          [36m</span>[39m
+        [36m</h1>[39m
+        [36m<p>[39m
+          [0m찾고 싶은 자료는 물어보고, 간직할 자료는 놓아두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"home-workspace"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33maria-labelledby[39m=[32m"home-search-title"[39m
+          [33mclass[39m=[32m"home-search-panel"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"home-panel-heading"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"home-symbol"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-search"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"22"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"22"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"11"[39m
+                  [33mcy[39m=[32m"11"[39m
+                  [33mr[39m=[32m"8"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"home-section-label"[39m
+            [36m>[39m
+              [0mFIND YOUR MEMORY[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<h2[39m
+            [33mid[39m=[32m"home-search-title"[39m
+          [36m>[39m
+            [0m기억나는 만큼만,[0m
+            [36m<br />[39m
+            [0m찾아보세요.[0m
+          [36m</h2>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"home-panel-description"[39m
+          [36m>[39m
+            [0m정확한 제목을 몰라도 괜찮아요.[0m
+            [36m<br />[39m
+            [0m내가 저장한 자료 안에서 찾습니다.[0m
+          [36m</p>[39m
+          [36m<form[39m
+            [33mclass[39m=[32m"home-search-form"[39m
+            [33mrole[39m=[32m"search"[39m
+          [36m>[39m
+            [36m<label[39m
+              [33mfor[39m=[32m"home-query"[39m
+            [36m>[39m
+              [0m내 저장 자료 검색[0m
+            [36m</label>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"home-query-box"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-search"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"21"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"21"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"11"[39m
+                  [33mcy[39m=[32m"11"[39m
+                  [33mr[39m=[32m"8"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<input[39m
+                [33mautocomplete[39m=[32m"off"[39m
+                [33mid[39m=[32m"home-query"[39m
+                [33mmaxlength[39m=[32m"2000"[39m
+                [33mplaceholder[39m=[32m"예: 저장했던 브랜드 사례"[39m
+                [33mtype[39m=[32m"search"[39m
+                [33mvalue[39m=[32m"  브랜드 사례  "[39m
+              [36m/>[39m
+            [36m</div>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"btn primary home-search-submit"[39m
+            [36m>[39m
+              [0m내 자료 찾기[0m
+            [36m</button>[39m
+          [36m</form>[39m
+          [36m<div[39m
+            [33maria-label[39m=[32m"검색어 예시"[39m
+            [33mclass[39m=[32m"home-query-examples"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m이렇게 찾아보세요[0m
+            [36m</span>[39m
+            [36m<button>[39m
+              [0m브랜드 사례[0m
+            [36m</button>[39m
+            [36m<button>[39m
+              [0m회의록[0m
+            [36m</button>[39m
+            [36m<button>[39m
+              [0m사진 속 문구[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"home-search-note"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"lucide lucide-sparkles"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"17"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"17"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M20 3v4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M22 5h-4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M4 17v2"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M5 18H3"[39m
+              [36m/>[39m
+            [36m</sv...
+   ✓ 공백 검색은 제출할 수 없다 10ms
+   ✓ AI 비용 조건 미확인에서는 검색 결과가 있어도 질문 범위나 답변을 만들지 않는다 26ms
+   ✓ AI 질문은 실제 검색 범위와 제출했던 검색어를 전달하고 생성은 자동 실행하지 않는다 31ms
+   × 본문 검색만 수행되면 의미 검색으로 표시하지 않는다 1014ms
+     → Unable to find an element with the text: 본문 검색. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home home-hub"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"memory-hero home-hero"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m모아둔 기억을,[0m
+          [36m<br />[39m
+          [36m<span>[39m
+            [0m다시 꺼내 쓰는 곳.[0m
+          [36m</span>[39m
+        [36m</h1>[39m
+        [36m<p>[39m
+          [0m찾고 싶은 자료는 물어보고, 간직할 자료는 놓아두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"home-workspace"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33maria-labelledby[39m=[32m"home-search-title"[39m
+          [33mclass[39m=[32m"home-search-panel"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"home-panel-heading"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"home-symbol"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-search"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"22"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"22"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"11"[39m
+                  [33mcy[39m=[32m"11"[39m
+                  [33mr[39m=[32m"8"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"home-section-label"[39m
+            [36m>[39m
+              [0mFIND YOUR MEMORY[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<h2[39m
+            [33mid[39m=[32m"home-search-title"[39m
+          [36m>[39m
+            [0m기억나는 만큼만,[0m
+            [36m<br />[39m
+            [0m찾아보세요.[0m
+          [36m</h2>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"home-panel-description"[39m
+          [36m>[39m
+            [0m정확한 제목을 몰라도 괜찮아요.[0m
+            [36m<br />[39m
+            [0m내가 저장한 자료 안에서 찾습니다.[0m
+          [36m</p>[39m
+          [36m<form[39m
+            [33mclass[39m=[32m"home-search-form"[39m
+            [33mrole[39m=[32m"search"[39m
+          [36m>[39m
+            [36m<label[39m
+              [33mfor[39m=[32m"home-query"[39m
+            [36m>[39m
+              [0m내 저장 자료 검색[0m
+            [36m</label>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"home-query-box"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-search"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"21"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"21"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"11"[39m
+                  [33mcy[39m=[32m"11"[39m
+                  [33mr[39m=[32m"8"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<input[39m
+                [33mautocomplete[39m=[32m"off"[39m
+                [33mid[39m=[32m"home-query"[39m
+                [33mmaxlength[39m=[32m"2000"[39m
+                [33mplaceholder[39m=[32m"예: 저장했던 브랜드 사례"[39m
+                [33mtype[39m=[32m"search"[39m
+                [33mvalue[39m=[32m"브랜드"[39m
+              [36m/>[39m
+            [36m</div>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"btn primary home-search-submit"[39m
+            [36m>[39m
+              [0m내 자료 찾기[0m
+            [36m</button>[39m
+          [36m</form>[39m
+          [36m<div[39m
+            [33maria-label[39m=[32m"검색어 예시"[39m
+            [33mclass[39m=[32m"home-query-examples"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m이렇게 찾아보세요[0m
+            [36m</span>[39m
+            [36m<button>[39m
+              [0m브랜드 사례[0m
+            [36m</button>[39m
+            [36m<button>[39m
+              [0m회의록[0m
+            [36m</button>[39m
+            [36m<button>[39m
+              [0m사진 속 문구[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"home-search-note"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"lucide lucide-sparkles"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"17"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"17"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M20 3v4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M22 5h-4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M4 17v2"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M5 18H3"[39m
+              [36m/>[39m
+            [36m</svg>[39m...
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home home-hub"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"memory-hero home-hero"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m모아둔 기억을,[0m
+          [36m<br />[39m
+          [36m<span>[39m
+            [0m다시 꺼내 쓰는 곳.[0m
+          [36m</span>[39m
+        [36m</h1>[39m
+        [36m<p>[39m
+          [0m찾고 싶은 자료는 물어보고, 간직할 자료는 놓아두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"home-workspace"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33maria-labelledby[39m=[32m"home-search-title"[39m
+          [33mclass[39m=[32m"home-search-panel"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"home-panel-heading"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"home-symbol"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-search"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"22"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"22"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"11"[39m
+                  [33mcy[39m=[32m"11"[39m
+                  [33mr[39m=[32m"8"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"home-section-label"[39m
+            [36m>[39m
+              [0mFIND YOUR MEMORY[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<h2[39m
+            [33mid[39m=[32m"home-search-title"[39m
+          [36m>[39m
+            [0m기억나는 만큼만,[0m
+            [36m<br />[39m
+            [0m찾아보세요.[0m
+          [36m</h2>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"home-panel-description"[39m
+          [36m>[39m
+            [0m정확한 제목을 몰라도 괜찮아요.[0m
+            [36m<br />[39m
+            [0m내가 저장한 자료 안에서 찾습니다.[0m
+          [36m</p>[39m
+          [36m<form[39m
+            [33mclass[39m=[32m"home-search-form"[39m
+            [33mrole[39m=[32m"search"[39m
+          [36m>[39m
+            [36m<label[39m
+              [33mfor[39m=[32m"home-query"[39m
+            [36m>[39m
+              [0m내 저장 자료 검색[0m
+            [36m</label>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"home-query-box"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-search"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"21"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"21"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"11"[39m
+                  [33mcy[39m=[32m"11"[39m
+                  [33mr[39m=[32m"8"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<input[39m
+                [33mautocomplete[39m=[32m"off"[39m
+                [33mid[39m=[32m"home-query"[39m
+                [33mmaxlength[39m=[32m"2000"[39m
+                [33mplaceholder[39m=[32m"예: 저장했던 브랜드 사례"[39m
+                [33mtype[39m=[32m"search"[39m
+                [33mvalue[39m=[32m"브랜드"[39m
+              [36m/>[39m
+            [36m</div>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"btn primary home-search-submit"[39m
+            [36m>[39m
+              [0m내 자료 찾기[0m
+            [36m</button>[39m
+          [36m</form>[39m
+          [36m<div[39m
+            [33maria-label[39m=[32m"검색어 예시"[39m
+            [33mclass[39m=[32m"home-query-examples"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m이렇게 찾아보세요[0m
+            [36m</span>[39m
+            [36m<button>[39m
+              [0m브랜드 사례[0m
+            [36m</button>[39m
+            [36m<button>[39m
+              [0m회의록[0m
+            [36m</button>[39m
+            [36m<button>[39m
+              [0m사진 속 문구[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"home-search-note"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"lucide lucide-sparkles"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"17"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"17"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M20 3v4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M22 5h-4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M4 17v2"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M5 18H3"[39m
+              [36m/>[39m
+            [36m</svg>[39m...
+   ✓ 검색 실패를 결과 없음으로 바꾸지 않으며 입력을 보존한다 21ms
+   ✓ 최근 자료 로딩 중 빈 자료함이라고 표시하지 않는다 4ms
+   ✓ 최근 자료 조회 오류를 빈 자료함과 구별한다 7ms
+   ✓ 파일 원본 저장이 확정되기 전에는 완료 영수증을 표시하지 않는다 12ms
+   ✓ AI 질문 화면은 전달된 질문을 채우고 사용자 제출 전에는 답변을 요청하지 않는다 5ms
+   ✓ 로그인은 임의 계정이 아니라 소유자 비밀번호를 사용한다고 설명한다 1ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/screens/Home.test.tsx > 홈에서 자료 검색과 파일 넣기를 함께 제공하고 검색은 생성 AI를 호출하지 않는다
+TestingLibraryElementError: Unable to find an element with the text: 의미·본문 검색. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home home-hub"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"memory-hero home-hero"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m모아둔 기억을,[0m
+          [36m<br />[39m
+          [36m<span>[39m
+            [0m다시 꺼내 쓰는 곳.[0m
+          [36m</span>[39m
+        [36m</h1>[39m
+        [36m<p>[39m
+          [0m찾고 싶은 자료는 물어보고, 간직할 자료는 놓아두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"home-workspace"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33maria-labelledby[39m=[32m"home-search-title"[39m
+          [33mclass[39m=[32m"home-search-panel"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"home-panel-heading"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"home-symbol"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-search"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"22"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"22"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"11"[39m
+                  [33mcy[39m=[32m"11"[39m
+                  [33mr[39m=[32m"8"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"home-section-label"[39m
+            [36m>[39m
+              [0mFIND YOUR MEMORY[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<h2[39m
+            [33mid[39m=[32m"home-search-title"[39m
+          [36m>[39m
+            [0m기억나는 만큼만,[0m
+            [36m<br />[39m
+            [0m찾아보세요.[0m
+          [36m</h2>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"home-panel-description"[39m
+          [36m>[39m
+            [0m정확한 제목을 몰라도 괜찮아요.[0m
+            [36m<br />[39m
+            [0m내가 저장한 자료 안에서 찾습니다.[0m
+          [36m</p>[39m
+          [36m<form[39m
+            [33mclass[39m=[32m"home-search-form"[39m
+            [33mrole[39m=[32m"search"[39m
+          [36m>[39m
+            [36m<label[39m
+              [33mfor[39m=[32m"home-query"[39m
+            [36m>[39m
+              [0m내 저장 자료 검색[0m
+            [36m</label>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"home-query-box"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-search"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"21"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"21"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"11"[39m
+                  [33mcy[39m=[32m"11"[39m
+                  [33mr[39m=[32m"8"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<input[39m
+                [33mautocomplete[39m=[32m"off"[39m
+                [33mid[39m=[32m"home-query"[39m
+                [33mmaxlength[39m=[32m"2000"[39m
+                [33mplaceholder[39m=[32m"예: 저장했던 브랜드 사례"[39m
+                [33mtype[39m=[32m"search"[39m
+                [33mvalue[39m=[32m"  브랜드 사례  "[39m
+              [36m/>[39m
+            [36m</div>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"btn primary home-search-submit"[39m
+            [36m>[39m
+              [0m내 자료 찾기[0m
+            [36m</button>[39m
+          [36m</form>[39m
+          [36m<div[39m
+            [33maria-label[39m=[32m"검색어 예시"[39m
+            [33mclass[39m=[32m"home-query-examples"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m이렇게 찾아보세요[0m
+            [36m</span>[39m
+            [36m<button>[39m
+              [0m브랜드 사례[0m
+            [36m</button>[39m
+            [36m<button>[39m
+              [0m회의록[0m
+            [36m</button>[39m
+            [36m<button>[39m
+              [0m사진 속 문구[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"home-search-note"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"lucide lucide-sparkles"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"17"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"17"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M20 3v4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M22 5h-4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M4 17v2"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M5 18H3"[39m
+              [36m/>[39m
+            [36m</sv...
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/screens/Home.test.tsx:70:17
+     68|     expect.any(AbortSignal),
+     69|   );
+     70|   expect(screen.getByText('의미·본문 검색')).toBeDefined();
+       |                 ^
+     71|   expect(vi.mocked(api).mock.calls.some(([p]) => p === '/answers')).to…
+     72| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  src/screens/Home.test.tsx > 본문 검색만 수행되면 의미 검색으로 표시하지 않는다
+TestingLibraryElementError: Unable to find an element with the text: 본문 검색. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home home-hub"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"memory-hero home-hero"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m모아둔 기억을,[0m
+          [36m<br />[39m
+          [36m<span>[39m
+            [0m다시 꺼내 쓰는 곳.[0m
+          [36m</span>[39m
+        [36m</h1>[39m
+        [36m<p>[39m
+          [0m찾고 싶은 자료는 물어보고, 간직할 자료는 놓아두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"home-workspace"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33maria-labelledby[39m=[32m"home-search-title"[39m
+          [33mclass[39m=[32m"home-search-panel"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"home-panel-heading"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"home-symbol"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-search"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"22"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"22"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"11"[39m
+                  [33mcy[39m=[32m"11"[39m
+                  [33mr[39m=[32m"8"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"home-section-label"[39m
+            [36m>[39m
+              [0mFIND YOUR MEMORY[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<h2[39m
+            [33mid[39m=[32m"home-search-title"[39m
+          [36m>[39m
+            [0m기억나는 만큼만,[0m
+            [36m<br />[39m
+            [0m찾아보세요.[0m
+          [36m</h2>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"home-panel-description"[39m
+          [36m>[39m
+            [0m정확한 제목을 몰라도 괜찮아요.[0m
+            [36m<br />[39m
+            [0m내가 저장한 자료 안에서 찾습니다.[0m
+          [36m</p>[39m
+          [36m<form[39m
+            [33mclass[39m=[32m"home-search-form"[39m
+            [33mrole[39m=[32m"search"[39m
+          [36m>[39m
+            [36m<label[39m
+              [33mfor[39m=[32m"home-query"[39m
+            [36m>[39m
+              [0m내 저장 자료 검색[0m
+            [36m</label>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"home-query-box"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-search"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"21"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"21"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"11"[39m
+                  [33mcy[39m=[32m"11"[39m
+                  [33mr[39m=[32m"8"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<input[39m
+                [33mautocomplete[39m=[32m"off"[39m
+                [33mid[39m=[32m"home-query"[39m
+                [33mmaxlength[39m=[32m"2000"[39m
+                [33mplaceholder[39m=[32m"예: 저장했던 브랜드 사례"[39m
+                [33mtype[39m=[32m"search"[39m
+                [33mvalue[39m=[32m"브랜드"[39m
+              [36m/>[39m
+            [36m</div>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"btn primary home-search-submit"[39m
+            [36m>[39m
+              [0m내 자료 찾기[0m
+            [36m</button>[39m
+          [36m</form>[39m
+          [36m<div[39m
+            [33maria-label[39m=[32m"검색어 예시"[39m
+            [33mclass[39m=[32m"home-query-examples"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m이렇게 찾아보세요[0m
+            [36m</span>[39m
+            [36m<button>[39m
+              [0m브랜드 사례[0m
+            [36m</button>[39m
+            [36m<button>[39m
+              [0m회의록[0m
+            [36m</button>[39m
+            [36m<button>[39m
+              [0m사진 속 문구[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"home-search-note"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"lucide lucide-sparkles"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"17"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"17"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M20 3v4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M22 5h-4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M4 17v2"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M5 18H3"[39m
+              [36m/>[39m
+            [36m</svg>[39m...
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home home-hub"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"memory-hero home-hero"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m모아둔 기억을,[0m
+          [36m<br />[39m
+          [36m<span>[39m
+            [0m다시 꺼내 쓰는 곳.[0m
+          [36m</span>[39m
+        [36m</h1>[39m
+        [36m<p>[39m
+          [0m찾고 싶은 자료는 물어보고, 간직할 자료는 놓아두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"home-workspace"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33maria-labelledby[39m=[32m"home-search-title"[39m
+          [33mclass[39m=[32m"home-search-panel"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"home-panel-heading"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"home-symbol"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-search"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"22"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"22"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"11"[39m
+                  [33mcy[39m=[32m"11"[39m
+                  [33mr[39m=[32m"8"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"home-section-label"[39m
+            [36m>[39m
+              [0mFIND YOUR MEMORY[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<h2[39m
+            [33mid[39m=[32m"home-search-title"[39m
+          [36m>[39m
+            [0m기억나는 만큼만,[0m
+            [36m<br />[39m
+            [0m찾아보세요.[0m
+          [36m</h2>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"home-panel-description"[39m
+          [36m>[39m
+            [0m정확한 제목을 몰라도 괜찮아요.[0m
+            [36m<br />[39m
+            [0m내가 저장한 자료 안에서 찾습니다.[0m
+          [36m</p>[39m
+          [36m<form[39m
+            [33mclass[39m=[32m"home-search-form"[39m
+            [33mrole[39m=[32m"search"[39m
+          [36m>[39m
+            [36m<label[39m
+              [33mfor[39m=[32m"home-query"[39m
+            [36m>[39m
+              [0m내 저장 자료 검색[0m
+            [36m</label>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"home-query-box"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-search"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"21"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"21"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"11"[39m
+                  [33mcy[39m=[32m"11"[39m
+                  [33mr[39m=[32m"8"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<input[39m
+                [33mautocomplete[39m=[32m"off"[39m
+                [33mid[39m=[32m"home-query"[39m
+                [33mmaxlength[39m=[32m"2000"[39m
+                [33mplaceholder[39m=[32m"예: 저장했던 브랜드 사례"[39m
+                [33mtype[39m=[32m"search"[39m
+                [33mvalue[39m=[32m"브랜드"[39m
+              [36m/>[39m
+            [36m</div>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"btn primary home-search-submit"[39m
+            [36m>[39m
+              [0m내 자료 찾기[0m
+            [36m</button>[39m
+          [36m</form>[39m
+          [36m<div[39m
+            [33maria-label[39m=[32m"검색어 예시"[39m
+            [33mclass[39m=[32m"home-query-examples"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m이렇게 찾아보세요[0m
+            [36m</span>[39m
+            [36m<button>[39m
+              [0m브랜드 사례[0m
+            [36m</button>[39m
+            [36m<button>[39m
+              [0m회의록[0m
+            [36m</button>[39m
+            [36m<button>[39m
+              [0m사진 속 문구[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"home-search-note"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"lucide lucide-sparkles"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"17"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"17"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M20 3v4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M22 5h-4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M4 17v2"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M5 18H3"[39m
+              [36m/>[39m
+            [36m</svg>[39m...
+ ❯ waitForWrapper node_modules/@testing-library/dom/dist/wait-for.js:163:27
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:86:33
+ ❯ src/screens/Home.test.tsx:150:16
+    148|   });
+    149|   fireEvent.click(screen.getByRole('button', { name: '내 자료 찾기' }));
+    150|   await screen.findByText('본문 검색');
+       |                ^
+    151|   expect(screen.queryByText('의미·본문 검색')).toBeNull();
+    152| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 9 passed (11)
+   Start at  15:52:27
+   Duration  1.66s (transform 49ms, setup 0ms, collect 137ms, tests 1.20s, environment 185ms, prepare 31ms)
+

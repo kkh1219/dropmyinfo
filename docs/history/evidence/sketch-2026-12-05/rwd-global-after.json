@@ -1,0 +1,1562 @@
+[
+  {
+    "screen": "capture",
+    "expected": [
+      320,
+      740
+    ],
+    "bodySW": 320,
+    "h": 740,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 320,
+    "w": 320
+  },
+  {
+    "screen": "capture",
+    "expected": [
+      375,
+      812
+    ],
+    "bodySW": 375,
+    "h": 812,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 375,
+    "w": 375
+  },
+  {
+    "screen": "capture",
+    "expected": [
+      390,
+      844
+    ],
+    "bodySW": 390,
+    "h": 844,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 390,
+    "w": 390
+  },
+  {
+    "screen": "capture",
+    "expected": [
+      768,
+      1024
+    ],
+    "bodySW": 768,
+    "h": 1024,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 768,
+    "w": 768
+  },
+  {
+    "screen": "capture",
+    "expected": [
+      1024,
+      768
+    ],
+    "bodySW": 1024,
+    "h": 768,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1024,
+    "w": 1024
+  },
+  {
+    "screen": "capture",
+    "expected": [
+      1440,
+      900
+    ],
+    "bodySW": 1440,
+    "h": 900,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1440,
+    "w": 1440
+  },
+  {
+    "screen": "capture",
+    "expected": [
+      1920,
+      1080
+    ],
+    "bodySW": 1920,
+    "h": 1080,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1920,
+    "w": 1920
+  },
+  {
+    "screen": "capture",
+    "expected": [
+      844,
+      390
+    ],
+    "bodySW": 844,
+    "h": 390,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 844,
+    "w": 844
+  },
+  {
+    "screen": "find",
+    "expected": [
+      320,
+      740
+    ],
+    "bodySW": 320,
+    "h": 740,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 320,
+    "w": 320
+  },
+  {
+    "screen": "find",
+    "expected": [
+      375,
+      812
+    ],
+    "bodySW": 375,
+    "h": 812,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 375,
+    "w": 375
+  },
+  {
+    "screen": "find",
+    "expected": [
+      390,
+      844
+    ],
+    "bodySW": 390,
+    "h": 844,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 390,
+    "w": 390
+  },
+  {
+    "screen": "find",
+    "expected": [
+      768,
+      1024
+    ],
+    "bodySW": 768,
+    "h": 1024,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 768,
+    "w": 768
+  },
+  {
+    "screen": "find",
+    "expected": [
+      1024,
+      768
+    ],
+    "bodySW": 1024,
+    "h": 768,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1024,
+    "w": 1024
+  },
+  {
+    "screen": "find",
+    "expected": [
+      1440,
+      900
+    ],
+    "bodySW": 1440,
+    "h": 900,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1440,
+    "w": 1440
+  },
+  {
+    "screen": "find",
+    "expected": [
+      1920,
+      1080
+    ],
+    "bodySW": 1920,
+    "h": 1080,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1920,
+    "w": 1920
+  },
+  {
+    "screen": "find",
+    "expected": [
+      844,
+      390
+    ],
+    "bodySW": 844,
+    "h": 390,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 844,
+    "w": 844
+  },
+  {
+    "screen": "space",
+    "expected": [
+      320,
+      740
+    ],
+    "bodySW": 320,
+    "h": 740,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 320,
+    "w": 320
+  },
+  {
+    "screen": "space",
+    "expected": [
+      375,
+      812
+    ],
+    "bodySW": 375,
+    "h": 812,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 375,
+    "w": 375
+  },
+  {
+    "screen": "space",
+    "expected": [
+      390,
+      844
+    ],
+    "bodySW": 390,
+    "h": 844,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 390,
+    "w": 390
+  },
+  {
+    "screen": "space",
+    "expected": [
+      768,
+      1024
+    ],
+    "bodySW": 768,
+    "h": 1024,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 768,
+    "w": 768
+  },
+  {
+    "screen": "space",
+    "expected": [
+      1024,
+      768
+    ],
+    "bodySW": 1024,
+    "h": 768,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1024,
+    "w": 1024
+  },
+  {
+    "screen": "space",
+    "expected": [
+      1440,
+      900
+    ],
+    "bodySW": 1440,
+    "h": 900,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1440,
+    "w": 1440
+  },
+  {
+    "screen": "space",
+    "expected": [
+      1920,
+      1080
+    ],
+    "bodySW": 1920,
+    "h": 1080,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1920,
+    "w": 1920
+  },
+  {
+    "screen": "space",
+    "expected": [
+      844,
+      390
+    ],
+    "bodySW": 844,
+    "h": 390,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 844,
+    "w": 844
+  },
+  {
+    "screen": "library",
+    "expected": [
+      320,
+      740
+    ],
+    "bodySW": 320,
+    "h": 740,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 320,
+    "w": 320
+  },
+  {
+    "screen": "library",
+    "expected": [
+      375,
+      812
+    ],
+    "bodySW": 375,
+    "h": 812,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 375,
+    "w": 375
+  },
+  {
+    "screen": "library",
+    "expected": [
+      390,
+      844
+    ],
+    "bodySW": 390,
+    "h": 844,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 390,
+    "w": 390
+  },
+  {
+    "screen": "library",
+    "expected": [
+      768,
+      1024
+    ],
+    "bodySW": 768,
+    "h": 1024,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 768,
+    "w": 768
+  },
+  {
+    "screen": "library",
+    "expected": [
+      1024,
+      768
+    ],
+    "bodySW": 1024,
+    "h": 768,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1024,
+    "w": 1024
+  },
+  {
+    "screen": "library",
+    "expected": [
+      1440,
+      900
+    ],
+    "bodySW": 1440,
+    "h": 900,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1440,
+    "w": 1440
+  },
+  {
+    "screen": "library",
+    "expected": [
+      1920,
+      1080
+    ],
+    "bodySW": 1920,
+    "h": 1080,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1920,
+    "w": 1920
+  },
+  {
+    "screen": "library",
+    "expected": [
+      844,
+      390
+    ],
+    "bodySW": 844,
+    "h": 390,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 844,
+    "w": 844
+  },
+  {
+    "screen": "reader",
+    "expected": [
+      320,
+      740
+    ],
+    "bodySW": 320,
+    "h": 740,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 320,
+    "w": 320
+  },
+  {
+    "screen": "reader",
+    "expected": [
+      375,
+      812
+    ],
+    "bodySW": 375,
+    "h": 812,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 375,
+    "w": 375
+  },
+  {
+    "screen": "reader",
+    "expected": [
+      390,
+      844
+    ],
+    "bodySW": 390,
+    "h": 844,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 390,
+    "w": 390
+  },
+  {
+    "screen": "reader",
+    "expected": [
+      768,
+      1024
+    ],
+    "bodySW": 768,
+    "h": 1024,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 768,
+    "w": 768
+  },
+  {
+    "screen": "reader",
+    "expected": [
+      1024,
+      768
+    ],
+    "bodySW": 1024,
+    "h": 768,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1024,
+    "w": 1024
+  },
+  {
+    "screen": "reader",
+    "expected": [
+      1440,
+      900
+    ],
+    "bodySW": 1440,
+    "h": 900,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1440,
+    "w": 1440
+  },
+  {
+    "screen": "reader",
+    "expected": [
+      1920,
+      1080
+    ],
+    "bodySW": 1920,
+    "h": 1080,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1920,
+    "w": 1920
+  },
+  {
+    "screen": "reader",
+    "expected": [
+      844,
+      390
+    ],
+    "bodySW": 844,
+    "h": 390,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 844,
+    "w": 844
+  },
+  {
+    "screen": "ask",
+    "expected": [
+      320,
+      740
+    ],
+    "bodySW": 320,
+    "h": 740,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 320,
+    "w": 320
+  },
+  {
+    "screen": "ask",
+    "expected": [
+      375,
+      812
+    ],
+    "bodySW": 375,
+    "h": 812,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 375,
+    "w": 375
+  },
+  {
+    "screen": "ask",
+    "expected": [
+      390,
+      844
+    ],
+    "bodySW": 390,
+    "h": 844,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 390,
+    "w": 390
+  },
+  {
+    "screen": "ask",
+    "expected": [
+      768,
+      1024
+    ],
+    "bodySW": 768,
+    "h": 1024,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 768,
+    "w": 768
+  },
+  {
+    "screen": "ask",
+    "expected": [
+      1024,
+      768
+    ],
+    "bodySW": 1024,
+    "h": 768,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1024,
+    "w": 1024
+  },
+  {
+    "screen": "ask",
+    "expected": [
+      1440,
+      900
+    ],
+    "bodySW": 1440,
+    "h": 900,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1440,
+    "w": 1440
+  },
+  {
+    "screen": "ask",
+    "expected": [
+      1920,
+      1080
+    ],
+    "bodySW": 1920,
+    "h": 1080,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1920,
+    "w": 1920
+  },
+  {
+    "screen": "ask",
+    "expected": [
+      844,
+      390
+    ],
+    "bodySW": 844,
+    "h": 390,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 844,
+    "w": 844
+  },
+  {
+    "screen": "editor",
+    "expected": [
+      320,
+      740
+    ],
+    "bodySW": 320,
+    "h": 740,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 320,
+    "w": 320
+  },
+  {
+    "screen": "editor",
+    "expected": [
+      375,
+      812
+    ],
+    "bodySW": 375,
+    "h": 812,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 375,
+    "w": 375
+  },
+  {
+    "screen": "editor",
+    "expected": [
+      390,
+      844
+    ],
+    "bodySW": 390,
+    "h": 844,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 390,
+    "w": 390
+  },
+  {
+    "screen": "editor",
+    "expected": [
+      768,
+      1024
+    ],
+    "bodySW": 768,
+    "h": 1024,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 768,
+    "w": 768
+  },
+  {
+    "screen": "editor",
+    "expected": [
+      1024,
+      768
+    ],
+    "bodySW": 1024,
+    "h": 768,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1024,
+    "w": 1024
+  },
+  {
+    "screen": "editor",
+    "expected": [
+      1440,
+      900
+    ],
+    "bodySW": 1440,
+    "h": 900,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1440,
+    "w": 1440
+  },
+  {
+    "screen": "editor",
+    "expected": [
+      1920,
+      1080
+    ],
+    "bodySW": 1920,
+    "h": 1080,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1920,
+    "w": 1920
+  },
+  {
+    "screen": "editor",
+    "expected": [
+      844,
+      390
+    ],
+    "bodySW": 844,
+    "h": 390,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 844,
+    "w": 844
+  },
+  {
+    "screen": "organize",
+    "expected": [
+      320,
+      740
+    ],
+    "bodySW": 320,
+    "h": 740,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 320,
+    "w": 320
+  },
+  {
+    "screen": "organize",
+    "expected": [
+      375,
+      812
+    ],
+    "bodySW": 375,
+    "h": 812,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 375,
+    "w": 375
+  },
+  {
+    "screen": "organize",
+    "expected": [
+      390,
+      844
+    ],
+    "bodySW": 390,
+    "h": 844,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 390,
+    "w": 390
+  },
+  {
+    "screen": "organize",
+    "expected": [
+      768,
+      1024
+    ],
+    "bodySW": 768,
+    "h": 1024,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 768,
+    "w": 768
+  },
+  {
+    "screen": "organize",
+    "expected": [
+      1024,
+      768
+    ],
+    "bodySW": 1024,
+    "h": 768,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1024,
+    "w": 1024
+  },
+  {
+    "screen": "organize",
+    "expected": [
+      1440,
+      900
+    ],
+    "bodySW": 1440,
+    "h": 900,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1440,
+    "w": 1440
+  },
+  {
+    "screen": "organize",
+    "expected": [
+      1920,
+      1080
+    ],
+    "bodySW": 1920,
+    "h": 1080,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1920,
+    "w": 1920
+  },
+  {
+    "screen": "organize",
+    "expected": [
+      844,
+      390
+    ],
+    "bodySW": 844,
+    "h": 390,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 844,
+    "w": 844
+  },
+  {
+    "screen": "processing",
+    "expected": [
+      320,
+      740
+    ],
+    "bodySW": 320,
+    "h": 740,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 320,
+    "w": 320
+  },
+  {
+    "screen": "processing",
+    "expected": [
+      375,
+      812
+    ],
+    "bodySW": 375,
+    "h": 812,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 375,
+    "w": 375
+  },
+  {
+    "screen": "processing",
+    "expected": [
+      390,
+      844
+    ],
+    "bodySW": 390,
+    "h": 844,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 390,
+    "w": 390
+  },
+  {
+    "screen": "processing",
+    "expected": [
+      768,
+      1024
+    ],
+    "bodySW": 768,
+    "h": 1024,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 768,
+    "w": 768
+  },
+  {
+    "screen": "processing",
+    "expected": [
+      1024,
+      768
+    ],
+    "bodySW": 1024,
+    "h": 768,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1024,
+    "w": 1024
+  },
+  {
+    "screen": "processing",
+    "expected": [
+      1440,
+      900
+    ],
+    "bodySW": 1440,
+    "h": 900,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1440,
+    "w": 1440
+  },
+  {
+    "screen": "processing",
+    "expected": [
+      1920,
+      1080
+    ],
+    "bodySW": 1920,
+    "h": 1080,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1920,
+    "w": 1920
+  },
+  {
+    "screen": "processing",
+    "expected": [
+      844,
+      390
+    ],
+    "bodySW": 844,
+    "h": 390,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 844,
+    "w": 844
+  },
+  {
+    "screen": "trash",
+    "expected": [
+      320,
+      740
+    ],
+    "bodySW": 320,
+    "h": 740,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 320,
+    "w": 320
+  },
+  {
+    "screen": "trash",
+    "expected": [
+      375,
+      812
+    ],
+    "bodySW": 375,
+    "h": 812,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 375,
+    "w": 375
+  },
+  {
+    "screen": "trash",
+    "expected": [
+      390,
+      844
+    ],
+    "bodySW": 390,
+    "h": 844,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 390,
+    "w": 390
+  },
+  {
+    "screen": "trash",
+    "expected": [
+      768,
+      1024
+    ],
+    "bodySW": 768,
+    "h": 1024,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 768,
+    "w": 768
+  },
+  {
+    "screen": "trash",
+    "expected": [
+      1024,
+      768
+    ],
+    "bodySW": 1024,
+    "h": 768,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1024,
+    "w": 1024
+  },
+  {
+    "screen": "trash",
+    "expected": [
+      1440,
+      900
+    ],
+    "bodySW": 1440,
+    "h": 900,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1440,
+    "w": 1440
+  },
+  {
+    "screen": "trash",
+    "expected": [
+      1920,
+      1080
+    ],
+    "bodySW": 1920,
+    "h": 1080,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1920,
+    "w": 1920
+  },
+  {
+    "screen": "trash",
+    "expected": [
+      844,
+      390
+    ],
+    "bodySW": 844,
+    "h": 390,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 844,
+    "w": 844
+  },
+  {
+    "screen": "ai",
+    "expected": [
+      320,
+      740
+    ],
+    "bodySW": 320,
+    "h": 740,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 320,
+    "w": 320
+  },
+  {
+    "screen": "ai",
+    "expected": [
+      375,
+      812
+    ],
+    "bodySW": 375,
+    "h": 812,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 375,
+    "w": 375
+  },
+  {
+    "screen": "ai",
+    "expected": [
+      390,
+      844
+    ],
+    "bodySW": 390,
+    "h": 844,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 390,
+    "w": 390
+  },
+  {
+    "screen": "ai",
+    "expected": [
+      768,
+      1024
+    ],
+    "bodySW": 768,
+    "h": 1024,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 768,
+    "w": 768
+  },
+  {
+    "screen": "ai",
+    "expected": [
+      1024,
+      768
+    ],
+    "bodySW": 1024,
+    "h": 768,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1024,
+    "w": 1024
+  },
+  {
+    "screen": "ai",
+    "expected": [
+      1440,
+      900
+    ],
+    "bodySW": 1440,
+    "h": 900,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1440,
+    "w": 1440
+  },
+  {
+    "screen": "ai",
+    "expected": [
+      1920,
+      1080
+    ],
+    "bodySW": 1920,
+    "h": 1080,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1920,
+    "w": 1920
+  },
+  {
+    "screen": "ai",
+    "expected": [
+      844,
+      390
+    ],
+    "bodySW": 844,
+    "h": 390,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 844,
+    "w": 844
+  },
+  {
+    "screen": "backups",
+    "expected": [
+      320,
+      740
+    ],
+    "bodySW": 320,
+    "h": 740,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 320,
+    "w": 320
+  },
+  {
+    "screen": "backups",
+    "expected": [
+      375,
+      812
+    ],
+    "bodySW": 375,
+    "h": 812,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 375,
+    "w": 375
+  },
+  {
+    "screen": "backups",
+    "expected": [
+      390,
+      844
+    ],
+    "bodySW": 390,
+    "h": 844,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 390,
+    "w": 390
+  },
+  {
+    "screen": "backups",
+    "expected": [
+      768,
+      1024
+    ],
+    "bodySW": 768,
+    "h": 1024,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 768,
+    "w": 768
+  },
+  {
+    "screen": "backups",
+    "expected": [
+      1024,
+      768
+    ],
+    "bodySW": 1024,
+    "h": 768,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1024,
+    "w": 1024
+  },
+  {
+    "screen": "backups",
+    "expected": [
+      1440,
+      900
+    ],
+    "bodySW": 1440,
+    "h": 900,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1440,
+    "w": 1440
+  },
+  {
+    "screen": "backups",
+    "expected": [
+      1920,
+      1080
+    ],
+    "bodySW": 1920,
+    "h": 1080,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1920,
+    "w": 1920
+  },
+  {
+    "screen": "backups",
+    "expected": [
+      844,
+      390
+    ],
+    "bodySW": 844,
+    "h": 390,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 844,
+    "w": 844
+  },
+  {
+    "screen": "settings",
+    "expected": [
+      320,
+      740
+    ],
+    "bodySW": 320,
+    "h": 740,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 320,
+    "w": 320
+  },
+  {
+    "screen": "settings",
+    "expected": [
+      375,
+      812
+    ],
+    "bodySW": 375,
+    "h": 812,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 375,
+    "w": 375
+  },
+  {
+    "screen": "settings",
+    "expected": [
+      390,
+      844
+    ],
+    "bodySW": 390,
+    "h": 844,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 390,
+    "w": 390
+  },
+  {
+    "screen": "settings",
+    "expected": [
+      768,
+      1024
+    ],
+    "bodySW": 768,
+    "h": 1024,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 768,
+    "w": 768
+  },
+  {
+    "screen": "settings",
+    "expected": [
+      1024,
+      768
+    ],
+    "bodySW": 1024,
+    "h": 768,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1024,
+    "w": 1024
+  },
+  {
+    "screen": "settings",
+    "expected": [
+      1440,
+      900
+    ],
+    "bodySW": 1440,
+    "h": 900,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1440,
+    "w": 1440
+  },
+  {
+    "screen": "settings",
+    "expected": [
+      1920,
+      1080
+    ],
+    "bodySW": 1920,
+    "h": 1080,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1920,
+    "w": 1920
+  },
+  {
+    "screen": "settings",
+    "expected": [
+      844,
+      390
+    ],
+    "bodySW": 844,
+    "h": 390,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 844,
+    "w": 844
+  },
+  {
+    "screen": "experiments",
+    "expected": [
+      320,
+      740
+    ],
+    "bodySW": 320,
+    "h": 740,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 320,
+    "w": 320
+  },
+  {
+    "screen": "experiments",
+    "expected": [
+      375,
+      812
+    ],
+    "bodySW": 375,
+    "h": 812,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 375,
+    "w": 375
+  },
+  {
+    "screen": "experiments",
+    "expected": [
+      390,
+      844
+    ],
+    "bodySW": 390,
+    "h": 844,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 390,
+    "w": 390
+  },
+  {
+    "screen": "experiments",
+    "expected": [
+      768,
+      1024
+    ],
+    "bodySW": 768,
+    "h": 1024,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 768,
+    "w": 768
+  },
+  {
+    "screen": "experiments",
+    "expected": [
+      1024,
+      768
+    ],
+    "bodySW": 1024,
+    "h": 768,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1024,
+    "w": 1024
+  },
+  {
+    "screen": "experiments",
+    "expected": [
+      1440,
+      900
+    ],
+    "bodySW": 1440,
+    "h": 900,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1440,
+    "w": 1440
+  },
+  {
+    "screen": "experiments",
+    "expected": [
+      1920,
+      1080
+    ],
+    "bodySW": 1920,
+    "h": 1080,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1920,
+    "w": 1920
+  },
+  {
+    "screen": "experiments",
+    "expected": [
+      844,
+      390
+    ],
+    "bodySW": 844,
+    "h": 390,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 844,
+    "w": 844
+  },
+  {
+    "screen": "calendar",
+    "expected": [
+      320,
+      740
+    ],
+    "bodySW": 320,
+    "h": 740,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 320,
+    "w": 320
+  },
+  {
+    "screen": "calendar",
+    "expected": [
+      375,
+      812
+    ],
+    "bodySW": 375,
+    "h": 812,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 375,
+    "w": 375
+  },
+  {
+    "screen": "calendar",
+    "expected": [
+      390,
+      844
+    ],
+    "bodySW": 390,
+    "h": 844,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 390,
+    "w": 390
+  },
+  {
+    "screen": "calendar",
+    "expected": [
+      768,
+      1024
+    ],
+    "bodySW": 768,
+    "h": 1024,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 768,
+    "w": 768
+  },
+  {
+    "screen": "calendar",
+    "expected": [
+      1024,
+      768
+    ],
+    "bodySW": 1024,
+    "h": 768,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1024,
+    "w": 1024
+  },
+  {
+    "screen": "calendar",
+    "expected": [
+      1440,
+      900
+    ],
+    "bodySW": 1440,
+    "h": 900,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1440,
+    "w": 1440
+  },
+  {
+    "screen": "calendar",
+    "expected": [
+      1920,
+      1080
+    ],
+    "bodySW": 1920,
+    "h": 1080,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1920,
+    "w": 1920
+  },
+  {
+    "screen": "calendar",
+    "expected": [
+      844,
+      390
+    ],
+    "bodySW": 844,
+    "h": 390,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 844,
+    "w": 844
+  }
+]

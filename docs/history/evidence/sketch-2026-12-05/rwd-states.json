@@ -1,0 +1,2302 @@
+{
+  "normal": [
+    {
+      "state": "normal",
+      "expected": [
+        320,
+        740
+      ],
+      "bodySW": 320,
+      "drop": null,
+      "h": 740,
+      "search": {
+        "b": 740,
+        "h": 74,
+        "w": 320,
+        "x": 0,
+        "y": 666
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 320,
+      "w": 320
+    },
+    {
+      "state": "normal",
+      "expected": [
+        375,
+        812
+      ],
+      "bodySW": 375,
+      "drop": null,
+      "h": 812,
+      "search": {
+        "b": 812,
+        "h": 74,
+        "w": 375,
+        "x": 0,
+        "y": 738
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 375,
+      "w": 375
+    },
+    {
+      "state": "normal",
+      "expected": [
+        390,
+        844
+      ],
+      "bodySW": 390,
+      "drop": null,
+      "h": 844,
+      "search": {
+        "b": 844,
+        "h": 74,
+        "w": 390,
+        "x": 0,
+        "y": 770
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 390,
+      "w": 390
+    },
+    {
+      "state": "normal",
+      "expected": [
+        768,
+        1024
+      ],
+      "bodySW": 768,
+      "drop": null,
+      "h": 1024,
+      "search": {
+        "b": 1024,
+        "h": 98,
+        "w": 768,
+        "x": 0,
+        "y": 926
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 768,
+      "w": 768
+    },
+    {
+      "state": "normal",
+      "expected": [
+        1024,
+        768
+      ],
+      "bodySW": 1024,
+      "drop": null,
+      "h": 768,
+      "search": {
+        "b": 768,
+        "h": 98,
+        "w": 1024,
+        "x": 0,
+        "y": 670
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1024,
+      "w": 1024
+    },
+    {
+      "state": "normal",
+      "expected": [
+        1440,
+        900
+      ],
+      "bodySW": 1440,
+      "drop": null,
+      "h": 900,
+      "search": {
+        "b": 900,
+        "h": 98,
+        "w": 1440,
+        "x": 0,
+        "y": 802
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1440,
+      "w": 1440
+    },
+    {
+      "state": "normal",
+      "expected": [
+        1920,
+        1080
+      ],
+      "bodySW": 1920,
+      "drop": null,
+      "h": 1080,
+      "search": {
+        "b": 1080,
+        "h": 98,
+        "w": 1920,
+        "x": 0,
+        "y": 982
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1920,
+      "w": 1920
+    },
+    {
+      "state": "normal",
+      "expected": [
+        844,
+        390
+      ],
+      "bodySW": 844,
+      "drop": null,
+      "h": 390,
+      "search": {
+        "b": 390,
+        "h": 98,
+        "w": 844,
+        "x": 0,
+        "y": 292
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 844,
+      "w": 844
+    }
+  ],
+  "search": [
+    {
+      "state": "normal",
+      "expected": [
+        320,
+        740
+      ],
+      "bodySW": 320,
+      "drop": null,
+      "h": 740,
+      "search": {
+        "b": 740,
+        "h": 74,
+        "w": 320,
+        "x": 0,
+        "y": 666
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 320,
+      "w": 320
+    },
+    {
+      "state": "normal",
+      "expected": [
+        375,
+        812
+      ],
+      "bodySW": 375,
+      "drop": null,
+      "h": 812,
+      "search": {
+        "b": 812,
+        "h": 74,
+        "w": 375,
+        "x": 0,
+        "y": 738
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 375,
+      "w": 375
+    },
+    {
+      "state": "normal",
+      "expected": [
+        390,
+        844
+      ],
+      "bodySW": 390,
+      "drop": null,
+      "h": 844,
+      "search": {
+        "b": 844,
+        "h": 74,
+        "w": 390,
+        "x": 0,
+        "y": 770
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 390,
+      "w": 390
+    },
+    {
+      "state": "normal",
+      "expected": [
+        768,
+        1024
+      ],
+      "bodySW": 768,
+      "drop": null,
+      "h": 1024,
+      "search": {
+        "b": 1024,
+        "h": 98,
+        "w": 768,
+        "x": 0,
+        "y": 926
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 768,
+      "w": 768
+    },
+    {
+      "state": "normal",
+      "expected": [
+        1024,
+        768
+      ],
+      "bodySW": 1024,
+      "drop": null,
+      "h": 768,
+      "search": {
+        "b": 768,
+        "h": 98,
+        "w": 1024,
+        "x": 0,
+        "y": 670
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1024,
+      "w": 1024
+    },
+    {
+      "state": "normal",
+      "expected": [
+        1440,
+        900
+      ],
+      "bodySW": 1440,
+      "drop": null,
+      "h": 900,
+      "search": {
+        "b": 900,
+        "h": 98,
+        "w": 1440,
+        "x": 0,
+        "y": 802
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1440,
+      "w": 1440
+    },
+    {
+      "state": "normal",
+      "expected": [
+        1920,
+        1080
+      ],
+      "bodySW": 1920,
+      "drop": null,
+      "h": 1080,
+      "search": {
+        "b": 1080,
+        "h": 98,
+        "w": 1920,
+        "x": 0,
+        "y": 982
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1920,
+      "w": 1920
+    },
+    {
+      "state": "normal",
+      "expected": [
+        844,
+        390
+      ],
+      "bodySW": 844,
+      "drop": null,
+      "h": 390,
+      "search": {
+        "b": 390,
+        "h": 98,
+        "w": 844,
+        "x": 0,
+        "y": 292
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 844,
+      "w": 844
+    },
+    {
+      "state": "empty",
+      "expected": [
+        320,
+        740
+      ],
+      "bodySW": 320,
+      "drop": null,
+      "h": 740,
+      "search": {
+        "b": 740,
+        "h": 74,
+        "w": 320,
+        "x": 0,
+        "y": 666
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 320,
+      "w": 320
+    },
+    {
+      "state": "empty",
+      "expected": [
+        375,
+        812
+      ],
+      "bodySW": 375,
+      "drop": null,
+      "h": 812,
+      "search": {
+        "b": 812,
+        "h": 74,
+        "w": 375,
+        "x": 0,
+        "y": 738
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 375,
+      "w": 375
+    },
+    {
+      "state": "empty",
+      "expected": [
+        390,
+        844
+      ],
+      "bodySW": 390,
+      "drop": null,
+      "h": 844,
+      "search": {
+        "b": 844,
+        "h": 74,
+        "w": 390,
+        "x": 0,
+        "y": 770
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 390,
+      "w": 390
+    },
+    {
+      "state": "empty",
+      "expected": [
+        768,
+        1024
+      ],
+      "bodySW": 768,
+      "drop": null,
+      "h": 1024,
+      "search": {
+        "b": 1024,
+        "h": 98,
+        "w": 768,
+        "x": 0,
+        "y": 926
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 768,
+      "w": 768
+    },
+    {
+      "state": "empty",
+      "expected": [
+        1024,
+        768
+      ],
+      "bodySW": 1024,
+      "drop": null,
+      "h": 768,
+      "search": {
+        "b": 768,
+        "h": 98,
+        "w": 1024,
+        "x": 0,
+        "y": 670
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1024,
+      "w": 1024
+    },
+    {
+      "state": "empty",
+      "expected": [
+        1440,
+        900
+      ],
+      "bodySW": 1440,
+      "drop": null,
+      "h": 900,
+      "search": {
+        "b": 900,
+        "h": 98,
+        "w": 1440,
+        "x": 0,
+        "y": 802
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1440,
+      "w": 1440
+    },
+    {
+      "state": "empty",
+      "expected": [
+        1920,
+        1080
+      ],
+      "bodySW": 1920,
+      "drop": null,
+      "h": 1080,
+      "search": {
+        "b": 1080,
+        "h": 98,
+        "w": 1920,
+        "x": 0,
+        "y": 982
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1920,
+      "w": 1920
+    },
+    {
+      "state": "empty",
+      "expected": [
+        844,
+        390
+      ],
+      "bodySW": 844,
+      "drop": null,
+      "h": 390,
+      "search": {
+        "b": 390,
+        "h": 98,
+        "w": 844,
+        "x": 0,
+        "y": 292
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 844,
+      "w": 844
+    },
+    {
+      "state": "loading",
+      "expected": [
+        320,
+        740
+      ],
+      "bodySW": 320,
+      "drop": null,
+      "h": 740,
+      "search": {
+        "b": 740,
+        "h": 74,
+        "w": 320,
+        "x": 0,
+        "y": 666
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 320,
+      "w": 320
+    },
+    {
+      "state": "loading",
+      "expected": [
+        375,
+        812
+      ],
+      "bodySW": 375,
+      "drop": null,
+      "h": 812,
+      "search": {
+        "b": 812,
+        "h": 74,
+        "w": 375,
+        "x": 0,
+        "y": 738
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 375,
+      "w": 375
+    },
+    {
+      "state": "loading",
+      "expected": [
+        390,
+        844
+      ],
+      "bodySW": 390,
+      "drop": null,
+      "h": 844,
+      "search": {
+        "b": 844,
+        "h": 74,
+        "w": 390,
+        "x": 0,
+        "y": 770
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 390,
+      "w": 390
+    },
+    {
+      "state": "loading",
+      "expected": [
+        768,
+        1024
+      ],
+      "bodySW": 768,
+      "drop": null,
+      "h": 1024,
+      "search": {
+        "b": 1024,
+        "h": 98,
+        "w": 768,
+        "x": 0,
+        "y": 926
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 768,
+      "w": 768
+    },
+    {
+      "state": "loading",
+      "expected": [
+        1024,
+        768
+      ],
+      "bodySW": 1024,
+      "drop": null,
+      "h": 768,
+      "search": {
+        "b": 768,
+        "h": 98,
+        "w": 1024,
+        "x": 0,
+        "y": 670
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1024,
+      "w": 1024
+    },
+    {
+      "state": "loading",
+      "expected": [
+        1440,
+        900
+      ],
+      "bodySW": 1440,
+      "drop": null,
+      "h": 900,
+      "search": {
+        "b": 900,
+        "h": 98,
+        "w": 1440,
+        "x": 0,
+        "y": 802
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1440,
+      "w": 1440
+    },
+    {
+      "state": "loading",
+      "expected": [
+        1920,
+        1080
+      ],
+      "bodySW": 1920,
+      "drop": null,
+      "h": 1080,
+      "search": {
+        "b": 1080,
+        "h": 98,
+        "w": 1920,
+        "x": 0,
+        "y": 982
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1920,
+      "w": 1920
+    },
+    {
+      "state": "loading",
+      "expected": [
+        844,
+        390
+      ],
+      "bodySW": 844,
+      "drop": null,
+      "h": 390,
+      "search": {
+        "b": 390,
+        "h": 98,
+        "w": 844,
+        "x": 0,
+        "y": 292
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 844,
+      "w": 844
+    },
+    {
+      "state": "error",
+      "expected": [
+        320,
+        740
+      ],
+      "bodySW": 320,
+      "drop": null,
+      "h": 740,
+      "search": {
+        "b": 740,
+        "h": 74,
+        "w": 320,
+        "x": 0,
+        "y": 666
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 320,
+      "w": 320
+    },
+    {
+      "state": "error",
+      "expected": [
+        375,
+        812
+      ],
+      "bodySW": 375,
+      "drop": null,
+      "h": 812,
+      "search": {
+        "b": 812,
+        "h": 74,
+        "w": 375,
+        "x": 0,
+        "y": 738
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 375,
+      "w": 375
+    },
+    {
+      "state": "error",
+      "expected": [
+        390,
+        844
+      ],
+      "bodySW": 390,
+      "drop": null,
+      "h": 844,
+      "search": {
+        "b": 844,
+        "h": 74,
+        "w": 390,
+        "x": 0,
+        "y": 770
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 390,
+      "w": 390
+    },
+    {
+      "state": "error",
+      "expected": [
+        768,
+        1024
+      ],
+      "bodySW": 768,
+      "drop": null,
+      "h": 1024,
+      "search": {
+        "b": 1024,
+        "h": 98,
+        "w": 768,
+        "x": 0,
+        "y": 926
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 768,
+      "w": 768
+    },
+    {
+      "state": "error",
+      "expected": [
+        1024,
+        768
+      ],
+      "bodySW": 1024,
+      "drop": null,
+      "h": 768,
+      "search": {
+        "b": 768,
+        "h": 98,
+        "w": 1024,
+        "x": 0,
+        "y": 670
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1024,
+      "w": 1024
+    },
+    {
+      "state": "error",
+      "expected": [
+        1440,
+        900
+      ],
+      "bodySW": 1440,
+      "drop": null,
+      "h": 900,
+      "search": {
+        "b": 900,
+        "h": 98,
+        "w": 1440,
+        "x": 0,
+        "y": 802
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1440,
+      "w": 1440
+    },
+    {
+      "state": "error",
+      "expected": [
+        1920,
+        1080
+      ],
+      "bodySW": 1920,
+      "drop": null,
+      "h": 1080,
+      "search": {
+        "b": 1080,
+        "h": 98,
+        "w": 1920,
+        "x": 0,
+        "y": 982
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1920,
+      "w": 1920
+    },
+    {
+      "state": "error",
+      "expected": [
+        844,
+        390
+      ],
+      "bodySW": 844,
+      "drop": null,
+      "h": 390,
+      "search": {
+        "b": 390,
+        "h": 98,
+        "w": 844,
+        "x": 0,
+        "y": 292
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 844,
+      "w": 844
+    },
+    {
+      "state": "long",
+      "expected": [
+        320,
+        740
+      ],
+      "bodySW": 320,
+      "drop": null,
+      "h": 740,
+      "search": {
+        "b": 740,
+        "h": 74,
+        "w": 320,
+        "x": 0,
+        "y": 666
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 320,
+      "w": 320
+    },
+    {
+      "state": "long",
+      "expected": [
+        375,
+        812
+      ],
+      "bodySW": 375,
+      "drop": null,
+      "h": 812,
+      "search": {
+        "b": 812,
+        "h": 74,
+        "w": 375,
+        "x": 0,
+        "y": 738
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 375,
+      "w": 375
+    },
+    {
+      "state": "long",
+      "expected": [
+        390,
+        844
+      ],
+      "bodySW": 390,
+      "drop": null,
+      "h": 844,
+      "search": {
+        "b": 844,
+        "h": 74,
+        "w": 390,
+        "x": 0,
+        "y": 770
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 390,
+      "w": 390
+    },
+    {
+      "state": "long",
+      "expected": [
+        768,
+        1024
+      ],
+      "bodySW": 768,
+      "drop": null,
+      "h": 1024,
+      "search": {
+        "b": 1024,
+        "h": 98,
+        "w": 768,
+        "x": 0,
+        "y": 926
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 768,
+      "w": 768
+    },
+    {
+      "state": "long",
+      "expected": [
+        1024,
+        768
+      ],
+      "bodySW": 1024,
+      "drop": null,
+      "h": 768,
+      "search": {
+        "b": 768,
+        "h": 98,
+        "w": 1024,
+        "x": 0,
+        "y": 670
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1024,
+      "w": 1024
+    },
+    {
+      "state": "long",
+      "expected": [
+        1440,
+        900
+      ],
+      "bodySW": 1440,
+      "drop": null,
+      "h": 900,
+      "search": {
+        "b": 900,
+        "h": 98,
+        "w": 1440,
+        "x": 0,
+        "y": 802
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1440,
+      "w": 1440
+    },
+    {
+      "state": "long",
+      "expected": [
+        1920,
+        1080
+      ],
+      "bodySW": 1920,
+      "drop": null,
+      "h": 1080,
+      "search": {
+        "b": 1080,
+        "h": 98,
+        "w": 1920,
+        "x": 0,
+        "y": 982
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1920,
+      "w": 1920
+    },
+    {
+      "state": "long",
+      "expected": [
+        844,
+        390
+      ],
+      "bodySW": 844,
+      "drop": null,
+      "h": 390,
+      "search": {
+        "b": 390,
+        "h": 98,
+        "w": 844,
+        "x": 0,
+        "y": 292
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 844,
+      "w": 844
+    }
+  ],
+  "calendar": [
+    {
+      "state": "calendar-normal",
+      "expected": [
+        320,
+        740
+      ],
+      "bodySW": 320,
+      "drop": null,
+      "h": 740,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 320,
+      "w": 320
+    },
+    {
+      "state": "calendar-normal",
+      "expected": [
+        375,
+        812
+      ],
+      "bodySW": 375,
+      "drop": null,
+      "h": 812,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 375,
+      "w": 375
+    },
+    {
+      "state": "calendar-normal",
+      "expected": [
+        390,
+        844
+      ],
+      "bodySW": 390,
+      "drop": null,
+      "h": 844,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 390,
+      "w": 390
+    },
+    {
+      "state": "calendar-normal",
+      "expected": [
+        768,
+        1024
+      ],
+      "bodySW": 768,
+      "drop": null,
+      "h": 1024,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 768,
+      "w": 768
+    },
+    {
+      "state": "calendar-normal",
+      "expected": [
+        1024,
+        768
+      ],
+      "bodySW": 1024,
+      "drop": null,
+      "h": 768,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1024,
+      "w": 1024
+    },
+    {
+      "state": "calendar-normal",
+      "expected": [
+        1440,
+        900
+      ],
+      "bodySW": 1440,
+      "drop": null,
+      "h": 900,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1440,
+      "w": 1440
+    },
+    {
+      "state": "calendar-normal",
+      "expected": [
+        1920,
+        1080
+      ],
+      "bodySW": 1920,
+      "drop": null,
+      "h": 1080,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1920,
+      "w": 1920
+    },
+    {
+      "state": "calendar-normal",
+      "expected": [
+        844,
+        390
+      ],
+      "bodySW": 844,
+      "drop": null,
+      "h": 390,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 844,
+      "w": 844
+    },
+    {
+      "state": "calendar-empty",
+      "expected": [
+        320,
+        740
+      ],
+      "bodySW": 320,
+      "drop": null,
+      "h": 740,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 320,
+      "w": 320
+    },
+    {
+      "state": "calendar-empty",
+      "expected": [
+        375,
+        812
+      ],
+      "bodySW": 375,
+      "drop": null,
+      "h": 812,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 375,
+      "w": 375
+    },
+    {
+      "state": "calendar-empty",
+      "expected": [
+        390,
+        844
+      ],
+      "bodySW": 390,
+      "drop": null,
+      "h": 844,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 390,
+      "w": 390
+    },
+    {
+      "state": "calendar-empty",
+      "expected": [
+        768,
+        1024
+      ],
+      "bodySW": 768,
+      "drop": null,
+      "h": 1024,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 768,
+      "w": 768
+    },
+    {
+      "state": "calendar-empty",
+      "expected": [
+        1024,
+        768
+      ],
+      "bodySW": 1024,
+      "drop": null,
+      "h": 768,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1024,
+      "w": 1024
+    },
+    {
+      "state": "calendar-empty",
+      "expected": [
+        1440,
+        900
+      ],
+      "bodySW": 1440,
+      "drop": null,
+      "h": 900,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1440,
+      "w": 1440
+    },
+    {
+      "state": "calendar-empty",
+      "expected": [
+        1920,
+        1080
+      ],
+      "bodySW": 1920,
+      "drop": null,
+      "h": 1080,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1920,
+      "w": 1920
+    },
+    {
+      "state": "calendar-empty",
+      "expected": [
+        844,
+        390
+      ],
+      "bodySW": 844,
+      "drop": null,
+      "h": 390,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 844,
+      "w": 844
+    },
+    {
+      "state": "calendar-loading",
+      "expected": [
+        320,
+        740
+      ],
+      "bodySW": 320,
+      "drop": null,
+      "h": 740,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 320,
+      "w": 320
+    },
+    {
+      "state": "calendar-loading",
+      "expected": [
+        375,
+        812
+      ],
+      "bodySW": 375,
+      "drop": null,
+      "h": 812,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 375,
+      "w": 375
+    },
+    {
+      "state": "calendar-loading",
+      "expected": [
+        390,
+        844
+      ],
+      "bodySW": 390,
+      "drop": null,
+      "h": 844,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 390,
+      "w": 390
+    },
+    {
+      "state": "calendar-loading",
+      "expected": [
+        768,
+        1024
+      ],
+      "bodySW": 768,
+      "drop": null,
+      "h": 1024,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 768,
+      "w": 768
+    },
+    {
+      "state": "calendar-loading",
+      "expected": [
+        1024,
+        768
+      ],
+      "bodySW": 1024,
+      "drop": null,
+      "h": 768,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1024,
+      "w": 1024
+    },
+    {
+      "state": "calendar-loading",
+      "expected": [
+        1440,
+        900
+      ],
+      "bodySW": 1440,
+      "drop": null,
+      "h": 900,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1440,
+      "w": 1440
+    },
+    {
+      "state": "calendar-loading",
+      "expected": [
+        1920,
+        1080
+      ],
+      "bodySW": 1920,
+      "drop": null,
+      "h": 1080,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1920,
+      "w": 1920
+    },
+    {
+      "state": "calendar-loading",
+      "expected": [
+        844,
+        390
+      ],
+      "bodySW": 844,
+      "drop": null,
+      "h": 390,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 844,
+      "w": 844
+    },
+    {
+      "state": "calendar-error",
+      "expected": [
+        320,
+        740
+      ],
+      "bodySW": 320,
+      "drop": null,
+      "h": 740,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 320,
+      "w": 320
+    },
+    {
+      "state": "calendar-error",
+      "expected": [
+        375,
+        812
+      ],
+      "bodySW": 375,
+      "drop": null,
+      "h": 812,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 375,
+      "w": 375
+    },
+    {
+      "state": "calendar-error",
+      "expected": [
+        390,
+        844
+      ],
+      "bodySW": 390,
+      "drop": null,
+      "h": 844,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 390,
+      "w": 390
+    },
+    {
+      "state": "calendar-error",
+      "expected": [
+        768,
+        1024
+      ],
+      "bodySW": 768,
+      "drop": null,
+      "h": 1024,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 768,
+      "w": 768
+    },
+    {
+      "state": "calendar-error",
+      "expected": [
+        1024,
+        768
+      ],
+      "bodySW": 1024,
+      "drop": null,
+      "h": 768,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1024,
+      "w": 1024
+    },
+    {
+      "state": "calendar-error",
+      "expected": [
+        1440,
+        900
+      ],
+      "bodySW": 1440,
+      "drop": null,
+      "h": 900,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1440,
+      "w": 1440
+    },
+    {
+      "state": "calendar-error",
+      "expected": [
+        1920,
+        1080
+      ],
+      "bodySW": 1920,
+      "drop": null,
+      "h": 1080,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1920,
+      "w": 1920
+    },
+    {
+      "state": "calendar-error",
+      "expected": [
+        844,
+        390
+      ],
+      "bodySW": 844,
+      "drop": null,
+      "h": 390,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 844,
+      "w": 844
+    },
+    {
+      "state": "calendar-long",
+      "expected": [
+        320,
+        740
+      ],
+      "bodySW": 320,
+      "drop": null,
+      "h": 740,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 320,
+      "w": 320
+    },
+    {
+      "state": "calendar-long",
+      "expected": [
+        375,
+        812
+      ],
+      "bodySW": 375,
+      "drop": null,
+      "h": 812,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 375,
+      "w": 375
+    },
+    {
+      "state": "calendar-long",
+      "expected": [
+        390,
+        844
+      ],
+      "bodySW": 390,
+      "drop": null,
+      "h": 844,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 390,
+      "w": 390
+    },
+    {
+      "state": "calendar-long",
+      "expected": [
+        768,
+        1024
+      ],
+      "bodySW": 768,
+      "drop": null,
+      "h": 1024,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 768,
+      "w": 768
+    },
+    {
+      "state": "calendar-long",
+      "expected": [
+        1024,
+        768
+      ],
+      "bodySW": 1024,
+      "drop": null,
+      "h": 768,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1024,
+      "w": 1024
+    },
+    {
+      "state": "calendar-long",
+      "expected": [
+        1440,
+        900
+      ],
+      "bodySW": 1440,
+      "drop": null,
+      "h": 900,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1440,
+      "w": 1440
+    },
+    {
+      "state": "calendar-long",
+      "expected": [
+        1920,
+        1080
+      ],
+      "bodySW": 1920,
+      "drop": null,
+      "h": 1080,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1920,
+      "w": 1920
+    },
+    {
+      "state": "calendar-long",
+      "expected": [
+        844,
+        390
+      ],
+      "bodySW": 844,
+      "drop": null,
+      "h": 390,
+      "search": null,
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 844,
+      "w": 844
+    }
+  ],
+  "memo": [
+    {
+      "state": "long-memo",
+      "expected": [
+        320,
+        740
+      ],
+      "bodySW": 320,
+      "drop": null,
+      "h": 740,
+      "search": {
+        "b": 740,
+        "h": 74,
+        "w": 320,
+        "x": 0,
+        "y": 666
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 320,
+      "w": 320,
+      "memo": {
+        "ch": 207,
+        "height": 207.1953125,
+        "overflow": "auto",
+        "sh": 4198
+      }
+    },
+    {
+      "state": "long-memo",
+      "expected": [
+        375,
+        812
+      ],
+      "bodySW": 375,
+      "drop": null,
+      "h": 812,
+      "search": {
+        "b": 812,
+        "h": 74,
+        "w": 375,
+        "x": 0,
+        "y": 738
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 375,
+      "w": 375,
+      "memo": {
+        "ch": 227,
+        "height": 227.359375,
+        "overflow": "auto",
+        "sh": 4198
+      }
+    },
+    {
+      "state": "long-memo",
+      "expected": [
+        390,
+        844
+      ],
+      "bodySW": 390,
+      "drop": null,
+      "h": 844,
+      "search": {
+        "b": 844,
+        "h": 74,
+        "w": 390,
+        "x": 0,
+        "y": 770
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 390,
+      "w": 390,
+      "memo": {
+        "ch": 236,
+        "height": 236.3125,
+        "overflow": "auto",
+        "sh": 4198
+      }
+    },
+    {
+      "state": "long-memo",
+      "expected": [
+        768,
+        1024
+      ],
+      "bodySW": 768,
+      "drop": null,
+      "h": 1024,
+      "search": {
+        "b": 1024,
+        "h": 98,
+        "w": 768,
+        "x": 0,
+        "y": 926
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 768,
+      "w": 768,
+      "memo": {
+        "ch": 260,
+        "height": 260,
+        "overflow": "auto",
+        "sh": 2118
+      }
+    },
+    {
+      "state": "long-memo",
+      "expected": [
+        1024,
+        768
+      ],
+      "bodySW": 1024,
+      "drop": null,
+      "h": 768,
+      "search": {
+        "b": 768,
+        "h": 98,
+        "w": 1024,
+        "x": 0,
+        "y": 670
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1024,
+      "w": 1024,
+      "memo": {
+        "ch": 215,
+        "height": 215.0390625,
+        "overflow": "auto",
+        "sh": 2118
+      }
+    },
+    {
+      "state": "long-memo",
+      "expected": [
+        1440,
+        900
+      ],
+      "bodySW": 1440,
+      "drop": null,
+      "h": 900,
+      "search": {
+        "b": 900,
+        "h": 98,
+        "w": 1440,
+        "x": 0,
+        "y": 802
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1440,
+      "w": 1440,
+      "memo": {
+        "ch": 252,
+        "height": 252,
+        "overflow": "auto",
+        "sh": 2118
+      }
+    },
+    {
+      "state": "long-memo",
+      "expected": [
+        1920,
+        1080
+      ],
+      "bodySW": 1920,
+      "drop": null,
+      "h": 1080,
+      "search": {
+        "b": 1080,
+        "h": 98,
+        "w": 1920,
+        "x": 0,
+        "y": 982
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1920,
+      "w": 1920,
+      "memo": {
+        "ch": 260,
+        "height": 260,
+        "overflow": "auto",
+        "sh": 2118
+      }
+    },
+    {
+      "state": "long-memo",
+      "expected": [
+        844,
+        390
+      ],
+      "bodySW": 844,
+      "drop": null,
+      "h": 390,
+      "search": {
+        "b": 390,
+        "h": 98,
+        "w": 844,
+        "x": 0,
+        "y": 292
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 844,
+      "w": 844,
+      "memo": {
+        "ch": 109,
+        "height": 109.1953125,
+        "overflow": "auto",
+        "sh": 2118
+      }
+    }
+  ],
+  "sidebarAI": [
+    {
+      "state": "sidebar-ai",
+      "expected": [
+        320,
+        740
+      ],
+      "bodySW": 320,
+      "drop": null,
+      "h": 740,
+      "search": {
+        "b": 740,
+        "h": 74,
+        "w": 320,
+        "x": 0,
+        "y": 666
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 320,
+      "w": 320,
+      "panel": {
+        "b": 740,
+        "cw": 271,
+        "h": 740,
+        "sw": 271,
+        "w": 272,
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "state": "sidebar-ai",
+      "expected": [
+        375,
+        812
+      ],
+      "bodySW": 375,
+      "drop": null,
+      "h": 812,
+      "search": {
+        "b": 812,
+        "h": 74,
+        "w": 375,
+        "x": 0,
+        "y": 738
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 375,
+      "w": 375,
+      "panel": {
+        "b": 812,
+        "cw": 319,
+        "h": 812,
+        "sw": 319,
+        "w": 320,
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "state": "sidebar-ai",
+      "expected": [
+        390,
+        844
+      ],
+      "bodySW": 390,
+      "drop": null,
+      "h": 844,
+      "search": {
+        "b": 844,
+        "h": 74,
+        "w": 390,
+        "x": 0,
+        "y": 770
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 390,
+      "w": 390,
+      "panel": {
+        "b": 844,
+        "cw": 319,
+        "h": 844,
+        "sw": 319,
+        "w": 320,
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "state": "sidebar-ai",
+      "expected": [
+        768,
+        1024
+      ],
+      "bodySW": 768,
+      "drop": null,
+      "h": 1024,
+      "search": {
+        "b": 1024,
+        "h": 98,
+        "w": 768,
+        "x": 0,
+        "y": 926
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 768,
+      "w": 768,
+      "panel": {
+        "b": 1024,
+        "cw": 319,
+        "h": 1024,
+        "sw": 319,
+        "w": 320,
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "state": "sidebar-ai",
+      "expected": [
+        1024,
+        768
+      ],
+      "bodySW": 1024,
+      "drop": null,
+      "h": 768,
+      "search": {
+        "b": 768,
+        "h": 98,
+        "w": 1024,
+        "x": 0,
+        "y": 670
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1024,
+      "w": 1024,
+      "panel": {
+        "b": 768,
+        "cw": 319,
+        "h": 768,
+        "sw": 319,
+        "w": 320,
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "state": "sidebar-ai",
+      "expected": [
+        1440,
+        900
+      ],
+      "bodySW": 1440,
+      "drop": null,
+      "h": 900,
+      "search": {
+        "b": 900,
+        "h": 98,
+        "w": 1440,
+        "x": 0,
+        "y": 802
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1440,
+      "w": 1440,
+      "panel": {
+        "b": 900,
+        "cw": 319,
+        "h": 900,
+        "sw": 319,
+        "w": 320,
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "state": "sidebar-ai",
+      "expected": [
+        1920,
+        1080
+      ],
+      "bodySW": 1920,
+      "drop": null,
+      "h": 1080,
+      "search": {
+        "b": 1080,
+        "h": 98,
+        "w": 1920,
+        "x": 0,
+        "y": 982
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1920,
+      "w": 1920,
+      "panel": {
+        "b": 1080,
+        "cw": 319,
+        "h": 1080,
+        "sw": 319,
+        "w": 320,
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "state": "sidebar-ai",
+      "expected": [
+        844,
+        390
+      ],
+      "bodySW": 844,
+      "drop": null,
+      "h": 390,
+      "search": {
+        "b": 390,
+        "h": 98,
+        "w": 844,
+        "x": 0,
+        "y": 292
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 844,
+      "w": 844,
+      "panel": {
+        "b": 390,
+        "cw": 319,
+        "h": 390,
+        "sw": 319,
+        "w": 320,
+        "x": 0,
+        "y": 0
+      }
+    }
+  ],
+  "more": [
+    {
+      "state": "more",
+      "expected": [
+        320,
+        740
+      ],
+      "bodySW": 320,
+      "drop": null,
+      "h": 740,
+      "search": {
+        "b": 740,
+        "h": 74,
+        "w": 320,
+        "x": 0,
+        "y": 666
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 320,
+      "w": 320,
+      "menu": {
+        "b": 551,
+        "h": 491,
+        "overflow": "auto",
+        "w": 272,
+        "x": 36
+      }
+    },
+    {
+      "state": "more",
+      "expected": [
+        375,
+        812
+      ],
+      "bodySW": 375,
+      "drop": null,
+      "h": 812,
+      "search": {
+        "b": 812,
+        "h": 74,
+        "w": 375,
+        "x": 0,
+        "y": 738
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 375,
+      "w": 375,
+      "menu": {
+        "b": 551,
+        "h": 491,
+        "overflow": "auto",
+        "w": 272,
+        "x": 91
+      }
+    },
+    {
+      "state": "more",
+      "expected": [
+        390,
+        844
+      ],
+      "bodySW": 390,
+      "drop": null,
+      "h": 844,
+      "search": {
+        "b": 844,
+        "h": 74,
+        "w": 390,
+        "x": 0,
+        "y": 770
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 390,
+      "w": 390,
+      "menu": {
+        "b": 551,
+        "h": 491,
+        "overflow": "auto",
+        "w": 272,
+        "x": 106
+      }
+    },
+    {
+      "state": "more",
+      "expected": [
+        768,
+        1024
+      ],
+      "bodySW": 768,
+      "drop": null,
+      "h": 1024,
+      "search": {
+        "b": 1024,
+        "h": 98,
+        "w": 768,
+        "x": 0,
+        "y": 926
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 768,
+      "w": 768,
+      "menu": {
+        "b": 559,
+        "h": 491,
+        "overflow": "auto",
+        "w": 272,
+        "x": 476
+      }
+    },
+    {
+      "state": "more",
+      "expected": [
+        1024,
+        768
+      ],
+      "bodySW": 1024,
+      "drop": null,
+      "h": 768,
+      "search": {
+        "b": 768,
+        "h": 98,
+        "w": 1024,
+        "x": 0,
+        "y": 670
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1024,
+      "w": 1024,
+      "menu": {
+        "b": 559,
+        "h": 491,
+        "overflow": "auto",
+        "w": 272,
+        "x": 732
+      }
+    },
+    {
+      "state": "more",
+      "expected": [
+        1440,
+        900
+      ],
+      "bodySW": 1440,
+      "drop": null,
+      "h": 900,
+      "search": {
+        "b": 900,
+        "h": 98,
+        "w": 1440,
+        "x": 0,
+        "y": 802
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1440,
+      "w": 1440,
+      "menu": {
+        "b": 559,
+        "h": 491,
+        "overflow": "auto",
+        "w": 272,
+        "x": 1148
+      }
+    },
+    {
+      "state": "more",
+      "expected": [
+        1920,
+        1080
+      ],
+      "bodySW": 1920,
+      "drop": null,
+      "h": 1080,
+      "search": {
+        "b": 1080,
+        "h": 98,
+        "w": 1920,
+        "x": 0,
+        "y": 982
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 1920,
+      "w": 1920,
+      "menu": {
+        "b": 559,
+        "h": 491,
+        "overflow": "auto",
+        "w": 272,
+        "x": 1628
+      }
+    },
+    {
+      "state": "more",
+      "expected": [
+        844,
+        390
+      ],
+      "bodySW": 844,
+      "drop": null,
+      "h": 390,
+      "search": {
+        "b": 390,
+        "h": 98,
+        "w": 844,
+        "x": 0,
+        "y": 292
+      },
+      "smallControls": [],
+      "smallInputs": [],
+      "sw": 844,
+      "w": 844,
+      "menu": {
+        "b": 341,
+        "h": 273,
+        "overflow": "auto",
+        "w": 272,
+        "x": 552
+      }
+    }
+  ]
+}

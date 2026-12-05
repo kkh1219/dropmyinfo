@@ -1,0 +1,43 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run src/features/home/Sketch.test.tsx
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/features/home/Sketch.test.tsx (6 tests | 1 failed) 151ms
+   ✓ 스케치의 사이드바·캘린더·더보기 아이콘을 제공한다 60ms
+   ✓ 사이드바를 열어 자료와 AI 상태 탭을 사용하고 미제공 잔여량을 숫자로 꾸미지 않는다 24ms
+   ✓ 텍스트 드롭도 저장 API로 전달하며 성공 응답까지 입력을 보존한다 9ms
+   ✓ 메모 입력은 최대 높이 이후 내부 스크롤하고 하단 검색창과 분리된다 9ms
+   ✓ 트리에서 실제 자료를 열면 사이드바를 닫는다 33ms
+   × hover 미리보기는 열기 아이콘을 덮는 고정 패널과 구별한다 15ms
+     → expected false to be true // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/home/Sketch.test.tsx > hover 미리보기는 열기 아이콘을 덮는 고정 패널과 구별한다
+AssertionError: expected false to be true // Object.is equality
+
+- Expected
++ Received
+
+- true
++ false
+
+ ❯ src/features/home/Sketch.test.tsx:153:47
+    151|   fireEvent.pointerEnter(trigger.parentElement!, { pointerType: 'mouse…
+    152|   const panel = await screen.findByRole('complementary', { name: '나의 자…
+    153|   expect(panel.classList.contains('is-peek')).toBe(true);
+       |                                               ^
+    154|   fireEvent.click(trigger);
+    155|   expect(panel.classList.contains('is-peek')).toBe(false);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 5 passed (6)
+   Start at  01:35:28
+   Duration  573ms (transform 91ms, setup 0ms, collect 184ms, tests 151ms, environment 110ms, prepare 24ms)
+

@@ -1,0 +1,11 @@
+{
+  "environment": "isolated dropmyinfo_test DB",
+  "search": "브랜드 사례",
+  "searchModeObserved": "의미·본문 검색",
+  "aiContinuationObserved": "disabled until subscription verification",
+  "uploadedFile": "dropmyinfo-design-check.txt",
+  "storageReceiptObserved": "원본 저장 완료",
+  "readerUrl": "http://127.0.0.1:8766/#/reader/a09c0a22-5a57-40fb-a62a-48f0a927fa44",
+  "originalTextObserved": "Design Craft 디자인 검증용 원본입니다.\n파일을 저장한 뒤 검색과 원문 열람을 확인합니다.",
+  "consoleErrors": []
+}

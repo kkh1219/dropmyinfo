@@ -1,0 +1,31 @@
+{
+  "source": "/Users/kimkyunghan/Downloads/gecko-manual-07-tail-bones.blend",
+  "output": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/meshy-rig-review-2026-12-05/gecko-manual-08-tail-structure-fixed.blend",
+  "failure_reproduced": {
+    "missing_head": true,
+    "tail01_parent": "mixamorig:Neck",
+    "head_top_parent": "Tail.01",
+    "unused_bone": true
+  },
+  "body_bones_restored": 24,
+  "tail_bones": 9,
+  "total_bones": 33,
+  "source_preserved_sha256": "ec9dfa98722fe59d277e0dfca6ccac8b4a8da5f05152f4210e56e61a8faacd89",
+  "unchanged_mesh": {
+    "positions": true,
+    "triangles": true,
+    "uv": true,
+    "normals": true
+  },
+  "original_body_weight_max_difference": 0.0,
+  "neutral_surface_max_error_m": 0.0,
+  "tail_placement_max_error_local": 0,
+  "tail01_x10_test": {
+    "body_bone_matrix_max_motion": 0.0,
+    "head_skin_max_motion_m": 0.0,
+    "tail09_joint_motion_m": 0.08759043497762597
+  },
+  "tail_skin_binding": "NOT YET ASSIGNED; tail bone test only",
+  "wrinkle_polish": "deferred for grouped review as requested",
+  "application_changes": false
+}

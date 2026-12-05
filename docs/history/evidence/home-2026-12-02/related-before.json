@@ -1,0 +1,286 @@
+[
+  {
+    "screen": "login",
+    "expected": {
+      "width": 320,
+      "height": 740
+    },
+    "fonts": [
+      {
+        "label": "",
+        "size": 16
+      }
+    ],
+    "height": 740,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 320,
+    "small": [],
+    "width": 320
+  },
+  {
+    "screen": "login",
+    "expected": {
+      "width": 390,
+      "height": 844
+    },
+    "fonts": [
+      {
+        "label": "",
+        "size": 16
+      }
+    ],
+    "height": 844,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 390,
+    "small": [],
+    "width": 390
+  },
+  {
+    "screen": "login",
+    "expected": {
+      "width": 768,
+      "height": 1024
+    },
+    "fonts": [
+      {
+        "label": "",
+        "size": 16
+      }
+    ],
+    "height": 1024,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 768,
+    "small": [],
+    "width": 768
+  },
+  {
+    "screen": "login",
+    "expected": {
+      "width": 1024,
+      "height": 768
+    },
+    "fonts": [
+      {
+        "label": "",
+        "size": 14
+      }
+    ],
+    "height": 768,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 1024,
+    "small": [],
+    "width": 1024
+  },
+  {
+    "screen": "login",
+    "expected": {
+      "width": 1440,
+      "height": 900
+    },
+    "fonts": [
+      {
+        "label": "",
+        "size": 14
+      }
+    ],
+    "height": 900,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 1440,
+    "small": [],
+    "width": 1440
+  },
+  {
+    "screen": "login",
+    "expected": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fonts": [
+      {
+        "label": "",
+        "size": 14
+      }
+    ],
+    "height": 1080,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 1920,
+    "small": [],
+    "width": 1920
+  },
+  {
+    "screen": "login",
+    "expected": {
+      "width": 844,
+      "height": 390
+    },
+    "fonts": [
+      {
+        "label": "",
+        "size": 16
+      }
+    ],
+    "height": 390,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 844,
+    "small": [],
+    "width": 844
+  },
+  {
+    "screen": "ask",
+    "expected": {
+      "width": 320,
+      "height": 740
+    },
+    "fonts": [
+      {
+        "label": "자료에 질문",
+        "size": 16
+      }
+    ],
+    "height": 740,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 320,
+    "small": [],
+    "width": 320
+  },
+  {
+    "screen": "ask",
+    "expected": {
+      "width": 390,
+      "height": 844
+    },
+    "fonts": [
+      {
+        "label": "자료에 질문",
+        "size": 16
+      }
+    ],
+    "height": 844,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 390,
+    "small": [],
+    "width": 390
+  },
+  {
+    "screen": "ask",
+    "expected": {
+      "width": 768,
+      "height": 1024
+    },
+    "fonts": [
+      {
+        "label": "자료에 질문",
+        "size": 16
+      }
+    ],
+    "height": 1024,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 768,
+    "small": [],
+    "width": 768
+  },
+  {
+    "screen": "ask",
+    "expected": {
+      "width": 1024,
+      "height": 768
+    },
+    "fonts": [
+      {
+        "label": "자료에 질문",
+        "size": 15.04
+      }
+    ],
+    "height": 768,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 1024,
+    "small": [
+      {
+        "h": 23.6953125,
+        "label": "연결 상태 보기 ↗",
+        "w": 106.5703125
+      }
+    ],
+    "width": 1024
+  },
+  {
+    "screen": "ask",
+    "expected": {
+      "width": 1440,
+      "height": 900
+    },
+    "fonts": [
+      {
+        "label": "자료에 질문",
+        "size": 15.04
+      }
+    ],
+    "height": 900,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 1440,
+    "small": [
+      {
+        "h": 23.6953125,
+        "label": "연결 상태 보기 ↗",
+        "w": 106.5703125
+      }
+    ],
+    "width": 1440
+  },
+  {
+    "screen": "ask",
+    "expected": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fonts": [
+      {
+        "label": "자료에 질문",
+        "size": 15.04
+      }
+    ],
+    "height": 1080,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 1920,
+    "small": [
+      {
+        "h": 23.6953125,
+        "label": "연결 상태 보기 ↗",
+        "w": 106.5703125
+      }
+    ],
+    "width": 1920
+  },
+  {
+    "screen": "ask",
+    "expected": {
+      "width": 844,
+      "height": 390
+    },
+    "fonts": [
+      {
+        "label": "자료에 질문",
+        "size": 16
+      }
+    ],
+    "height": 390,
+    "overflow": false,
+    "panels": [],
+    "scrollWidth": 844,
+    "small": [],
+    "width": 844
+  }
+]

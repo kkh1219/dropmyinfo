@@ -1,0 +1,26 @@
+{
+  "jaw": {
+    "movement": 0.15602131188340973,
+    "unrelated_body_drift": 0.0
+  },
+  "eye.L": {
+    "movement": 0.07458466671824761,
+    "unrelated_body_drift": 0.0
+  },
+  "arm.L": {
+    "movement": 0.12739937827375303,
+    "unrelated_body_drift": 0.0
+  },
+  "tail.spin": {
+    "movement": 0.2641420156530914,
+    "unrelated_body_drift": 0.0
+  },
+  "tongue": {
+    "extension_movement": 0.9483177241402286,
+    "unrelated_body_drift": 0
+  },
+  "full_tail_spin": {
+    "sampled_angles": 5,
+    "unrelated_body_drift": 0
+  }
+}

@@ -1,5 +1,13 @@
 # dropmyinfo 개발 인계 — 2026-12-05
 
+## 최신 작업 — 2026-12-06 Git 중간 점검과 Meshy 캐릭터
+
+이 항목은 아래 과거 캐릭터 상태보다 우선한다. 개발 이력은 `docs/history/README.md`, 회고는 `docs/history/DEVELOPMENT_LOG.md`를 확인한다. 첫 실제 Git 커밋은 `da48531`이며 이전 날짜의 커밋을 만들어내지 않았다. 원격 업로드는 연결/원격 HEAD 확인 후에만 완료로 표시한다.
+
+현재 사용자가 승인한 캐릭터는 Meshy A 자세 기반 `assets/mascot/checkpoints/gecko-14-round-iris.blend`다. 꼬리 9개 뼈·몸 뼈 복구·UV 경계 웨이트·별도 구체 눈알·원형 홍채 복원을 거쳤다. 예전 22관절/붙은 팔/직선 입 시안은 승인 모델이 아니다. 다음 입·혀 파일은 별도 검토본으로 보관하며 현재 홈 확인 페이지의 예전 모델과 혼동하지 않는다. 잔주름·눈꺼풀 경계 미관은 구조 확정 후 모아서 다듬기로 했다.
+
+이번 서버 시험 180 passed/5 skipped/1 deselected, 화면 88 passed, 프런트엔드 빌드 통과. 서버 시험은 별도 임시 DB로 실행했고 운영 DB 초기화·운영 배포·추가 AI 호출은 하지 않았다. 현재 변경은 모델/기록뿐이므로 새 UI의 반응형 검증 대상은 없다. 웹 연결 시 RWD-001을 다시 검증한다.
+
 ## 최신 캐릭터 동작 작업본 — MASCOT-002
 
 이전 MASCOT-001보다 최신이다. 원본/기본 리깅은 보존하고 assets/mascot/work/mascot-articulated.blend 및 export/mascot-articulated.glb를 별도로 만들었다. 22개 관절과 입 안쪽/혀 확장/눈동자/분리된 팔/꼬리 회전 시험이 있다. /review/mascot-model.html?asset=articulated에서 각 동작을 확인한다. 원본 얼굴·발·꼬리는 유지했고 붙은 팔·가슴 접촉 표면은 재구성했다. 이 영역까지 원본과 완전히 같다고 설명하지 않는다. 접합부 미관/극단 자세 다듬기 및 실제 저장·AI 상태 연결은 남아 있으므로 최종 운영 통합 완료가 아니다. Meshy 생성/업로드/크레딧 소비와 실제 AI 호출은 없고 운영 Docker는 바꾸지 않았다. 프런트엔드88개, 홈RWD176개, 캐릭터 화면35개 크기/상태 + 실제 동작·감소 모션·시선 추적 시험 및 Blender 변위를 확인했다. 정의/결과: docs/features/mascot-articulation.md, docs/reviews/2026-12-05/mascot-articulation.md.

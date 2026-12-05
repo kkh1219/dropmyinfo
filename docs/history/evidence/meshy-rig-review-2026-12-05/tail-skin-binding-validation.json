@@ -1,0 +1,37 @@
+{
+  "source": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/meshy-rig-review-2026-12-05/gecko-manual-08-tail-structure-fixed.blend",
+  "output": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/meshy-rig-review-2026-12-05/gecko-manual-09-tail-skin-review.blend",
+  "unbound_failure_tail_motion_m": 0.0,
+  "newly_bound_vertices": 15242,
+  "original_mesh_positions_faces_uv_normals_unchanged": true,
+  "neutral_surface_max_error_m": 1.1920928955078125e-07,
+  "body_and_head_weights_preserved": true,
+  "seam_weight_mismatches": 0,
+  "max_influences_in_new_tail": 4,
+  "pose_tests": [
+    {
+      "bone": "Tail.01",
+      "global_x_degrees": 10,
+      "tail_max_motion_m": 0.10175769031047821,
+      "head_max_motion_m": 0.0,
+      "front_body_max_motion_m": 0.0
+    },
+    {
+      "bone": "Tail.04",
+      "global_x_degrees": 8,
+      "tail_max_motion_m": 0.05034489557147026,
+      "head_max_motion_m": 0.0,
+      "front_body_max_motion_m": 0.0
+    },
+    {
+      "bone": "Tail.07",
+      "global_x_degrees": 10,
+      "tail_max_motion_m": 0.01894572004675865,
+      "head_max_motion_m": 0.0,
+      "front_body_max_motion_m": 0.0
+    }
+  ],
+  "head_z15_far_tail_motion_m": 0.0,
+  "source_sha256_preserved": "ed0fcebb7054b4b23b017bdf7dda9f99b1ebae44b199dee8857297ce743c8281",
+  "remaining": "visual motion review, full rotation animation, facial controls and grouped wrinkle polish; no app integration"
+}

@@ -1,0 +1,13 @@
+...........F
+=================================== FAILURES ===================================
+_________ test_cancelled_answer_cannot_be_published_by_late_completion _________
+tests/test_ai.py:109: in test_cancelled_answer_cannot_be_published_by_late_completion
+    assert m.repo.kv_get('answer-result:'+r['id'])['state']=='CANCELLED'
+E   AssertionError: assert 'READY' == 'CANCELLED'
+E     
+E     - CANCELLED
+E     + READY
+=========================== short test summary info ============================
+FAILED tests/test_ai.py::test_cancelled_answer_cannot_be_published_by_late_completion
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 11 passed in 1.99s

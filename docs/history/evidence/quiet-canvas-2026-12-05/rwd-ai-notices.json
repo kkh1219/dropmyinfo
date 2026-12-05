@@ -1,0 +1,2354 @@
+[
+  {
+    "state": "RUNNING",
+    "expected": [
+      320,
+      740
+    ],
+    "blank": {
+      "b": 654,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 456,
+      "icons": 0,
+      "text": "",
+      "w": 288,
+      "x": 16,
+      "y": 198
+    },
+    "h": 740,
+    "notice": {
+      "b": 64,
+      "cw": 236,
+      "h": 56,
+      "position": "fixed",
+      "sw": 236,
+      "text": "AI 요약·분류를 시작했습니다.",
+      "w": 235.6796875,
+      "x": 42.16015625,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 740,
+      "h": 74,
+      "w": 320,
+      "x": 0,
+      "y": 666
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 666,
+      "h": 480,
+      "w": 288,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 320,
+    "w": 320
+  },
+  {
+    "state": "RUNNING",
+    "expected": [
+      375,
+      812
+    ],
+    "blank": {
+      "b": 726,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 528,
+      "icons": 0,
+      "text": "",
+      "w": 343,
+      "x": 16,
+      "y": 198
+    },
+    "h": 812,
+    "notice": {
+      "b": 64,
+      "cw": 236,
+      "h": 56,
+      "position": "fixed",
+      "sw": 236,
+      "text": "AI 요약·분류를 시작했습니다.",
+      "w": 235.6796875,
+      "x": 69.66015625,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 812,
+      "h": 74,
+      "w": 375,
+      "x": 0,
+      "y": 738
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 738,
+      "h": 552,
+      "w": 343,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 375,
+    "w": 375
+  },
+  {
+    "state": "RUNNING",
+    "expected": [
+      390,
+      844
+    ],
+    "blank": {
+      "b": 758,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 560,
+      "icons": 0,
+      "text": "",
+      "w": 358,
+      "x": 16,
+      "y": 198
+    },
+    "h": 844,
+    "notice": {
+      "b": 64,
+      "cw": 236,
+      "h": 56,
+      "position": "fixed",
+      "sw": 236,
+      "text": "AI 요약·분류를 시작했습니다.",
+      "w": 235.6796875,
+      "x": 77.16015625,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 844,
+      "h": 74,
+      "w": 390,
+      "x": 0,
+      "y": 770
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 770,
+      "h": 584,
+      "w": 358,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 390,
+    "w": 390
+  },
+  {
+    "state": "RUNNING",
+    "expected": [
+      768,
+      1024
+    ],
+    "blank": {
+      "b": 910,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 752,
+      "icons": 0,
+      "text": "",
+      "w": 720,
+      "x": 24,
+      "y": 158
+    },
+    "h": 1024,
+    "notice": {
+      "b": 64,
+      "cw": 236,
+      "h": 56,
+      "position": "fixed",
+      "sw": 236,
+      "text": "AI 요약·분류를 시작했습니다.",
+      "w": 235.6796875,
+      "x": 266.16015625,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 1024,
+      "h": 98,
+      "w": 768,
+      "x": 0,
+      "y": 926
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 926,
+      "h": 784,
+      "w": 720,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 768,
+    "w": 768
+  },
+  {
+    "state": "RUNNING",
+    "expected": [
+      1024,
+      768
+    ],
+    "blank": {
+      "b": 654,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 496,
+      "icons": 0,
+      "text": "",
+      "w": 976,
+      "x": 24,
+      "y": 158
+    },
+    "h": 768,
+    "notice": {
+      "b": 64,
+      "cw": 236,
+      "h": 56,
+      "position": "fixed",
+      "sw": 236,
+      "text": "AI 요약·분류를 시작했습니다.",
+      "w": 235.6796875,
+      "x": 394.16015625,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 768,
+      "h": 98,
+      "w": 1024,
+      "x": 0,
+      "y": 670
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 670,
+      "h": 528,
+      "w": 976,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 1024,
+    "w": 1024
+  },
+  {
+    "state": "RUNNING",
+    "expected": [
+      1440,
+      900
+    ],
+    "blank": {
+      "b": 786,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 628,
+      "icons": 0,
+      "text": "",
+      "w": 1040,
+      "x": 200,
+      "y": 158
+    },
+    "h": 900,
+    "notice": {
+      "b": 64,
+      "cw": 236,
+      "h": 56,
+      "position": "fixed",
+      "sw": 236,
+      "text": "AI 요약·분류를 시작했습니다.",
+      "w": 235.6796875,
+      "x": 602.16015625,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 900,
+      "h": 98,
+      "w": 1440,
+      "x": 0,
+      "y": 802
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 802,
+      "h": 660,
+      "w": 1040,
+      "x": 200,
+      "y": 142
+    },
+    "sw": 1440,
+    "w": 1440
+  },
+  {
+    "state": "RUNNING",
+    "expected": [
+      1920,
+      1080
+    ],
+    "blank": {
+      "b": 966,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 808,
+      "icons": 0,
+      "text": "",
+      "w": 1040,
+      "x": 440,
+      "y": 158
+    },
+    "h": 1080,
+    "notice": {
+      "b": 64,
+      "cw": 236,
+      "h": 56,
+      "position": "fixed",
+      "sw": 236,
+      "text": "AI 요약·분류를 시작했습니다.",
+      "w": 235.6796875,
+      "x": 842.16015625,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 1080,
+      "h": 98,
+      "w": 1920,
+      "x": 0,
+      "y": 982
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 982,
+      "h": 840,
+      "w": 1040,
+      "x": 440,
+      "y": 142
+    },
+    "sw": 1920,
+    "w": 1920
+  },
+  {
+    "state": "RUNNING",
+    "expected": [
+      844,
+      390
+    ],
+    "blank": {
+      "b": 276,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 118,
+      "icons": 0,
+      "text": "",
+      "w": 796,
+      "x": 24,
+      "y": 158
+    },
+    "h": 390,
+    "notice": {
+      "b": 64,
+      "cw": 236,
+      "h": 56,
+      "position": "fixed",
+      "sw": 236,
+      "text": "AI 요약·분류를 시작했습니다.",
+      "w": 235.6796875,
+      "x": 304.16015625,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 390,
+      "h": 98,
+      "w": 844,
+      "x": 0,
+      "y": 292
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 292,
+      "h": 150,
+      "w": 796,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 844,
+    "w": 844
+  },
+  {
+    "state": "READY",
+    "expected": [
+      320,
+      740
+    ],
+    "blank": {
+      "b": 654,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 456,
+      "icons": 0,
+      "text": "",
+      "w": 288,
+      "x": 16,
+      "y": 198
+    },
+    "h": 740,
+    "notice": {
+      "b": 64,
+      "cw": 248,
+      "h": 56,
+      "position": "fixed",
+      "sw": 248,
+      "text": "AI 요약·분류가 완료되었습니다.",
+      "w": 247.7890625,
+      "x": 36.10546875,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 740,
+      "h": 74,
+      "w": 320,
+      "x": 0,
+      "y": 666
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 666,
+      "h": 480,
+      "w": 288,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 320,
+    "w": 320
+  },
+  {
+    "state": "READY",
+    "expected": [
+      375,
+      812
+    ],
+    "blank": {
+      "b": 726,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 528,
+      "icons": 0,
+      "text": "",
+      "w": 343,
+      "x": 16,
+      "y": 198
+    },
+    "h": 812,
+    "notice": {
+      "b": 64,
+      "cw": 248,
+      "h": 56,
+      "position": "fixed",
+      "sw": 248,
+      "text": "AI 요약·분류가 완료되었습니다.",
+      "w": 247.7890625,
+      "x": 63.60546875,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 812,
+      "h": 74,
+      "w": 375,
+      "x": 0,
+      "y": 738
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 738,
+      "h": 552,
+      "w": 343,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 375,
+    "w": 375
+  },
+  {
+    "state": "READY",
+    "expected": [
+      390,
+      844
+    ],
+    "blank": {
+      "b": 758,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 560,
+      "icons": 0,
+      "text": "",
+      "w": 358,
+      "x": 16,
+      "y": 198
+    },
+    "h": 844,
+    "notice": {
+      "b": 64,
+      "cw": 248,
+      "h": 56,
+      "position": "fixed",
+      "sw": 248,
+      "text": "AI 요약·분류가 완료되었습니다.",
+      "w": 247.7890625,
+      "x": 71.10546875,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 844,
+      "h": 74,
+      "w": 390,
+      "x": 0,
+      "y": 770
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 770,
+      "h": 584,
+      "w": 358,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 390,
+    "w": 390
+  },
+  {
+    "state": "READY",
+    "expected": [
+      768,
+      1024
+    ],
+    "blank": {
+      "b": 910,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 752,
+      "icons": 0,
+      "text": "",
+      "w": 720,
+      "x": 24,
+      "y": 158
+    },
+    "h": 1024,
+    "notice": {
+      "b": 64,
+      "cw": 248,
+      "h": 56,
+      "position": "fixed",
+      "sw": 248,
+      "text": "AI 요약·분류가 완료되었습니다.",
+      "w": 247.7890625,
+      "x": 260.10546875,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 1024,
+      "h": 98,
+      "w": 768,
+      "x": 0,
+      "y": 926
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 926,
+      "h": 784,
+      "w": 720,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 768,
+    "w": 768
+  },
+  {
+    "state": "READY",
+    "expected": [
+      1024,
+      768
+    ],
+    "blank": {
+      "b": 654,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 496,
+      "icons": 0,
+      "text": "",
+      "w": 976,
+      "x": 24,
+      "y": 158
+    },
+    "h": 768,
+    "notice": {
+      "b": 64,
+      "cw": 248,
+      "h": 56,
+      "position": "fixed",
+      "sw": 248,
+      "text": "AI 요약·분류가 완료되었습니다.",
+      "w": 247.7890625,
+      "x": 388.10546875,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 768,
+      "h": 98,
+      "w": 1024,
+      "x": 0,
+      "y": 670
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 670,
+      "h": 528,
+      "w": 976,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 1024,
+    "w": 1024
+  },
+  {
+    "state": "READY",
+    "expected": [
+      1440,
+      900
+    ],
+    "blank": {
+      "b": 786,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 628,
+      "icons": 0,
+      "text": "",
+      "w": 1040,
+      "x": 200,
+      "y": 158
+    },
+    "h": 900,
+    "notice": {
+      "b": 64,
+      "cw": 248,
+      "h": 56,
+      "position": "fixed",
+      "sw": 248,
+      "text": "AI 요약·분류가 완료되었습니다.",
+      "w": 247.7890625,
+      "x": 596.10546875,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 900,
+      "h": 98,
+      "w": 1440,
+      "x": 0,
+      "y": 802
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 802,
+      "h": 660,
+      "w": 1040,
+      "x": 200,
+      "y": 142
+    },
+    "sw": 1440,
+    "w": 1440
+  },
+  {
+    "state": "READY",
+    "expected": [
+      1920,
+      1080
+    ],
+    "blank": {
+      "b": 966,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 808,
+      "icons": 0,
+      "text": "",
+      "w": 1040,
+      "x": 440,
+      "y": 158
+    },
+    "h": 1080,
+    "notice": {
+      "b": 64,
+      "cw": 248,
+      "h": 56,
+      "position": "fixed",
+      "sw": 248,
+      "text": "AI 요약·분류가 완료되었습니다.",
+      "w": 247.7890625,
+      "x": 836.10546875,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 1080,
+      "h": 98,
+      "w": 1920,
+      "x": 0,
+      "y": 982
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 982,
+      "h": 840,
+      "w": 1040,
+      "x": 440,
+      "y": 142
+    },
+    "sw": 1920,
+    "w": 1920
+  },
+  {
+    "state": "READY",
+    "expected": [
+      844,
+      390
+    ],
+    "blank": {
+      "b": 276,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 118,
+      "icons": 0,
+      "text": "",
+      "w": 796,
+      "x": 24,
+      "y": 158
+    },
+    "h": 390,
+    "notice": {
+      "b": 64,
+      "cw": 248,
+      "h": 56,
+      "position": "fixed",
+      "sw": 248,
+      "text": "AI 요약·분류가 완료되었습니다.",
+      "w": 247.7890625,
+      "x": 298.10546875,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 390,
+      "h": 98,
+      "w": 844,
+      "x": 0,
+      "y": 292
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 292,
+      "h": 150,
+      "w": 796,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 844,
+    "w": 844
+  },
+  {
+    "state": "FAILED",
+    "expected": [
+      320,
+      740
+    ],
+    "blank": {
+      "b": 654,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 456,
+      "icons": 0,
+      "text": "",
+      "w": 288,
+      "x": 16,
+      "y": 198
+    },
+    "h": 740,
+    "notice": {
+      "b": 65.5,
+      "cw": 296,
+      "h": 57.5,
+      "position": "fixed",
+      "sw": 296,
+      "text": "AI 요약·분류에 실패했습니다. 처리 현황에서 확인하세요.",
+      "w": 296,
+      "x": 12,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 740,
+      "h": 74,
+      "w": 320,
+      "x": 0,
+      "y": 666
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 666,
+      "h": 480,
+      "w": 288,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 320,
+    "w": 320
+  },
+  {
+    "state": "FAILED",
+    "expected": [
+      375,
+      812
+    ],
+    "blank": {
+      "b": 726,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 528,
+      "icons": 0,
+      "text": "",
+      "w": 343,
+      "x": 16,
+      "y": 198
+    },
+    "h": 812,
+    "notice": {
+      "b": 65.5,
+      "cw": 351,
+      "h": 57.5,
+      "position": "fixed",
+      "sw": 351,
+      "text": "AI 요약·분류에 실패했습니다. 처리 현황에서 확인하세요.",
+      "w": 351,
+      "x": 12,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 812,
+      "h": 74,
+      "w": 375,
+      "x": 0,
+      "y": 738
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 738,
+      "h": 552,
+      "w": 343,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 375,
+    "w": 375
+  },
+  {
+    "state": "FAILED",
+    "expected": [
+      390,
+      844
+    ],
+    "blank": {
+      "b": 758,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 560,
+      "icons": 0,
+      "text": "",
+      "w": 358,
+      "x": 16,
+      "y": 198
+    },
+    "h": 844,
+    "notice": {
+      "b": 65.5,
+      "cw": 366,
+      "h": 57.5,
+      "position": "fixed",
+      "sw": 366,
+      "text": "AI 요약·분류에 실패했습니다. 처리 현황에서 확인하세요.",
+      "w": 366,
+      "x": 12,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 844,
+      "h": 74,
+      "w": 390,
+      "x": 0,
+      "y": 770
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 770,
+      "h": 584,
+      "w": 358,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 390,
+    "w": 390
+  },
+  {
+    "state": "FAILED",
+    "expected": [
+      768,
+      1024
+    ],
+    "blank": {
+      "b": 910,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 752,
+      "icons": 0,
+      "text": "",
+      "w": 720,
+      "x": 24,
+      "y": 158
+    },
+    "h": 1024,
+    "notice": {
+      "b": 64,
+      "cw": 384,
+      "h": 56,
+      "position": "fixed",
+      "sw": 384,
+      "text": "AI 요약·분류에 실패했습니다. 처리 현황에서 확인하세요.",
+      "w": 384.2578125,
+      "x": 191.87109375,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 1024,
+      "h": 98,
+      "w": 768,
+      "x": 0,
+      "y": 926
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 926,
+      "h": 784,
+      "w": 720,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 768,
+    "w": 768
+  },
+  {
+    "state": "FAILED",
+    "expected": [
+      1024,
+      768
+    ],
+    "blank": {
+      "b": 654,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 496,
+      "icons": 0,
+      "text": "",
+      "w": 976,
+      "x": 24,
+      "y": 158
+    },
+    "h": 768,
+    "notice": {
+      "b": 64,
+      "cw": 384,
+      "h": 56,
+      "position": "fixed",
+      "sw": 384,
+      "text": "AI 요약·분류에 실패했습니다. 처리 현황에서 확인하세요.",
+      "w": 384.2578125,
+      "x": 319.87109375,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 768,
+      "h": 98,
+      "w": 1024,
+      "x": 0,
+      "y": 670
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 670,
+      "h": 528,
+      "w": 976,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 1024,
+    "w": 1024
+  },
+  {
+    "state": "FAILED",
+    "expected": [
+      1440,
+      900
+    ],
+    "blank": {
+      "b": 786,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 628,
+      "icons": 0,
+      "text": "",
+      "w": 1040,
+      "x": 200,
+      "y": 158
+    },
+    "h": 900,
+    "notice": {
+      "b": 64,
+      "cw": 384,
+      "h": 56,
+      "position": "fixed",
+      "sw": 384,
+      "text": "AI 요약·분류에 실패했습니다. 처리 현황에서 확인하세요.",
+      "w": 384.2578125,
+      "x": 527.87109375,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 900,
+      "h": 98,
+      "w": 1440,
+      "x": 0,
+      "y": 802
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 802,
+      "h": 660,
+      "w": 1040,
+      "x": 200,
+      "y": 142
+    },
+    "sw": 1440,
+    "w": 1440
+  },
+  {
+    "state": "FAILED",
+    "expected": [
+      1920,
+      1080
+    ],
+    "blank": {
+      "b": 966,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 808,
+      "icons": 0,
+      "text": "",
+      "w": 1040,
+      "x": 440,
+      "y": 158
+    },
+    "h": 1080,
+    "notice": {
+      "b": 64,
+      "cw": 384,
+      "h": 56,
+      "position": "fixed",
+      "sw": 384,
+      "text": "AI 요약·분류에 실패했습니다. 처리 현황에서 확인하세요.",
+      "w": 384.2578125,
+      "x": 767.87109375,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 1080,
+      "h": 98,
+      "w": 1920,
+      "x": 0,
+      "y": 982
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 982,
+      "h": 840,
+      "w": 1040,
+      "x": 440,
+      "y": 142
+    },
+    "sw": 1920,
+    "w": 1920
+  },
+  {
+    "state": "FAILED",
+    "expected": [
+      844,
+      390
+    ],
+    "blank": {
+      "b": 276,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 118,
+      "icons": 0,
+      "text": "",
+      "w": 796,
+      "x": 24,
+      "y": 158
+    },
+    "h": 390,
+    "notice": {
+      "b": 64,
+      "cw": 384,
+      "h": 56,
+      "position": "fixed",
+      "sw": 384,
+      "text": "AI 요약·분류에 실패했습니다. 처리 현황에서 확인하세요.",
+      "w": 384.2578125,
+      "x": 229.87109375,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 390,
+      "h": 98,
+      "w": 844,
+      "x": 0,
+      "y": 292
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 292,
+      "h": 150,
+      "w": 796,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 844,
+    "w": 844
+  },
+  {
+    "state": "WAITING_AUTH",
+    "expected": [
+      320,
+      740
+    ],
+    "blank": {
+      "b": 654,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 456,
+      "icons": 0,
+      "text": "",
+      "w": 288,
+      "x": 16,
+      "y": 198
+    },
+    "h": 740,
+    "notice": {
+      "b": 65.5,
+      "cw": 296,
+      "h": 57.5,
+      "position": "fixed",
+      "sw": 296,
+      "text": "AI 요약·분류 대기 · ChatGPT 연결이 필요합니다.",
+      "w": 296,
+      "x": 12,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 740,
+      "h": 74,
+      "w": 320,
+      "x": 0,
+      "y": 666
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 666,
+      "h": 480,
+      "w": 288,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 320,
+    "w": 320
+  },
+  {
+    "state": "WAITING_AUTH",
+    "expected": [
+      375,
+      812
+    ],
+    "blank": {
+      "b": 726,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 528,
+      "icons": 0,
+      "text": "",
+      "w": 343,
+      "x": 16,
+      "y": 198
+    },
+    "h": 812,
+    "notice": {
+      "b": 64,
+      "cw": 349,
+      "h": 56,
+      "position": "fixed",
+      "sw": 349,
+      "text": "AI 요약·분류 대기 · ChatGPT 연결이 필요합니다.",
+      "w": 349.3984375,
+      "x": 12.80078125,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 812,
+      "h": 74,
+      "w": 375,
+      "x": 0,
+      "y": 738
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 738,
+      "h": 552,
+      "w": 343,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 375,
+    "w": 375
+  },
+  {
+    "state": "WAITING_AUTH",
+    "expected": [
+      390,
+      844
+    ],
+    "blank": {
+      "b": 758,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 560,
+      "icons": 0,
+      "text": "",
+      "w": 358,
+      "x": 16,
+      "y": 198
+    },
+    "h": 844,
+    "notice": {
+      "b": 64,
+      "cw": 349,
+      "h": 56,
+      "position": "fixed",
+      "sw": 349,
+      "text": "AI 요약·분류 대기 · ChatGPT 연결이 필요합니다.",
+      "w": 349.3984375,
+      "x": 20.30078125,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 844,
+      "h": 74,
+      "w": 390,
+      "x": 0,
+      "y": 770
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 770,
+      "h": 584,
+      "w": 358,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 390,
+    "w": 390
+  },
+  {
+    "state": "WAITING_AUTH",
+    "expected": [
+      768,
+      1024
+    ],
+    "blank": {
+      "b": 910,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 752,
+      "icons": 0,
+      "text": "",
+      "w": 720,
+      "x": 24,
+      "y": 158
+    },
+    "h": 1024,
+    "notice": {
+      "b": 64,
+      "cw": 349,
+      "h": 56,
+      "position": "fixed",
+      "sw": 349,
+      "text": "AI 요약·분류 대기 · ChatGPT 연결이 필요합니다.",
+      "w": 349.3984375,
+      "x": 209.30078125,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 1024,
+      "h": 98,
+      "w": 768,
+      "x": 0,
+      "y": 926
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 926,
+      "h": 784,
+      "w": 720,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 768,
+    "w": 768
+  },
+  {
+    "state": "WAITING_AUTH",
+    "expected": [
+      1024,
+      768
+    ],
+    "blank": {
+      "b": 654,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 496,
+      "icons": 0,
+      "text": "",
+      "w": 976,
+      "x": 24,
+      "y": 158
+    },
+    "h": 768,
+    "notice": {
+      "b": 64,
+      "cw": 349,
+      "h": 56,
+      "position": "fixed",
+      "sw": 349,
+      "text": "AI 요약·분류 대기 · ChatGPT 연결이 필요합니다.",
+      "w": 349.3984375,
+      "x": 337.30078125,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 768,
+      "h": 98,
+      "w": 1024,
+      "x": 0,
+      "y": 670
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 670,
+      "h": 528,
+      "w": 976,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 1024,
+    "w": 1024
+  },
+  {
+    "state": "WAITING_AUTH",
+    "expected": [
+      1440,
+      900
+    ],
+    "blank": {
+      "b": 786,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 628,
+      "icons": 0,
+      "text": "",
+      "w": 1040,
+      "x": 200,
+      "y": 158
+    },
+    "h": 900,
+    "notice": {
+      "b": 64,
+      "cw": 349,
+      "h": 56,
+      "position": "fixed",
+      "sw": 349,
+      "text": "AI 요약·분류 대기 · ChatGPT 연결이 필요합니다.",
+      "w": 349.3984375,
+      "x": 545.30078125,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 900,
+      "h": 98,
+      "w": 1440,
+      "x": 0,
+      "y": 802
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 802,
+      "h": 660,
+      "w": 1040,
+      "x": 200,
+      "y": 142
+    },
+    "sw": 1440,
+    "w": 1440
+  },
+  {
+    "state": "WAITING_AUTH",
+    "expected": [
+      1920,
+      1080
+    ],
+    "blank": {
+      "b": 966,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 808,
+      "icons": 0,
+      "text": "",
+      "w": 1040,
+      "x": 440,
+      "y": 158
+    },
+    "h": 1080,
+    "notice": {
+      "b": 64,
+      "cw": 349,
+      "h": 56,
+      "position": "fixed",
+      "sw": 349,
+      "text": "AI 요약·분류 대기 · ChatGPT 연결이 필요합니다.",
+      "w": 349.3984375,
+      "x": 785.30078125,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 1080,
+      "h": 98,
+      "w": 1920,
+      "x": 0,
+      "y": 982
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 982,
+      "h": 840,
+      "w": 1040,
+      "x": 440,
+      "y": 142
+    },
+    "sw": 1920,
+    "w": 1920
+  },
+  {
+    "state": "WAITING_AUTH",
+    "expected": [
+      844,
+      390
+    ],
+    "blank": {
+      "b": 276,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 118,
+      "icons": 0,
+      "text": "",
+      "w": 796,
+      "x": 24,
+      "y": 158
+    },
+    "h": 390,
+    "notice": {
+      "b": 64,
+      "cw": 349,
+      "h": 56,
+      "position": "fixed",
+      "sw": 349,
+      "text": "AI 요약·분류 대기 · ChatGPT 연결이 필요합니다.",
+      "w": 349.3984375,
+      "x": 247.30078125,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 390,
+      "h": 98,
+      "w": 844,
+      "x": 0,
+      "y": 292
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 292,
+      "h": 150,
+      "w": 796,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 844,
+    "w": 844
+  },
+  {
+    "state": "COST_POLICY_UNVERIFIED",
+    "expected": [
+      320,
+      740
+    ],
+    "blank": {
+      "b": 654,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 456,
+      "icons": 0,
+      "text": "",
+      "w": 288,
+      "x": 16,
+      "y": 198
+    },
+    "h": 740,
+    "notice": {
+      "b": 65.5,
+      "cw": 296,
+      "h": 57.5,
+      "position": "fixed",
+      "sw": 296,
+      "text": "AI 요약·분류 대기 · 구독 비용 조건 확인이 필요합니다.",
+      "w": 296,
+      "x": 12,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 740,
+      "h": 74,
+      "w": 320,
+      "x": 0,
+      "y": 666
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 666,
+      "h": 480,
+      "w": 288,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 320,
+    "w": 320
+  },
+  {
+    "state": "COST_POLICY_UNVERIFIED",
+    "expected": [
+      375,
+      812
+    ],
+    "blank": {
+      "b": 726,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 528,
+      "icons": 0,
+      "text": "",
+      "w": 343,
+      "x": 16,
+      "y": 198
+    },
+    "h": 812,
+    "notice": {
+      "b": 65.5,
+      "cw": 351,
+      "h": 57.5,
+      "position": "fixed",
+      "sw": 351,
+      "text": "AI 요약·분류 대기 · 구독 비용 조건 확인이 필요합니다.",
+      "w": 351,
+      "x": 12,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 812,
+      "h": 74,
+      "w": 375,
+      "x": 0,
+      "y": 738
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 738,
+      "h": 552,
+      "w": 343,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 375,
+    "w": 375
+  },
+  {
+    "state": "COST_POLICY_UNVERIFIED",
+    "expected": [
+      390,
+      844
+    ],
+    "blank": {
+      "b": 758,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 560,
+      "icons": 0,
+      "text": "",
+      "w": 358,
+      "x": 16,
+      "y": 198
+    },
+    "h": 844,
+    "notice": {
+      "b": 65.5,
+      "cw": 366,
+      "h": 57.5,
+      "position": "fixed",
+      "sw": 366,
+      "text": "AI 요약·분류 대기 · 구독 비용 조건 확인이 필요합니다.",
+      "w": 366,
+      "x": 12,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 844,
+      "h": 74,
+      "w": 390,
+      "x": 0,
+      "y": 770
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 770,
+      "h": 584,
+      "w": 358,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 390,
+    "w": 390
+  },
+  {
+    "state": "COST_POLICY_UNVERIFIED",
+    "expected": [
+      768,
+      1024
+    ],
+    "blank": {
+      "b": 910,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 752,
+      "icons": 0,
+      "text": "",
+      "w": 720,
+      "x": 24,
+      "y": 158
+    },
+    "h": 1024,
+    "notice": {
+      "b": 64,
+      "cw": 371,
+      "h": 56,
+      "position": "fixed",
+      "sw": 371,
+      "text": "AI 요약·분류 대기 · 구독 비용 조건 확인이 필요합니다.",
+      "w": 371.3984375,
+      "x": 198.30078125,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 1024,
+      "h": 98,
+      "w": 768,
+      "x": 0,
+      "y": 926
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 926,
+      "h": 784,
+      "w": 720,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 768,
+    "w": 768
+  },
+  {
+    "state": "COST_POLICY_UNVERIFIED",
+    "expected": [
+      1024,
+      768
+    ],
+    "blank": {
+      "b": 654,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 496,
+      "icons": 0,
+      "text": "",
+      "w": 976,
+      "x": 24,
+      "y": 158
+    },
+    "h": 768,
+    "notice": {
+      "b": 64,
+      "cw": 371,
+      "h": 56,
+      "position": "fixed",
+      "sw": 371,
+      "text": "AI 요약·분류 대기 · 구독 비용 조건 확인이 필요합니다.",
+      "w": 371.3984375,
+      "x": 326.30078125,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 768,
+      "h": 98,
+      "w": 1024,
+      "x": 0,
+      "y": 670
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 670,
+      "h": 528,
+      "w": 976,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 1024,
+    "w": 1024
+  },
+  {
+    "state": "COST_POLICY_UNVERIFIED",
+    "expected": [
+      1440,
+      900
+    ],
+    "blank": {
+      "b": 786,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 628,
+      "icons": 0,
+      "text": "",
+      "w": 1040,
+      "x": 200,
+      "y": 158
+    },
+    "h": 900,
+    "notice": {
+      "b": 64,
+      "cw": 371,
+      "h": 56,
+      "position": "fixed",
+      "sw": 371,
+      "text": "AI 요약·분류 대기 · 구독 비용 조건 확인이 필요합니다.",
+      "w": 371.3984375,
+      "x": 534.30078125,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 900,
+      "h": 98,
+      "w": 1440,
+      "x": 0,
+      "y": 802
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 802,
+      "h": 660,
+      "w": 1040,
+      "x": 200,
+      "y": 142
+    },
+    "sw": 1440,
+    "w": 1440
+  },
+  {
+    "state": "COST_POLICY_UNVERIFIED",
+    "expected": [
+      1920,
+      1080
+    ],
+    "blank": {
+      "b": 966,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 808,
+      "icons": 0,
+      "text": "",
+      "w": 1040,
+      "x": 440,
+      "y": 158
+    },
+    "h": 1080,
+    "notice": {
+      "b": 64,
+      "cw": 371,
+      "h": 56,
+      "position": "fixed",
+      "sw": 371,
+      "text": "AI 요약·분류 대기 · 구독 비용 조건 확인이 필요합니다.",
+      "w": 371.3984375,
+      "x": 774.30078125,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 1080,
+      "h": 98,
+      "w": 1920,
+      "x": 0,
+      "y": 982
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 982,
+      "h": 840,
+      "w": 1040,
+      "x": 440,
+      "y": 142
+    },
+    "sw": 1920,
+    "w": 1920
+  },
+  {
+    "state": "COST_POLICY_UNVERIFIED",
+    "expected": [
+      844,
+      390
+    ],
+    "blank": {
+      "b": 276,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 118,
+      "icons": 0,
+      "text": "",
+      "w": 796,
+      "x": 24,
+      "y": 158
+    },
+    "h": 390,
+    "notice": {
+      "b": 64,
+      "cw": 371,
+      "h": 56,
+      "position": "fixed",
+      "sw": 371,
+      "text": "AI 요약·분류 대기 · 구독 비용 조건 확인이 필요합니다.",
+      "w": 371.3984375,
+      "x": 236.30078125,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 390,
+      "h": 98,
+      "w": 844,
+      "x": 0,
+      "y": 292
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 292,
+      "h": 150,
+      "w": 796,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 844,
+    "w": 844
+  },
+  {
+    "state": "UNKNOWN",
+    "expected": [
+      320,
+      740
+    ],
+    "blank": {
+      "b": 654,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 456,
+      "icons": 0,
+      "text": "",
+      "w": 288,
+      "x": 16,
+      "y": 198
+    },
+    "h": 740,
+    "notice": {
+      "b": 65.5,
+      "cw": 296,
+      "h": 57.5,
+      "position": "fixed",
+      "sw": 296,
+      "text": "AI 요약·분류 완료 여부를 확인하지 못했습니다. 처리 현황을 확인하세요.",
+      "w": 296,
+      "x": 12,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 740,
+      "h": 74,
+      "w": 320,
+      "x": 0,
+      "y": 666
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 666,
+      "h": 480,
+      "w": 288,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 320,
+    "w": 320
+  },
+  {
+    "state": "UNKNOWN",
+    "expected": [
+      375,
+      812
+    ],
+    "blank": {
+      "b": 726,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 528,
+      "icons": 0,
+      "text": "",
+      "w": 343,
+      "x": 16,
+      "y": 198
+    },
+    "h": 812,
+    "notice": {
+      "b": 65.5,
+      "cw": 351,
+      "h": 57.5,
+      "position": "fixed",
+      "sw": 351,
+      "text": "AI 요약·분류 완료 여부를 확인하지 못했습니다. 처리 현황을 확인하세요.",
+      "w": 351,
+      "x": 12,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 812,
+      "h": 74,
+      "w": 375,
+      "x": 0,
+      "y": 738
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 738,
+      "h": 552,
+      "w": 343,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 375,
+    "w": 375
+  },
+  {
+    "state": "UNKNOWN",
+    "expected": [
+      390,
+      844
+    ],
+    "blank": {
+      "b": 758,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 560,
+      "icons": 0,
+      "text": "",
+      "w": 358,
+      "x": 16,
+      "y": 198
+    },
+    "h": 844,
+    "notice": {
+      "b": 65.5,
+      "cw": 366,
+      "h": 57.5,
+      "position": "fixed",
+      "sw": 366,
+      "text": "AI 요약·분류 완료 여부를 확인하지 못했습니다. 처리 현황을 확인하세요.",
+      "w": 366,
+      "x": 12,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 844,
+      "h": 74,
+      "w": 390,
+      "x": 0,
+      "y": 770
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 770,
+      "h": 584,
+      "w": 358,
+      "x": 16,
+      "y": 186
+    },
+    "sw": 390,
+    "w": 390
+  },
+  {
+    "state": "UNKNOWN",
+    "expected": [
+      768,
+      1024
+    ],
+    "blank": {
+      "b": 910,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 752,
+      "icons": 0,
+      "text": "",
+      "w": 720,
+      "x": 24,
+      "y": 158
+    },
+    "h": 1024,
+    "notice": {
+      "b": 64,
+      "cw": 468,
+      "h": 56,
+      "position": "fixed",
+      "sw": 468,
+      "text": "AI 요약·분류 완료 여부를 확인하지 못했습니다. 처리 현황을 확인하세요.",
+      "w": 468.2734375,
+      "x": 149.86328125,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 1024,
+      "h": 98,
+      "w": 768,
+      "x": 0,
+      "y": 926
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 926,
+      "h": 784,
+      "w": 720,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 768,
+    "w": 768
+  },
+  {
+    "state": "UNKNOWN",
+    "expected": [
+      1024,
+      768
+    ],
+    "blank": {
+      "b": 654,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 496,
+      "icons": 0,
+      "text": "",
+      "w": 976,
+      "x": 24,
+      "y": 158
+    },
+    "h": 768,
+    "notice": {
+      "b": 64,
+      "cw": 468,
+      "h": 56,
+      "position": "fixed",
+      "sw": 468,
+      "text": "AI 요약·분류 완료 여부를 확인하지 못했습니다. 처리 현황을 확인하세요.",
+      "w": 468.2734375,
+      "x": 277.86328125,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 768,
+      "h": 98,
+      "w": 1024,
+      "x": 0,
+      "y": 670
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 670,
+      "h": 528,
+      "w": 976,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 1024,
+    "w": 1024
+  },
+  {
+    "state": "UNKNOWN",
+    "expected": [
+      1440,
+      900
+    ],
+    "blank": {
+      "b": 786,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 628,
+      "icons": 0,
+      "text": "",
+      "w": 1040,
+      "x": 200,
+      "y": 158
+    },
+    "h": 900,
+    "notice": {
+      "b": 64,
+      "cw": 468,
+      "h": 56,
+      "position": "fixed",
+      "sw": 468,
+      "text": "AI 요약·분류 완료 여부를 확인하지 못했습니다. 처리 현황을 확인하세요.",
+      "w": 468.2734375,
+      "x": 485.86328125,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 900,
+      "h": 98,
+      "w": 1440,
+      "x": 0,
+      "y": 802
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 802,
+      "h": 660,
+      "w": 1040,
+      "x": 200,
+      "y": 142
+    },
+    "sw": 1440,
+    "w": 1440
+  },
+  {
+    "state": "UNKNOWN",
+    "expected": [
+      1920,
+      1080
+    ],
+    "blank": {
+      "b": 966,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 808,
+      "icons": 0,
+      "text": "",
+      "w": 1040,
+      "x": 440,
+      "y": 158
+    },
+    "h": 1080,
+    "notice": {
+      "b": 64,
+      "cw": 468,
+      "h": 56,
+      "position": "fixed",
+      "sw": 468,
+      "text": "AI 요약·분류 완료 여부를 확인하지 못했습니다. 처리 현황을 확인하세요.",
+      "w": 468.2734375,
+      "x": 725.86328125,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 1080,
+      "h": 98,
+      "w": 1920,
+      "x": 0,
+      "y": 982
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 982,
+      "h": 840,
+      "w": 1040,
+      "x": 440,
+      "y": 142
+    },
+    "sw": 1920,
+    "w": 1920
+  },
+  {
+    "state": "UNKNOWN",
+    "expected": [
+      844,
+      390
+    ],
+    "blank": {
+      "b": 276,
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px",
+      "h": 118,
+      "icons": 0,
+      "text": "",
+      "w": 796,
+      "x": 24,
+      "y": 158
+    },
+    "h": 390,
+    "notice": {
+      "b": 64,
+      "cw": 468,
+      "h": 56,
+      "position": "fixed",
+      "sw": 468,
+      "text": "AI 요약·분류 완료 여부를 확인하지 못했습니다. 처리 현황을 확인하세요.",
+      "w": 468.2734375,
+      "x": 187.86328125,
+      "y": 8
+    },
+    "receipts": 0,
+    "search": {
+      "b": 390,
+      "h": 98,
+      "w": 844,
+      "x": 0,
+      "y": 292
+    },
+    "smallControls": [],
+    "smallInputs": [],
+    "surface": {
+      "b": 292,
+      "h": 150,
+      "w": 796,
+      "x": 24,
+      "y": 142
+    },
+    "sw": 844,
+    "w": 844
+  }
+]

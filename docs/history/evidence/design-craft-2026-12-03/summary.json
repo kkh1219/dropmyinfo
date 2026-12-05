@@ -1,0 +1,36 @@
+{
+  "feature": "DESIGN-001",
+  "date": "2026-12-03",
+  "skill": "headline-design/design-craft/v0",
+  "version": "1.0.0",
+  "skill_sha256": "be8afdf0a70c5b83c8790541d4b60bcff576beee2ad32cb053fe8a86ea410c49",
+  "frontend_tests": 45,
+  "architecture_tests": 1,
+  "responsive_combinations": 72,
+  "responsive_failures": 0,
+  "minimum_selected_text_contrast": 4.8201080422461136,
+  "production_fixtures": false,
+  "schema_change": false,
+  "real_ai_inference_tested": false,
+  "deployment": {
+    "origin": "https://172.20.10.10:8443",
+    "tls_certificate_verified": true,
+    "source_parity": true,
+    "frontend_parity": true,
+    "owner_unconfigured": false,
+    "routes": {
+      "/": 200,
+      "/api/v1/app-state": 200,
+      "/api/v1/documents": 401,
+      "/local/ai/start": 403,
+      "/auth/callback": 403
+    },
+    "loopback_api_not_exposed": true
+  },
+  "rollback_image": "dropmyinfo-web:pre-design-craft-20261203",
+  "limits": [
+    "physical mobile/tablet devices not tested",
+    "reduced-motion CSS forced in test fixture; OS switch not tested",
+    "real Plus inference not tested"
+  ]
+}

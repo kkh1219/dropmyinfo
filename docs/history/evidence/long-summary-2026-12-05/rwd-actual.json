@@ -1,0 +1,114 @@
+[
+  {
+    "target": [
+      320,
+      740
+    ],
+    "height": 740,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "sectionCount": 4,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료4 / 4 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 320
+  },
+  {
+    "target": [
+      375,
+      812
+    ],
+    "height": 812,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "sectionCount": 4,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료4 / 4 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 375
+  },
+  {
+    "target": [
+      390,
+      844
+    ],
+    "height": 844,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "sectionCount": 4,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료4 / 4 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 390
+  },
+  {
+    "target": [
+      768,
+      1024
+    ],
+    "height": 1024,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "sectionCount": 4,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료4 / 4 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 768
+  },
+  {
+    "target": [
+      1024,
+      768
+    ],
+    "height": 768,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "sectionCount": 4,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료4 / 4 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1024
+  },
+  {
+    "target": [
+      1440,
+      900
+    ],
+    "height": 900,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "sectionCount": 4,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료4 / 4 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1440
+  },
+  {
+    "target": [
+      1920,
+      1080
+    ],
+    "height": 1080,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "sectionCount": 4,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료4 / 4 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1920
+  },
+  {
+    "target": [
+      844,
+      390
+    ],
+    "height": 390,
+    "mainOverflow": false,
+    "pageOverflow": false,
+    "sectionCount": 4,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료4 / 4 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 844
+  }
+]

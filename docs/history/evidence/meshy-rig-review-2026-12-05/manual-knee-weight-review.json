@@ -1,0 +1,108 @@
+{
+  "vertices": 110234,
+  "max_original_geometry_change": 0.0,
+  "edited_vertices": 208,
+  "weight_sums_before": [
+    0.9999998521525413,
+    1.0000001303851604
+  ],
+  "weight_sums_after": [
+    0.9999998521525413,
+    1.0000001303851604
+  ],
+  "current_settings": {
+    "auto_normalize": true,
+    "brush": null,
+    "frontface": null,
+    "strength": null,
+    "locks": {
+      "mixamorig:Hips": false,
+      "mixamorig:Spine": false,
+      "mixamorig:Spine1": false,
+      "mixamorig:Spine2": false,
+      "mixamorig:Neck": false,
+      "mixamorig:Head": false,
+      "mixamorig:HeadTop_End": false,
+      "headfront": false,
+      "mixamorig:LeftShoulder": false,
+      "mixamorig:LeftArm": false,
+      "mixamorig:LeftForeArm": false,
+      "mixamorig:LeftHand": false,
+      "mixamorig:RightShoulder": false,
+      "mixamorig:RightArm": false,
+      "mixamorig:RightForeArm": false,
+      "mixamorig:RightHand": false,
+      "mixamorig:LeftUpLeg": false,
+      "mixamorig:LeftLeg": false,
+      "mixamorig:LeftFoot": false,
+      "mixamorig:LeftToeBase": false,
+      "mixamorig:RightUpLeg": false,
+      "mixamorig:RightLeg": false,
+      "mixamorig:RightFoot": false,
+      "mixamorig:RightToeBase": false
+    }
+  },
+  "changed_groups": [
+    {
+      "name": "mixamorig:Hips",
+      "vertices": 207,
+      "max_change": 0.009312182664871216,
+      "change_range": [
+        -0.008076220750808716,
+        0.009312182664871216
+      ]
+    },
+    {
+      "name": "mixamorig:Spine",
+      "vertices": 207,
+      "max_change": 0.010413408279418945,
+      "change_range": [
+        -0.010278493165969849,
+        0.010413408279418945
+      ]
+    },
+    {
+      "name": "mixamorig:Spine1",
+      "vertices": 31,
+      "max_change": 0.0007620528340339661,
+      "change_range": [
+        -0.0007620528340339661,
+        0.0
+      ]
+    },
+    {
+      "name": "mixamorig:LeftUpLeg",
+      "vertices": 207,
+      "max_change": 0.005331873893737793,
+      "change_range": [
+        -0.0039355456829071045,
+        0.005331873893737793
+      ]
+    },
+    {
+      "name": "mixamorig:LeftLeg",
+      "vertices": 208,
+      "max_change": 0.023527907207608223,
+      "change_range": [
+        -0.023527907207608223,
+        0.021733641624450684
+      ]
+    }
+  ],
+  "edited_rest_world_bounds": [
+    [
+      0.05612768232822418,
+      -0.10211560875177383,
+      0.1327715665102005
+    ],
+    [
+      0.17244024574756622,
+      -0.0631074383854866,
+      0.19892528653144836
+    ]
+  ],
+  "files": {
+    "baseline": "/Users/kimkyunghan/Downloads/gecko-manual-02-fixed.blend",
+    "current": "/Users/kimkyunghan/Downloads/gecko-manual-03-weight-test.blend"
+  }
+}

@@ -1,0 +1,6 @@
+00:00.165  blend            | Read blend: "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/work/mascot-articulated.blend"
+{"jaw": {"movement": 0.15602131188340973, "unrelated_body_drift": 0.0}, "eye.L": {"movement": 0.07458466671824761, "unrelated_body_drift": 0.0}, "arm.L": {"movement": 0.12739937827375303, "unrelated_body_drift": 0.0}, "tail.spin": {"movement": 0.2641420156530914, "unrelated_body_drift": 0.0}}
+{"jaw": {"movement": 0.15602131188340973, "unrelated_body_drift": 0.0}, "eye.L": {"movement": 0.07458466671824761, "unrelated_body_drift": 0.0}, "arm.L": {"movement": 0.12739937827375303, "unrelated_body_drift": 0.0}, "tail.spin": {"movement": 0.2641420156530914, "unrelated_body_drift": 0.0}, "tongue": {"extension_movement": 0.9483177241402286, "unrelated_body_drift": 0}, "full_tail_spin": {"sampled_angles": 5, "unrelated_body_drift": 0}}
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

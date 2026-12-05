@@ -1,0 +1,25 @@
+FFF                                                                      [100%]
+=================================== FAILURES ===================================
+_____________ test_expired_backup_lease_recovers_after_api_restart _____________
+tests/test_review_regressions.py:16: in test_expired_backup_lease_recovers_after_api_restart
+    assert progressed and restarted.repo.kv_get('maintenance') is False, 'Persisted maintenance flag prevents expired backup lease from being reclaimed after restart'
+E   AssertionError: Persisted maintenance flag prevents expired backup lease from being reclaimed after restart
+E   assert (False)
+____________ test_scheduled_backup_enforces_retention_after_success ____________
+tests/test_review_regressions.py:31: in test_scheduled_backup_enforces_retention_after_success
+    assert len(ready) == 1, f'Retention=1 but {len(ready)} completed ZIP backups remain'
+E   AssertionError: Retention=1 but 2 completed ZIP backups remain
+E   assert 2 == 1
+E    +  where 2 = len([{'id': '5e05ec99-c54f-4e05-89b8-c45741f5416b', 'size': 1300, 'state': 'READY', 'created_at': '2026-12-02T02:31:32.945...0-3b99-44aa-8279-577144c5d967', 'size': 1131, 'state': 'READY', 'created_at': '2026-12-02T02:31:32.933960+00:00', ...}])
+_____________ test_keyword_search_paginates_all_matching_documents _____________
+tests/test_review_regressions.py:47: in test_keyword_search_paginates_all_matching_documents
+    assert len(set(found)) == 105, f'{len(set(found))}/105 matching documents reachable through search pagination'
+E   AssertionError: 100/105 matching documents reachable through search pagination
+E   assert 100 == 105
+E    +  where 100 = len({'020ba64c-9a10-45fc-ab67-d117f14bcddf', '02c914d4-7d83-4002-b8dc-9f88e053887f', '055aeb44-d637-48b8-ae68-6032ec8e1e0f...1dbc-8f15-4aa7-bb95-57484851087f', '0a94264d-a83e-4059-a731-32ab56e88642', '0cbacde5-663e-4b30-bdfa-06a2f4728402', ...})
+E    +    where {'020ba64c-9a10-45fc-ab67-d117f14bcddf', '02c914d4-7d83-4002-b8dc-9f88e053887f', '055aeb44-d637-48b8-ae68-6032ec8e1e0f...1dbc-8f15-4aa7-bb95-57484851087f', '0a94264d-a83e-4059-a731-32ab56e88642', '0cbacde5-663e-4b30-bdfa-06a2f4728402', ...} = set(['b03aecae-d1f4-4a4c-9bcf-12fa8a197391', '020ba64c-9a10-45fc-ab67-d117f14bcddf', '1821e12f-1f14-44b8-b22c-384e902b4d1b...7804-6628-4a0c-8778-792bb1cb794f', '699a61d6-4f54-4fa8-8caa-f61aee3ab9b0', 'd2c622c7-f926-408e-bded-40c9c87c8b9b', ...])
+=========================== short test summary info ============================
+FAILED tests/test_review_regressions.py::test_expired_backup_lease_recovers_after_api_restart
+FAILED tests/test_review_regressions.py::test_scheduled_backup_enforces_retention_after_success
+FAILED tests/test_review_regressions.py::test_keyword_search_paginates_all_matching_documents
+3 failed, 4 deselected in 1.22s

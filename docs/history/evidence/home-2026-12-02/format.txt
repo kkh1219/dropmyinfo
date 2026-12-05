@@ -1,0 +1,33 @@
+
+> dropmyinfo-web@0.1.0 format
+> prettier --write "src/**/*.{ts,tsx}" src/responsive.css src/home.css
+
+src/api.test.ts 23ms (unchanged)
+src/api.ts 10ms (unchanged)
+src/App.tsx 11ms (unchanged)
+src/features/experiments/Experiments.test.tsx 10ms (unchanged)
+src/features/experiments/Experiments.tsx 9ms (unchanged)
+src/features/experiments/ideas.ts 2ms (unchanged)
+src/main.tsx 1ms (unchanged)
+src/ResponsiveControls.test.tsx 5ms (unchanged)
+src/screenRegistry.test.ts 2ms (unchanged)
+src/screenRegistry.tsx 7ms (unchanged)
+src/screens/AISettings.tsx 3ms (unchanged)
+src/screens/Ask.tsx 7ms (unchanged)
+src/screens/Backups.tsx 4ms (unchanged)
+src/screens/Capture.tsx 15ms
+src/screens/Editor.tsx 11ms (unchanged)
+src/screens/Home.test.tsx 8ms
+src/screens/Library.tsx 6ms (unchanged)
+src/screens/Login.tsx 2ms (unchanged)
+src/screens/MapPage.tsx 3ms (unchanged)
+src/screens/Organize.tsx 5ms (unchanged)
+src/screens/Processing.tsx 2ms (unchanged)
+src/screens/Reader.tsx 10ms (unchanged)
+src/screens/ReviewRegressions.test.tsx 6ms (unchanged)
+src/screens/Settings.tsx 4ms (unchanged)
+src/screens/Trash.tsx 2ms (unchanged)
+src/Space.tsx 9ms (unchanged)
+src/ui.tsx 4ms (unchanged)
+src/responsive.css 18ms (unchanged)
+src/home.css 11ms (unchanged)

@@ -1,0 +1,106 @@
+[
+  {
+    "expected": [
+      320,
+      740
+    ],
+    "contentCW": 320,
+    "contentSW": 320,
+    "h": 740,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 320,
+    "w": 320
+  },
+  {
+    "expected": [
+      375,
+      812
+    ],
+    "contentCW": 375,
+    "contentSW": 375,
+    "h": 812,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 375,
+    "w": 375
+  },
+  {
+    "expected": [
+      390,
+      844
+    ],
+    "contentCW": 390,
+    "contentSW": 390,
+    "h": 844,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 390,
+    "w": 390
+  },
+  {
+    "expected": [
+      768,
+      1024
+    ],
+    "contentCW": 768,
+    "contentSW": 768,
+    "h": 1024,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 768,
+    "w": 768
+  },
+  {
+    "expected": [
+      1024,
+      768
+    ],
+    "contentCW": 1024,
+    "contentSW": 1024,
+    "h": 768,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1024,
+    "w": 1024
+  },
+  {
+    "expected": [
+      1440,
+      900
+    ],
+    "contentCW": 1440,
+    "contentSW": 1440,
+    "h": 900,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1440,
+    "w": 1440
+  },
+  {
+    "expected": [
+      1920,
+      1080
+    ],
+    "contentCW": 1500,
+    "contentSW": 1500,
+    "h": 1080,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 1920,
+    "w": 1920
+  },
+  {
+    "expected": [
+      844,
+      390
+    ],
+    "contentCW": 844,
+    "contentSW": 844,
+    "h": 390,
+    "smallControls": [],
+    "smallInputs": [],
+    "sw": 844,
+    "w": 844
+  }
+]

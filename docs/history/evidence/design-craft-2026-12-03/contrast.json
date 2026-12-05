@@ -1,0 +1,114 @@
+[
+  {
+    "theme": "light",
+    "background": "rgb(255, 255, 255)",
+    "color": "color(srgb 0.368824 0.413529 0.463333)",
+    "selector": ".home-panel-description",
+    "ratio": 5.558804843112205
+  },
+  {
+    "theme": "light",
+    "background": "rgb(255, 255, 255)",
+    "color": "color(srgb 0.368824 0.413529 0.463333)",
+    "selector": ".home-scope-label",
+    "ratio": 5.558804843112205
+  },
+  {
+    "theme": "light",
+    "background": "rgb(255, 255, 255)",
+    "color": "color(srgb 0.368824 0.413529 0.463333)",
+    "selector": ".home-search-note p",
+    "ratio": 5.558804843112205
+  },
+  {
+    "theme": "light",
+    "background": "rgb(245, 247, 248)",
+    "color": "color(srgb 0.368824 0.413529 0.463333)",
+    "selector": ".home-hero p",
+    "ratio": 5.172934681349395
+  },
+  {
+    "theme": "light",
+    "background": "rgb(245, 247, 248)",
+    "color": "rgb(32, 40, 51)",
+    "selector": ".home-query-examples button",
+    "ratio": 13.832927046869004
+  },
+  {
+    "theme": "light",
+    "background": "rgb(26, 128, 110)",
+    "color": "rgb(255, 255, 255)",
+    "selector": ".home-search-submit",
+    "ratio": 4.8201080422461136
+  },
+  {
+    "theme": "light",
+    "background": "rgb(245, 247, 248)",
+    "color": "color(srgb 0.368824 0.413529 0.463333)",
+    "selector": ".home-hub .tag",
+    "ratio": 5.172934681349395
+  },
+  {
+    "theme": "light",
+    "background": "rgb(245, 247, 248)",
+    "color": "color(srgb 0.368824 0.413529 0.463333)",
+    "selector": ".home-storage-note",
+    "ratio": 5.172934681349395
+  },
+  {
+    "theme": "dark",
+    "background": "rgb(30, 41, 50)",
+    "color": "color(srgb 0.652353 0.707059 0.743922)",
+    "selector": ".home-panel-description",
+    "ratio": 6.9954850525961705
+  },
+  {
+    "theme": "dark",
+    "background": "rgb(30, 41, 50)",
+    "color": "color(srgb 0.652353 0.707059 0.743922)",
+    "selector": ".home-scope-label",
+    "ratio": 6.9954850525961705
+  },
+  {
+    "theme": "dark",
+    "background": "rgb(30, 41, 50)",
+    "color": "color(srgb 0.652353 0.707059 0.743922)",
+    "selector": ".home-search-note p",
+    "ratio": 6.9954850525961705
+  },
+  {
+    "theme": "dark",
+    "background": "rgb(21, 30, 37)",
+    "color": "color(srgb 0.652353 0.707059 0.743922)",
+    "selector": ".home-hero p",
+    "ratio": 7.974426516254927
+  },
+  {
+    "theme": "dark",
+    "background": "rgb(21, 30, 37)",
+    "color": "rgb(225, 233, 239)",
+    "selector": ".home-query-examples button",
+    "ratio": 13.745354138828617
+  },
+  {
+    "theme": "dark",
+    "background": "rgb(129, 192, 163)",
+    "color": "rgb(30, 41, 50)",
+    "selector": ".home-search-submit",
+    "ratio": 7.051528615818306
+  },
+  {
+    "theme": "dark",
+    "background": "rgb(21, 30, 37)",
+    "color": "color(srgb 0.652353 0.707059 0.743922)",
+    "selector": ".home-hub .tag",
+    "ratio": 7.974426516254927
+  },
+  {
+    "theme": "dark",
+    "background": "rgb(21, 30, 37)",
+    "color": "color(srgb 0.652353 0.707059 0.743922)",
+    "selector": ".home-storage-note",
+    "ratio": 7.974426516254927
+  }
+]

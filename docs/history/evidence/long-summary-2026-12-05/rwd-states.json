@@ -1,0 +1,1890 @@
+[
+  {
+    "scenario": "normal",
+    "target": [
+      320,
+      740
+    ],
+    "height": 740,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 320
+  },
+  {
+    "scenario": "normal",
+    "target": [
+      375,
+      812
+    ],
+    "height": 812,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 375
+  },
+  {
+    "scenario": "normal",
+    "target": [
+      390,
+      844
+    ],
+    "height": 844,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 390
+  },
+  {
+    "scenario": "normal",
+    "target": [
+      768,
+      1024
+    ],
+    "height": 1024,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 768
+  },
+  {
+    "scenario": "normal",
+    "target": [
+      1024,
+      768
+    ],
+    "height": 768,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1024
+  },
+  {
+    "scenario": "normal",
+    "target": [
+      1440,
+      900
+    ],
+    "height": 900,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1440
+  },
+  {
+    "scenario": "normal",
+    "target": [
+      1920,
+      1080
+    ],
+    "height": 1080,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1920
+  },
+  {
+    "scenario": "normal",
+    "target": [
+      844,
+      390
+    ],
+    "height": 390,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 844
+  },
+  {
+    "scenario": "empty",
+    "target": [
+      320,
+      740
+    ],
+    "height": 740,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 320
+  },
+  {
+    "scenario": "empty",
+    "target": [
+      375,
+      812
+    ],
+    "height": 812,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 375
+  },
+  {
+    "scenario": "empty",
+    "target": [
+      390,
+      844
+    ],
+    "height": 844,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 390
+  },
+  {
+    "scenario": "empty",
+    "target": [
+      768,
+      1024
+    ],
+    "height": 1024,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 768
+  },
+  {
+    "scenario": "empty",
+    "target": [
+      1024,
+      768
+    ],
+    "height": 768,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 1024
+  },
+  {
+    "scenario": "empty",
+    "target": [
+      1440,
+      900
+    ],
+    "height": 900,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 1440
+  },
+  {
+    "scenario": "empty",
+    "target": [
+      1920,
+      1080
+    ],
+    "height": 1080,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 1920
+  },
+  {
+    "scenario": "empty",
+    "target": [
+      844,
+      390
+    ],
+    "height": 390,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 844
+  },
+  {
+    "scenario": "loading",
+    "target": [
+      320,
+      740
+    ],
+    "height": 740,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 320
+  },
+  {
+    "scenario": "loading",
+    "target": [
+      375,
+      812
+    ],
+    "height": 812,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 375
+  },
+  {
+    "scenario": "loading",
+    "target": [
+      390,
+      844
+    ],
+    "height": 844,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 390
+  },
+  {
+    "scenario": "loading",
+    "target": [
+      768,
+      1024
+    ],
+    "height": 1024,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 768
+  },
+  {
+    "scenario": "loading",
+    "target": [
+      1024,
+      768
+    ],
+    "height": 768,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 1024
+  },
+  {
+    "scenario": "loading",
+    "target": [
+      1440,
+      900
+    ],
+    "height": 900,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 1440
+  },
+  {
+    "scenario": "loading",
+    "target": [
+      1920,
+      1080
+    ],
+    "height": 1080,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 1920
+  },
+  {
+    "scenario": "loading",
+    "target": [
+      844,
+      390
+    ],
+    "height": 390,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 844
+  },
+  {
+    "scenario": "error",
+    "target": [
+      320,
+      740
+    ],
+    "height": 740,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 320
+  },
+  {
+    "scenario": "error",
+    "target": [
+      375,
+      812
+    ],
+    "height": 812,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 375
+  },
+  {
+    "scenario": "error",
+    "target": [
+      390,
+      844
+    ],
+    "height": 844,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 390
+  },
+  {
+    "scenario": "error",
+    "target": [
+      768,
+      1024
+    ],
+    "height": 1024,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 768
+  },
+  {
+    "scenario": "error",
+    "target": [
+      1024,
+      768
+    ],
+    "height": 768,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 1024
+  },
+  {
+    "scenario": "error",
+    "target": [
+      1440,
+      900
+    ],
+    "height": 900,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 1440
+  },
+  {
+    "scenario": "error",
+    "target": [
+      1920,
+      1080
+    ],
+    "height": 1080,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 1920
+  },
+  {
+    "scenario": "error",
+    "target": [
+      844,
+      390
+    ],
+    "height": 390,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 844
+  },
+  {
+    "scenario": "long",
+    "target": [
+      320,
+      740
+    ],
+    "height": 740,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 320
+  },
+  {
+    "scenario": "long",
+    "target": [
+      375,
+      812
+    ],
+    "height": 812,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 375
+  },
+  {
+    "scenario": "long",
+    "target": [
+      390,
+      844
+    ],
+    "height": 844,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 390
+  },
+  {
+    "scenario": "long",
+    "target": [
+      768,
+      1024
+    ],
+    "height": 1024,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 768
+  },
+  {
+    "scenario": "long",
+    "target": [
+      1024,
+      768
+    ],
+    "height": 768,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1024
+  },
+  {
+    "scenario": "long",
+    "target": [
+      1440,
+      900
+    ],
+    "height": 900,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1440
+  },
+  {
+    "scenario": "long",
+    "target": [
+      1920,
+      1080
+    ],
+    "height": 1080,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1920
+  },
+  {
+    "scenario": "long",
+    "target": [
+      844,
+      390
+    ],
+    "height": 390,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 844
+  },
+  {
+    "scenario": "queued",
+    "target": [
+      320,
+      740
+    ],
+    "height": 740,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "분석 대기0 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 320
+  },
+  {
+    "scenario": "queued",
+    "target": [
+      375,
+      812
+    ],
+    "height": 812,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "분석 대기0 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 375
+  },
+  {
+    "scenario": "queued",
+    "target": [
+      390,
+      844
+    ],
+    "height": 844,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "분석 대기0 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 390
+  },
+  {
+    "scenario": "queued",
+    "target": [
+      768,
+      1024
+    ],
+    "height": 1024,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "분석 대기0 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 768
+  },
+  {
+    "scenario": "queued",
+    "target": [
+      1024,
+      768
+    ],
+    "height": 768,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "분석 대기0 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1024
+  },
+  {
+    "scenario": "queued",
+    "target": [
+      1440,
+      900
+    ],
+    "height": 900,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "분석 대기0 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1440
+  },
+  {
+    "scenario": "queued",
+    "target": [
+      1920,
+      1080
+    ],
+    "height": 1080,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "분석 대기0 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1920
+  },
+  {
+    "scenario": "queued",
+    "target": [
+      844,
+      390
+    ],
+    "height": 390,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "분석 대기0 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 844
+  },
+  {
+    "scenario": "running",
+    "target": [
+      320,
+      740
+    ],
+    "height": 740,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "구간 분석 중5 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 320
+  },
+  {
+    "scenario": "running",
+    "target": [
+      375,
+      812
+    ],
+    "height": 812,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "구간 분석 중5 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 375
+  },
+  {
+    "scenario": "running",
+    "target": [
+      390,
+      844
+    ],
+    "height": 844,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "구간 분석 중5 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 390
+  },
+  {
+    "scenario": "running",
+    "target": [
+      768,
+      1024
+    ],
+    "height": 1024,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "구간 분석 중5 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 768
+  },
+  {
+    "scenario": "running",
+    "target": [
+      1024,
+      768
+    ],
+    "height": 768,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "구간 분석 중5 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1024
+  },
+  {
+    "scenario": "running",
+    "target": [
+      1440,
+      900
+    ],
+    "height": 900,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "구간 분석 중5 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1440
+  },
+  {
+    "scenario": "running",
+    "target": [
+      1920,
+      1080
+    ],
+    "height": 1080,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "구간 분석 중5 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1920
+  },
+  {
+    "scenario": "running",
+    "target": [
+      844,
+      390
+    ],
+    "height": 390,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "구간 분석 중5 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 844
+  },
+  {
+    "scenario": "merging",
+    "target": [
+      320,
+      740
+    ],
+    "height": 740,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "전체 요약 통합 중12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 320
+  },
+  {
+    "scenario": "merging",
+    "target": [
+      375,
+      812
+    ],
+    "height": 812,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "전체 요약 통합 중12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 375
+  },
+  {
+    "scenario": "merging",
+    "target": [
+      390,
+      844
+    ],
+    "height": 844,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "전체 요약 통합 중12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 390
+  },
+  {
+    "scenario": "merging",
+    "target": [
+      768,
+      1024
+    ],
+    "height": 1024,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "전체 요약 통합 중12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 768
+  },
+  {
+    "scenario": "merging",
+    "target": [
+      1024,
+      768
+    ],
+    "height": 768,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "전체 요약 통합 중12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1024
+  },
+  {
+    "scenario": "merging",
+    "target": [
+      1440,
+      900
+    ],
+    "height": 900,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "전체 요약 통합 중12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1440
+  },
+  {
+    "scenario": "merging",
+    "target": [
+      1920,
+      1080
+    ],
+    "height": 1080,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "전체 요약 통합 중12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1920
+  },
+  {
+    "scenario": "merging",
+    "target": [
+      844,
+      390
+    ],
+    "height": 390,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "전체 요약 통합 중12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 844
+  },
+  {
+    "scenario": "partial",
+    "target": [
+      320,
+      740
+    ],
+    "height": 740,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체일부 내용을 추출하지 못했습니다. 요약은 추출된 본문만 포함합니다.",
+    "width": 320
+  },
+  {
+    "scenario": "partial",
+    "target": [
+      375,
+      812
+    ],
+    "height": 812,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체일부 내용을 추출하지 못했습니다. 요약은 추출된 본문만 포함합니다.",
+    "width": 375
+  },
+  {
+    "scenario": "partial",
+    "target": [
+      390,
+      844
+    ],
+    "height": 844,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체일부 내용을 추출하지 못했습니다. 요약은 추출된 본문만 포함합니다.",
+    "width": 390
+  },
+  {
+    "scenario": "partial",
+    "target": [
+      768,
+      1024
+    ],
+    "height": 1024,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체일부 내용을 추출하지 못했습니다. 요약은 추출된 본문만 포함합니다.",
+    "width": 768
+  },
+  {
+    "scenario": "partial",
+    "target": [
+      1024,
+      768
+    ],
+    "height": 768,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체일부 내용을 추출하지 못했습니다. 요약은 추출된 본문만 포함합니다.",
+    "width": 1024
+  },
+  {
+    "scenario": "partial",
+    "target": [
+      1440,
+      900
+    ],
+    "height": 900,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체일부 내용을 추출하지 못했습니다. 요약은 추출된 본문만 포함합니다.",
+    "width": 1440
+  },
+  {
+    "scenario": "partial",
+    "target": [
+      1920,
+      1080
+    ],
+    "height": 1080,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체일부 내용을 추출하지 못했습니다. 요약은 추출된 본문만 포함합니다.",
+    "width": 1920
+  },
+  {
+    "scenario": "partial",
+    "target": [
+      844,
+      390
+    ],
+    "height": 390,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체일부 내용을 추출하지 못했습니다. 요약은 추출된 본문만 포함합니다.",
+    "width": 844
+  },
+  {
+    "scenario": "limited",
+    "target": [
+      320,
+      740
+    ],
+    "height": 740,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "사용 한도 대기5 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 320
+  },
+  {
+    "scenario": "limited",
+    "target": [
+      375,
+      812
+    ],
+    "height": 812,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "사용 한도 대기5 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 375
+  },
+  {
+    "scenario": "limited",
+    "target": [
+      390,
+      844
+    ],
+    "height": 844,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "사용 한도 대기5 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 390
+  },
+  {
+    "scenario": "limited",
+    "target": [
+      768,
+      1024
+    ],
+    "height": 1024,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "사용 한도 대기5 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 768
+  },
+  {
+    "scenario": "limited",
+    "target": [
+      1024,
+      768
+    ],
+    "height": 768,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "사용 한도 대기5 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1024
+  },
+  {
+    "scenario": "limited",
+    "target": [
+      1440,
+      900
+    ],
+    "height": 900,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "사용 한도 대기5 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1440
+  },
+  {
+    "scenario": "limited",
+    "target": [
+      1920,
+      1080
+    ],
+    "height": 1080,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "사용 한도 대기5 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1920
+  },
+  {
+    "scenario": "limited",
+    "target": [
+      844,
+      390
+    ],
+    "height": 390,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "사용 한도 대기5 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 844
+  },
+  {
+    "scenario": "blocked",
+    "target": [
+      320,
+      740
+    ],
+    "height": 740,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 320
+  },
+  {
+    "scenario": "blocked",
+    "target": [
+      375,
+      812
+    ],
+    "height": 812,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 375
+  },
+  {
+    "scenario": "blocked",
+    "target": [
+      390,
+      844
+    ],
+    "height": 844,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 390
+  },
+  {
+    "scenario": "blocked",
+    "target": [
+      768,
+      1024
+    ],
+    "height": 1024,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 768
+  },
+  {
+    "scenario": "blocked",
+    "target": [
+      1024,
+      768
+    ],
+    "height": 768,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1024
+  },
+  {
+    "scenario": "blocked",
+    "target": [
+      1440,
+      900
+    ],
+    "height": 900,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1440
+  },
+  {
+    "scenario": "blocked",
+    "target": [
+      1920,
+      1080
+    ],
+    "height": 1080,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1920
+  },
+  {
+    "scenario": "blocked",
+    "target": [
+      844,
+      390
+    ],
+    "height": 390,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 844
+  },
+  {
+    "scenario": "legacy",
+    "target": [
+      320,
+      740
+    ],
+    "height": 740,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 320
+  },
+  {
+    "scenario": "legacy",
+    "target": [
+      375,
+      812
+    ],
+    "height": 812,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 375
+  },
+  {
+    "scenario": "legacy",
+    "target": [
+      390,
+      844
+    ],
+    "height": 844,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 390
+  },
+  {
+    "scenario": "legacy",
+    "target": [
+      768,
+      1024
+    ],
+    "height": 1024,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 768
+  },
+  {
+    "scenario": "legacy",
+    "target": [
+      1024,
+      768
+    ],
+    "height": 768,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 1024
+  },
+  {
+    "scenario": "legacy",
+    "target": [
+      1440,
+      900
+    ],
+    "height": 900,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 1440
+  },
+  {
+    "scenario": "legacy",
+    "target": [
+      1920,
+      1080
+    ],
+    "height": 1080,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 1920
+  },
+  {
+    "scenario": "legacy",
+    "target": [
+      844,
+      390
+    ],
+    "height": 390,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "width": 844
+  },
+  {
+    "scenario": "ai-error",
+    "target": [
+      320,
+      740
+    ],
+    "height": 740,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 320
+  },
+  {
+    "scenario": "ai-error",
+    "target": [
+      375,
+      812
+    ],
+    "height": 812,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 375
+  },
+  {
+    "scenario": "ai-error",
+    "target": [
+      390,
+      844
+    ],
+    "height": 844,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 390
+  },
+  {
+    "scenario": "ai-error",
+    "target": [
+      768,
+      1024
+    ],
+    "height": 1024,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 768
+  },
+  {
+    "scenario": "ai-error",
+    "target": [
+      1024,
+      768
+    ],
+    "height": 768,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1024
+  },
+  {
+    "scenario": "ai-error",
+    "target": [
+      1440,
+      900
+    ],
+    "height": 900,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1440
+  },
+  {
+    "scenario": "ai-error",
+    "target": [
+      1920,
+      1080
+    ],
+    "height": 1080,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1920
+  },
+  {
+    "scenario": "ai-error",
+    "target": [
+      844,
+      390
+    ],
+    "height": 390,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 844
+  },
+  {
+    "scenario": "request-loading",
+    "target": [
+      320,
+      740
+    ],
+    "height": 740,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 320
+  },
+  {
+    "scenario": "request-loading",
+    "target": [
+      375,
+      812
+    ],
+    "height": 812,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 375
+  },
+  {
+    "scenario": "request-loading",
+    "target": [
+      390,
+      844
+    ],
+    "height": 844,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 390
+  },
+  {
+    "scenario": "request-loading",
+    "target": [
+      768,
+      1024
+    ],
+    "height": 1024,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 768
+  },
+  {
+    "scenario": "request-loading",
+    "target": [
+      1024,
+      768
+    ],
+    "height": 768,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1024
+  },
+  {
+    "scenario": "request-loading",
+    "target": [
+      1440,
+      900
+    ],
+    "height": 900,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1440
+  },
+  {
+    "scenario": "request-loading",
+    "target": [
+      1920,
+      1080
+    ],
+    "height": 1080,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1920
+  },
+  {
+    "scenario": "request-loading",
+    "target": [
+      844,
+      390
+    ],
+    "height": 390,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 844
+  },
+  {
+    "scenario": "request-error",
+    "target": [
+      320,
+      740
+    ],
+    "height": 740,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 320
+  },
+  {
+    "scenario": "request-error",
+    "target": [
+      375,
+      812
+    ],
+    "height": 812,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 375
+  },
+  {
+    "scenario": "request-error",
+    "target": [
+      390,
+      844
+    ],
+    "height": 844,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 390
+  },
+  {
+    "scenario": "request-error",
+    "target": [
+      768,
+      1024
+    ],
+    "height": 1024,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 768
+  },
+  {
+    "scenario": "request-error",
+    "target": [
+      1024,
+      768
+    ],
+    "height": 768,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1024
+  },
+  {
+    "scenario": "request-error",
+    "target": [
+      1440,
+      900
+    ],
+    "height": 900,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1440
+  },
+  {
+    "scenario": "request-error",
+    "target": [
+      1920,
+      1080
+    ],
+    "height": 1080,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1920
+  },
+  {
+    "scenario": "request-error",
+    "target": [
+      844,
+      390
+    ],
+    "height": 390,
+    "mainOverflow": false,
+    "openSections": false,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 844
+  },
+  {
+    "scenario": "dark-long-reduced",
+    "target": [
+      320,
+      740
+    ],
+    "height": 740,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 320
+  },
+  {
+    "scenario": "dark-long-reduced",
+    "target": [
+      375,
+      812
+    ],
+    "height": 812,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 375
+  },
+  {
+    "scenario": "dark-long-reduced",
+    "target": [
+      390,
+      844
+    ],
+    "height": 844,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 390
+  },
+  {
+    "scenario": "dark-long-reduced",
+    "target": [
+      768,
+      1024
+    ],
+    "height": 1024,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 768
+  },
+  {
+    "scenario": "dark-long-reduced",
+    "target": [
+      1024,
+      768
+    ],
+    "height": 768,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1024
+  },
+  {
+    "scenario": "dark-long-reduced",
+    "target": [
+      1440,
+      900
+    ],
+    "height": 900,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1440
+  },
+  {
+    "scenario": "dark-long-reduced",
+    "target": [
+      1920,
+      1080
+    ],
+    "height": 1080,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 1920
+  },
+  {
+    "scenario": "dark-long-reduced",
+    "target": [
+      844,
+      390
+    ],
+    "height": 390,
+    "mainOverflow": false,
+    "openSections": true,
+    "pageOverflow": false,
+    "smallControls": [],
+    "smallInputs": 0,
+    "status": "통합 요약 완료12 / 12 구간 분석분석 범위: 추출된 본문 전체",
+    "width": 844
+  }
+]

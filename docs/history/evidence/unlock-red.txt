@@ -1,0 +1,11 @@
+...................................F
+=================================== FAILURES ===================================
+___________ test_pdf_password_is_single_use_and_never_stored_in_job ____________
+tests/test_library.py:234: in test_pdf_password_is_single_use_and_never_stored_in_job
+    assert r.status_code==202
+E   assert 405 == 202
+E    +  where 405 = <Response [405 Method Not Allowed]>.status_code
+=========================== short test summary info ============================
+FAILED tests/test_library.py::test_pdf_password_is_single_use_and_never_stored_in_job
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 35 passed in 5.42s

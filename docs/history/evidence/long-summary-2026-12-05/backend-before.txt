@@ -1,0 +1,171 @@
+FFFF..FFFFFF                                                             [100%]
+=================================== FAILURES ===================================
+______ test_all_80_slides_reach_ai_and_final_summary_with_bounded_inputs _______
+
+owner = <starlette.testclient.TestClient object at 0x10edd01d0>
+
+    def test_all_80_slides_reach_ai_and_final_summary_with_bounded_inputs(owner):
+        c,d,job=source(owner)
+        fake=SyntheticAI();c.maintenance.ai=fake
+        assert c.maintenance.run_once()
+        sent=''.join(x.get('text','') for call in fake.calls for x in call if x.get('block_id'))
+>       for b in d['blocks']:assert b['text'] in sent
+                             ^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: assert 'SLIDE_001 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용... 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 ' in 'SLIDE_001 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용... 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 '
+
+tests/test_long_summary.py:33: AssertionError
+___________ test_single_huge_block_is_fully_split_without_losing_end ___________
+
+owner = <starlette.testclient.TestClient object at 0x1151410d0>
+
+    def test_single_huge_block_is_fully_split_without_losing_end(owner):
+        c,d,job=source(owner,count=1,size=7000)
+        fake=SyntheticAI();c.maintenance.ai=fake;c.maintenance.run_once()
+        sent=''.join(x.get('text','') for call in fake.calls for x in call if x.get('block_id'))
+>       assert sent==d['blocks'][0]['text']
+E       AssertionError: assert 'SLIDE_001 보안... 보안 수업 내용 보안 ' == 'SLIDE_001 보안...FINAL_TLS_080'
+E         
+E         Skipping 3989 identical leading characters in diff, use -v to show
+E         - 안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업 내용 보안 수업...
+E         
+E         ...Full output truncated, use '-vv' to show
+
+tests/test_long_summary.py:49: AssertionError
+________ test_short_document_uses_one_call_and_preserves_manual_topics _________
+
+owner = <starlette.testclient.TestClient object at 0x1152cdfd0>
+
+    def test_short_document_uses_one_call_and_preserves_manual_topics(owner):
+        c,d,job=source(owner,count=1,size=1)
+        topic=c.library.create_topic('직접 분류')
+        c.library.assign_topics(d['id'],{'expected_version':d['version'],'topic_ids':[topic['id']]})
+        raw=c.library.blobs.path(d['sha256']).read_bytes()
+        fake=SyntheticAI();c.maintenance.ai=fake;c.maintenance.run_once()
+        result=c.library.document(d['id'])
+        assert len(fake.calls)==1 and result['topic_ids']==[topic['id']]
+        assert c.library.blobs.path(d['sha256']).read_bytes()==raw
+>       assert result['analysis']['total_parts']==1
+               ^^^^^^^^^^^^^^^^^^
+E       KeyError: 'analysis'
+
+tests/test_long_summary.py:62: KeyError
+________ test_partial_map_results_resume_without_repeating_saved_calls _________
+
+owner = <starlette.testclient.TestClient object at 0x1153f7c50>
+
+    def test_partial_map_results_resume_without_repeating_saved_calls(owner):
+        c,d,job=source(owner,count=20)
+        fake=SyntheticAI(fail_at=3);c.maintenance.ai=fake;c.maintenance.run_once()
+>       report=c.library.document(d['id'])['analysis']
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'analysis'
+
+tests/test_long_summary.py:68: KeyError
+_____ test_late_summary_cannot_publish_after_source_or_job_changes[cancel] _____
+
+owner = <starlette.testclient.TestClient object at 0x1157cd7c0>
+change = 'cancel'
+
+    @pytest.mark.parametrize('change',['policy','revision','cancel'])
+    def test_late_summary_cannot_publish_after_source_or_job_changes(owner,change):
+        c,d,job=source(owner,count=1,size=1)
+        class Late(SyntheticAI):
+            def generate(self,*args):
+                answer=super().generate(*args)
+                if change=='policy':c.repo.update('documents',d['id'],{'ai_allowed':False})
+                elif change=='revision':c.repo.update('documents',d['id'],{'revision_id':'changed-revision'})
+                else:c.repo.update('jobs',job['id'],{'state':'CANCELLED'})
+                return answer
+        c.maintenance.ai=Late();c.maintenance.run_once()
+>       assert c.library.document(d['id'])['summary_kind']!='chatgpt'
+E       AssertionError: assert 'chatgpt' != 'chatgpt'
+
+tests/test_long_summary.py:89: AssertionError
+_ test_unverified_cost_sends_zero_real_requests_and_partial_extraction_is_not_full_file _
+
+owner = <starlette.testclient.TestClient object at 0x1155caa20>
+
+    def test_unverified_cost_sends_zero_real_requests_and_partial_extraction_is_not_full_file(owner):
+        c,d,job=source(owner,count=2,size=1)
+        c.repo.update('documents',d['id'],{'extraction_state':'PARTIAL','warning':'일부 이미지 추출 실패'})
+        c.maintenance.run_once()
+        assert c.ai.request_count==0
+>       assert c.library.document(d['id'])['analysis']['state']!='READY'
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'analysis'
+
+tests/test_long_summary.py:97: KeyError
+_ test_completed_document_can_request_full_analysis_with_auth_csrf_and_idempotency _
+
+owner = <starlette.testclient.TestClient object at 0x1152bd2b0>
+
+    def test_completed_document_can_request_full_analysis_with_auth_csrf_and_idempotency(owner):
+        c,d,job=source(owner,count=1,size=1)
+        c.maintenance.ai=SyntheticAI();c.maintenance.run_once()
+        c.library.ai=SyntheticAI()
+        body={'expected_version':c.library.document(d['id'])['version'],'idempotency_key':'manual-full'}
+        url=f"/api/v1/documents/{d['id']}/analyze"
+        assert owner.post(url,json=body,headers={'X-CSRF-Token':'wrong'}).status_code==403
+>       a=owner.post(url,json=body);assert a.status_code==202,a.text
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: {"detail":"Method Not Allowed"}
+E       assert 405 == 202
+E        +  where 405 = <Response [405 Method Not Allowed]>.status_code
+
+tests/test_long_summary.py:111: AssertionError
+_____ test_manual_analysis_rejects_cost_blocked_stale_and_missing_content ______
+
+owner = <starlette.testclient.TestClient object at 0x115142270>
+
+    def test_manual_analysis_rejects_cost_blocked_stale_and_missing_content(owner):
+        c,d,job=source(owner,count=1,size=1)
+        url=f"/api/v1/documents/{d['id']}/analyze"
+        body={'expected_version':d['version'],'idempotency_key':'manual'}
+>       assert owner.post(url,json=body).status_code==409
+E       AssertionError: assert 405 == 409
+E        +  where 405 = <Response [405 Method Not Allowed]>.status_code
+E        +    where <Response [405 Method Not Allowed]> = post('/api/v1/documents/183ff2f7-4266-4129-97d9-a51cca254687/analyze', json={'expected_version': 2, 'idempotency_key': 'manual'})
+E        +      where post = <starlette.testclient.TestClient object at 0x115142270>.post
+
+tests/test_long_summary.py:121: AssertionError
+_______ test_backup_preserves_checkpoint_and_report_without_credentials ________
+
+owner = <starlette.testclient.TestClient object at 0x1158ba870>
+
+    def test_backup_preserves_checkpoint_and_report_without_credentials(owner):
+        c,d,job=source(owner,count=5)
+        c.maintenance.ai=SyntheticAI(fail_at=2);c.maintenance.run_once()
+        b=c.backups.create();c.backups.build(b['id'])
+        _,snapshot=c.backups.validate(c.backups.root/(b['id']+'.zip'))
+        keys={x['id'] for x in snapshot['settings_and_operations']}
+>       assert 'summary-checkpoint:v1:'+job['id'] in keys
+E       AssertionError: assert ('summary-checkpoint:v1:' + '030de04d-1855-411d-a539-d3d2c2b58937') in set()
+
+tests/test_long_summary.py:134: AssertionError
+__________________ test_malformed_ai_result_is_never_success ___________________
+
+owner = <starlette.testclient.TestClient object at 0x115a9e4b0>
+
+    def test_malformed_ai_result_is_never_success(owner):
+        c,d,job=source(owner,count=1,size=1)
+        fake=SyntheticAI();fake.generate=lambda *a:'{"summary":"", "topics":[]}'
+        c.maintenance.ai=fake;c.maintenance.run_once()
+>       assert c.repo.get('jobs',job['id'])['state']=='FAILED'
+E       AssertionError: assert 'READY' == 'FAILED'
+E         
+E         - FAILED
+E         + READY
+
+tests/test_long_summary.py:143: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_long_summary.py::test_all_80_slides_reach_ai_and_final_summary_with_bounded_inputs
+FAILED tests/test_long_summary.py::test_single_huge_block_is_fully_split_without_losing_end
+FAILED tests/test_long_summary.py::test_short_document_uses_one_call_and_preserves_manual_topics
+FAILED tests/test_long_summary.py::test_partial_map_results_resume_without_repeating_saved_calls
+FAILED tests/test_long_summary.py::test_late_summary_cannot_publish_after_source_or_job_changes[cancel]
+FAILED tests/test_long_summary.py::test_unverified_cost_sends_zero_real_requests_and_partial_extraction_is_not_full_file
+FAILED tests/test_long_summary.py::test_completed_document_can_request_full_analysis_with_auth_csrf_and_idempotency
+FAILED tests/test_long_summary.py::test_manual_analysis_rejects_cost_blocked_stale_and_missing_content
+FAILED tests/test_long_summary.py::test_backup_preserves_checkpoint_and_report_without_credentials
+FAILED tests/test_long_summary.py::test_malformed_ai_result_is_never_success
+10 failed, 2 passed in 2.58s

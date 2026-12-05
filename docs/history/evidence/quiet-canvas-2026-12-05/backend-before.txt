@@ -1,0 +1,94 @@
+FFFF                                                                     [100%]
+=================================== FAILURES ===================================
+___ test_summary_events_include_stage_and_only_complete_after_summary_commit ___
+
+owner = <starlette.testclient.TestClient object at 0x10aa2db50>
+
+    def test_summary_events_include_stage_and_only_complete_after_summary_commit(owner):
+        c,doc,job=summary_job(owner)
+        class SyntheticAI:
+            def status(self):return {'state':'READY'}
+            def generate(self,*args):return '{"summary":"검증된 시험 요약","topics":[]}'
+        c.maintenance.ai=SyntheticAI()
+        assert c.maintenance.run_once()
+        events=[e['data'] for e in c.repo.events() if e['kind']=='job.changed' and e['data'].get('job_id')==job['id']]
+>       assert [(e.get('stage'),e['state']) for e in events]==[('SUMMARY','RUNNING'),('SUMMARY','READY')]
+E       AssertionError: assert [(None, 'READY')] == [('SUMMARY', ...RY', 'READY')]
+E         
+E         At index 0 diff: (None, 'READY') != ('SUMMARY', 'RUNNING')
+E         Right contains one more item: ('SUMMARY', 'READY')
+E         Use -v to get more diff
+
+tests/test_ai_notifications.py:22: AssertionError
+_ test_failed_or_blocked_ai_never_emits_completed_notification[WAITING_AUTH-WAITING_AUTH] _
+
+owner = <starlette.testclient.TestClient object at 0x10ace5c10>
+code = 'WAITING_AUTH', expected = 'WAITING_AUTH'
+
+    @pytest.mark.parametrize('code,expected',[('WAITING_AUTH','WAITING_AUTH'),('COST_POLICY_UNVERIFIED','COST_POLICY_UNVERIFIED'),('AI_INCOMPLETE','FAILED')])
+    def test_failed_or_blocked_ai_never_emits_completed_notification(owner,code,expected):
+        c,doc,job=summary_job(owner)
+        class SyntheticAI:
+            def status(self):return {'state':'UNVERIFIED'}
+            def generate(self,*args):raise AppError(code,status=409)
+        c.maintenance.ai=SyntheticAI()
+        assert c.maintenance.run_once()
+        events=[e['data'] for e in c.repo.events() if e['kind']=='job.changed' and e['data'].get('job_id')==job['id']]
+>       assert [(e.get('stage'),e['state']) for e in events]==[('SUMMARY','RUNNING'),('SUMMARY',expected)]
+E       AssertionError: assert [(None, 'WAITING_AUTH')] == [('SUMMARY', ...AITING_AUTH')]
+E         
+E         At index 0 diff: (None, 'WAITING_AUTH') != ('SUMMARY', 'RUNNING')
+E         Right contains one more item: ('SUMMARY', 'WAITING_AUTH')
+E         Use -v to get more diff
+
+tests/test_ai_notifications.py:36: AssertionError
+_ test_failed_or_blocked_ai_never_emits_completed_notification[COST_POLICY_UNVERIFIED-COST_POLICY_UNVERIFIED] _
+
+owner = <starlette.testclient.TestClient object at 0x10adf3ad0>
+code = 'COST_POLICY_UNVERIFIED', expected = 'COST_POLICY_UNVERIFIED'
+
+    @pytest.mark.parametrize('code,expected',[('WAITING_AUTH','WAITING_AUTH'),('COST_POLICY_UNVERIFIED','COST_POLICY_UNVERIFIED'),('AI_INCOMPLETE','FAILED')])
+    def test_failed_or_blocked_ai_never_emits_completed_notification(owner,code,expected):
+        c,doc,job=summary_job(owner)
+        class SyntheticAI:
+            def status(self):return {'state':'UNVERIFIED'}
+            def generate(self,*args):raise AppError(code,status=409)
+        c.maintenance.ai=SyntheticAI()
+        assert c.maintenance.run_once()
+        events=[e['data'] for e in c.repo.events() if e['kind']=='job.changed' and e['data'].get('job_id')==job['id']]
+>       assert [(e.get('stage'),e['state']) for e in events]==[('SUMMARY','RUNNING'),('SUMMARY',expected)]
+E       AssertionError: assert [(None, 'COST..._UNVERIFIED')] == [('SUMMARY', ..._UNVERIFIED')]
+E         
+E         At index 0 diff: (None, 'COST_POLICY_UNVERIFIED') != ('SUMMARY', 'RUNNING')
+E         Right contains one more item: ('SUMMARY', 'COST_POLICY_UNVERIFIED')
+E         Use -v to get more diff
+
+tests/test_ai_notifications.py:36: AssertionError
+_ test_failed_or_blocked_ai_never_emits_completed_notification[AI_INCOMPLETE-FAILED] _
+
+owner = <starlette.testclient.TestClient object at 0x10af41a00>
+code = 'AI_INCOMPLETE', expected = 'FAILED'
+
+    @pytest.mark.parametrize('code,expected',[('WAITING_AUTH','WAITING_AUTH'),('COST_POLICY_UNVERIFIED','COST_POLICY_UNVERIFIED'),('AI_INCOMPLETE','FAILED')])
+    def test_failed_or_blocked_ai_never_emits_completed_notification(owner,code,expected):
+        c,doc,job=summary_job(owner)
+        class SyntheticAI:
+            def status(self):return {'state':'UNVERIFIED'}
+            def generate(self,*args):raise AppError(code,status=409)
+        c.maintenance.ai=SyntheticAI()
+        assert c.maintenance.run_once()
+        events=[e['data'] for e in c.repo.events() if e['kind']=='job.changed' and e['data'].get('job_id')==job['id']]
+>       assert [(e.get('stage'),e['state']) for e in events]==[('SUMMARY','RUNNING'),('SUMMARY',expected)]
+E       AssertionError: assert [(None, 'FAILED')] == [('SUMMARY', ...Y', 'FAILED')]
+E         
+E         At index 0 diff: (None, 'FAILED') != ('SUMMARY', 'RUNNING')
+E         Right contains one more item: ('SUMMARY', 'FAILED')
+E         Use -v to get more diff
+
+tests/test_ai_notifications.py:36: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_ai_notifications.py::test_summary_events_include_stage_and_only_complete_after_summary_commit
+FAILED tests/test_ai_notifications.py::test_failed_or_blocked_ai_never_emits_completed_notification[WAITING_AUTH-WAITING_AUTH]
+FAILED tests/test_ai_notifications.py::test_failed_or_blocked_ai_never_emits_completed_notification[COST_POLICY_UNVERIFIED-COST_POLICY_UNVERIFIED]
+FAILED tests/test_ai_notifications.py::test_failed_or_blocked_ai_never_emits_completed_notification[AI_INCOMPLETE-FAILED]
+4 failed in 1.18s

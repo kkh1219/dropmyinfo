@@ -1,0 +1,61 @@
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/screens/ReviewRegressions.test.tsx (3 tests | 3 failed) 112ms
+   × 기록의 메모 탭에서 찾기로 이동해도 검색 입력란이 나타난다 48ms
+     → expected null not to be null
+   × 자료 A의 미저장 메모가 자료 B의 새 메모로 섞이지 않는다 48ms
+     → expected '자료 A만을 위한 미저장 메모' to be '' // Object.is equality
+   × 과거 원문 버전을 빠르게 바꾸면 선택한 버전과 본문이 일치한다 15ms
+     → expected null not to be null
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 3 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/screens/ReviewRegressions.test.tsx > 기록의 메모 탭에서 찾기로 이동해도 검색 입력란이 나타난다
+AssertionError: expected null not to be null
+ ❯ src/screens/ReviewRegressions.test.tsx:38:48
+     36|   view.rerender(<Library find />);
+     37|   await screen.findByText('기억나는 만큼만, 찾아보세요.');
+     38|   expect(screen.queryByLabelText('자료 검색')).not.toBeNull();
+       |                                                ^
+     39| });
+     40| 
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/3]⎯
+
+ FAIL  src/screens/ReviewRegressions.test.tsx > 자료 A의 미저장 메모가 자료 B의 새 메모로 섞이지 않는다
+AssertionError: expected '자료 A만을 위한 미저장 메모' to be '' // Object.is equality
+
+- Expected
++ Received
+
++ 자료 A만을 위한 미저장 메모
+
+ ❯ src/screens/ReviewRegressions.test.tsx:49:73
+     47|   render(<Editor id={undefined} documentId="source-b" />);
+     48|   await screen.findByRole('button', {name:'원문 ↗'});
+     49|   expect((screen.getByLabelText('메모 본문') as HTMLTextAreaElement).value…
+       |                                                                         ^
+     50| });
+     51| 
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/3]⎯
+
+ FAIL  src/screens/ReviewRegressions.test.tsx > 과거 원문 버전을 빠르게 바꾸면 선택한 버전과 본문이 일치한다
+AssertionError: expected null not to be null
+ ❯ src/screens/ReviewRegressions.test.tsx:70:49
+     68|   await act(async () => { resolveOld({ blocks:[{id:'b1',text:'선택하지 않은 …
+     69|   expect((screen.getByLabelText('원문 버전') as HTMLSelectElement).value).…
+     70|   expect(screen.queryByText('선택한 B 버전 본문')).not.toBeNull();
+       |                                                 ^
+     71| });
+     72| 
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/3]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  3 failed (3)
+   Start at  11:22:06
+   Duration  599ms (transform 51ms, setup 0ms, collect 147ms, tests 112ms, environment 195ms, prepare 33ms)
+

@@ -1,0 +1,9 @@
+00:00.197  blend            | Read blend: "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/work/mascot-rig.blend"
+14:18:55 | INFO: Data are loaded, start creating Blender stuff
+14:18:55 | INFO: Blender create Mesh node 0
+14:18:56 | INFO: glTF import finished in 0.80s
+CUT Mascot_Body 1.13 True 17739 3.606314930948429e-05 1.1299999952316284
+CUT Mascot_Body.001 1.11 False 12470 1.1100000143051147 2.0001330375671387
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

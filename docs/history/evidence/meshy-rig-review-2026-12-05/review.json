@@ -1,0 +1,19 @@
+{
+  "verdict": "Useful A-pose/rest geometry; do not use supplied rig/locomotion as final mascot animation",
+  "confirmed": [
+    "24 skin joints; 2 locomotion clips; 200014 triangles",
+    "Rest pose retains a usable static appearance",
+    "Walking and Running sample frames show strongly inward/crossed legs and chin distortion",
+    "Head review region has mixed shoulder/arm influence",
+    "No dedicated jaw, tongue, eye or tail joints; no morph targets"
+  ],
+  "recommendation": "Keep this new A-pose geometry, preserve the original file, and prepare task-specific rigging from the rest pose. Review prior marker placement and weight distribution. Do not automatically rebuild the visible body surface.",
+  "limitations": [
+    "Not a full topology or mouth-cavity assessment",
+    "8 animation frames sampled; not every frame/contact tested",
+    "Rigging suitability for specialized face/tail motion remains to be assessed"
+  ],
+  "application_changes": false,
+  "rwd_impact": "Read-only asset analysis; no application screens, routes, CSS, data or server settings modified",
+  "source_sha256_after": "99bce26085d6f48371538ea0924e4604688758cacd499d07decee4da678db939"
+}

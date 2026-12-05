@@ -1,0 +1,1049 @@
+{
+  "screens": [
+    {
+      "route": "/capture",
+      "documentWidth": 320,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 740,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 320
+    },
+    {
+      "route": "/find",
+      "documentWidth": 320,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 740,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 320
+    },
+    {
+      "route": "/library",
+      "documentWidth": 320,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 740,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 320
+    },
+    {
+      "route": "/reader/886a4067-7b05-4396-88cb-a59269ae4eb1",
+      "documentWidth": 320,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 740,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 320
+    },
+    {
+      "route": "/editor",
+      "documentWidth": 320,
+      "editorMainFirst": true,
+      "headingOverlap": false,
+      "height": 740,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 320
+    },
+    {
+      "route": "/ask",
+      "documentWidth": 320,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 740,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 320
+    },
+    {
+      "route": "/organize",
+      "documentWidth": 320,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 740,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 320
+    },
+    {
+      "route": "/processing",
+      "documentWidth": 320,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 740,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 320
+    },
+    {
+      "route": "/trash",
+      "documentWidth": 320,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 740,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 320
+    },
+    {
+      "route": "/ai",
+      "documentWidth": 320,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 740,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 320
+    },
+    {
+      "route": "/backups",
+      "documentWidth": 320,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 740,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 320
+    },
+    {
+      "route": "/settings",
+      "documentWidth": 320,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 740,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 320
+    },
+    {
+      "route": "/space",
+      "documentWidth": 320,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 740,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 320
+    },
+    {
+      "route": "/experiments",
+      "documentWidth": 320,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 740,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 320
+    },
+    {
+      "route": "/capture",
+      "documentWidth": 390,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 844,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 390
+    },
+    {
+      "route": "/find",
+      "documentWidth": 390,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 844,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 390
+    },
+    {
+      "route": "/library",
+      "documentWidth": 390,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 844,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 390
+    },
+    {
+      "route": "/reader/886a4067-7b05-4396-88cb-a59269ae4eb1",
+      "documentWidth": 390,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 844,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 390
+    },
+    {
+      "route": "/editor",
+      "documentWidth": 390,
+      "editorMainFirst": true,
+      "headingOverlap": false,
+      "height": 844,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 390
+    },
+    {
+      "route": "/ask",
+      "documentWidth": 390,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 844,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 390
+    },
+    {
+      "route": "/organize",
+      "documentWidth": 390,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 844,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 390
+    },
+    {
+      "route": "/processing",
+      "documentWidth": 390,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 844,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 390
+    },
+    {
+      "route": "/trash",
+      "documentWidth": 390,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 844,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 390
+    },
+    {
+      "route": "/ai",
+      "documentWidth": 390,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 844,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 390
+    },
+    {
+      "route": "/backups",
+      "documentWidth": 390,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 844,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 390
+    },
+    {
+      "route": "/settings",
+      "documentWidth": 390,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 844,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 390
+    },
+    {
+      "route": "/space",
+      "documentWidth": 390,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 844,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 390
+    },
+    {
+      "route": "/experiments",
+      "documentWidth": 390,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 844,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 390
+    },
+    {
+      "route": "/capture",
+      "documentWidth": 768,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 1024,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 768
+    },
+    {
+      "route": "/find",
+      "documentWidth": 768,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 1024,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 768
+    },
+    {
+      "route": "/library",
+      "documentWidth": 768,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 1024,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 768
+    },
+    {
+      "route": "/reader/886a4067-7b05-4396-88cb-a59269ae4eb1",
+      "documentWidth": 768,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 1024,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 768
+    },
+    {
+      "route": "/editor",
+      "documentWidth": 768,
+      "editorMainFirst": true,
+      "headingOverlap": false,
+      "height": 1024,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 768
+    },
+    {
+      "route": "/ask",
+      "documentWidth": 768,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 1024,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 768
+    },
+    {
+      "route": "/organize",
+      "documentWidth": 768,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 1024,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 768
+    },
+    {
+      "route": "/processing",
+      "documentWidth": 768,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 1024,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 768
+    },
+    {
+      "route": "/trash",
+      "documentWidth": 768,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 1024,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 768
+    },
+    {
+      "route": "/ai",
+      "documentWidth": 768,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 1024,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 768
+    },
+    {
+      "route": "/backups",
+      "documentWidth": 768,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 1024,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 768
+    },
+    {
+      "route": "/settings",
+      "documentWidth": 768,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 1024,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 768
+    },
+    {
+      "route": "/space",
+      "documentWidth": 768,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 1024,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 768
+    },
+    {
+      "route": "/experiments",
+      "documentWidth": 768,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 1024,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 768
+    },
+    {
+      "route": "/capture",
+      "documentWidth": 1024,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 768,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1024
+    },
+    {
+      "route": "/find",
+      "documentWidth": 1024,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 768,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1024
+    },
+    {
+      "route": "/library",
+      "documentWidth": 1024,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 768,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1024
+    },
+    {
+      "route": "/reader/886a4067-7b05-4396-88cb-a59269ae4eb1",
+      "documentWidth": 1024,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 768,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1024
+    },
+    {
+      "route": "/editor",
+      "documentWidth": 1024,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 768,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1024
+    },
+    {
+      "route": "/ask",
+      "documentWidth": 1024,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 768,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1024
+    },
+    {
+      "route": "/organize",
+      "documentWidth": 1024,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 768,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1024
+    },
+    {
+      "route": "/processing",
+      "documentWidth": 1024,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 768,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1024
+    },
+    {
+      "route": "/trash",
+      "documentWidth": 1024,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 768,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1024
+    },
+    {
+      "route": "/ai",
+      "documentWidth": 1024,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 768,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1024
+    },
+    {
+      "route": "/backups",
+      "documentWidth": 1024,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 768,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1024
+    },
+    {
+      "route": "/settings",
+      "documentWidth": 1024,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 768,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1024
+    },
+    {
+      "route": "/space",
+      "documentWidth": 1024,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 768,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1024
+    },
+    {
+      "route": "/experiments",
+      "documentWidth": 1024,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 768,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1024
+    },
+    {
+      "route": "/capture",
+      "documentWidth": 1440,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 900,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1440
+    },
+    {
+      "route": "/find",
+      "documentWidth": 1440,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 900,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1440
+    },
+    {
+      "route": "/library",
+      "documentWidth": 1440,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 900,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1440
+    },
+    {
+      "route": "/reader/886a4067-7b05-4396-88cb-a59269ae4eb1",
+      "documentWidth": 1440,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 900,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1440
+    },
+    {
+      "route": "/editor",
+      "documentWidth": 1440,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 900,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1440
+    },
+    {
+      "route": "/ask",
+      "documentWidth": 1440,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 900,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1440
+    },
+    {
+      "route": "/organize",
+      "documentWidth": 1440,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 900,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1440
+    },
+    {
+      "route": "/processing",
+      "documentWidth": 1440,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 900,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1440
+    },
+    {
+      "route": "/trash",
+      "documentWidth": 1440,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 900,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1440
+    },
+    {
+      "route": "/ai",
+      "documentWidth": 1440,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 900,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1440
+    },
+    {
+      "route": "/backups",
+      "documentWidth": 1440,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 900,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1440
+    },
+    {
+      "route": "/settings",
+      "documentWidth": 1440,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 900,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1440
+    },
+    {
+      "route": "/space",
+      "documentWidth": 1440,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 900,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1440
+    },
+    {
+      "route": "/experiments",
+      "documentWidth": 1440,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 900,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1440
+    },
+    {
+      "route": "/capture",
+      "documentWidth": 1920,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 1080,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1920
+    },
+    {
+      "route": "/find",
+      "documentWidth": 1920,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 1080,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1920
+    },
+    {
+      "route": "/library",
+      "documentWidth": 1920,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 1080,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1920
+    },
+    {
+      "route": "/reader/886a4067-7b05-4396-88cb-a59269ae4eb1",
+      "documentWidth": 1920,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 1080,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1920
+    },
+    {
+      "route": "/editor",
+      "documentWidth": 1920,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 1080,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1920
+    },
+    {
+      "route": "/ask",
+      "documentWidth": 1920,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 1080,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1920
+    },
+    {
+      "route": "/organize",
+      "documentWidth": 1920,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 1080,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1920
+    },
+    {
+      "route": "/processing",
+      "documentWidth": 1920,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 1080,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1920
+    },
+    {
+      "route": "/trash",
+      "documentWidth": 1920,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 1080,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1920
+    },
+    {
+      "route": "/ai",
+      "documentWidth": 1920,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 1080,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1920
+    },
+    {
+      "route": "/backups",
+      "documentWidth": 1920,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 1080,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1920
+    },
+    {
+      "route": "/settings",
+      "documentWidth": 1920,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 1080,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1920
+    },
+    {
+      "route": "/space",
+      "documentWidth": 1920,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 1080,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1920
+    },
+    {
+      "route": "/experiments",
+      "documentWidth": 1920,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 1080,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 1920
+    },
+    {
+      "route": "/capture",
+      "documentWidth": 844,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 390,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 844
+    },
+    {
+      "route": "/find",
+      "documentWidth": 844,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 390,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 844
+    },
+    {
+      "route": "/library",
+      "documentWidth": 844,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 390,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 844
+    },
+    {
+      "route": "/reader/886a4067-7b05-4396-88cb-a59269ae4eb1",
+      "documentWidth": 844,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 390,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 844
+    },
+    {
+      "route": "/editor",
+      "documentWidth": 844,
+      "editorMainFirst": true,
+      "headingOverlap": false,
+      "height": 390,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 844
+    },
+    {
+      "route": "/ask",
+      "documentWidth": 844,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 390,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 844
+    },
+    {
+      "route": "/organize",
+      "documentWidth": 844,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 390,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 844
+    },
+    {
+      "route": "/processing",
+      "documentWidth": 844,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 390,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 844
+    },
+    {
+      "route": "/trash",
+      "documentWidth": 844,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 390,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 844
+    },
+    {
+      "route": "/ai",
+      "documentWidth": 844,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 390,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 844
+    },
+    {
+      "route": "/backups",
+      "documentWidth": 844,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 390,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 844
+    },
+    {
+      "route": "/settings",
+      "documentWidth": 844,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 390,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 844
+    },
+    {
+      "route": "/space",
+      "documentWidth": 844,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 390,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 844
+    },
+    {
+      "route": "/experiments",
+      "documentWidth": 844,
+      "editorMainFirst": null,
+      "headingOverlap": false,
+      "height": 390,
+      "smallInputs": [],
+      "smallTargets": [],
+      "width": 844
+    }
+  ],
+  "menus": [
+    {
+      "bottom": 541,
+      "height": 740,
+      "left": 32,
+      "right": 304,
+      "scrollable": false,
+      "top": 50,
+      "width": 320
+    },
+    {
+      "bottom": 541,
+      "height": 844,
+      "left": 102,
+      "right": 374,
+      "scrollable": false,
+      "top": 50,
+      "width": 390
+    },
+    {
+      "bottom": 553.5,
+      "height": 1024,
+      "left": 471,
+      "right": 743,
+      "scrollable": false,
+      "top": 62.5,
+      "width": 768
+    },
+    {
+      "bottom": 553.5,
+      "height": 768,
+      "left": 727,
+      "right": 999,
+      "scrollable": false,
+      "top": 62.5,
+      "width": 1024
+    },
+    {
+      "bottom": 553.5,
+      "height": 900,
+      "left": 1136,
+      "right": 1408,
+      "scrollable": false,
+      "top": 62.5,
+      "width": 1440
+    },
+    {
+      "bottom": 553.5,
+      "height": 1080,
+      "left": 1616,
+      "right": 1888,
+      "scrollable": false,
+      "top": 62.5,
+      "width": 1920
+    },
+    {
+      "bottom": 335.5,
+      "height": 390,
+      "left": 547,
+      "right": 819,
+      "scrollable": true,
+      "top": 62.5,
+      "width": 844
+    }
+  ]
+}

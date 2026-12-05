@@ -1,0 +1,22 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ✓ src/api.test.ts (9 tests) 2ms
+ ✓ src/screenRegistry.test.ts (3 tests) 2ms
+ ✓ src/ResponsiveControls.test.tsx (3 tests) 74ms
+ ✓ src/screens/Calendar.test.tsx (2 tests) 118ms
+ ✓ src/features/experiments/Experiments.test.tsx (4 tests) 116ms
+ ✓ src/screens/ReviewRegressions.test.tsx (7 tests) 181ms
+ ✓ src/features/home/QuietCanvas.test.tsx (6 tests) 165ms
+ ✓ src/features/home/Sketch.test.tsx (7 tests) 183ms
+ ✓ src/screens/Home.test.tsx (19 tests) 231ms
+
+ Test Files  9 passed (9)
+      Tests  60 passed (60)
+   Start at  02:27:35
+   Duration  879ms (transform 366ms, setup 0ms, collect 1.57s, tests 1.07s, environment 2.17s, prepare 351ms)
+

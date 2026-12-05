@@ -1,0 +1,96 @@
+{
+  "file_bytes": 38547088,
+  "sha256": "99bce26085d6f48371538ea0924e4604688758cacd499d07decee4da678db939",
+  "meshes": [
+    {
+      "name": "output",
+      "primitives": [
+        {
+          "vertices": 110234,
+          "indices": 600042,
+          "attributes": [
+            "POSITION",
+            "NORMAL",
+            "TEXCOORD_0",
+            "TANGENT",
+            "JOINTS_0",
+            "WEIGHTS_0"
+          ],
+          "morph_targets": 0
+        }
+      ]
+    }
+  ],
+  "skins": [
+    {
+      "name": "Armature",
+      "joints": [
+        "mixamorig:Hips",
+        "mixamorig:Spine",
+        "mixamorig:Spine1",
+        "mixamorig:Spine2",
+        "mixamorig:Neck",
+        "mixamorig:Head",
+        "mixamorig:HeadTop_End",
+        "headfront",
+        "mixamorig:LeftShoulder",
+        "mixamorig:LeftArm",
+        "mixamorig:LeftForeArm",
+        "mixamorig:LeftHand",
+        "mixamorig:RightShoulder",
+        "mixamorig:RightArm",
+        "mixamorig:RightForeArm",
+        "mixamorig:RightHand",
+        "mixamorig:LeftUpLeg",
+        "mixamorig:LeftLeg",
+        "mixamorig:LeftFoot",
+        "mixamorig:LeftToeBase",
+        "mixamorig:RightUpLeg",
+        "mixamorig:RightLeg",
+        "mixamorig:RightFoot",
+        "mixamorig:RightToeBase"
+      ]
+    }
+  ],
+  "animations": [
+    {
+      "name": "Running",
+      "channels": 48,
+      "duration": 0.6333333253860474,
+      "paths": [
+        "rotation",
+        "translation"
+      ]
+    },
+    {
+      "name": "Walking",
+      "channels": 48,
+      "duration": 1.0333333015441895,
+      "paths": [
+        "rotation",
+        "translation"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "name": "normal",
+      "mime": "image/png",
+      "bytes": 9975767,
+      "external": null
+    },
+    {
+      "name": "texture_0",
+      "mime": "image/png",
+      "bytes": 14465805,
+      "external": null
+    },
+    {
+      "name": "texture_0_metallic_roughness",
+      "mime": "image/png",
+      "bytes": 3919414,
+      "external": null
+    }
+  ],
+  "materials": 1
+}

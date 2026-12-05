@@ -1,0 +1,1655 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run src/features/home/QuietCanvas.test.tsx
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+stderr | src/features/home/QuietCanvas.test.tsx > 반복 저장 후에도 중앙에 영수증이 쌓이지 않고 확정 후 상단 알림만 표시한다
+Encountered two children with the same key, `real`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+stderr | src/features/home/QuietCanvas.test.tsx > 반복 저장 후에도 중앙에 영수증이 쌓이지 않고 확정 후 상단 알림만 표시한다
+Encountered two children with the same key, `real`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+stderr | src/features/home/QuietCanvas.test.tsx > 반복 저장 후에도 중앙에 영수증이 쌓이지 않고 확정 후 상단 알림만 표시한다
+Encountered two children with the same key, `real`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+Encountered two children with the same key, `real`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+stderr | src/features/home/QuietCanvas.test.tsx > 반복 저장 후에도 중앙에 영수증이 쌓이지 않고 확정 후 상단 알림만 표시한다
+Encountered two children with the same key, `real`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+Encountered two children with the same key, `real`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+stderr | src/features/home/QuietCanvas.test.tsx > 반복된 같은 알림도 시간을 다시 세며 자동 숨김과 닫기를 제공한다
+Encountered two children with the same key, `real`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+stderr | src/features/home/QuietCanvas.test.tsx > 반복된 같은 알림도 시간을 다시 세며 자동 숨김과 닫기를 제공한다
+Encountered two children with the same key, `real`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+ ❯ src/features/home/QuietCanvas.test.tsx (6 tests | 6 failed) 2193ms
+   × 중앙은 설명·아이콘 없는 접근 가능한 파일 선택 버튼이다 60ms
+     → Unable to find an accessible element with the role "button" and name "빈 공간을 눌러 파일 추가"
+
+Here are the accessible roles:
+
+  region:
+
+  Name "텍스트와 링크 넣기":
+  [36m<section[39m
+    [33maria-label[39m=[32m"텍스트와 링크 넣기"[39m
+    [33mclass[39m=[32m"canvas-entry"[39m
+  [36m/>[39m
+
+  Name "자료 넣기":
+  [36m<section[39m
+    [33maria-label[39m=[32m"자료 넣기"[39m
+    [33mclass[39m=[32m"canvas-drop-surface"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  textbox:
+
+  Name "링크 또는 메모":
+  [36m<textarea[39m
+    [33maria-label[39m=[32m"링크 또는 메모"[39m
+    [33mmaxlength[39m=[32m"250000"[39m
+    [33mplaceholder[39m=[32m"간직할 내용이나 링크를 여기에 적어보세요."[39m
+    [33mstyle[39m=[32m"height: 44px; overflow-y: hidden;"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  checkbox:
+
+  Name "ChatGPT로 요약·분류 허용":
+  [36m<input[39m
+    [33mchecked[39m=[32m""[39m
+    [33mtype[39m=[32m"checkbox"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "자료 저장":
+  [36m<button[39m
+    [33maria-label[39m=[32m"자료 저장"[39m
+    [33mclass[39m=[32m"canvas-icon"[39m
+    [33mdisabled[39m=[32m""[39m
+  [36m/>[39m
+
+  Name "파일을 끌어놓거나 선택하세요 파일 · 사진 · 문서 · 링크를 한곳에 파일 선택":
+  [36m<button[39m
+    [33mclass[39m=[32m"canvas-drop-target"[39m
+  [36m/>[39m
+
+  Name "내 자료 찾기":
+  [36m<button[39m
+    [33maria-label[39m=[32m"내 자료 찾기"[39m
+    [33mclass[39m=[32m"canvas-search-send"[39m
+    [33mdisabled[39m=[32m""[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  strong:
+
+  Name "":
+  [36m<strong />[39m
+
+  --------------------------------------------------
+  search:
+
+  Name "":
+  [36m<form[39m
+    [33mclass[39m=[32m"canvas-search-bar"[39m
+    [33mrole[39m=[32m"search"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  searchbox:
+
+  Name "내 저장 자료 검색":
+  [36m<input[39m
+    [33mautocomplete[39m=[32m"off"[39m
+    [33mid[39m=[32m"home-query"[39m
+    [33mmaxlength[39m=[32m"2000"[39m
+    [33mplaceholder[39m=[32m"기억나는 단어나 내용으로 내 자료를 찾아보세요."[39m
+    [33mtype[39m=[32m"search"[39m
+    [33mvalue[39m=[32m""[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home home-hub capture-canvas"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33maria-label[39m=[32m"텍스트와 링크 넣기"[39m
+        [33mclass[39m=[32m"canvas-entry"[39m
+      [36m>[39m
+        [36m<textarea[39m
+          [33maria-label[39m=[32m"링크 또는 메모"[39m
+          [33mmaxlength[39m=[32m"250000"[39m
+          [33mplaceholder[39m=[32m"간직할 내용이나 링크를 여기에 적어보세요."[39m
+          [33mstyle[39m=[32m"height: 44px; overflow-y: hidden;"[39m
+        [36m/>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"canvas-entry-actions"[39m
+        [36m>[39m
+          [36m<label>[39m
+            [36m<input[39m
+              [33mchecked[39m=[32m""[39m
+              [33mtype[39m=[32m"checkbox"[39m
+            [36m/>[39m
+            [0mChatGPT로 요약·분류 허용[0m
+          [36m</label>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"자료 저장"[39m
+            [33mclass[39m=[32m"canvas-icon"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-check"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M20 6 9 17l-5-5"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<input[39m
+        [33maria-label[39m=[32m"보관할 파일 선택"[39m
+        [33mhidden[39m=[32m""[39m
+        [33mmultiple[39m=[32m""[39m
+        [33mtype[39m=[32m"file"[39m
+      [36m/>[39m
+      [36m<section[39m
+        [33maria-label[39m=[32m"자료 넣기"[39m
+        [33mclass[39m=[32m"canvas-drop-surface"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"canvas-feedback"[39m
+        [36m/>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"canvas-drop-target"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"canvas-drop-glyph"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-upload"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"32"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"32"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"3"[39m
+                [33my2[39m=[32m"15"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<strong>[39m
+            [0m파일을 끌어놓거나 선택하세요[0m
+          [36m</strong>[39m
+          [36m<span>[39m
+            [0m파일 · 사진 · 문서 · 링크를 한곳에[0m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"canvas-select-hint"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-plus"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"15"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"15"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M5 12h14"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 5v14"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m파일 선택[0m
+          [36m</span>[39m
+        [36m</button>[39m
+      [36m</section>[39m
+      [36m<form[39m
+        [33mclass[39m=[32m"canvas-search-bar"[39m
+        [33mrole[39m=[32m"search"[39m
+      [36m>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"home-sr-only"[39m
+          [33mfor[39m=[32m"home-query"[39m
+        [36m>[39m
+          [0m내 저장 자료 검색[0m
+        [36m</label>[39m
+        [36m<input[39m
+          [33mautocomplete[39m=[32m"off"[39m
+          [33mid[39m=[32m"home-query"[39m
+          [33mmaxlength[39m=[32m"2000"[39m
+          [33mplaceholder[39m=[32m"기억나는 단어나 내용으로 내 자료를 찾아보세요."[39m
+          [33mtype[39m=[32m"search"[39m
+          [33mvalue[39m=[32m""[39m
+        [36m/>[39m
+        [36m<button[39m
+          [33maria-label[39m=[32m"내 자료 찾기"[39m
+          [33mclass[39m=[32m"canvas-search-send"[39m
+          [33mdisabled[39m=[32m""[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"26"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"26"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m5 12 7-7 7 7"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M12 19V5"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</button>[39m
+      [36m</form>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+   × 반복 저장 후에도 중앙에 영수증이 쌓이지 않고 확정 후 상단 알림만 표시한다 50ms
+     → expected '김치찌개 레시피원본 저장 완료 · 검색 준비는 처리 현황에서 확인하…' to be '' // Object.is equality
+   × 저장 확정 전 알림이 없고 실패시 입력을 유지한다 1016ms
+     → expected "spy" to be called with arguments: [ StringContaining "저장 서버 연결 실패" ]
+
+Number of calls: 0
+
+
+Ignored nodes: comments, script, style
+[36m<html>[39m
+  [36m<head />[39m
+  [36m<body>[39m
+    [36m<div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"capture-home home-hub capture-canvas"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33maria-label[39m=[32m"텍스트와 링크 넣기"[39m
+          [33mclass[39m=[32m"canvas-entry"[39m
+        [36m>[39m
+          [36m<textarea[39m
+            [33maria-label[39m=[32m"링크 또는 메모"[39m
+            [33mmaxlength[39m=[32m"250000"[39m
+            [33mplaceholder[39m=[32m"간직할 내용이나 링크를 여기에 적어보세요."[39m
+            [33mstyle[39m=[32m"height: 44px; overflow-y: hidden;"[39m
+          [36m>[39m
+            [0m아직 저장되지 않은 메모[0m
+          [36m</textarea>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"canvas-entry-actions"[39m
+          [36m>[39m
+            [36m<label>[39m
+              [36m<input[39m
+                [33mchecked[39m=[32m""[39m
+                [33mtype[39m=[32m"checkbox"[39m
+              [36m/>[39m
+              [0mChatGPT로 요약·분류 허용[0m
+            [36m</label>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"자료 저장"[39m
+              [33mclass[39m=[32m"canvas-icon"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-check"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"20"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M20 6 9 17l-5-5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+        [36m<input[39m
+          [33maria-label[39m=[32m"보관할 파일 선택"[39m
+          [33mhidden[39m=[32m""[39m
+          [33mmultiple[39m=[32m""[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+        [36m<section[39m
+          [33maria-label[39m=[32m"자료 넣기"[39m
+          [33mclass[39m=[32m"canvas-drop-surface"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"canvas-feedback"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"notice error"[39m
+            [36m>[39m
+              [0m저장 서버 연결 실패[0m
+            [36m</div>[39m
+          [36m</div>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"canvas-drop-target"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"canvas-drop-glyph"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-upload"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"32"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"32"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+                [36m/>[39m
+                [36m<polyline[39m
+                  [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+                [36m/>[39m
+                [36m<line[39m
+                  [33mx1[39m=[32m"12"[39m
+                  [33mx2[39m=[32m"12"[39m
+                  [33my1[39m=[32m"3"[39m
+                  [33my2[39m=[32m"15"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</span>[39m
+            [36m<strong>[39m
+              [0m파일을 끌어놓거나 선택하세요[0m
+            [36m</strong>[39m
+            [36m<span>[39m
+              [0m파일 · 사진 · 문서 · 링크를 한곳에[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"canvas-select-hint"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-plus"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"15"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"15"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M5 12h14"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 5v14"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [0m파일 선택[0m
+            [36m</span>[39m
+          [36m</button>[39m
+        [36m</section>[39m
+        [36m<form[39m
+          [33mclass[39m=[32m"canvas-search-bar"[39m
+          [33mrole[39m=[32m"search"[39m
+        [36m>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"home-sr-only"[39m
+            [33mfor[39m=[32m"home-query"[39m
+          [36m>[39m
+            [0m내 저장 자료 검색[0m
+          [36m</label>[39m
+          [36m<input[39m
+            [33mautocomplete[39m=[32m"off"[39m
+            [33mid[39m=[32m"home-query"[39m
+            [33mmaxlength[39m=[32m"2000"[39m
+            [33mplaceholder[39m=[32m"기억나는 단어나 내용으로 내 자료를 찾아보세요."[39m
+            [33mtype[39m=[32m"search"[39m
+            [33mvalue[39m=[32m""[39m
+          [36m/>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"내 자료 찾기"[39m
+            [33mclass[39m=[32m"canvas-search-send"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"26"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"26"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m5 12 7-7 7 7"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 19V5"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+        [36m</form>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</body>[39m
+[36m</html>[39m
+   × 다중 업로드 일부 실패를 합쳐 알리며 나머지는 계속 저장한다 1012ms
+     → expected "spy" to be called with arguments: [ StringMatching{…} ]
+
+Number of calls: 0
+
+
+Ignored nodes: comments, script, style
+[36m<html>[39m
+  [36m<head />[39m
+  [36m<body>[39m
+    [36m<div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"capture-home home-hub capture-canvas"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33maria-label[39m=[32m"텍스트와 링크 넣기"[39m
+          [33mclass[39m=[32m"canvas-entry"[39m
+        [36m>[39m
+          [36m<textarea[39m
+            [33maria-label[39m=[32m"링크 또는 메모"[39m
+            [33mmaxlength[39m=[32m"250000"[39m
+            [33mplaceholder[39m=[32m"간직할 내용이나 링크를 여기에 적어보세요."[39m
+            [33mstyle[39m=[32m"height: 44px; overflow-y: hidden;"[39m
+          [36m/>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"canvas-entry-actions"[39m
+          [36m>[39m
+            [36m<label>[39m
+              [36m<input[39m
+                [33mchecked[39m=[32m""[39m
+                [33mtype[39m=[32m"checkbox"[39m
+              [36m/>[39m
+              [0mChatGPT로 요약·분류 허용[0m
+            [36m</label>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"자료 저장"[39m
+              [33mclass[39m=[32m"canvas-icon"[39m
+              [33mdisabled[39m=[32m""[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-check"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"20"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M20 6 9 17l-5-5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+        [36m<input[39m
+          [33maria-label[39m=[32m"보관할 파일 선택"[39m
+          [33mhidden[39m=[32m""[39m
+          [33mmultiple[39m=[32m""[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+        [36m<section[39m
+          [33maria-label[39m=[32m"자료 넣기"[39m
+          [33mclass[39m=[32m"canvas-drop-surface"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"canvas-feedback"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"capture-receipt"[39m
+              [33mrole[39m=[32m"status"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"home-receipt-symbol"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-check"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"18"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"18"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M20 6 9 17l-5-5"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+              [36m</span>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"grow"[39m
+              [36m>[39m
+                [36m<strong>[39m
+                  [0m마지막.txt[0m
+                [36m</strong>[39m
+                [36m<p[39m
+                  [33mclass[39m=[32m"muted"[39m
+                [36m>[39m
+                  [0m원본 저장 완료[0m
+                  [0m · 검색 준비는 처리 현황에서 확인하세요.[0m
+                [36m</p>[39m
+              [36m</div>[39m
+              [36m<button[39m
+                [33mclass[39m=[32m"btn"[39m
+              [36m>[39m
+                [0m열기[0m
+              [36m</button>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"capture-receipt"[39m
+              [33mrole[39m=[32m"status"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"home-receipt-symbol failed"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-x"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"18"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"18"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M18 6 6 18"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"m6 6 12 12"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+              [36m</span>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"grow"[39m
+              [36m>[39m
+                [36m<strong>[39m
+                  [0m실패.txt[0m
+                [36m</strong>[39m
+                [36m<p[39m
+                  [33mclass[39m=[32m"inline-error"[39m
+                [36m>[39m
+                  [0m저장 실패[0m
+                [36m</p>[39m
+              [36m</div>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"capture-receipt"[39m
+              [33mrole[39m=[32m"status"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"home-receipt-symbol"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-check"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"18"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"18"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M20 6 9 17l-5-5"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+              [36m</span>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"grow"[39m
+              [36m>[39m
+                [36m<strong>[39m
+                  [0m처음.txt[0m
+                [36m</strong>[39m
+                [36m<p[39m
+                  [33mclass[39m=[32m"muted"[39m
+                [36m>[39m
+                  [0m원본 저장 완료[0m
+                  [0m · 검색 준비는 처리 현황에서 확인하세요.[0m
+                [36m</p>[39m
+              [36m</div>[39m
+              [36m<button[39m
+                [33mclass[39m=[32m"btn"[39m
+              [36m>[39m
+                [0m열기[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</div>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"canvas-drop-target"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"canvas-drop-glyph"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-upload"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"32"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"32"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+                [36m/>[39m
+                [36m<polyline[39m
+                  [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+                [36m/>[39m
+                [36m<line[39m
+                  [33mx1[39m=[32m"12"[39m
+                  [33mx2[39m=[32m"12"[39m
+                  [33my1[39m=[32m"3"[39m
+                  [33my2[39m=[32m"15"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</span>[39m
+            [36m<strong>[39m
+              [0m파일을 끌어놓거나 선택하세요[0m
+            [36m</strong>[39m
+            [36m<span>[39m
+              [0m파일 · 사진 · 문서 · 링크를 한곳에[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"canvas-select-hint"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-plus"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"15"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"15"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M5 12h14"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 5v14"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [0m파일 선택[0m
+            [36m</span>[39m
+          [36m</button>[39m
+        [36m</section>[39m
+        [36m<form[39m
+          [33mclass[39m=[32m"canvas-search-bar"[39m
+          [33mrole[39m=[32m"search"[39m
+        [36m>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"home-sr-only"[39m
+            [33mfor[39m=[32m"home-query"[39m
+          [36m>[39m
+            [0m내 저장 자료 검색[0m
+          [36m</label>[39m
+          [36m<input[39m
+            [33mautocomplete[39m=[32m"off"[39m
+            [33mid[39m=[32m"home-query"[39m
+            [33mmaxlength[39m=[32m"2000"[39m
+            [33mplaceholder[39m=[32m"기억나는 단어나 내용으로 내 자료를 찾아보세요."[39m
+            [33mtype[39m=[32m"search"[39m
+            [33mvalue[39m=[32m""[39m
+          [36m/>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"내 자료 찾기"[39m
+            [33mclass[39m=[32m"canvas-search-send"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"26"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"26"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m5 12 7-7 7 7"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 19V5"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+        [36m</form>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</body>[39m
+[36m</html>[39m
+   × AI 실제 이벤트만 알리고 과거·중복·잘못된 이벤트는 재알림하지 않는다 15ms
+     → the given combination of arguments (undefined and string) is invalid for this assertion. You can use an array, a map, an object, a set, a string, or a weakset instead of a string
+   × 반복된 같은 알림도 시간을 다시 세며 자동 숨김과 닫기를 제공한다 39ms
+     → expected null not to be null
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 6 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/home/QuietCanvas.test.tsx > 중앙은 설명·아이콘 없는 접근 가능한 파일 선택 버튼이다
+TestingLibraryElementError: Unable to find an accessible element with the role "button" and name "빈 공간을 눌러 파일 추가"
+
+Here are the accessible roles:
+
+  region:
+
+  Name "텍스트와 링크 넣기":
+  [36m<section[39m
+    [33maria-label[39m=[32m"텍스트와 링크 넣기"[39m
+    [33mclass[39m=[32m"canvas-entry"[39m
+  [36m/>[39m
+
+  Name "자료 넣기":
+  [36m<section[39m
+    [33maria-label[39m=[32m"자료 넣기"[39m
+    [33mclass[39m=[32m"canvas-drop-surface"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  textbox:
+
+  Name "링크 또는 메모":
+  [36m<textarea[39m
+    [33maria-label[39m=[32m"링크 또는 메모"[39m
+    [33mmaxlength[39m=[32m"250000"[39m
+    [33mplaceholder[39m=[32m"간직할 내용이나 링크를 여기에 적어보세요."[39m
+    [33mstyle[39m=[32m"height: 44px; overflow-y: hidden;"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  checkbox:
+
+  Name "ChatGPT로 요약·분류 허용":
+  [36m<input[39m
+    [33mchecked[39m=[32m""[39m
+    [33mtype[39m=[32m"checkbox"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "자료 저장":
+  [36m<button[39m
+    [33maria-label[39m=[32m"자료 저장"[39m
+    [33mclass[39m=[32m"canvas-icon"[39m
+    [33mdisabled[39m=[32m""[39m
+  [36m/>[39m
+
+  Name "파일을 끌어놓거나 선택하세요 파일 · 사진 · 문서 · 링크를 한곳에 파일 선택":
+  [36m<button[39m
+    [33mclass[39m=[32m"canvas-drop-target"[39m
+  [36m/>[39m
+
+  Name "내 자료 찾기":
+  [36m<button[39m
+    [33maria-label[39m=[32m"내 자료 찾기"[39m
+    [33mclass[39m=[32m"canvas-search-send"[39m
+    [33mdisabled[39m=[32m""[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  strong:
+
+  Name "":
+  [36m<strong />[39m
+
+  --------------------------------------------------
+  search:
+
+  Name "":
+  [36m<form[39m
+    [33mclass[39m=[32m"canvas-search-bar"[39m
+    [33mrole[39m=[32m"search"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  searchbox:
+
+  Name "내 저장 자료 검색":
+  [36m<input[39m
+    [33mautocomplete[39m=[32m"off"[39m
+    [33mid[39m=[32m"home-query"[39m
+    [33mmaxlength[39m=[32m"2000"[39m
+    [33mplaceholder[39m=[32m"기억나는 단어나 내용으로 내 자료를 찾아보세요."[39m
+    [33mtype[39m=[32m"search"[39m
+    [33mvalue[39m=[32m""[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home home-hub capture-canvas"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33maria-label[39m=[32m"텍스트와 링크 넣기"[39m
+        [33mclass[39m=[32m"canvas-entry"[39m
+      [36m>[39m
+        [36m<textarea[39m
+          [33maria-label[39m=[32m"링크 또는 메모"[39m
+          [33mmaxlength[39m=[32m"250000"[39m
+          [33mplaceholder[39m=[32m"간직할 내용이나 링크를 여기에 적어보세요."[39m
+          [33mstyle[39m=[32m"height: 44px; overflow-y: hidden;"[39m
+        [36m/>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"canvas-entry-actions"[39m
+        [36m>[39m
+          [36m<label>[39m
+            [36m<input[39m
+              [33mchecked[39m=[32m""[39m
+              [33mtype[39m=[32m"checkbox"[39m
+            [36m/>[39m
+            [0mChatGPT로 요약·분류 허용[0m
+          [36m</label>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"자료 저장"[39m
+            [33mclass[39m=[32m"canvas-icon"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-check"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M20 6 9 17l-5-5"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<input[39m
+        [33maria-label[39m=[32m"보관할 파일 선택"[39m
+        [33mhidden[39m=[32m""[39m
+        [33mmultiple[39m=[32m""[39m
+        [33mtype[39m=[32m"file"[39m
+      [36m/>[39m
+      [36m<section[39m
+        [33maria-label[39m=[32m"자료 넣기"[39m
+        [33mclass[39m=[32m"canvas-drop-surface"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"canvas-feedback"[39m
+        [36m/>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"canvas-drop-target"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"canvas-drop-glyph"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-upload"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"32"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"32"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"3"[39m
+                [33my2[39m=[32m"15"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<strong>[39m
+            [0m파일을 끌어놓거나 선택하세요[0m
+          [36m</strong>[39m
+          [36m<span>[39m
+            [0m파일 · 사진 · 문서 · 링크를 한곳에[0m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"canvas-select-hint"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-plus"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"15"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"15"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M5 12h14"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 5v14"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m파일 선택[0m
+          [36m</span>[39m
+        [36m</button>[39m
+      [36m</section>[39m
+      [36m<form[39m
+        [33mclass[39m=[32m"canvas-search-bar"[39m
+        [33mrole[39m=[32m"search"[39m
+      [36m>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"home-sr-only"[39m
+          [33mfor[39m=[32m"home-query"[39m
+        [36m>[39m
+          [0m내 저장 자료 검색[0m
+        [36m</label>[39m
+        [36m<input[39m
+          [33mautocomplete[39m=[32m"off"[39m
+          [33mid[39m=[32m"home-query"[39m
+          [33mmaxlength[39m=[32m"2000"[39m
+          [33mplaceholder[39m=[32m"기억나는 단어나 내용으로 내 자료를 찾아보세요."[39m
+          [33mtype[39m=[32m"search"[39m
+          [33mvalue[39m=[32m""[39m
+        [36m/>[39m
+        [36m<button[39m
+          [33maria-label[39m=[32m"내 자료 찾기"[39m
+          [33mclass[39m=[32m"canvas-search-send"[39m
+          [33mdisabled[39m=[32m""[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"26"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"26"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m5 12 7-7 7 7"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M12 19V5"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</button>[39m
+      [36m</form>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/features/home/QuietCanvas.test.tsx:23:22
+     21| it('중앙은 설명·아이콘 없는 접근 가능한 파일 선택 버튼이다',()=>{
+     22|  const view=render(<Capture/>);
+     23|  const button=screen.getByRole('button',{name:'빈 공간을 눌러 파일 추가'});
+       |                      ^
+     24|  expect(button.textContent).toBe('');expect(button.querySelector('svg'…
+     25|  const click=vi.spyOn(view.container.querySelector<HTMLInputElement>('…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/6]⎯
+
+ FAIL  src/features/home/QuietCanvas.test.tsx > 반복 저장 후에도 중앙에 영수증이 쌓이지 않고 확정 후 상단 알림만 표시한다
+AssertionError: expected '김치찌개 레시피원본 저장 완료 · 검색 준비는 처리 현황에서 확인하…' to be '' // Object.is equality
+
+- Expected
++ Received
+
++ 김치찌개 레시피원본 저장 완료 · 검색 준비는 처리 현황에서 확인하세요.열기김치찌개 레시피원본 저장 완료 · 검색 준비는 처리 현황에서 확인하세요.열기김치찌개 레시피원본 저장 완료 · 검색 준비는 처리 현황에서 확인하세요.열기파일을 끌어놓거나 선택하세요파일 · 사진 · 문서 · 링크를 한곳에파일 선택
+
+ ❯ src/features/home/QuietCanvas.test.tsx:37:64
+     35|   await waitFor(()=>expect((memo as HTMLTextAreaElement).value).toBe('…
+     36|  }
+     37|  expect(screen.getByRole('region',{name:'자료 넣기'}).textContent).toBe(''…
+       |                                                                ^
+     38|  expect(document.querySelectorAll('.capture-receipt')).toHaveLength(0);
+     39|  expect(document.querySelector('.workspace-notification')?.textContent…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/6]⎯
+
+ FAIL  src/features/home/QuietCanvas.test.tsx > 저장 확정 전 알림이 없고 실패시 입력을 유지한다
+AssertionError: expected "spy" to be called with arguments: [ StringContaining "저장 서버 연결 실패" ]
+
+Number of calls: 0
+
+
+Ignored nodes: comments, script, style
+[36m<html>[39m
+  [36m<head />[39m
+  [36m<body>[39m
+    [36m<div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"capture-home home-hub capture-canvas"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33maria-label[39m=[32m"텍스트와 링크 넣기"[39m
+          [33mclass[39m=[32m"canvas-entry"[39m
+        [36m>[39m
+          [36m<textarea[39m
+            [33maria-label[39m=[32m"링크 또는 메모"[39m
+            [33mmaxlength[39m=[32m"250000"[39m
+            [33mplaceholder[39m=[32m"간직할 내용이나 링크를 여기에 적어보세요."[39m
+            [33mstyle[39m=[32m"height: 44px; overflow-y: hidden;"[39m
+          [36m>[39m
+            [0m아직 저장되지 않은 메모[0m
+          [36m</textarea>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"canvas-entry-actions"[39m
+          [36m>[39m
+            [36m<label>[39m
+              [36m<input[39m
+                [33mchecked[39m=[32m""[39m
+                [33mtype[39m=[32m"checkbox"[39m
+              [36m/>[39m
+              [0mChatGPT로 요약·분류 허용[0m
+            [36m</label>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"자료 저장"[39m
+              [33mclass[39m=[32m"canvas-icon"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-check"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"20"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M20 6 9 17l-5-5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+        [36m<input[39m
+          [33maria-label[39m=[32m"보관할 파일 선택"[39m
+          [33mhidden[39m=[32m""[39m
+          [33mmultiple[39m=[32m""[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+        [36m<section[39m
+          [33maria-label[39m=[32m"자료 넣기"[39m
+          [33mclass[39m=[32m"canvas-drop-surface"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"canvas-feedback"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"notice error"[39m
+            [36m>[39m
+              [0m저장 서버 연결 실패[0m
+            [36m</div>[39m
+          [36m</div>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"canvas-drop-target"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"canvas-drop-glyph"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-upload"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"32"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"32"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+                [36m/>[39m
+                [36m<polyline[39m
+                  [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+                [36m/>[39m
+                [36m<line[39m
+                  [33mx1[39m=[32m"12"[39m
+                  [33mx2[39m=[32m"12"[39m
+                  [33my1[39m=[32m"3"[39m
+                  [33my2[39m=[32m"15"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</span>[39m
+            [36m<strong>[39m
+              [0m파일을 끌어놓거나 선택하세요[0m
+            [36m</strong>[39m
+            [36m<span>[39m
+              [0m파일 · 사진 · 문서 · 링크를 한곳에[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"canvas-select-hint"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-plus"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"15"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"15"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M5 12h14"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 5v14"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [0m파일 선택[0m
+            [36m</span>[39m
+          [36m</button>[39m
+        [36m</section>[39m
+        [36m<form[39m
+          [33mclass[39m=[32m"canvas-search-bar"[39m
+          [33mrole[39m=[32m"search"[39m
+        [36m>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"home-sr-only"[39m
+            [33mfor[39m=[32m"home-query"[39m
+          [36m>[39m
+            [0m내 저장 자료 검색[0m
+          [36m</label>[39m
+          [36m<input[39m
+            [33mautocomplete[39m=[32m"off"[39m
+            [33mid[39m=[32m"home-query"[39m
+            [33mmaxlength[39m=[32m"2000"[39m
+            [33mplaceholder[39m=[32m"기억나는 단어나 내용으로 내 자료를 찾아보세요."[39m
+            [33mtype[39m=[32m"search"[39m
+            [33mvalue[39m=[32m""[39m
+          [36m/>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"내 자료 찾기"[39m
+            [33mclass[39m=[32m"canvas-search-send"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"26"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"26"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m5 12 7-7 7 7"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 19V5"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+        [36m</form>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</body>[39m
+[36m</html>[39m
+ ❯ src/features/home/QuietCanvas.test.tsx:50:35
+     48|  expect(notify).not.toHaveBeenCalled();
+     49|  await act(async()=>rejectSave(new Error('저장 서버 연결 실패')));
+     50|  await waitFor(()=>expect(notify).toHaveBeenCalledWith(expect.stringCo…
+       |                                   ^
+     51|  expect((memo as HTMLTextAreaElement).value).toBe('아직 저장되지 않은 메모');
+     52|  expect(screen.getByRole('region',{name:'자료 넣기'}).textContent).toBe(''…
+ ❯ runWithExpensiveErrorDiagnosticsDisabled node_modules/@testing-library/dom/dist/config.js:47:12
+ ❯ checkCallback node_modules/@testing-library/dom/dist/wait-for.js:124:77
+ ❯ Timeout.checkRealTimersCallback node_modules/@testing-library/dom/dist/wait-for.js:118:16
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/6]⎯
+
+ FAIL  src/features/home/QuietCanvas.test.tsx > 다중 업로드 일부 실패를 합쳐 알리며 나머지는 계속 저장한다
+AssertionError: expected "spy" to be called with arguments: [ StringMatching{…} ]
+
+Number of calls: 0
+
+
+Ignored nodes: comments, script, style
+[36m<html>[39m
+  [36m<head />[39m
+  [36m<body>[39m
+    [36m<div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"capture-home home-hub capture-canvas"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33maria-label[39m=[32m"텍스트와 링크 넣기"[39m
+          [33mclass[39m=[32m"canvas-entry"[39m
+        [36m>[39m
+          [36m<textarea[39m
+            [33maria-label[39m=[32m"링크 또는 메모"[39m
+            [33mmaxlength[39m=[32m"250000"[39m
+            [33mplaceholder[39m=[32m"간직할 내용이나 링크를 여기에 적어보세요."[39m
+            [33mstyle[39m=[32m"height: 44px; overflow-y: hidden;"[39m
+          [36m/>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"canvas-entry-actions"[39m
+          [36m>[39m
+            [36m<label>[39m
+              [36m<input[39m
+                [33mchecked[39m=[32m""[39m
+                [33mtype[39m=[32m"checkbox"[39m
+              [36m/>[39m
+              [0mChatGPT로 요약·분류 허용[0m
+            [36m</label>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"자료 저장"[39m
+              [33mclass[39m=[32m"canvas-icon"[39m
+              [33mdisabled[39m=[32m""[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-check"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"20"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M20 6 9 17l-5-5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+        [36m<input[39m
+          [33maria-label[39m=[32m"보관할 파일 선택"[39m
+          [33mhidden[39m=[32m""[39m
+          [33mmultiple[39m=[32m""[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+        [36m<section[39m
+          [33maria-label[39m=[32m"자료 넣기"[39m
+          [33mclass[39m=[32m"canvas-drop-surface"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"canvas-feedback"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"capture-receipt"[39m
+              [33mrole[39m=[32m"status"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"home-receipt-symbol"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-check"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"18"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"18"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M20 6 9 17l-5-5"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+              [36m</span>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"grow"[39m
+              [36m>[39m
+                [36m<strong>[39m
+                  [0m마지막.txt[0m
+                [36m</strong>[39m
+                [36m<p[39m
+                  [33mclass[39m=[32m"muted"[39m
+                [36m>[39m
+                  [0m원본 저장 완료[0m
+                  [0m · 검색 준비는 처리 현황에서 확인하세요.[0m
+                [36m</p>[39m
+              [36m</div>[39m
+              [36m<button[39m
+                [33mclass[39m=[32m"btn"[39m
+              [36m>[39m
+                [0m열기[0m
+              [36m</button>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"capture-receipt"[39m
+              [33mrole[39m=[32m"status"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"home-receipt-symbol failed"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-x"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"18"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"18"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M18 6 6 18"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"m6 6 12 12"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+              [36m</span>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"grow"[39m
+              [36m>[39m
+                [36m<strong>[39m
+                  [0m실패.txt[0m
+                [36m</strong>[39m
+                [36m<p[39m
+                  [33mclass[39m=[32m"inline-error"[39m
+                [36m>[39m
+                  [0m저장 실패[0m
+                [36m</p>[39m
+              [36m</div>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"capture-receipt"[39m
+              [33mrole[39m=[32m"status"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"home-receipt-symbol"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-check"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"18"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"18"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M20 6 9 17l-5-5"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+              [36m</span>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"grow"[39m
+              [36m>[39m
+                [36m<strong>[39m
+                  [0m처음.txt[0m
+                [36m</strong>[39m
+                [36m<p[39m
+                  [33mclass[39m=[32m"muted"[39m
+                [36m>[39m
+                  [0m원본 저장 완료[0m
+                  [0m · 검색 준비는 처리 현황에서 확인하세요.[0m
+                [36m</p>[39m
+              [36m</div>[39m
+              [36m<button[39m
+                [33mclass[39m=[32m"btn"[39m
+              [36m>[39m
+                [0m열기[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</div>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"canvas-drop-target"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"canvas-drop-glyph"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-upload"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"32"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"32"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+                [36m/>[39m
+                [36m<polyline[39m
+                  [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+                [36m/>[39m
+                [36m<line[39m
+                  [33mx1[39m=[32m"12"[39m
+                  [33mx2[39m=[32m"12"[39m
+                  [33my1[39m=[32m"3"[39m
+                  [33my2[39m=[32m"15"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</span>[39m
+            [36m<strong>[39m
+              [0m파일을 끌어놓거나 선택하세요[0m
+            [36m</strong>[39m
+            [36m<span>[39m
+              [0m파일 · 사진 · 문서 · 링크를 한곳에[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"canvas-select-hint"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-plus"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"15"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"15"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M5 12h14"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 5v14"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [0m파일 선택[0m
+            [36m</span>[39m
+          [36m</button>[39m
+        [36m</section>[39m
+        [36m<form[39m
+          [33mclass[39m=[32m"canvas-search-bar"[39m
+          [33mrole[39m=[32m"search"[39m
+        [36m>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"home-sr-only"[39m
+            [33mfor[39m=[32m"home-query"[39m
+          [36m>[39m
+            [0m내 저장 자료 검색[0m
+          [36m</label>[39m
+          [36m<input[39m
+            [33mautocomplete[39m=[32m"off"[39m
+            [33mid[39m=[32m"home-query"[39m
+            [33mmaxlength[39m=[32m"2000"[39m
+            [33mplaceholder[39m=[32m"기억나는 단어나 내용으로 내 자료를 찾아보세요."[39m
+            [33mtype[39m=[32m"search"[39m
+            [33mvalue[39m=[32m""[39m
+          [36m/>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"내 자료 찾기"[39m
+            [33mclass[39m=[32m"canvas-search-send"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"26"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"26"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m5 12 7-7 7 7"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 19V5"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+        [36m</form>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</body>[39m
+[36m</html>[39m
+ ❯ src/features/home/QuietCanvas.test.tsx:62:35
+     60|  const view=render(<Ctx.Provider value={{notify,changed:()=>{},tick:0}…
+     61|  fireEvent.change(view.container.querySelector('input[type=file]')!,{t…
+     62|  await waitFor(()=>expect(notify).toHaveBeenCalledWith(expect.stringMa…
+       |                                   ^
+     63|  expect(vi.mocked(api).mock.calls.filter(([p])=>p==='/uploads')).toHav…
+     64|  expect(document.querySelectorAll('.capture-receipt')).toHaveLength(0);
+ ❯ runWithExpensiveErrorDiagnosticsDisabled node_modules/@testing-library/dom/dist/config.js:47:12
+ ❯ checkCallback node_modules/@testing-library/dom/dist/wait-for.js:124:77
+ ❯ Timeout.checkRealTimersCallback node_modules/@testing-library/dom/dist/wait-for.js:118:16
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/6]⎯
+
+ FAIL  src/features/home/QuietCanvas.test.tsx > AI 실제 이벤트만 알리고 과거·중복·잘못된 이벤트는 재알림하지 않는다
+AssertionError: the given combination of arguments (undefined and string) is invalid for this assertion. You can use an array, a map, an object, a set, a string, or a weakset instead of a string
+ ❯ src/features/home/QuietCanvas.test.tsx:72:73
+     70|  expect(document.querySelector('.workspace-notification')).toBeNull();
+     71|  emit({id:101,kind:'job.changed',data:{stage:'SUMMARY',state:'RUNNING'…
+     72|  expect(document.querySelector('.workspace-notification')?.textContent…
+       |                                                                         ^
+     73|  emit({id:102,kind:'job.changed',data:{stage:'SUMMARY',state:'READY'}}…
+     74|  expect(document.querySelector('.workspace-notification')?.textContent…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/6]⎯
+
+ FAIL  src/features/home/QuietCanvas.test.tsx > 반복된 같은 알림도 시간을 다시 세며 자동 숨김과 닫기를 제공한다
+AssertionError: expected null not to be null
+ ❯ src/features/home/QuietCanvas.test.tsx:88:64
+     86|  const save=async()=>{fireEvent.change(memo,{target:{value:'김치찌개 레시피'}…
+     87|  await save();act(()=>vi.advanceTimersByTime(3000));await save();act((…
+     88|  expect(document.querySelector('.workspace-notification')).not.toBeNul…
+       |                                                                ^
+     89|  act(()=>vi.advanceTimersByTime(2500));expect(document.querySelector('…
+     90|  await save();fireEvent.click(screen.getByRole('button',{name:'알림 닫기'}…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/6]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  6 failed (6)
+   Start at  02:24:30
+   Duration  2.80s (transform 110ms, setup 0ms, collect 236ms, tests 2.19s, environment 219ms, prepare 35ms)
+

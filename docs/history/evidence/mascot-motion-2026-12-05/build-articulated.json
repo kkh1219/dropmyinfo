@@ -1,0 +1,37 @@
+{
+  "parts": {
+    "Body": 24364,
+    "Jaw": 2232,
+    "Eye.L": 1370,
+    "Eye.R": 1380,
+    "Arm.L": 13996,
+    "Arm.R": 13995,
+    "Tail": 6796
+  },
+  "bones": [
+    "root",
+    "body",
+    "neck",
+    "head",
+    "jaw",
+    "tongue.anchor",
+    "tongue.extend",
+    "eye.L",
+    "eye.R",
+    "arm.L",
+    "forearm.L",
+    "hand.L",
+    "arm.R",
+    "forearm.R",
+    "hand.R",
+    "tail.spin",
+    "tail.01",
+    "tail.02",
+    "tail.03",
+    "tail.04",
+    "tail.05",
+    "tail.06"
+  ],
+  "export_bytes": 3161572,
+  "source_unchanged": true
+}

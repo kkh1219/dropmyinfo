@@ -1,0 +1,36 @@
+{
+  "source": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/meshy-rig-review-2026-12-05/gecko-manual-14-round-iris-review.blend",
+  "source_sha256": "1c9f24a36046a1d4984517f5019440c5d5f3cfe8c527423a8638f6865904f949",
+  "output": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/meshy-rig-review-2026-12-05/gecko-manual-15-mouth-tongue-review.blend",
+  "original_body_vertices": 106521,
+  "new_lip_edge_vertices": 156,
+  "lip_path_vertices": 154,
+  "lip_endpoints": [
+    [
+      -0.2820257246494293,
+      -0.28344985842704773,
+      0.7700632214546204
+    ],
+    [
+      0.2834760546684265,
+      -0.28293976187705994,
+      0.7700089812278748
+    ]
+  ],
+  "neutral_original_surface_error_m": 1.1920928955078125e-07,
+  "jaw_open_degrees_tested": -20,
+  "lip_gap_max_m": 0.09891896694898605,
+  "unrelated_body_motion_m": 0.0,
+  "tongue_max_forward_y_m": -1.2259997129440308,
+  "tongue_tip_dimension_error_m": 8.940696716308594e-08,
+  "added_bones": [
+    "Jaw",
+    "Tongue.Root",
+    "Tongue.Stretch",
+    "Tongue.Tip"
+  ],
+  "mouth_curve_preserved": true,
+  "screen_changes": false,
+  "responsive_regression": "N/A: Blender asset review only.",
+  "source_unchanged": true
+}

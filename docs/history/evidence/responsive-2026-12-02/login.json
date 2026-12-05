@@ -1,0 +1,65 @@
+[
+  {
+    "documentWidth": 320,
+    "editorMainFirst": null,
+    "headingOverlap": false,
+    "height": 740,
+    "smallInputs": [],
+    "smallTargets": [],
+    "width": 320
+  },
+  {
+    "documentWidth": 390,
+    "editorMainFirst": null,
+    "headingOverlap": false,
+    "height": 844,
+    "smallInputs": [],
+    "smallTargets": [],
+    "width": 390
+  },
+  {
+    "documentWidth": 768,
+    "editorMainFirst": null,
+    "headingOverlap": false,
+    "height": 1024,
+    "smallInputs": [],
+    "smallTargets": [],
+    "width": 768
+  },
+  {
+    "documentWidth": 1024,
+    "editorMainFirst": null,
+    "headingOverlap": false,
+    "height": 768,
+    "smallInputs": [],
+    "smallTargets": [],
+    "width": 1024
+  },
+  {
+    "documentWidth": 1440,
+    "editorMainFirst": null,
+    "headingOverlap": false,
+    "height": 900,
+    "smallInputs": [],
+    "smallTargets": [],
+    "width": 1440
+  },
+  {
+    "documentWidth": 1920,
+    "editorMainFirst": null,
+    "headingOverlap": false,
+    "height": 1080,
+    "smallInputs": [],
+    "smallTargets": [],
+    "width": 1920
+  },
+  {
+    "documentWidth": 844,
+    "editorMainFirst": null,
+    "headingOverlap": false,
+    "height": 390,
+    "smallInputs": [],
+    "smallTargets": [],
+    "width": 844
+  }
+]

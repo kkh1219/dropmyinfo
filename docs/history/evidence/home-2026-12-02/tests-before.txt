@@ -1,0 +1,4765 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run src/screens/Home.test.tsx
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/screens/Home.test.tsx (11 tests | 10 failed) 2183ms
+   × 홈에서 자료 검색과 파일 넣기를 함께 제공하고 검색은 생성 AI를 호출하지 않는다 61ms
+     → Unable to find an accessible element with the role "searchbox" and name "내 저장 자료 검색"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "모아두면, 다시 찾을 수 있도록.":
+  [36m<h1 />[39m
+
+  Name "최근 넣은 자료":
+  [36m<h2 />[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "자료를 끌어놓으세요 또는 눌러서 파일 선택 PDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일":
+  [36m<button[39m
+    [33mclass[39m=[32m"capture-drop"[39m
+  [36m/>[39m
+
+  Name "자료 저장":
+  [36m<button[39m
+    [33maria-label[39m=[32m"자료 저장"[39m
+    [33mclass[39m=[32m"quick-save"[39m
+    [33mdisabled[39m=[32m""[39m
+  [36m/>[39m
+
+  Name "메모 펼쳐 쓰기 ↗":
+  [36m<button />[39m
+
+  Name "전체 기록 ↗":
+  [36m<button[39m
+    [33mclass[39m=[32m"text-btn"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  strong:
+
+  Name "":
+  [36m<strong />[39m
+
+  --------------------------------------------------
+  textbox:
+
+  Name "링크 또는 메모":
+  [36m<textarea[39m
+    [33maria-label[39m=[32m"링크 또는 메모"[39m
+    [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  checkbox:
+
+  Name "ChatGPT로 요약·분류 허용":
+  [36m<input[39m
+    [33mchecked[39m=[32m""[39m
+    [33mtype[39m=[32m"checkbox"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"memory-hero"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m모아두면, 다시 찾을 수 있도록.[0m
+        [36m</h1>[39m
+        [36m<p>[39m
+          [0m파일도, 링크도, 떠오른 생각도. 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"capture-card"[39m
+      [36m>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"capture-drop"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"big-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-upload"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"3"[39m
+                [33my2[39m=[32m"15"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</div>[39m
+          [36m<strong>[39m
+            [0m자료를 끌어놓으세요[0m
+          [36m</strong>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-subtitle"[39m
+          [36m>[39m
+            [0m또는 눌러서 파일 선택[0m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-formats"[39m
+          [36m>[39m
+            [0mPDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일[0m
+          [36m</span>[39m
+        [36m</button>[39m
+        [36m<input[39m
+          [33mhidden[39m=[32m""[39m
+          [33mmultiple[39m=[32m""[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-quick"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-entry"[39m
+          [36m>[39m
+            [36m<textarea[39m
+              [33maria-label[39m=[32m"링크 또는 메모"[39m
+              [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+            [36m/>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"자료 저장"[39m
+              [33mclass[39m=[32m"quick-save"[39m
+              [33mdisabled[39m=[32m""[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m5 12 7-7 7 7"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 19V5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-bottom"[39m
+          [36m>[39m
+            [36m<button>[39m
+              [0m메모 펼쳐 쓰기 ↗[0m
+            [36m</button>[39m
+            [36m<span>[39m
+              [0m⌘ / Ctrl + Enter로 추가[0m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"capture-foot"[39m
+      [36m>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"row"[39m
+        [36m>[39m
+          [36m<input[39m
+            [33mchecked[39m=[32m""[39m
+            [33mtype[39m=[32m"checkbox"[39m
+          [36m/>[39m
+          [0mChatGPT로 요약·분류 허용[0m
+        [36m</label>[39m
+        [36m<span>[39m
+          [0m원본은 그대로 보관합니다.[0m
+        [36m</span>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"recent-heading row between"[39m
+      [36m>[39m
+        [36m<h2>[39m
+          [0m최근 넣은 자료[0m
+        [36m</h2>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"text-btn"[39m
+        [36m>[39m
+          [0m전체 기록 ↗[0m
+        [36m</button>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"empty-state"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-database"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"30"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"30"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<ellipse[39m
+            [33mcx[39m=[32m"12"[39m
+            [33mcy[39m=[32m"5"[39m
+            [33mrx[39m=[32m"9"[39m
+            [33mry[39m=[32m"3"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 5V19A9 3 0 0 0 21 19V5"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 12A9 3 0 0 0 21 12"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [36m<p>[39m
+          [0m좋은 자료를 발견하면, 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+   × 공백 검색은 제출할 수 없다 16ms
+     → Unable to find an accessible element with the role "searchbox"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "모아두면, 다시 찾을 수 있도록.":
+  [36m<h1 />[39m
+
+  Name "최근 넣은 자료":
+  [36m<h2 />[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "자료를 끌어놓으세요 또는 눌러서 파일 선택 PDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일":
+  [36m<button[39m
+    [33mclass[39m=[32m"capture-drop"[39m
+  [36m/>[39m
+
+  Name "자료 저장":
+  [36m<button[39m
+    [33maria-label[39m=[32m"자료 저장"[39m
+    [33mclass[39m=[32m"quick-save"[39m
+    [33mdisabled[39m=[32m""[39m
+  [36m/>[39m
+
+  Name "메모 펼쳐 쓰기 ↗":
+  [36m<button />[39m
+
+  Name "전체 기록 ↗":
+  [36m<button[39m
+    [33mclass[39m=[32m"text-btn"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  strong:
+
+  Name "":
+  [36m<strong />[39m
+
+  --------------------------------------------------
+  textbox:
+
+  Name "링크 또는 메모":
+  [36m<textarea[39m
+    [33maria-label[39m=[32m"링크 또는 메모"[39m
+    [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  checkbox:
+
+  Name "ChatGPT로 요약·분류 허용":
+  [36m<input[39m
+    [33mchecked[39m=[32m""[39m
+    [33mtype[39m=[32m"checkbox"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"memory-hero"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m모아두면, 다시 찾을 수 있도록.[0m
+        [36m</h1>[39m
+        [36m<p>[39m
+          [0m파일도, 링크도, 떠오른 생각도. 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"capture-card"[39m
+      [36m>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"capture-drop"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"big-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-upload"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"3"[39m
+                [33my2[39m=[32m"15"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</div>[39m
+          [36m<strong>[39m
+            [0m자료를 끌어놓으세요[0m
+          [36m</strong>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-subtitle"[39m
+          [36m>[39m
+            [0m또는 눌러서 파일 선택[0m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-formats"[39m
+          [36m>[39m
+            [0mPDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일[0m
+          [36m</span>[39m
+        [36m</button>[39m
+        [36m<input[39m
+          [33mhidden[39m=[32m""[39m
+          [33mmultiple[39m=[32m""[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-quick"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-entry"[39m
+          [36m>[39m
+            [36m<textarea[39m
+              [33maria-label[39m=[32m"링크 또는 메모"[39m
+              [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+            [36m/>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"자료 저장"[39m
+              [33mclass[39m=[32m"quick-save"[39m
+              [33mdisabled[39m=[32m""[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m5 12 7-7 7 7"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 19V5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-bottom"[39m
+          [36m>[39m
+            [36m<button>[39m
+              [0m메모 펼쳐 쓰기 ↗[0m
+            [36m</button>[39m
+            [36m<span>[39m
+              [0m⌘ / Ctrl + Enter로 추가[0m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"capture-foot"[39m
+      [36m>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"row"[39m
+        [36m>[39m
+          [36m<input[39m
+            [33mchecked[39m=[32m""[39m
+            [33mtype[39m=[32m"checkbox"[39m
+          [36m/>[39m
+          [0mChatGPT로 요약·분류 허용[0m
+        [36m</label>[39m
+        [36m<span>[39m
+          [0m원본은 그대로 보관합니다.[0m
+        [36m</span>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"recent-heading row between"[39m
+      [36m>[39m
+        [36m<h2>[39m
+          [0m최근 넣은 자료[0m
+        [36m</h2>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"text-btn"[39m
+        [36m>[39m
+          [0m전체 기록 ↗[0m
+        [36m</button>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"empty-state"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-database"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"30"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"30"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<ellipse[39m
+            [33mcx[39m=[32m"12"[39m
+            [33mcy[39m=[32m"5"[39m
+            [33mrx[39m=[32m"9"[39m
+            [33mry[39m=[32m"3"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 5V19A9 3 0 0 0 21 19V5"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 12A9 3 0 0 0 21 12"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [36m<p>[39m
+          [0m좋은 자료를 발견하면, 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+   × AI 비용 조건 미확인에서는 검색 결과가 있어도 질문 범위나 답변을 만들지 않는다 15ms
+     → Unable to find an accessible element with the role "searchbox"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "모아두면, 다시 찾을 수 있도록.":
+  [36m<h1 />[39m
+
+  Name "최근 넣은 자료":
+  [36m<h2 />[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "자료를 끌어놓으세요 또는 눌러서 파일 선택 PDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일":
+  [36m<button[39m
+    [33mclass[39m=[32m"capture-drop"[39m
+  [36m/>[39m
+
+  Name "자료 저장":
+  [36m<button[39m
+    [33maria-label[39m=[32m"자료 저장"[39m
+    [33mclass[39m=[32m"quick-save"[39m
+    [33mdisabled[39m=[32m""[39m
+  [36m/>[39m
+
+  Name "메모 펼쳐 쓰기 ↗":
+  [36m<button />[39m
+
+  Name "전체 기록 ↗":
+  [36m<button[39m
+    [33mclass[39m=[32m"text-btn"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  strong:
+
+  Name "":
+  [36m<strong />[39m
+
+  --------------------------------------------------
+  textbox:
+
+  Name "링크 또는 메모":
+  [36m<textarea[39m
+    [33maria-label[39m=[32m"링크 또는 메모"[39m
+    [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  checkbox:
+
+  Name "ChatGPT로 요약·분류 허용":
+  [36m<input[39m
+    [33mchecked[39m=[32m""[39m
+    [33mtype[39m=[32m"checkbox"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"memory-hero"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m모아두면, 다시 찾을 수 있도록.[0m
+        [36m</h1>[39m
+        [36m<p>[39m
+          [0m파일도, 링크도, 떠오른 생각도. 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"capture-card"[39m
+      [36m>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"capture-drop"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"big-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-upload"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"3"[39m
+                [33my2[39m=[32m"15"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</div>[39m
+          [36m<strong>[39m
+            [0m자료를 끌어놓으세요[0m
+          [36m</strong>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-subtitle"[39m
+          [36m>[39m
+            [0m또는 눌러서 파일 선택[0m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-formats"[39m
+          [36m>[39m
+            [0mPDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일[0m
+          [36m</span>[39m
+        [36m</button>[39m
+        [36m<input[39m
+          [33mhidden[39m=[32m""[39m
+          [33mmultiple[39m=[32m""[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-quick"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-entry"[39m
+          [36m>[39m
+            [36m<textarea[39m
+              [33maria-label[39m=[32m"링크 또는 메모"[39m
+              [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+            [36m/>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"자료 저장"[39m
+              [33mclass[39m=[32m"quick-save"[39m
+              [33mdisabled[39m=[32m""[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m5 12 7-7 7 7"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 19V5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-bottom"[39m
+          [36m>[39m
+            [36m<button>[39m
+              [0m메모 펼쳐 쓰기 ↗[0m
+            [36m</button>[39m
+            [36m<span>[39m
+              [0m⌘ / Ctrl + Enter로 추가[0m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"capture-foot"[39m
+      [36m>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"row"[39m
+        [36m>[39m
+          [36m<input[39m
+            [33mchecked[39m=[32m""[39m
+            [33mtype[39m=[32m"checkbox"[39m
+          [36m/>[39m
+          [0mChatGPT로 요약·분류 허용[0m
+        [36m</label>[39m
+        [36m<span>[39m
+          [0m원본은 그대로 보관합니다.[0m
+        [36m</span>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"recent-heading row between"[39m
+      [36m>[39m
+        [36m<h2>[39m
+          [0m최근 넣은 자료[0m
+        [36m</h2>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"text-btn"[39m
+        [36m>[39m
+          [0m전체 기록 ↗[0m
+        [36m</button>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"empty-state"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-database"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"30"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"30"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<ellipse[39m
+            [33mcx[39m=[32m"12"[39m
+            [33mcy[39m=[32m"5"[39m
+            [33mrx[39m=[32m"9"[39m
+            [33mry[39m=[32m"3"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 5V19A9 3 0 0 0 21 19V5"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 12A9 3 0 0 0 21 12"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [36m<p>[39m
+          [0m좋은 자료를 발견하면, 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+   × AI 질문은 실제 검색 범위와 제출했던 검색어를 전달하고 생성은 자동 실행하지 않는다 16ms
+     → Unable to find an accessible element with the role "searchbox"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "모아두면, 다시 찾을 수 있도록.":
+  [36m<h1 />[39m
+
+  Name "최근 넣은 자료":
+  [36m<h2 />[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "자료를 끌어놓으세요 또는 눌러서 파일 선택 PDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일":
+  [36m<button[39m
+    [33mclass[39m=[32m"capture-drop"[39m
+  [36m/>[39m
+
+  Name "자료 저장":
+  [36m<button[39m
+    [33maria-label[39m=[32m"자료 저장"[39m
+    [33mclass[39m=[32m"quick-save"[39m
+    [33mdisabled[39m=[32m""[39m
+  [36m/>[39m
+
+  Name "메모 펼쳐 쓰기 ↗":
+  [36m<button />[39m
+
+  Name "전체 기록 ↗":
+  [36m<button[39m
+    [33mclass[39m=[32m"text-btn"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  strong:
+
+  Name "":
+  [36m<strong />[39m
+
+  --------------------------------------------------
+  textbox:
+
+  Name "링크 또는 메모":
+  [36m<textarea[39m
+    [33maria-label[39m=[32m"링크 또는 메모"[39m
+    [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  checkbox:
+
+  Name "ChatGPT로 요약·분류 허용":
+  [36m<input[39m
+    [33mchecked[39m=[32m""[39m
+    [33mtype[39m=[32m"checkbox"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"memory-hero"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m모아두면, 다시 찾을 수 있도록.[0m
+        [36m</h1>[39m
+        [36m<p>[39m
+          [0m파일도, 링크도, 떠오른 생각도. 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"capture-card"[39m
+      [36m>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"capture-drop"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"big-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-upload"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"3"[39m
+                [33my2[39m=[32m"15"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</div>[39m
+          [36m<strong>[39m
+            [0m자료를 끌어놓으세요[0m
+          [36m</strong>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-subtitle"[39m
+          [36m>[39m
+            [0m또는 눌러서 파일 선택[0m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-formats"[39m
+          [36m>[39m
+            [0mPDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일[0m
+          [36m</span>[39m
+        [36m</button>[39m
+        [36m<input[39m
+          [33mhidden[39m=[32m""[39m
+          [33mmultiple[39m=[32m""[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-quick"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-entry"[39m
+          [36m>[39m
+            [36m<textarea[39m
+              [33maria-label[39m=[32m"링크 또는 메모"[39m
+              [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+            [36m/>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"자료 저장"[39m
+              [33mclass[39m=[32m"quick-save"[39m
+              [33mdisabled[39m=[32m""[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m5 12 7-7 7 7"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 19V5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-bottom"[39m
+          [36m>[39m
+            [36m<button>[39m
+              [0m메모 펼쳐 쓰기 ↗[0m
+            [36m</button>[39m
+            [36m<span>[39m
+              [0m⌘ / Ctrl + Enter로 추가[0m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"capture-foot"[39m
+      [36m>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"row"[39m
+        [36m>[39m
+          [36m<input[39m
+            [33mchecked[39m=[32m""[39m
+            [33mtype[39m=[32m"checkbox"[39m
+          [36m/>[39m
+          [0mChatGPT로 요약·분류 허용[0m
+        [36m</label>[39m
+        [36m<span>[39m
+          [0m원본은 그대로 보관합니다.[0m
+        [36m</span>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"recent-heading row between"[39m
+      [36m>[39m
+        [36m<h2>[39m
+          [0m최근 넣은 자료[0m
+        [36m</h2>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"text-btn"[39m
+        [36m>[39m
+          [0m전체 기록 ↗[0m
+        [36m</button>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"empty-state"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-database"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"30"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"30"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<ellipse[39m
+            [33mcx[39m=[32m"12"[39m
+            [33mcy[39m=[32m"5"[39m
+            [33mrx[39m=[32m"9"[39m
+            [33mry[39m=[32m"3"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 5V19A9 3 0 0 0 21 19V5"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 12A9 3 0 0 0 21 12"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [36m<p>[39m
+          [0m좋은 자료를 발견하면, 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+   × 본문 검색만 수행되면 의미 검색으로 표시하지 않는다 14ms
+     → Unable to find an accessible element with the role "searchbox"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "모아두면, 다시 찾을 수 있도록.":
+  [36m<h1 />[39m
+
+  Name "최근 넣은 자료":
+  [36m<h2 />[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "자료를 끌어놓으세요 또는 눌러서 파일 선택 PDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일":
+  [36m<button[39m
+    [33mclass[39m=[32m"capture-drop"[39m
+  [36m/>[39m
+
+  Name "자료 저장":
+  [36m<button[39m
+    [33maria-label[39m=[32m"자료 저장"[39m
+    [33mclass[39m=[32m"quick-save"[39m
+    [33mdisabled[39m=[32m""[39m
+  [36m/>[39m
+
+  Name "메모 펼쳐 쓰기 ↗":
+  [36m<button />[39m
+
+  Name "전체 기록 ↗":
+  [36m<button[39m
+    [33mclass[39m=[32m"text-btn"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  strong:
+
+  Name "":
+  [36m<strong />[39m
+
+  --------------------------------------------------
+  textbox:
+
+  Name "링크 또는 메모":
+  [36m<textarea[39m
+    [33maria-label[39m=[32m"링크 또는 메모"[39m
+    [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  checkbox:
+
+  Name "ChatGPT로 요약·분류 허용":
+  [36m<input[39m
+    [33mchecked[39m=[32m""[39m
+    [33mtype[39m=[32m"checkbox"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"memory-hero"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m모아두면, 다시 찾을 수 있도록.[0m
+        [36m</h1>[39m
+        [36m<p>[39m
+          [0m파일도, 링크도, 떠오른 생각도. 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"capture-card"[39m
+      [36m>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"capture-drop"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"big-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-upload"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"3"[39m
+                [33my2[39m=[32m"15"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</div>[39m
+          [36m<strong>[39m
+            [0m자료를 끌어놓으세요[0m
+          [36m</strong>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-subtitle"[39m
+          [36m>[39m
+            [0m또는 눌러서 파일 선택[0m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-formats"[39m
+          [36m>[39m
+            [0mPDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일[0m
+          [36m</span>[39m
+        [36m</button>[39m
+        [36m<input[39m
+          [33mhidden[39m=[32m""[39m
+          [33mmultiple[39m=[32m""[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-quick"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-entry"[39m
+          [36m>[39m
+            [36m<textarea[39m
+              [33maria-label[39m=[32m"링크 또는 메모"[39m
+              [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+            [36m/>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"자료 저장"[39m
+              [33mclass[39m=[32m"quick-save"[39m
+              [33mdisabled[39m=[32m""[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m5 12 7-7 7 7"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 19V5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-bottom"[39m
+          [36m>[39m
+            [36m<button>[39m
+              [0m메모 펼쳐 쓰기 ↗[0m
+            [36m</button>[39m
+            [36m<span>[39m
+              [0m⌘ / Ctrl + Enter로 추가[0m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"capture-foot"[39m
+      [36m>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"row"[39m
+        [36m>[39m
+          [36m<input[39m
+            [33mchecked[39m=[32m""[39m
+            [33mtype[39m=[32m"checkbox"[39m
+          [36m/>[39m
+          [0mChatGPT로 요약·분류 허용[0m
+        [36m</label>[39m
+        [36m<span>[39m
+          [0m원본은 그대로 보관합니다.[0m
+        [36m</span>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"recent-heading row between"[39m
+      [36m>[39m
+        [36m<h2>[39m
+          [0m최근 넣은 자료[0m
+        [36m</h2>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"text-btn"[39m
+        [36m>[39m
+          [0m전체 기록 ↗[0m
+        [36m</button>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"empty-state"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-database"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"30"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"30"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<ellipse[39m
+            [33mcx[39m=[32m"12"[39m
+            [33mcy[39m=[32m"5"[39m
+            [33mrx[39m=[32m"9"[39m
+            [33mry[39m=[32m"3"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 5V19A9 3 0 0 0 21 19V5"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 12A9 3 0 0 0 21 12"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [36m<p>[39m
+          [0m좋은 자료를 발견하면, 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+   × 검색 실패를 결과 없음으로 바꾸지 않으며 입력을 보존한다 14ms
+     → Unable to find an accessible element with the role "searchbox"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "모아두면, 다시 찾을 수 있도록.":
+  [36m<h1 />[39m
+
+  Name "최근 넣은 자료":
+  [36m<h2 />[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "자료를 끌어놓으세요 또는 눌러서 파일 선택 PDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일":
+  [36m<button[39m
+    [33mclass[39m=[32m"capture-drop"[39m
+  [36m/>[39m
+
+  Name "자료 저장":
+  [36m<button[39m
+    [33maria-label[39m=[32m"자료 저장"[39m
+    [33mclass[39m=[32m"quick-save"[39m
+    [33mdisabled[39m=[32m""[39m
+  [36m/>[39m
+
+  Name "메모 펼쳐 쓰기 ↗":
+  [36m<button />[39m
+
+  Name "전체 기록 ↗":
+  [36m<button[39m
+    [33mclass[39m=[32m"text-btn"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  strong:
+
+  Name "":
+  [36m<strong />[39m
+
+  --------------------------------------------------
+  textbox:
+
+  Name "링크 또는 메모":
+  [36m<textarea[39m
+    [33maria-label[39m=[32m"링크 또는 메모"[39m
+    [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  checkbox:
+
+  Name "ChatGPT로 요약·분류 허용":
+  [36m<input[39m
+    [33mchecked[39m=[32m""[39m
+    [33mtype[39m=[32m"checkbox"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"memory-hero"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m모아두면, 다시 찾을 수 있도록.[0m
+        [36m</h1>[39m
+        [36m<p>[39m
+          [0m파일도, 링크도, 떠오른 생각도. 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"capture-card"[39m
+      [36m>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"capture-drop"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"big-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-upload"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"3"[39m
+                [33my2[39m=[32m"15"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</div>[39m
+          [36m<strong>[39m
+            [0m자료를 끌어놓으세요[0m
+          [36m</strong>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-subtitle"[39m
+          [36m>[39m
+            [0m또는 눌러서 파일 선택[0m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-formats"[39m
+          [36m>[39m
+            [0mPDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일[0m
+          [36m</span>[39m
+        [36m</button>[39m
+        [36m<input[39m
+          [33mhidden[39m=[32m""[39m
+          [33mmultiple[39m=[32m""[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-quick"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-entry"[39m
+          [36m>[39m
+            [36m<textarea[39m
+              [33maria-label[39m=[32m"링크 또는 메모"[39m
+              [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+            [36m/>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"자료 저장"[39m
+              [33mclass[39m=[32m"quick-save"[39m
+              [33mdisabled[39m=[32m""[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m5 12 7-7 7 7"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 19V5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-bottom"[39m
+          [36m>[39m
+            [36m<button>[39m
+              [0m메모 펼쳐 쓰기 ↗[0m
+            [36m</button>[39m
+            [36m<span>[39m
+              [0m⌘ / Ctrl + Enter로 추가[0m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"capture-foot"[39m
+      [36m>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"row"[39m
+        [36m>[39m
+          [36m<input[39m
+            [33mchecked[39m=[32m""[39m
+            [33mtype[39m=[32m"checkbox"[39m
+          [36m/>[39m
+          [0mChatGPT로 요약·분류 허용[0m
+        [36m</label>[39m
+        [36m<span>[39m
+          [0m원본은 그대로 보관합니다.[0m
+        [36m</span>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"recent-heading row between"[39m
+      [36m>[39m
+        [36m<h2>[39m
+          [0m최근 넣은 자료[0m
+        [36m</h2>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"text-btn"[39m
+        [36m>[39m
+          [0m전체 기록 ↗[0m
+        [36m</button>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"empty-state"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-database"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"30"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"30"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<ellipse[39m
+            [33mcx[39m=[32m"12"[39m
+            [33mcy[39m=[32m"5"[39m
+            [33mrx[39m=[32m"9"[39m
+            [33mry[39m=[32m"3"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 5V19A9 3 0 0 0 21 19V5"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 12A9 3 0 0 0 21 12"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [36m<p>[39m
+          [0m좋은 자료를 발견하면, 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+   × 최근 자료 로딩 중 빈 자료함이라고 표시하지 않는다 3ms
+     → Unable to find an element with the text: 최근 자료를 불러오고 있습니다.. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"memory-hero"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m모아두면, 다시 찾을 수 있도록.[0m
+        [36m</h1>[39m
+        [36m<p>[39m
+          [0m파일도, 링크도, 떠오른 생각도. 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"capture-card"[39m
+      [36m>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"capture-drop"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"big-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-upload"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"3"[39m
+                [33my2[39m=[32m"15"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</div>[39m
+          [36m<strong>[39m
+            [0m자료를 끌어놓으세요[0m
+          [36m</strong>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-subtitle"[39m
+          [36m>[39m
+            [0m또는 눌러서 파일 선택[0m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-formats"[39m
+          [36m>[39m
+            [0mPDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일[0m
+          [36m</span>[39m
+        [36m</button>[39m
+        [36m<input[39m
+          [33mhidden[39m=[32m""[39m
+          [33mmultiple[39m=[32m""[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-quick"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-entry"[39m
+          [36m>[39m
+            [36m<textarea[39m
+              [33maria-label[39m=[32m"링크 또는 메모"[39m
+              [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+            [36m/>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"자료 저장"[39m
+              [33mclass[39m=[32m"quick-save"[39m
+              [33mdisabled[39m=[32m""[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m5 12 7-7 7 7"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 19V5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-bottom"[39m
+          [36m>[39m
+            [36m<button>[39m
+              [0m메모 펼쳐 쓰기 ↗[0m
+            [36m</button>[39m
+            [36m<span>[39m
+              [0m⌘ / Ctrl + Enter로 추가[0m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"capture-foot"[39m
+      [36m>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"row"[39m
+        [36m>[39m
+          [36m<input[39m
+            [33mchecked[39m=[32m""[39m
+            [33mtype[39m=[32m"checkbox"[39m
+          [36m/>[39m
+          [0mChatGPT로 요약·분류 허용[0m
+        [36m</label>[39m
+        [36m<span>[39m
+          [0m원본은 그대로 보관합니다.[0m
+        [36m</span>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"recent-heading row between"[39m
+      [36m>[39m
+        [36m<h2>[39m
+          [0m최근 넣은 자료[0m
+        [36m</h2>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"text-btn"[39m
+        [36m>[39m
+          [0m전체 기록 ↗[0m
+        [36m</button>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"empty-state"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-database"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"30"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"30"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<ellipse[39m
+            [33mcx[39m=[32m"12"[39m
+            [33mcy[39m=[32m"5"[39m
+            [33mrx[39m=[32m"9"[39m
+            [33mry[39m=[32m"3"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 5V19A9 3 0 0 0 21 19V5"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 12A9 3 0 0 0 21 12"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [36m<p>[39m
+          [0m좋은 자료를 발견하면, 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+   × 최근 자료 조회 오류를 빈 자료함과 구별한다 1008ms
+     → Unable to find an element with the text: 최근 자료 연결 실패. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"memory-hero"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m모아두면, 다시 찾을 수 있도록.[0m
+        [36m</h1>[39m
+        [36m<p>[39m
+          [0m파일도, 링크도, 떠오른 생각도. 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"capture-card"[39m
+      [36m>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"capture-drop"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"big-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-upload"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"3"[39m
+                [33my2[39m=[32m"15"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</div>[39m
+          [36m<strong>[39m
+            [0m자료를 끌어놓으세요[0m
+          [36m</strong>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-subtitle"[39m
+          [36m>[39m
+            [0m또는 눌러서 파일 선택[0m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-formats"[39m
+          [36m>[39m
+            [0mPDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일[0m
+          [36m</span>[39m
+        [36m</button>[39m
+        [36m<input[39m
+          [33mhidden[39m=[32m""[39m
+          [33mmultiple[39m=[32m""[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-quick"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-entry"[39m
+          [36m>[39m
+            [36m<textarea[39m
+              [33maria-label[39m=[32m"링크 또는 메모"[39m
+              [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+            [36m/>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"자료 저장"[39m
+              [33mclass[39m=[32m"quick-save"[39m
+              [33mdisabled[39m=[32m""[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m5 12 7-7 7 7"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 19V5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-bottom"[39m
+          [36m>[39m
+            [36m<button>[39m
+              [0m메모 펼쳐 쓰기 ↗[0m
+            [36m</button>[39m
+            [36m<span>[39m
+              [0m⌘ / Ctrl + Enter로 추가[0m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"capture-foot"[39m
+      [36m>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"row"[39m
+        [36m>[39m
+          [36m<input[39m
+            [33mchecked[39m=[32m""[39m
+            [33mtype[39m=[32m"checkbox"[39m
+          [36m/>[39m
+          [0mChatGPT로 요약·분류 허용[0m
+        [36m</label>[39m
+        [36m<span>[39m
+          [0m원본은 그대로 보관합니다.[0m
+        [36m</span>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"recent-heading row between"[39m
+      [36m>[39m
+        [36m<h2>[39m
+          [0m최근 넣은 자료[0m
+        [36m</h2>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"text-btn"[39m
+        [36m>[39m
+          [0m전체 기록 ↗[0m
+        [36m</button>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"empty-state"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-database"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"30"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"30"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<ellipse[39m
+            [33mcx[39m=[32m"12"[39m
+            [33mcy[39m=[32m"5"[39m
+            [33mrx[39m=[32m"9"[39m
+            [33mry[39m=[32m"3"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 5V19A9 3 0 0 0 21 19V5"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 12A9 3 0 0 0 21 12"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [36m<p>[39m
+          [0m좋은 자료를 발견하면, 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"memory-hero"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m모아두면, 다시 찾을 수 있도록.[0m
+        [36m</h1>[39m
+        [36m<p>[39m
+          [0m파일도, 링크도, 떠오른 생각도. 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"capture-card"[39m
+      [36m>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"capture-drop"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"big-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-upload"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"3"[39m
+                [33my2[39m=[32m"15"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</div>[39m
+          [36m<strong>[39m
+            [0m자료를 끌어놓으세요[0m
+          [36m</strong>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-subtitle"[39m
+          [36m>[39m
+            [0m또는 눌러서 파일 선택[0m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-formats"[39m
+          [36m>[39m
+            [0mPDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일[0m
+          [36m</span>[39m
+        [36m</button>[39m
+        [36m<input[39m
+          [33mhidden[39m=[32m""[39m
+          [33mmultiple[39m=[32m""[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-quick"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-entry"[39m
+          [36m>[39m
+            [36m<textarea[39m
+              [33maria-label[39m=[32m"링크 또는 메모"[39m
+              [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+            [36m/>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"자료 저장"[39m
+              [33mclass[39m=[32m"quick-save"[39m
+              [33mdisabled[39m=[32m""[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m5 12 7-7 7 7"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 19V5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-bottom"[39m
+          [36m>[39m
+            [36m<button>[39m
+              [0m메모 펼쳐 쓰기 ↗[0m
+            [36m</button>[39m
+            [36m<span>[39m
+              [0m⌘ / Ctrl + Enter로 추가[0m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"capture-foot"[39m
+      [36m>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"row"[39m
+        [36m>[39m
+          [36m<input[39m
+            [33mchecked[39m=[32m""[39m
+            [33mtype[39m=[32m"checkbox"[39m
+          [36m/>[39m
+          [0mChatGPT로 요약·분류 허용[0m
+        [36m</label>[39m
+        [36m<span>[39m
+          [0m원본은 그대로 보관합니다.[0m
+        [36m</span>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"recent-heading row between"[39m
+      [36m>[39m
+        [36m<h2>[39m
+          [0m최근 넣은 자료[0m
+        [36m</h2>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"text-btn"[39m
+        [36m>[39m
+          [0m전체 기록 ↗[0m
+        [36m</button>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"empty-state"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-database"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"30"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"30"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<ellipse[39m
+            [33mcx[39m=[32m"12"[39m
+            [33mcy[39m=[32m"5"[39m
+            [33mrx[39m=[32m"9"[39m
+            [33mry[39m=[32m"3"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 5V19A9 3 0 0 0 21 19V5"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 12A9 3 0 0 0 21 12"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [36m<p>[39m
+          [0m좋은 자료를 발견하면, 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+   ✓ 파일 원본 저장이 확정되기 전에는 완료 영수증을 표시하지 않는다 18ms
+   × AI 질문 화면은 전달된 질문을 채우고 사용자 제출 전에는 답변을 요청하지 않는다 1013ms
+     → expected '' to be '브랜드 사례' // Object.is equality
+
+Ignored nodes: comments, script, style
+[36m<html>[39m
+  [36m<head />[39m
+  [36m<body>[39m
+    [36m<div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"page-heading"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"eyebrow"[39m
+          [36m>[39m
+            [0mYOUR PERSONAL MEMORY[0m
+          [36m</div>[39m
+          [36m<h1>[39m
+            [0m내 자료에 질문하기[0m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"page-description"[39m
+          [36m>[39m
+            [0m저장한 근거를 읽고, 원문 위치와 함께 답변합니다.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"chat-layout"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"panel chat-main"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"chat-stream"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"chat-empty"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"big-icon"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-search"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"24"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"24"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<circle[39m
+                    [33mcx[39m=[32m"11"[39m
+                    [33mcy[39m=[32m"11"[39m
+                    [33mr[39m=[32m"8"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+              [36m</div>[39m
+              [36m<h2>[39m
+                [0m자료가 기억을 도와줄 거예요.[0m
+              [36m</h2>[39m
+              [36m<p>[39m
+                [0m“저장한 브랜드 사례의 공통점을 알려줘”처럼 물어보세요.[0m
+              [36m</p>[39m
+            [36m</div>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"notice"[39m
+          [36m>[39m
+            [0mChatGPT 연결과 구독 비용 조건 확인이 필요합니다.[0m
+            [0m [0m
+            [36m<button>[39m
+              [0m연결 상태 보기 ↗[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<form[39m
+            [33mclass[39m=[32m"chat-compose"[39m
+          [36m>[39m
+            [36m<textarea[39m
+              [33maria-label[39m=[32m"자료에 질문"[39m
+              [33mmaxlength[39m=[32m"4000"[39m
+              [33mplaceholder[39m=[32m"내 자료에 물어보세요"[39m
+            [36m/>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"compose-footer"[39m
+            [36m>[39m
+              [36m<small[39m
+                [33mclass[39m=[32m"muted"[39m
+              [36m>[39m
+                [0m근거가 부족하면 답변을 보류합니다.[0m
+              [36m</small>[39m
+              [36m<button[39m
+                [33mclass[39m=[32m"btn primary"[39m
+                [33mdisabled[39m=[32m""[39m
+              [36m>[39m
+                [0m질문하기[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</form>[39m
+        [36m</div>[39m
+        [36m<aside[39m
+          [33mclass[39m=[32m"panel stack"[39m
+        [36m>[39m
+          [36m<h3>[39m
+            [0m질문 범위[0m
+          [36m</h3>[39m
+          [36m<p>[39m
+            [0m1[0m
+            [0m개 자료 · 외부 AI 사용 가능[0m
+            [0m [0m
+            [0m1[0m
+            [0m개[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"muted micro"[39m
+          [36m>[39m
+            [0m질문을 보낼 때 삭제 여부·원문 버전·사용 허용을 다시 확인합니다. 선택한 자료가 많으면 질문과 관련된 문단을 우선 사용합니다.[0m
+          [36m</p>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m다른 자료 선택[0m
+          [36m</button>[39m
+        [36m</aside>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</body>[39m
+[36m</html>[39m
+   × 로그인은 임의 계정이 아니라 소유자 비밀번호를 사용한다고 설명한다 4ms
+     → Unable to find an element with the text: /소유자 비밀번호/. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<form[39m
+      [33mclass[39m=[32m"panel setup-card stack"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"big-icon"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-shield-check"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"24"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"24"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"m9 12 2 2 4-4"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+      [36m</div>[39m
+      [36m<h1>[39m
+        [0m나의 자료함 열기[0m
+      [36m</h1>[39m
+      [36m<p[39m
+        [33mclass[39m=[32m"muted"[39m
+      [36m>[39m
+        [0m등록한 비밀번호로 같은 자료함에 접속하세요.[0m
+      [36m</p>[39m
+      [36m<label[39m
+        [33mclass[39m=[32m"form-field"[39m
+      [36m>[39m
+        [0m비밀번호[0m
+        [36m<input[39m
+          [33mautocomplete[39m=[32m"current-password"[39m
+          [33mmaxlength[39m=[32m"128"[39m
+          [33mminlength[39m=[32m"12"[39m
+          [33mrequired[39m=[32m""[39m
+          [33mtype[39m=[32m"password"[39m
+          [33mvalue[39m=[32m""[39m
+        [36m/>[39m
+      [36m</label>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn primary"[39m
+      [36m>[39m
+        [0m자료함 열기[0m
+      [36m</button>[39m
+    [36m</form>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+⎯⎯⎯⎯⎯⎯ Failed Tests 10 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/screens/Home.test.tsx > 홈에서 자료 검색과 파일 넣기를 함께 제공하고 검색은 생성 AI를 호출하지 않는다
+TestingLibraryElementError: Unable to find an accessible element with the role "searchbox" and name "내 저장 자료 검색"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "모아두면, 다시 찾을 수 있도록.":
+  [36m<h1 />[39m
+
+  Name "최근 넣은 자료":
+  [36m<h2 />[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "자료를 끌어놓으세요 또는 눌러서 파일 선택 PDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일":
+  [36m<button[39m
+    [33mclass[39m=[32m"capture-drop"[39m
+  [36m/>[39m
+
+  Name "자료 저장":
+  [36m<button[39m
+    [33maria-label[39m=[32m"자료 저장"[39m
+    [33mclass[39m=[32m"quick-save"[39m
+    [33mdisabled[39m=[32m""[39m
+  [36m/>[39m
+
+  Name "메모 펼쳐 쓰기 ↗":
+  [36m<button />[39m
+
+  Name "전체 기록 ↗":
+  [36m<button[39m
+    [33mclass[39m=[32m"text-btn"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  strong:
+
+  Name "":
+  [36m<strong />[39m
+
+  --------------------------------------------------
+  textbox:
+
+  Name "링크 또는 메모":
+  [36m<textarea[39m
+    [33maria-label[39m=[32m"링크 또는 메모"[39m
+    [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  checkbox:
+
+  Name "ChatGPT로 요약·분류 허용":
+  [36m<input[39m
+    [33mchecked[39m=[32m""[39m
+    [33mtype[39m=[32m"checkbox"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"memory-hero"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m모아두면, 다시 찾을 수 있도록.[0m
+        [36m</h1>[39m
+        [36m<p>[39m
+          [0m파일도, 링크도, 떠오른 생각도. 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"capture-card"[39m
+      [36m>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"capture-drop"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"big-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-upload"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"3"[39m
+                [33my2[39m=[32m"15"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</div>[39m
+          [36m<strong>[39m
+            [0m자료를 끌어놓으세요[0m
+          [36m</strong>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-subtitle"[39m
+          [36m>[39m
+            [0m또는 눌러서 파일 선택[0m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-formats"[39m
+          [36m>[39m
+            [0mPDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일[0m
+          [36m</span>[39m
+        [36m</button>[39m
+        [36m<input[39m
+          [33mhidden[39m=[32m""[39m
+          [33mmultiple[39m=[32m""[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-quick"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-entry"[39m
+          [36m>[39m
+            [36m<textarea[39m
+              [33maria-label[39m=[32m"링크 또는 메모"[39m
+              [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+            [36m/>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"자료 저장"[39m
+              [33mclass[39m=[32m"quick-save"[39m
+              [33mdisabled[39m=[32m""[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m5 12 7-7 7 7"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 19V5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-bottom"[39m
+          [36m>[39m
+            [36m<button>[39m
+              [0m메모 펼쳐 쓰기 ↗[0m
+            [36m</button>[39m
+            [36m<span>[39m
+              [0m⌘ / Ctrl + Enter로 추가[0m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"capture-foot"[39m
+      [36m>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"row"[39m
+        [36m>[39m
+          [36m<input[39m
+            [33mchecked[39m=[32m""[39m
+            [33mtype[39m=[32m"checkbox"[39m
+          [36m/>[39m
+          [0mChatGPT로 요약·분류 허용[0m
+        [36m</label>[39m
+        [36m<span>[39m
+          [0m원본은 그대로 보관합니다.[0m
+        [36m</span>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"recent-heading row between"[39m
+      [36m>[39m
+        [36m<h2>[39m
+          [0m최근 넣은 자료[0m
+        [36m</h2>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"text-btn"[39m
+        [36m>[39m
+          [0m전체 기록 ↗[0m
+        [36m</button>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"empty-state"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-database"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"30"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"30"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<ellipse[39m
+            [33mcx[39m=[32m"12"[39m
+            [33mcy[39m=[32m"5"[39m
+            [33mrx[39m=[32m"9"[39m
+            [33mry[39m=[32m"3"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 5V19A9 3 0 0 0 21 19V5"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 12A9 3 0 0 0 21 12"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [36m<p>[39m
+          [0m좋은 자료를 발견하면, 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/screens/Home.test.tsx:34:24
+     32| it('홈에서 자료 검색과 파일 넣기를 함께 제공하고 검색은 생성 AI를 호출하지 않는다', async () => {
+     33|   render(<Capture />);
+     34|   const input = screen.getByRole('searchbox', { name: '내 저장 자료 검색' });
+       |                        ^
+     35|   expect(screen.getByRole('region', { name: '자료 넣기' })).toBeDefined();
+     36|   fireEvent.change(input, { target: { value: '  브랜드 사례  ' } });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/10]⎯
+
+ FAIL  src/screens/Home.test.tsx > 공백 검색은 제출할 수 없다
+TestingLibraryElementError: Unable to find an accessible element with the role "searchbox"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "모아두면, 다시 찾을 수 있도록.":
+  [36m<h1 />[39m
+
+  Name "최근 넣은 자료":
+  [36m<h2 />[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "자료를 끌어놓으세요 또는 눌러서 파일 선택 PDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일":
+  [36m<button[39m
+    [33mclass[39m=[32m"capture-drop"[39m
+  [36m/>[39m
+
+  Name "자료 저장":
+  [36m<button[39m
+    [33maria-label[39m=[32m"자료 저장"[39m
+    [33mclass[39m=[32m"quick-save"[39m
+    [33mdisabled[39m=[32m""[39m
+  [36m/>[39m
+
+  Name "메모 펼쳐 쓰기 ↗":
+  [36m<button />[39m
+
+  Name "전체 기록 ↗":
+  [36m<button[39m
+    [33mclass[39m=[32m"text-btn"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  strong:
+
+  Name "":
+  [36m<strong />[39m
+
+  --------------------------------------------------
+  textbox:
+
+  Name "링크 또는 메모":
+  [36m<textarea[39m
+    [33maria-label[39m=[32m"링크 또는 메모"[39m
+    [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  checkbox:
+
+  Name "ChatGPT로 요약·분류 허용":
+  [36m<input[39m
+    [33mchecked[39m=[32m""[39m
+    [33mtype[39m=[32m"checkbox"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"memory-hero"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m모아두면, 다시 찾을 수 있도록.[0m
+        [36m</h1>[39m
+        [36m<p>[39m
+          [0m파일도, 링크도, 떠오른 생각도. 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"capture-card"[39m
+      [36m>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"capture-drop"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"big-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-upload"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"3"[39m
+                [33my2[39m=[32m"15"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</div>[39m
+          [36m<strong>[39m
+            [0m자료를 끌어놓으세요[0m
+          [36m</strong>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-subtitle"[39m
+          [36m>[39m
+            [0m또는 눌러서 파일 선택[0m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-formats"[39m
+          [36m>[39m
+            [0mPDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일[0m
+          [36m</span>[39m
+        [36m</button>[39m
+        [36m<input[39m
+          [33mhidden[39m=[32m""[39m
+          [33mmultiple[39m=[32m""[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-quick"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-entry"[39m
+          [36m>[39m
+            [36m<textarea[39m
+              [33maria-label[39m=[32m"링크 또는 메모"[39m
+              [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+            [36m/>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"자료 저장"[39m
+              [33mclass[39m=[32m"quick-save"[39m
+              [33mdisabled[39m=[32m""[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m5 12 7-7 7 7"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 19V5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-bottom"[39m
+          [36m>[39m
+            [36m<button>[39m
+              [0m메모 펼쳐 쓰기 ↗[0m
+            [36m</button>[39m
+            [36m<span>[39m
+              [0m⌘ / Ctrl + Enter로 추가[0m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"capture-foot"[39m
+      [36m>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"row"[39m
+        [36m>[39m
+          [36m<input[39m
+            [33mchecked[39m=[32m""[39m
+            [33mtype[39m=[32m"checkbox"[39m
+          [36m/>[39m
+          [0mChatGPT로 요약·분류 허용[0m
+        [36m</label>[39m
+        [36m<span>[39m
+          [0m원본은 그대로 보관합니다.[0m
+        [36m</span>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"recent-heading row between"[39m
+      [36m>[39m
+        [36m<h2>[39m
+          [0m최근 넣은 자료[0m
+        [36m</h2>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"text-btn"[39m
+        [36m>[39m
+          [0m전체 기록 ↗[0m
+        [36m</button>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"empty-state"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-database"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"30"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"30"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<ellipse[39m
+            [33mcx[39m=[32m"12"[39m
+            [33mcy[39m=[32m"5"[39m
+            [33mrx[39m=[32m"9"[39m
+            [33mry[39m=[32m"3"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 5V19A9 3 0 0 0 21 19V5"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 12A9 3 0 0 0 21 12"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [36m<p>[39m
+          [0m좋은 자료를 발견하면, 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/screens/Home.test.tsx:46:27
+     44| it('공백 검색은 제출할 수 없다', () => {
+     45|   render(<Capture />);
+     46|   fireEvent.change(screen.getByRole('searchbox'), { target: { value: '…
+       |                           ^
+     47|   expect((screen.getByRole('button', { name: '내 자료 찾기' }) as HTMLButto…
+     48|   expect(vi.mocked(api).mock.calls.some(([p]) => p === '/search')).toB…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/10]⎯
+
+ FAIL  src/screens/Home.test.tsx > AI 비용 조건 미확인에서는 검색 결과가 있어도 질문 범위나 답변을 만들지 않는다
+TestingLibraryElementError: Unable to find an accessible element with the role "searchbox"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "모아두면, 다시 찾을 수 있도록.":
+  [36m<h1 />[39m
+
+  Name "최근 넣은 자료":
+  [36m<h2 />[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "자료를 끌어놓으세요 또는 눌러서 파일 선택 PDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일":
+  [36m<button[39m
+    [33mclass[39m=[32m"capture-drop"[39m
+  [36m/>[39m
+
+  Name "자료 저장":
+  [36m<button[39m
+    [33maria-label[39m=[32m"자료 저장"[39m
+    [33mclass[39m=[32m"quick-save"[39m
+    [33mdisabled[39m=[32m""[39m
+  [36m/>[39m
+
+  Name "메모 펼쳐 쓰기 ↗":
+  [36m<button />[39m
+
+  Name "전체 기록 ↗":
+  [36m<button[39m
+    [33mclass[39m=[32m"text-btn"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  strong:
+
+  Name "":
+  [36m<strong />[39m
+
+  --------------------------------------------------
+  textbox:
+
+  Name "링크 또는 메모":
+  [36m<textarea[39m
+    [33maria-label[39m=[32m"링크 또는 메모"[39m
+    [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  checkbox:
+
+  Name "ChatGPT로 요약·분류 허용":
+  [36m<input[39m
+    [33mchecked[39m=[32m""[39m
+    [33mtype[39m=[32m"checkbox"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"memory-hero"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m모아두면, 다시 찾을 수 있도록.[0m
+        [36m</h1>[39m
+        [36m<p>[39m
+          [0m파일도, 링크도, 떠오른 생각도. 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"capture-card"[39m
+      [36m>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"capture-drop"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"big-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-upload"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"3"[39m
+                [33my2[39m=[32m"15"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</div>[39m
+          [36m<strong>[39m
+            [0m자료를 끌어놓으세요[0m
+          [36m</strong>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-subtitle"[39m
+          [36m>[39m
+            [0m또는 눌러서 파일 선택[0m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-formats"[39m
+          [36m>[39m
+            [0mPDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일[0m
+          [36m</span>[39m
+        [36m</button>[39m
+        [36m<input[39m
+          [33mhidden[39m=[32m""[39m
+          [33mmultiple[39m=[32m""[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-quick"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-entry"[39m
+          [36m>[39m
+            [36m<textarea[39m
+              [33maria-label[39m=[32m"링크 또는 메모"[39m
+              [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+            [36m/>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"자료 저장"[39m
+              [33mclass[39m=[32m"quick-save"[39m
+              [33mdisabled[39m=[32m""[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m5 12 7-7 7 7"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 19V5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-bottom"[39m
+          [36m>[39m
+            [36m<button>[39m
+              [0m메모 펼쳐 쓰기 ↗[0m
+            [36m</button>[39m
+            [36m<span>[39m
+              [0m⌘ / Ctrl + Enter로 추가[0m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"capture-foot"[39m
+      [36m>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"row"[39m
+        [36m>[39m
+          [36m<input[39m
+            [33mchecked[39m=[32m""[39m
+            [33mtype[39m=[32m"checkbox"[39m
+          [36m/>[39m
+          [0mChatGPT로 요약·분류 허용[0m
+        [36m</label>[39m
+        [36m<span>[39m
+          [0m원본은 그대로 보관합니다.[0m
+        [36m</span>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"recent-heading row between"[39m
+      [36m>[39m
+        [36m<h2>[39m
+          [0m최근 넣은 자료[0m
+        [36m</h2>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"text-btn"[39m
+        [36m>[39m
+          [0m전체 기록 ↗[0m
+        [36m</button>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"empty-state"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-database"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"30"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"30"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<ellipse[39m
+            [33mcx[39m=[32m"12"[39m
+            [33mcy[39m=[32m"5"[39m
+            [33mrx[39m=[32m"9"[39m
+            [33mry[39m=[32m"3"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 5V19A9 3 0 0 0 21 19V5"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 12A9 3 0 0 0 21 12"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [36m<p>[39m
+          [0m좋은 자료를 발견하면, 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/screens/Home.test.tsx:53:27
+     51| it('AI 비용 조건 미확인에서는 검색 결과가 있어도 질문 범위나 답변을 만들지 않는다', async () => {
+     52|   render(<Capture />);
+     53|   fireEvent.change(screen.getByRole('searchbox'), { target: { value: '…
+       |                           ^
+     54|   fireEvent.click(screen.getByRole('button', { name: '내 자료 찾기' }));
+     55|   await screen.findByText('실제 저장 자료');
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/10]⎯
+
+ FAIL  src/screens/Home.test.tsx > AI 질문은 실제 검색 범위와 제출했던 검색어를 전달하고 생성은 자동 실행하지 않는다
+TestingLibraryElementError: Unable to find an accessible element with the role "searchbox"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "모아두면, 다시 찾을 수 있도록.":
+  [36m<h1 />[39m
+
+  Name "최근 넣은 자료":
+  [36m<h2 />[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "자료를 끌어놓으세요 또는 눌러서 파일 선택 PDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일":
+  [36m<button[39m
+    [33mclass[39m=[32m"capture-drop"[39m
+  [36m/>[39m
+
+  Name "자료 저장":
+  [36m<button[39m
+    [33maria-label[39m=[32m"자료 저장"[39m
+    [33mclass[39m=[32m"quick-save"[39m
+    [33mdisabled[39m=[32m""[39m
+  [36m/>[39m
+
+  Name "메모 펼쳐 쓰기 ↗":
+  [36m<button />[39m
+
+  Name "전체 기록 ↗":
+  [36m<button[39m
+    [33mclass[39m=[32m"text-btn"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  strong:
+
+  Name "":
+  [36m<strong />[39m
+
+  --------------------------------------------------
+  textbox:
+
+  Name "링크 또는 메모":
+  [36m<textarea[39m
+    [33maria-label[39m=[32m"링크 또는 메모"[39m
+    [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  checkbox:
+
+  Name "ChatGPT로 요약·분류 허용":
+  [36m<input[39m
+    [33mchecked[39m=[32m""[39m
+    [33mtype[39m=[32m"checkbox"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"memory-hero"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m모아두면, 다시 찾을 수 있도록.[0m
+        [36m</h1>[39m
+        [36m<p>[39m
+          [0m파일도, 링크도, 떠오른 생각도. 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"capture-card"[39m
+      [36m>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"capture-drop"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"big-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-upload"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"3"[39m
+                [33my2[39m=[32m"15"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</div>[39m
+          [36m<strong>[39m
+            [0m자료를 끌어놓으세요[0m
+          [36m</strong>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-subtitle"[39m
+          [36m>[39m
+            [0m또는 눌러서 파일 선택[0m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-formats"[39m
+          [36m>[39m
+            [0mPDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일[0m
+          [36m</span>[39m
+        [36m</button>[39m
+        [36m<input[39m
+          [33mhidden[39m=[32m""[39m
+          [33mmultiple[39m=[32m""[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-quick"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-entry"[39m
+          [36m>[39m
+            [36m<textarea[39m
+              [33maria-label[39m=[32m"링크 또는 메모"[39m
+              [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+            [36m/>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"자료 저장"[39m
+              [33mclass[39m=[32m"quick-save"[39m
+              [33mdisabled[39m=[32m""[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m5 12 7-7 7 7"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 19V5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-bottom"[39m
+          [36m>[39m
+            [36m<button>[39m
+              [0m메모 펼쳐 쓰기 ↗[0m
+            [36m</button>[39m
+            [36m<span>[39m
+              [0m⌘ / Ctrl + Enter로 추가[0m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"capture-foot"[39m
+      [36m>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"row"[39m
+        [36m>[39m
+          [36m<input[39m
+            [33mchecked[39m=[32m""[39m
+            [33mtype[39m=[32m"checkbox"[39m
+          [36m/>[39m
+          [0mChatGPT로 요약·분류 허용[0m
+        [36m</label>[39m
+        [36m<span>[39m
+          [0m원본은 그대로 보관합니다.[0m
+        [36m</span>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"recent-heading row between"[39m
+      [36m>[39m
+        [36m<h2>[39m
+          [0m최근 넣은 자료[0m
+        [36m</h2>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"text-btn"[39m
+        [36m>[39m
+          [0m전체 기록 ↗[0m
+        [36m</button>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"empty-state"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-database"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"30"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"30"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<ellipse[39m
+            [33mcx[39m=[32m"12"[39m
+            [33mcy[39m=[32m"5"[39m
+            [33mrx[39m=[32m"9"[39m
+            [33mry[39m=[32m"3"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 5V19A9 3 0 0 0 21 19V5"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 12A9 3 0 0 0 21 12"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [36m<p>[39m
+          [0m좋은 자료를 발견하면, 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/screens/Home.test.tsx:70:27
+     68|   });
+     69|   render(<Capture />);
+     70|   fireEvent.change(screen.getByRole('searchbox'), { target: { value: '…
+       |                           ^
+     71|   fireEvent.click(screen.getByRole('button', { name: '내 자료 찾기' }));
+     72|   await screen.findByText('실제 저장 자료');
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/10]⎯
+
+ FAIL  src/screens/Home.test.tsx > 본문 검색만 수행되면 의미 검색으로 표시하지 않는다
+TestingLibraryElementError: Unable to find an accessible element with the role "searchbox"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "모아두면, 다시 찾을 수 있도록.":
+  [36m<h1 />[39m
+
+  Name "최근 넣은 자료":
+  [36m<h2 />[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "자료를 끌어놓으세요 또는 눌러서 파일 선택 PDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일":
+  [36m<button[39m
+    [33mclass[39m=[32m"capture-drop"[39m
+  [36m/>[39m
+
+  Name "자료 저장":
+  [36m<button[39m
+    [33maria-label[39m=[32m"자료 저장"[39m
+    [33mclass[39m=[32m"quick-save"[39m
+    [33mdisabled[39m=[32m""[39m
+  [36m/>[39m
+
+  Name "메모 펼쳐 쓰기 ↗":
+  [36m<button />[39m
+
+  Name "전체 기록 ↗":
+  [36m<button[39m
+    [33mclass[39m=[32m"text-btn"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  strong:
+
+  Name "":
+  [36m<strong />[39m
+
+  --------------------------------------------------
+  textbox:
+
+  Name "링크 또는 메모":
+  [36m<textarea[39m
+    [33maria-label[39m=[32m"링크 또는 메모"[39m
+    [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  checkbox:
+
+  Name "ChatGPT로 요약·분류 허용":
+  [36m<input[39m
+    [33mchecked[39m=[32m""[39m
+    [33mtype[39m=[32m"checkbox"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"memory-hero"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m모아두면, 다시 찾을 수 있도록.[0m
+        [36m</h1>[39m
+        [36m<p>[39m
+          [0m파일도, 링크도, 떠오른 생각도. 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"capture-card"[39m
+      [36m>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"capture-drop"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"big-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-upload"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"3"[39m
+                [33my2[39m=[32m"15"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</div>[39m
+          [36m<strong>[39m
+            [0m자료를 끌어놓으세요[0m
+          [36m</strong>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-subtitle"[39m
+          [36m>[39m
+            [0m또는 눌러서 파일 선택[0m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-formats"[39m
+          [36m>[39m
+            [0mPDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일[0m
+          [36m</span>[39m
+        [36m</button>[39m
+        [36m<input[39m
+          [33mhidden[39m=[32m""[39m
+          [33mmultiple[39m=[32m""[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-quick"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-entry"[39m
+          [36m>[39m
+            [36m<textarea[39m
+              [33maria-label[39m=[32m"링크 또는 메모"[39m
+              [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+            [36m/>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"자료 저장"[39m
+              [33mclass[39m=[32m"quick-save"[39m
+              [33mdisabled[39m=[32m""[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m5 12 7-7 7 7"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 19V5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-bottom"[39m
+          [36m>[39m
+            [36m<button>[39m
+              [0m메모 펼쳐 쓰기 ↗[0m
+            [36m</button>[39m
+            [36m<span>[39m
+              [0m⌘ / Ctrl + Enter로 추가[0m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"capture-foot"[39m
+      [36m>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"row"[39m
+        [36m>[39m
+          [36m<input[39m
+            [33mchecked[39m=[32m""[39m
+            [33mtype[39m=[32m"checkbox"[39m
+          [36m/>[39m
+          [0mChatGPT로 요약·분류 허용[0m
+        [36m</label>[39m
+        [36m<span>[39m
+          [0m원본은 그대로 보관합니다.[0m
+        [36m</span>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"recent-heading row between"[39m
+      [36m>[39m
+        [36m<h2>[39m
+          [0m최근 넣은 자료[0m
+        [36m</h2>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"text-btn"[39m
+        [36m>[39m
+          [0m전체 기록 ↗[0m
+        [36m</button>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"empty-state"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-database"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"30"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"30"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<ellipse[39m
+            [33mcx[39m=[32m"12"[39m
+            [33mcy[39m=[32m"5"[39m
+            [33mrx[39m=[32m"9"[39m
+            [33mry[39m=[32m"3"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 5V19A9 3 0 0 0 21 19V5"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 12A9 3 0 0 0 21 12"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [36m<p>[39m
+          [0m좋은 자료를 발견하면, 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/screens/Home.test.tsx:84:27
+     82|   vi.mocked(api).mockImplementation(async (path) => path === '/search'…
+     83|   render(<Capture />);
+     84|   fireEvent.change(screen.getByRole('searchbox'), { target: { value: '…
+       |                           ^
+     85|   fireEvent.click(screen.getByRole('button', { name: '내 자료 찾기' }));
+     86|   await screen.findByText('본문 검색');
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/10]⎯
+
+ FAIL  src/screens/Home.test.tsx > 검색 실패를 결과 없음으로 바꾸지 않으며 입력을 보존한다
+TestingLibraryElementError: Unable to find an accessible element with the role "searchbox"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "모아두면, 다시 찾을 수 있도록.":
+  [36m<h1 />[39m
+
+  Name "최근 넣은 자료":
+  [36m<h2 />[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "자료를 끌어놓으세요 또는 눌러서 파일 선택 PDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일":
+  [36m<button[39m
+    [33mclass[39m=[32m"capture-drop"[39m
+  [36m/>[39m
+
+  Name "자료 저장":
+  [36m<button[39m
+    [33maria-label[39m=[32m"자료 저장"[39m
+    [33mclass[39m=[32m"quick-save"[39m
+    [33mdisabled[39m=[32m""[39m
+  [36m/>[39m
+
+  Name "메모 펼쳐 쓰기 ↗":
+  [36m<button />[39m
+
+  Name "전체 기록 ↗":
+  [36m<button[39m
+    [33mclass[39m=[32m"text-btn"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  strong:
+
+  Name "":
+  [36m<strong />[39m
+
+  --------------------------------------------------
+  textbox:
+
+  Name "링크 또는 메모":
+  [36m<textarea[39m
+    [33maria-label[39m=[32m"링크 또는 메모"[39m
+    [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  checkbox:
+
+  Name "ChatGPT로 요약·분류 허용":
+  [36m<input[39m
+    [33mchecked[39m=[32m""[39m
+    [33mtype[39m=[32m"checkbox"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"memory-hero"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m모아두면, 다시 찾을 수 있도록.[0m
+        [36m</h1>[39m
+        [36m<p>[39m
+          [0m파일도, 링크도, 떠오른 생각도. 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"capture-card"[39m
+      [36m>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"capture-drop"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"big-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-upload"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"3"[39m
+                [33my2[39m=[32m"15"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</div>[39m
+          [36m<strong>[39m
+            [0m자료를 끌어놓으세요[0m
+          [36m</strong>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-subtitle"[39m
+          [36m>[39m
+            [0m또는 눌러서 파일 선택[0m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-formats"[39m
+          [36m>[39m
+            [0mPDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일[0m
+          [36m</span>[39m
+        [36m</button>[39m
+        [36m<input[39m
+          [33mhidden[39m=[32m""[39m
+          [33mmultiple[39m=[32m""[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-quick"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-entry"[39m
+          [36m>[39m
+            [36m<textarea[39m
+              [33maria-label[39m=[32m"링크 또는 메모"[39m
+              [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+            [36m/>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"자료 저장"[39m
+              [33mclass[39m=[32m"quick-save"[39m
+              [33mdisabled[39m=[32m""[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m5 12 7-7 7 7"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 19V5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-bottom"[39m
+          [36m>[39m
+            [36m<button>[39m
+              [0m메모 펼쳐 쓰기 ↗[0m
+            [36m</button>[39m
+            [36m<span>[39m
+              [0m⌘ / Ctrl + Enter로 추가[0m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"capture-foot"[39m
+      [36m>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"row"[39m
+        [36m>[39m
+          [36m<input[39m
+            [33mchecked[39m=[32m""[39m
+            [33mtype[39m=[32m"checkbox"[39m
+          [36m/>[39m
+          [0mChatGPT로 요약·분류 허용[0m
+        [36m</label>[39m
+        [36m<span>[39m
+          [0m원본은 그대로 보관합니다.[0m
+        [36m</span>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"recent-heading row between"[39m
+      [36m>[39m
+        [36m<h2>[39m
+          [0m최근 넣은 자료[0m
+        [36m</h2>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"text-btn"[39m
+        [36m>[39m
+          [0m전체 기록 ↗[0m
+        [36m</button>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"empty-state"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-database"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"30"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"30"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<ellipse[39m
+            [33mcx[39m=[32m"12"[39m
+            [33mcy[39m=[32m"5"[39m
+            [33mrx[39m=[32m"9"[39m
+            [33mry[39m=[32m"3"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 5V19A9 3 0 0 0 21 19V5"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 12A9 3 0 0 0 21 12"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [36m<p>[39m
+          [0m좋은 자료를 발견하면, 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/screens/Home.test.tsx:96:27
+     94|   });
+     95|   render(<Capture />);
+     96|   fireEvent.change(screen.getByRole('searchbox'), { target: { value: '…
+       |                           ^
+     97|   fireEvent.click(screen.getByRole('button', { name: '내 자료 찾기' }));
+     98|   await screen.findByText('검색 서버 연결 실패');
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/10]⎯
+
+ FAIL  src/screens/Home.test.tsx > 최근 자료 로딩 중 빈 자료함이라고 표시하지 않는다
+TestingLibraryElementError: Unable to find an element with the text: 최근 자료를 불러오고 있습니다.. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"memory-hero"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m모아두면, 다시 찾을 수 있도록.[0m
+        [36m</h1>[39m
+        [36m<p>[39m
+          [0m파일도, 링크도, 떠오른 생각도. 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"capture-card"[39m
+      [36m>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"capture-drop"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"big-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-upload"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"3"[39m
+                [33my2[39m=[32m"15"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</div>[39m
+          [36m<strong>[39m
+            [0m자료를 끌어놓으세요[0m
+          [36m</strong>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-subtitle"[39m
+          [36m>[39m
+            [0m또는 눌러서 파일 선택[0m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-formats"[39m
+          [36m>[39m
+            [0mPDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일[0m
+          [36m</span>[39m
+        [36m</button>[39m
+        [36m<input[39m
+          [33mhidden[39m=[32m""[39m
+          [33mmultiple[39m=[32m""[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-quick"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-entry"[39m
+          [36m>[39m
+            [36m<textarea[39m
+              [33maria-label[39m=[32m"링크 또는 메모"[39m
+              [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+            [36m/>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"자료 저장"[39m
+              [33mclass[39m=[32m"quick-save"[39m
+              [33mdisabled[39m=[32m""[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m5 12 7-7 7 7"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 19V5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-bottom"[39m
+          [36m>[39m
+            [36m<button>[39m
+              [0m메모 펼쳐 쓰기 ↗[0m
+            [36m</button>[39m
+            [36m<span>[39m
+              [0m⌘ / Ctrl + Enter로 추가[0m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"capture-foot"[39m
+      [36m>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"row"[39m
+        [36m>[39m
+          [36m<input[39m
+            [33mchecked[39m=[32m""[39m
+            [33mtype[39m=[32m"checkbox"[39m
+          [36m/>[39m
+          [0mChatGPT로 요약·분류 허용[0m
+        [36m</label>[39m
+        [36m<span>[39m
+          [0m원본은 그대로 보관합니다.[0m
+        [36m</span>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"recent-heading row between"[39m
+      [36m>[39m
+        [36m<h2>[39m
+          [0m최근 넣은 자료[0m
+        [36m</h2>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"text-btn"[39m
+        [36m>[39m
+          [0m전체 기록 ↗[0m
+        [36m</button>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"empty-state"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-database"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"30"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"30"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<ellipse[39m
+            [33mcx[39m=[32m"12"[39m
+            [33mcy[39m=[32m"5"[39m
+            [33mrx[39m=[32m"9"[39m
+            [33mry[39m=[32m"3"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 5V19A9 3 0 0 0 21 19V5"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 12A9 3 0 0 0 21 12"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [36m<p>[39m
+          [0m좋은 자료를 발견하면, 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/screens/Home.test.tsx:106:17
+    104|   vi.mocked(api).mockImplementation(() => new Promise(() => {}));
+    105|   render(<Capture />);
+    106|   expect(screen.getByText('최근 자료를 불러오고 있습니다.')).toBeDefined();
+       |                 ^
+    107|   expect(screen.queryByText('좋은 자료를 발견하면, 여기에 넣어두세요.')).toBeNull();
+    108| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/10]⎯
+
+ FAIL  src/screens/Home.test.tsx > 최근 자료 조회 오류를 빈 자료함과 구별한다
+TestingLibraryElementError: Unable to find an element with the text: 최근 자료 연결 실패. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"memory-hero"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m모아두면, 다시 찾을 수 있도록.[0m
+        [36m</h1>[39m
+        [36m<p>[39m
+          [0m파일도, 링크도, 떠오른 생각도. 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"capture-card"[39m
+      [36m>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"capture-drop"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"big-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-upload"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"3"[39m
+                [33my2[39m=[32m"15"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</div>[39m
+          [36m<strong>[39m
+            [0m자료를 끌어놓으세요[0m
+          [36m</strong>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-subtitle"[39m
+          [36m>[39m
+            [0m또는 눌러서 파일 선택[0m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-formats"[39m
+          [36m>[39m
+            [0mPDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일[0m
+          [36m</span>[39m
+        [36m</button>[39m
+        [36m<input[39m
+          [33mhidden[39m=[32m""[39m
+          [33mmultiple[39m=[32m""[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-quick"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-entry"[39m
+          [36m>[39m
+            [36m<textarea[39m
+              [33maria-label[39m=[32m"링크 또는 메모"[39m
+              [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+            [36m/>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"자료 저장"[39m
+              [33mclass[39m=[32m"quick-save"[39m
+              [33mdisabled[39m=[32m""[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m5 12 7-7 7 7"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 19V5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-bottom"[39m
+          [36m>[39m
+            [36m<button>[39m
+              [0m메모 펼쳐 쓰기 ↗[0m
+            [36m</button>[39m
+            [36m<span>[39m
+              [0m⌘ / Ctrl + Enter로 추가[0m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"capture-foot"[39m
+      [36m>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"row"[39m
+        [36m>[39m
+          [36m<input[39m
+            [33mchecked[39m=[32m""[39m
+            [33mtype[39m=[32m"checkbox"[39m
+          [36m/>[39m
+          [0mChatGPT로 요약·분류 허용[0m
+        [36m</label>[39m
+        [36m<span>[39m
+          [0m원본은 그대로 보관합니다.[0m
+        [36m</span>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"recent-heading row between"[39m
+      [36m>[39m
+        [36m<h2>[39m
+          [0m최근 넣은 자료[0m
+        [36m</h2>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"text-btn"[39m
+        [36m>[39m
+          [0m전체 기록 ↗[0m
+        [36m</button>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"empty-state"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-database"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"30"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"30"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<ellipse[39m
+            [33mcx[39m=[32m"12"[39m
+            [33mcy[39m=[32m"5"[39m
+            [33mrx[39m=[32m"9"[39m
+            [33mry[39m=[32m"3"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 5V19A9 3 0 0 0 21 19V5"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 12A9 3 0 0 0 21 12"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [36m<p>[39m
+          [0m좋은 자료를 발견하면, 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"capture-home"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"memory-hero"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"memory-eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m모아두면, 다시 찾을 수 있도록.[0m
+        [36m</h1>[39m
+        [36m<p>[39m
+          [0m파일도, 링크도, 떠오른 생각도. 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"capture-card"[39m
+      [36m>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"capture-drop"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"big-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-upload"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"17 8 12 3 7 8"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"3"[39m
+                [33my2[39m=[32m"15"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</div>[39m
+          [36m<strong>[39m
+            [0m자료를 끌어놓으세요[0m
+          [36m</strong>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-subtitle"[39m
+          [36m>[39m
+            [0m또는 눌러서 파일 선택[0m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"drop-formats"[39m
+          [36m>[39m
+            [0mPDF · 문서 · 시트 · 사진 · 메모 · 다양한 파일[0m
+          [36m</span>[39m
+        [36m</button>[39m
+        [36m<input[39m
+          [33mhidden[39m=[32m""[39m
+          [33mmultiple[39m=[32m""[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-quick"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-entry"[39m
+          [36m>[39m
+            [36m<textarea[39m
+              [33maria-label[39m=[32m"링크 또는 메모"[39m
+              [33mplaceholder[39m=[32m"링크를 붙여넣거나, 생각을 적어보세요"[39m
+            [36m/>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"자료 저장"[39m
+              [33mclass[39m=[32m"quick-save"[39m
+              [33mdisabled[39m=[32m""[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m5 12 7-7 7 7"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 19V5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"quick-bottom"[39m
+          [36m>[39m
+            [36m<button>[39m
+              [0m메모 펼쳐 쓰기 ↗[0m
+            [36m</button>[39m
+            [36m<span>[39m
+              [0m⌘ / Ctrl + Enter로 추가[0m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"capture-foot"[39m
+      [36m>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"row"[39m
+        [36m>[39m
+          [36m<input[39m
+            [33mchecked[39m=[32m""[39m
+            [33mtype[39m=[32m"checkbox"[39m
+          [36m/>[39m
+          [0mChatGPT로 요약·분류 허용[0m
+        [36m</label>[39m
+        [36m<span>[39m
+          [0m원본은 그대로 보관합니다.[0m
+        [36m</span>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"recent-heading row between"[39m
+      [36m>[39m
+        [36m<h2>[39m
+          [0m최근 넣은 자료[0m
+        [36m</h2>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"text-btn"[39m
+        [36m>[39m
+          [0m전체 기록 ↗[0m
+        [36m</button>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"empty-state"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-database"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"30"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"30"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<ellipse[39m
+            [33mcx[39m=[32m"12"[39m
+            [33mcy[39m=[32m"5"[39m
+            [33mrx[39m=[32m"9"[39m
+            [33mry[39m=[32m"3"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 5V19A9 3 0 0 0 21 19V5"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M3 12A9 3 0 0 0 21 12"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [36m<p>[39m
+          [0m좋은 자료를 발견하면, 여기에 넣어두세요.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ waitForWrapper node_modules/@testing-library/dom/dist/wait-for.js:163:27
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:86:33
+ ❯ src/screens/Home.test.tsx:113:16
+    111|   vi.mocked(api).mockRejectedValue(new Error('최근 자료 연결 실패'));
+    112|   render(<Capture />);
+    113|   await screen.findByText('최근 자료 연결 실패');
+       |                ^
+    114|   expect(screen.queryByText('좋은 자료를 발견하면, 여기에 넣어두세요.')).toBeNull();
+    115| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/10]⎯
+
+ FAIL  src/screens/Home.test.tsx > AI 질문 화면은 전달된 질문을 채우고 사용자 제출 전에는 답변을 요청하지 않는다
+AssertionError: expected '' to be '브랜드 사례' // Object.is equality
+
+Ignored nodes: comments, script, style
+[36m<html>[39m
+  [36m<head />[39m
+  [36m<body>[39m
+    [36m<div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"page-heading"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"eyebrow"[39m
+          [36m>[39m
+            [0mYOUR PERSONAL MEMORY[0m
+          [36m</div>[39m
+          [36m<h1>[39m
+            [0m내 자료에 질문하기[0m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"page-description"[39m
+          [36m>[39m
+            [0m저장한 근거를 읽고, 원문 위치와 함께 답변합니다.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"chat-layout"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"panel chat-main"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"chat-stream"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"chat-empty"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"big-icon"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-search"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"24"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"24"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<circle[39m
+                    [33mcx[39m=[32m"11"[39m
+                    [33mcy[39m=[32m"11"[39m
+                    [33mr[39m=[32m"8"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"m21 21-4.3-4.3"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+              [36m</div>[39m
+              [36m<h2>[39m
+                [0m자료가 기억을 도와줄 거예요.[0m
+              [36m</h2>[39m
+              [36m<p>[39m
+                [0m“저장한 브랜드 사례의 공통점을 알려줘”처럼 물어보세요.[0m
+              [36m</p>[39m
+            [36m</div>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"notice"[39m
+          [36m>[39m
+            [0mChatGPT 연결과 구독 비용 조건 확인이 필요합니다.[0m
+            [0m [0m
+            [36m<button>[39m
+              [0m연결 상태 보기 ↗[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<form[39m
+            [33mclass[39m=[32m"chat-compose"[39m
+          [36m>[39m
+            [36m<textarea[39m
+              [33maria-label[39m=[32m"자료에 질문"[39m
+              [33mmaxlength[39m=[32m"4000"[39m
+              [33mplaceholder[39m=[32m"내 자료에 물어보세요"[39m
+            [36m/>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"compose-footer"[39m
+            [36m>[39m
+              [36m<small[39m
+                [33mclass[39m=[32m"muted"[39m
+              [36m>[39m
+                [0m근거가 부족하면 답변을 보류합니다.[0m
+              [36m</small>[39m
+              [36m<button[39m
+                [33mclass[39m=[32m"btn primary"[39m
+                [33mdisabled[39m=[32m""[39m
+              [36m>[39m
+                [0m질문하기[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</form>[39m
+        [36m</div>[39m
+        [36m<aside[39m
+          [33mclass[39m=[32m"panel stack"[39m
+        [36m>[39m
+          [36m<h3>[39m
+            [0m질문 범위[0m
+          [36m</h3>[39m
+          [36m<p>[39m
+            [0m1[0m
+            [0m개 자료 · 외부 AI 사용 가능[0m
+            [0m [0m
+            [0m1[0m
+            [0m개[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"muted micro"[39m
+          [36m>[39m
+            [0m질문을 보낼 때 삭제 여부·원문 버전·사용 허용을 다시 확인합니다. 선택한 자료가 많으면 질문과 관련된 문단을 우선 사용합니다.[0m
+          [36m</p>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m다른 자료 선택[0m
+          [36m</button>[39m
+        [36m</aside>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</body>[39m
+[36m</html>[39m
+
+- Expected
++ Received
+
+- 브랜드 사례
+
+ ❯ src/screens/Home.test.tsx:129:110
+    127| it('AI 질문 화면은 전달된 질문을 채우고 사용자 제출 전에는 답변을 요청하지 않는다', async () => {
+    128|   render(<Ask documentId={null} initialQuestion="브랜드 사례" />);
+    129|   await waitFor(() => expect((screen.getByRole('textbox', { name: '자료에…
+       |                                                                                                              ^
+    130|   expect(vi.mocked(api).mock.calls.some(([p]) => p === '/answers')).to…
+    131| });
+ ❯ runWithExpensiveErrorDiagnosticsDisabled node_modules/@testing-library/dom/dist/config.js:47:12
+ ❯ checkCallback node_modules/@testing-library/dom/dist/wait-for.js:124:77
+ ❯ Timeout.checkRealTimersCallback node_modules/@testing-library/dom/dist/wait-for.js:118:16
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[9/10]⎯
+
+ FAIL  src/screens/Home.test.tsx > 로그인은 임의 계정이 아니라 소유자 비밀번호를 사용한다고 설명한다
+TestingLibraryElementError: Unable to find an element with the text: /소유자 비밀번호/. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<form[39m
+      [33mclass[39m=[32m"panel setup-card stack"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"big-icon"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-shield-check"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"24"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"24"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"m9 12 2 2 4-4"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+      [36m</div>[39m
+      [36m<h1>[39m
+        [0m나의 자료함 열기[0m
+      [36m</h1>[39m
+      [36m<p[39m
+        [33mclass[39m=[32m"muted"[39m
+      [36m>[39m
+        [0m등록한 비밀번호로 같은 자료함에 접속하세요.[0m
+      [36m</p>[39m
+      [36m<label[39m
+        [33mclass[39m=[32m"form-field"[39m
+      [36m>[39m
+        [0m비밀번호[0m
+        [36m<input[39m
+          [33mautocomplete[39m=[32m"current-password"[39m
+          [33mmaxlength[39m=[32m"128"[39m
+          [33mminlength[39m=[32m"12"[39m
+          [33mrequired[39m=[32m""[39m
+          [33mtype[39m=[32m"password"[39m
+          [33mvalue[39m=[32m""[39m
+        [36m/>[39m
+      [36m</label>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn primary"[39m
+      [36m>[39m
+        [0m자료함 열기[0m
+      [36m</button>[39m
+    [36m</form>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/screens/Home.test.tsx:135:17
+    133| it('로그인은 임의 계정이 아니라 소유자 비밀번호를 사용한다고 설명한다', () => {
+    134|   render(<Login configured done={() => {}} />);
+    135|   expect(screen.getByText(/소유자 비밀번호/)).toBeDefined();
+       |                 ^
+    136|   expect(screen.queryByRole('textbox', { name: /이메일|아이디/ })).toBeNull(…
+    137| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[10/10]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  10 failed | 1 passed (11)
+   Start at  15:49:08
+   Duration  2.77s (transform 52ms, setup 0ms, collect 157ms, tests 2.18s, environment 242ms, prepare 37ms)
+

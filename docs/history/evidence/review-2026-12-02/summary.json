@@ -1,0 +1,39 @@
+{
+  "review_date": "2026-12-02",
+  "existing_backend_tests": {
+    "passed": 110,
+    "duration_seconds": 26.27,
+    "environment": "Linux Docker image + isolated dropmyinfo_test PostgreSQL + offline model"
+  },
+  "existing_frontend_tests": {
+    "passed": 16
+  },
+  "build": "PASSED",
+  "format_src": "PASSED",
+  "expected_behavior_reproduction_failures": {
+    "backend": [
+      "R1 maintenance restart recovery",
+      "R5 lexical result pagination",
+      "R6 backup retention"
+    ],
+    "frontend": [
+      "R2 source-specific unsaved drafts",
+      "R3 revision response ordering",
+      "R4 library notes to find navigation"
+    ]
+  },
+  "runtime_network": {
+    "host_ipv4": "10.9.182.229",
+    "configured_bind_ipv4": "172.20.10.10",
+    "tcp_checks": {
+      "172.20.10.10": "TimeoutError",
+      "10.9.182.229": "ConnectionRefusedError"
+    }
+  },
+  "owner_configured": false,
+  "production_document_count": 0,
+  "ai_state": "WAITING_AUTH",
+  "production_changes": false,
+  "review_only_files_added": true,
+  "real_browser_and_actual_device_validation": false
+}

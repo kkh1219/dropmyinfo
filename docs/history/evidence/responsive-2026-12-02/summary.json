@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-02",
+  "requirement": "RWD-001 mandatory for all future changes",
+  "screen_checks": 98,
+  "login_checks": 7,
+  "menu_checks": 7,
+  "failures": 0,
+  "viewports": [
+    [
+      320,
+      740
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      1440,
+      900
+    ],
+    [
+      1920,
+      1080
+    ],
+    [
+      844,
+      390
+    ]
+  ],
+  "frontend_tests_passed": 26,
+  "build": "PASSED",
+  "format": "PASSED",
+  "keyboard_table_scroll": {
+    "focused_region": "처리 작업 목록",
+    "before": 0,
+    "after": 31.5
+  },
+  "deployment": {
+    "origin": "https://10.9.182.229:8443",
+    "tls_certificate_verified": true,
+    "source_parity": true,
+    "frontend_parity": true,
+    "owner_unconfigured": true,
+    "routes": {
+      "/": 200,
+      "/api/v1/app-state": 200,
+      "/api/v1/documents": 401,
+      "/local/ai/start": 403,
+      "/auth/callback": 403
+    },
+    "loopback_api_not_exposed": true
+  },
+  "network_mode_changed": false,
+  "real_mobile_hardware_tested": false,
+  "rollback_image": "dropmyinfo-web:pre-responsive-20261202"
+}

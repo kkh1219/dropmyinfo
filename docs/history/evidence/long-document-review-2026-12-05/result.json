@@ -1,0 +1,33 @@
+{
+  "environment": "disposable dropmyinfo_test DB; local lexical search; embeddings disabled for isolation",
+  "slides": 60,
+  "extracted_slide_count": 60,
+  "extracted_blocks": 60,
+  "late_tls_text_extracted": true,
+  "matching_ppt_search_location": {
+    "kind": "slide",
+    "slide": 58
+  },
+  "exact_tls_matching_documents": 8,
+  "all_matching_documents_retrievable_via_pagination": true,
+  "summary_context_block_count": 8,
+  "summary_context_slides": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "late_tls_in_summary_context": false,
+  "late_tls_in_question_context": true,
+  "image_only_text_extracted": false,
+  "initial_rule_based_topics": [
+    "학교"
+  ],
+  "ai_generate_calls": 0,
+  "production_data_accessed": false,
+  "actual_model_summary_quality": "not tested; AI remains blocked"
+}

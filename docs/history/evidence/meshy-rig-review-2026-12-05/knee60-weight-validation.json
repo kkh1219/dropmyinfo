@@ -1,0 +1,29 @@
+{
+  "unchanged": {
+    "local": true,
+    "triangles": true,
+    "uv": true,
+    "corner_normals": true,
+    "bones": true,
+    "world_rest_within_0_1_micrometer": true
+  },
+  "weight_sum_max_error": 1.7881393432617188e-07,
+  "seam_mismatches_after": 0,
+  "changed_vertices": 2243,
+  "changed_world_bounds": [
+    [
+      0.008488028310239315,
+      -0.1483459174633026,
+      0.0429379865527153
+    ],
+    [
+      0.21010592579841614,
+      -0.009932485409080982,
+      0.2815732955932617
+    ]
+  ],
+  "max_influences_source": 5,
+  "max_influences_candidate": 5,
+  "review_scope": "LeftLeg global X 60 degrees; final animation and web export remain unverified",
+  "source_files_preserved": true
+}

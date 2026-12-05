@@ -1,0 +1,25 @@
+{
+  "blender": "5.3.0",
+  "source_sha256": "17f499b8268786fac67ef584fb43a384921b4b6547d890bd1fef345f401e2eba",
+  "vertices": 28038,
+  "triangles": 30000,
+  "bones": [
+    "root",
+    "body",
+    "neck",
+    "head",
+    "tail.01",
+    "tail.02",
+    "tail.03",
+    "tail.04",
+    "tail.05",
+    "tail.06"
+  ],
+  "actions": [
+    "Idle_Breathe",
+    "Look_Test",
+    "Tail_Test"
+  ],
+  "export_bytes": 1825536,
+  "scope": "Head/neck/body/tail foundation. Facial articulation and fused-arm separation pending."
+}

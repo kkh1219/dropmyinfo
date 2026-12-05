@@ -1,0 +1,48 @@
+{
+  "Eye.L": {
+    "axis": [
+      0.2485212992689479,
+      -0.9668005942861874,
+      0.059445560789254254
+    ],
+    "pupil_angle_degrees": 28.696656919641462,
+    "iris_angle_degrees": 49.17827983738656,
+    "source_pupil_boundary_inlier_fraction": 0.5290620871862616,
+    "pupil_pixels": 134281,
+    "reference_sector_start_degrees": 329.49999999999994,
+    "reference_sector_end_degrees": 419.49999999999994,
+    "iris_radius_source_range_degrees": [
+      33.301827291458615,
+      40.41718864588364,
+      49.75912566223758
+    ],
+    "pupil_radius_source_range_degrees": [
+      18.877489307658227,
+      26.91252321809737,
+      28.267830142749755
+    ]
+  },
+  "Eye.R": {
+    "axis": [
+      -0.2543110311476524,
+      -0.965650138853738,
+      0.053345185053333286
+    ],
+    "pupil_angle_degrees": 28.436042999995063,
+    "iris_angle_degrees": 47.43574236283349,
+    "source_pupil_boundary_inlier_fraction": 0.5212483399734396,
+    "pupil_pixels": 133046,
+    "reference_sector_start_degrees": 115.0,
+    "reference_sector_end_degrees": 205.0,
+    "iris_radius_source_range_degrees": [
+      33.108212016508276,
+      40.17516955219571,
+      48.01658818768452
+    ],
+    "pupil_radius_source_range_degrees": [
+      19.167912220083736,
+      26.622100305671857,
+      27.977407230324243
+    ]
+  }
+}

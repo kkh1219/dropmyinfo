@@ -1,0 +1,17 @@
+{
+  "texture_dimensions": [
+    2048,
+    2048
+  ],
+  "texture_bytes": 2929810,
+  "axis_ranges": [
+    0.9331660270690918,
+    1.65755295753479,
+    1.9029250144958496
+  ],
+  "exact_position_welded_vertices": 557807,
+  "connected_components": 1,
+  "largest_components_vertices": [
+    557807
+  ]
+}

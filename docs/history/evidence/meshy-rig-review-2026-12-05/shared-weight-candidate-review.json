@@ -1,0 +1,10 @@
+{
+  "local_vertices": 1023,
+  "max_weight_change": 0.04359265802972119,
+  "geometry_changed": false,
+  "source": "/Users/kimkyunghan/Downloads/gecko-manual-03-weight-test.blend",
+  "preview_only": true,
+  "status": "review_only",
+  "result": "Same-angle render shows reduced upper-thigh ripples; lower fold remains. Mesh positions, faces, UVs, corner normals, and rest bone matrices unchanged. Zero coincident-vertex weight mismatches.",
+  "remaining": "Other poses, opposite leg, animation, and GLB/web export remain to be checked. No application UI or deployment changes; RWD has no impact."
+}

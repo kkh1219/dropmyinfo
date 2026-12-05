@@ -1,0 +1,36 @@
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/ResponsiveControls.test.tsx (3 tests | 1 failed) 76ms
+   ✓ 선택 체크박스를 감싼 터치 영역을 눌러도 올바른 자료가 선택된다 35ms
+   × 메모의 키보드 읽기 순서는 편집 입력 다음에 참고 자료가 온다 37ms
+     → expected +0 to be truthy
+   ✓ 작업 표는 이름이 있는 키보드 접근 영역과 스크롤 안내를 제공한다 3ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/ResponsiveControls.test.tsx > 메모의 키보드 읽기 순서는 편집 입력 다음에 참고 자료가 온다
+AssertionError: expected +0 to be truthy
+
+- Expected: 
+true
+
++ Received: 
+0
+
+ ❯ src/ResponsiveControls.test.tsx:42:112
+     40|   render(<Editor id={undefined} documentId="source" />);
+     41|   const reference=await screen.findByRole('button',{name:'참고 원문 ↗'});
+     42|   expect(screen.getByLabelText('메모 제목').compareDocumentPosition(refere…
+       |                                                                                                                ^
+     43|   vi.unstubAllGlobals();
+     44| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 2 passed (3)
+   Start at  11:46:22
+   Duration  579ms (transform 41ms, setup 0ms, collect 144ms, tests 76ms, environment 214ms, prepare 32ms)
+

@@ -1,0 +1,50 @@
+[
+  {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(105, 117, 130)",
+    "disabled": false,
+    "selector": ".home-panel-description"
+  },
+  {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(105, 117, 130)",
+    "disabled": false,
+    "selector": ".home-scope-label"
+  },
+  {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(105, 117, 130)",
+    "disabled": false,
+    "selector": ".home-search-note p"
+  },
+  {
+    "background": "rgb(245, 247, 248)",
+    "color": "rgb(105, 117, 130)",
+    "disabled": false,
+    "selector": ".home-hero p"
+  },
+  {
+    "background": "rgb(245, 247, 248)",
+    "color": "rgb(32, 40, 51)",
+    "disabled": false,
+    "selector": ".home-query-examples button"
+  },
+  {
+    "background": "rgb(26, 128, 110)",
+    "color": "rgb(255, 255, 255)",
+    "disabled": false,
+    "selector": ".home-search-submit"
+  },
+  {
+    "background": "rgb(245, 247, 248)",
+    "color": "rgb(105, 117, 130)",
+    "disabled": false,
+    "selector": ".home-hub .tag"
+  },
+  {
+    "background": "rgb(245, 247, 248)",
+    "color": "rgb(105, 117, 130)",
+    "disabled": false,
+    "selector": ".home-storage-note"
+  }
+]

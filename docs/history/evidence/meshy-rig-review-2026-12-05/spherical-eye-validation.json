@@ -1,0 +1,147 @@
+{
+  "source": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/meshy-rig-review-2026-12-05/gecko-manual-13-eyeball-shells-review.blend",
+  "output": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/meshy-rig-review-2026-12-05/gecko-manual-13-eyeball-spheres-review.blend",
+  "purpose": "Continuous round iris and pupil on a smooth closed eyeball; original iris colors reprojected from the user-separated surface.",
+  "eyes": {
+    "Eye.L": {
+      "radius_m": 0.12478481978178024,
+      "vertices": 8066,
+      "faces": 8192,
+      "maximum_radius_error_m": 1.9266281843510757e-07,
+      "texture_size": [
+        2048,
+        2048
+      ],
+      "sampled_original_texture_pixels": 584882,
+      "original_front_max_radial_adjustment_m": 0.0077965110540390015
+    },
+    "Eye.R": {
+      "radius_m": 0.12528949975967407,
+      "vertices": 8066,
+      "faces": 8192,
+      "maximum_radius_error_m": 1.9895849684425926e-07,
+      "texture_size": [
+        2048,
+        2048
+      ],
+      "sampled_original_texture_pixels": 579042,
+      "original_front_max_radial_adjustment_m": 0.008372396230697632
+    }
+  },
+  "screen_changes": false,
+  "responsive_regression": "N/A: Blender-only asset review.",
+  "rotation_tests": [
+    {
+      "eye": "Eye.L",
+      "axis": "Z",
+      "degrees": 25,
+      "eye_motion_m": 0.05401676148176193,
+      "other_eye_motion_m": 0.0,
+      "body_motion_m": 0.0,
+      "rigid_rotation_error_m": 1.1920928955078125e-07
+    },
+    {
+      "eye": "Eye.L",
+      "axis": "Z",
+      "degrees": -25,
+      "eye_motion_m": 0.054016757756471634,
+      "other_eye_motion_m": 0.0,
+      "body_motion_m": 0.0,
+      "rigid_rotation_error_m": 1.4901161193847656e-07
+    },
+    {
+      "eye": "Eye.L",
+      "axis": "X",
+      "degrees": 15,
+      "eye_motion_m": 0.032575465738773346,
+      "other_eye_motion_m": 0.0,
+      "body_motion_m": 0.0,
+      "rigid_rotation_error_m": 1.7881393432617188e-07
+    },
+    {
+      "eye": "Eye.L",
+      "axis": "X",
+      "degrees": -15,
+      "eye_motion_m": 0.032575447112321854,
+      "other_eye_motion_m": 0.0,
+      "body_motion_m": 0.0,
+      "rigid_rotation_error_m": 1.7881393432617188e-07
+    },
+    {
+      "eye": "Eye.R",
+      "axis": "Z",
+      "degrees": 25,
+      "eye_motion_m": 0.05423523113131523,
+      "other_eye_motion_m": 0.0,
+      "body_motion_m": 0.0,
+      "rigid_rotation_error_m": 2.980232238769531e-07
+    },
+    {
+      "eye": "Eye.R",
+      "axis": "Z",
+      "degrees": -25,
+      "eye_motion_m": 0.05423526093363762,
+      "other_eye_motion_m": 0.0,
+      "body_motion_m": 0.0,
+      "rigid_rotation_error_m": 2.980232238769531e-07
+    },
+    {
+      "eye": "Eye.R",
+      "axis": "X",
+      "degrees": 15,
+      "eye_motion_m": 0.03270721435546875,
+      "other_eye_motion_m": 0.0,
+      "body_motion_m": 0.0,
+      "rigid_rotation_error_m": 2.384185791015625e-07
+    },
+    {
+      "eye": "Eye.R",
+      "axis": "X",
+      "degrees": -15,
+      "eye_motion_m": 0.03270721808075905,
+      "other_eye_motion_m": 0.0,
+      "body_motion_m": 0.0,
+      "rigid_rotation_error_m": 2.384185791015625e-07
+    }
+  ],
+  "native_both_eye_rotation_motion_m": {
+    "Eye.L": 0.05401677265763283,
+    "Eye.R": 0.054235249757766724
+  },
+  "head_follow_max_error_m": {
+    "Eye.L": 1.1920928955078125e-07,
+    "Eye.R": 1.1920928955078125e-07
+  },
+  "all_globe_edges_manifold": true,
+  "source12_sha256": "d8dea74ca98c92a2a0ca88a6bba78731b89c0a788e8cbe2d5ca6c02ec8e39354",
+  "manual_object_origins_preserved": {
+    "Eye.L": [
+      0.15904000401496887,
+      -0.25519001483917236,
+      0.8824899792671204
+    ],
+    "Eye.R": [
+      -0.15786999464035034,
+      -0.25464001297950745,
+      0.8830499649047852
+    ]
+  },
+  "visual_review": {
+    "views_inspected": [
+      "neutral",
+      "yaw +25",
+      "yaw -25",
+      "pitch +15",
+      "pitch -15",
+      "oblique neutral"
+    ],
+    "result": "Pupil and iris contours continuous through the tested range; yellow open-shell gaps and folded backing geometry removed.",
+    "remaining_polish": "Small cream/tan color remnants at the lower sclera from the manually separated source texture remain for the requested later facial polish pass.",
+    "neutral_shape_tradeoff": "The previous irregular eye cap was regularized to a sphere, moving front surface points radially by up to 0.0084 m; the existing iris and pupil color image was reprojected. Unchanged original body surfaces and manual eye centers retained.",
+    "not_yet_verified": [
+      "Actual browser mouse tracking",
+      "Full 360-degree range",
+      "Final material matching under all lighting"
+    ]
+  }
+}

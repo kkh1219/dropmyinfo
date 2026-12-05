@@ -1,0 +1,13 @@
+............F
+=================================== FAILURES ===================================
+_____________ test_emoji_selection_preserves_browser_utf16_offsets _____________
+tests/test_ai.py:115: in test_emoji_selection_preserves_browser_utf16_offsets
+    assert m.repo.get('jobs',r['id'])['payload']['selected_text']=='문장'
+E   AssertionError: assert '장 ' == '문장'
+E     
+E     - 문장
+E     + 장
+=========================== short test summary info ============================
+FAILED tests/test_ai.py::test_emoji_selection_preserves_browser_utf16_offsets
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 12 passed in 2.03s

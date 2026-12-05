@@ -1,0 +1,8 @@
+file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/test-results/mascot-motion-2026-12-05/test-web-articulation.mjs:10
+ if(await page.evaluate(()=>window.mascotRenderer.boneCount)!==22)throw Error('Missing exported bones');
+                                                                        ^
+
+Error: Missing exported bones
+    at file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/test-results/mascot-motion-2026-12-05/test-web-articulation.mjs:10:73
+
+Node.js v26.8.2

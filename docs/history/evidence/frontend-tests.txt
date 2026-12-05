@@ -1,0 +1,14 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ✓ src/api.test.ts (9 tests) 2ms
+
+ Test Files  1 passed (1)
+      Tests  9 passed (9)
+   Start at  07:46:11
+   Duration  141ms (transform 15ms, setup 0ms, collect 14ms, tests 2ms, environment 0ms, prepare 31ms)
+

@@ -1,0 +1,14 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run src/features/mascot/motion.test.ts
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ✓ src/features/mascot/motion.test.ts (2 tests) 1ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed (2)
+   Start at  11:37:24
+   Duration  172ms (transform 15ms, setup 0ms, collect 13ms, tests 1ms, environment 0ms, prepare 35ms)
+

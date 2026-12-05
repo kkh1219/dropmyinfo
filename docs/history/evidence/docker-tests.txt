@@ -1,0 +1,27 @@
+........................................................................ [ 72%]
+...........................                                              [100%]
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.16-final-0 _______________
+
+Name                                           Stmts   Miss  Cover
+------------------------------------------------------------------
+backend/dropmyinfo/__init__.py                     0      0   100%
+backend/dropmyinfo/adapters/__init__.py            0      0   100%
+backend/dropmyinfo/adapters/artifacts.py          30      3    90%
+backend/dropmyinfo/adapters/auth.py              190     48    75%
+backend/dropmyinfo/adapters/embedding.py          15      0   100%
+backend/dropmyinfo/adapters/ephemeral.py          24      5    79%
+backend/dropmyinfo/adapters/maintenance.py       263     55    79%
+backend/dropmyinfo/adapters/parsers.py           213     85    60%
+backend/dropmyinfo/adapters/postgres.py          221      2    99%
+backend/dropmyinfo/adapters/storage.py            35      2    94%
+backend/dropmyinfo/application/__init__.py         0      0   100%
+backend/dropmyinfo/application/library.py        355     38    89%
+backend/dropmyinfo/application/processing.py     100      9    91%
+backend/dropmyinfo/domain/__init__.py              0      0   100%
+backend/dropmyinfo/domain/rules.py                40      0   100%
+backend/dropmyinfo/ports/__init__.py               0      0   100%
+backend/dropmyinfo/ports/contracts.py             11     11     0%
+------------------------------------------------------------------
+TOTAL                                           1497    258    83%
+99 passed in 24.51s

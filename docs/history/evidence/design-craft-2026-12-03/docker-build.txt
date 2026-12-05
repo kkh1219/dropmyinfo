@@ -1,0 +1,102 @@
+ Image dropmyinfo-web Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.02kB done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile.web
+#2 transferring dockerfile: 724B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/node:24-alpine@sha256:116b800c3754b440ee0aa3ed2f20f5bf3d99a554bfd9adeea09ea8017f6e85f5
+#3 ...
+
+#4 [auth] library/node:pull token for registry-1.docker.io
+#4 DONE 0.0s
+
+#5 [auth] library/caddy:pull token for registry-1.docker.io
+#5 DONE 0.0s
+
+#6 [internal] load metadata for docker.io/library/caddy:2-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+#6 ...
+
+#3 [internal] load metadata for docker.io/library/node:24-alpine@sha256:116b800c3754b440ee0aa3ed2f20f5bf3d99a554bfd9adeea09ea8017f6e85f5
+#3 DONE 2.1s
+
+#6 [internal] load metadata for docker.io/library/caddy:2-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+#6 DONE 2.1s
+
+#7 [internal] load .dockerignore
+#7 transferring context: 166B done
+#7 DONE 0.0s
+
+#8 [internal] load build context
+#8 transferring context: 54.68kB done
+#8 DONE 0.0s
+
+#9 [stage-1 1/5] FROM docker.io/library/caddy:2-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+#9 resolve docker.io/library/caddy:2-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0 0.0s done
+#9 DONE 0.0s
+
+#10 [build 1/7] FROM docker.io/library/node:24-alpine@sha256:116b800c3754b440ee0aa3ed2f20f5bf3d99a554bfd9adeea09ea8017f6e85f5
+#10 resolve docker.io/library/node:24-alpine@sha256:116b800c3754b440ee0aa3ed2f20f5bf3d99a554bfd9adeea09ea8017f6e85f5 0.0s done
+#10 DONE 0.0s
+
+#11 [build 3/7] COPY frontend/package.json frontend/package-lock.json ./
+#11 CACHED
+
+#12 [build 2/7] WORKDIR /app/frontend
+#12 CACHED
+
+#13 [build 4/7] RUN npm ci --no-audit --no-fund
+#13 CACHED
+
+#14 [build 5/7] COPY frontend ./
+#14 DONE 0.0s
+
+#15 [build 6/7] COPY prototype/style.css prototype/experience.css /app/prototype/
+#15 DONE 0.0s
+
+#16 [build 7/7] RUN npm run build
+#16 0.132 
+#16 0.132 > dropmyinfo-web@0.1.0 build
+#16 0.132 > tsc -b && vite build
+#16 0.132 
+#16 1.665 vite v7.3.8 building client environment for production...
+#16 1.701 transforming...
+#16 2.851 ✓ 1607 modules transformed.
+#16 2.919 rendering chunks...
+#16 2.982 computing gzip size...
+#16 2.991 dist/index.html                        0.42 kB │ gzip:   0.31 kB
+#16 2.991 dist/assets/index-gUQTm-O4.css        58.51 kB │ gzip:  12.33 kB
+#16 2.991 dist/assets/MapPage-DzIBHFo7.js        3.02 kB │ gzip:   1.57 kB
+#16 2.991 dist/assets/Experiments-JRu4v0gu.js    7.71 kB │ gzip:   3.55 kB
+#16 2.991 dist/assets/index-0o6M9bef.js        286.02 kB │ gzip:  88.85 kB
+#16 2.991 dist/assets/Space-72wForHD.js        492.48 kB │ gzip: 124.45 kB
+#16 2.991 ✓ built in 1.31s
+#16 DONE 3.0s
+
+#17 [stage-1 2/5] RUN mkdir -p /srv /config/caddy /data/caddy && chown -R 1000:1000 /srv /config /data
+#17 CACHED
+
+#18 [stage-1 3/5] COPY --from=build /app/frontend/dist /srv
+#18 DONE 0.0s
+
+#19 [stage-1 4/5] COPY infra/Caddyfile /etc/caddy/Caddyfile
+#19 DONE 0.0s
+
+#20 [stage-1 5/5] COPY infra/web-entrypoint.sh /usr/local/bin/start-web
+#20 DONE 0.0s
+
+#21 exporting to image
+#21 exporting layers 0.0s done
+#21 exporting manifest sha256:68fc8240fee73e75d56b756402d4dee110cd8acf4a18b47a433b096ba5b5f255 done
+#21 exporting config sha256:a211531108e1e753b30c55dcc9eab39fffd5e1d5709a3a06d6d77ddf9abb206d done
+#21 exporting attestation manifest sha256:25c1046b786a45bf5798cd812f9022e3f90a4d39ee299af504b9380f15ae1e5a done
+#21 exporting manifest list sha256:b8ba8d76ecc12cd3e2f7d4c4bae313f55784c3664884efd393a0ae65898e5320 done
+#21 naming to docker.io/library/dropmyinfo-web:latest done
+#21 unpacking to docker.io/library/dropmyinfo-web:latest 0.0s done
+#21 DONE 0.1s
+
+#22 resolving provenance for metadata file
+#22 DONE 0.0s
+ Image dropmyinfo-web Built 

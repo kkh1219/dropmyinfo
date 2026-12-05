@@ -1,0 +1,5359 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run --run src/screens/ReaderPreview.test.tsx
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/screens/ReaderPreview.test.tsx (7 tests | 7 failed) 6217ms
+   × 작은 파일은 0.0KB 대신 실제 바이트를 표시한다 1024ms
+     → Unable to find an element with the text: TXT · 2026-12-04 · 22 B. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m김치찌개 레시피[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0mTXT · 2026-12-04 · 0.0 KB[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-arrow-left"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"24"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"24"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<path[39m
+            [33md[39m=[32m"m12 19-7-7 7-7"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M19 12H5"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [0m기록[0m
+      [36m</button>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"reader-layout"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"filters"[39m
+        [36m>[39m
+          [36m<select[39m
+            [33maria-label[39m=[32m"원문 버전"[39m
+            [33mclass[39m=[32m"field fit"[39m
+          [36m>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m""[39m
+            [36m>[39m
+              [0m현재 원문[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"old"[39m
+            [36m>[39m
+              [0m2026-12-03T00:00[0m
+              [0m · [0m
+              [0m이전.txt[0m
+            [36m</option>[39m
+          [36m</select>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m새 원문 버전 추가[0m
+          [36m</button>[39m
+          [36m<input[39m
+            [33mhidden[39m=[32m""[39m
+            [33mtype[39m=[32m"file"[39m
+          [36m/>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"document-toolbar"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"tabs"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"active"[39m
+            [36m>[39m
+              [0m추출 본문[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m""[39m
+            [36m>[39m
+              [0m원본 미리보기[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mhref[39m=[32m"/api/v1/documents/doc/original"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-download"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"7 10 12 15 17 10"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"15"[39m
+                [33my2[39m=[32m"3"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m원본 다운로드[0m
+          [36m</a>[39m
+        [36m</div>[39m
+        [36m<article[39m
+          [33mclass[39m=[32m"document-sheet"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"sheet-label"[39m
+          [36m>[39m
+            [0m추출 본문 · 원본과 별도 보관[0m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"empty-state"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-database"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"30"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"30"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<ellipse[39m
+                [33mcx[39m=[32m"12"[39m
+                [33mcy[39m=[32m"5"[39m
+                [33mrx[39m=[32m"9"[39m
+                [33mry[39m=[32m"3"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 5V19A9 3 0 0 0 21 19V5"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 12A9 3 0 0 0 21 12"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<p>[39m
+              [0m본문 추출을 기다리거나 원본 파일에서 확인하세요.[0m
+            [36m</p>[39m
+          [36m</div>[39m
+        [36m</article>[39m
+      [36m</section>[39m
+      [36m<aside[39m
+        [33mclass[39m=[32m"reader-side panel"[39m
+      [36m>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m본문 발췌[0m
+          [36m</h3>[39m
+          [36m<p>[39m
+            [0m본문이 준비되면 발췌를 보여드립니다.[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"micro muted"[39m
+          [36m>[39m
+            [0m · [0m
+            [0m · AI [0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m자료 활용[0m
+          [36m</h3>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn primary"[39m
+          [36m>[39m
+            [0m이 자료에 질문[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m메모 작성·편집[0m
+          [36m</button>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"form-field"[39m
+          [36m>[39m
+            [0m자료 이름[0m
+            [36m<input[39m
+              [33mmaxlength[39m=[32m"200"[39m
+              [33mvalue[39m=[32m"김치찌개 레시피"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [0m이름 저장[0m
+          [36m</button>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"setting-row"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m외부 AI 사용 허용[0m
+            [36m</span>[39m
+            [36m<input[39m
+              [33mtype[39m=[32m"checkbox"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m휴지통으로 이동[0m
+          [36m</button>[39m
+        [36m</section>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m김치찌개 레시피[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0mTXT · 2026-12-04 · 0.0 KB[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-arrow-left"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"24"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"24"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<path[39m
+            [33md[39m=[32m"m12 19-7-7 7-7"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M19 12H5"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [0m기록[0m
+      [36m</button>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"reader-layout"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"filters"[39m
+        [36m>[39m
+          [36m<select[39m
+            [33maria-label[39m=[32m"원문 버전"[39m
+            [33mclass[39m=[32m"field fit"[39m
+          [36m>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m""[39m
+            [36m>[39m
+              [0m현재 원문[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"old"[39m
+            [36m>[39m
+              [0m2026-12-03T00:00[0m
+              [0m · [0m
+              [0m이전.txt[0m
+            [36m</option>[39m
+          [36m</select>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m새 원문 버전 추가[0m
+          [36m</button>[39m
+          [36m<input[39m
+            [33mhidden[39m=[32m""[39m
+            [33mtype[39m=[32m"file"[39m
+          [36m/>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"document-toolbar"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"tabs"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"active"[39m
+            [36m>[39m
+              [0m추출 본문[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m""[39m
+            [36m>[39m
+              [0m원본 미리보기[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mhref[39m=[32m"/api/v1/documents/doc/original"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-download"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"7 10 12 15 17 10"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"15"[39m
+                [33my2[39m=[32m"3"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m원본 다운로드[0m
+          [36m</a>[39m
+        [36m</div>[39m
+        [36m<article[39m
+          [33mclass[39m=[32m"document-sheet"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"sheet-label"[39m
+          [36m>[39m
+            [0m추출 본문 · 원본과 별도 보관[0m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"empty-state"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-database"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"30"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"30"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<ellipse[39m
+                [33mcx[39m=[32m"12"[39m
+                [33mcy[39m=[32m"5"[39m
+                [33mrx[39m=[32m"9"[39m
+                [33mry[39m=[32m"3"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 5V19A9 3 0 0 0 21 19V5"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 12A9 3 0 0 0 21 12"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<p>[39m
+              [0m본문 추출을 기다리거나 원본 파일에서 확인하세요.[0m
+            [36m</p>[39m
+          [36m</div>[39m
+        [36m</article>[39m
+      [36m</section>[39m
+      [36m<aside[39m
+        [33mclass[39m=[32m"reader-side panel"[39m
+      [36m>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m본문 발췌[0m
+          [36m</h3>[39m
+          [36m<p>[39m
+            [0m본문이 준비되면 발췌를 보여드립니다.[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"micro muted"[39m
+          [36m>[39m
+            [0m · [0m
+            [0m · AI [0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m자료 활용[0m
+          [36m</h3>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn primary"[39m
+          [36m>[39m
+            [0m이 자료에 질문[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m메모 작성·편집[0m
+          [36m</button>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"form-field"[39m
+          [36m>[39m
+            [0m자료 이름[0m
+            [36m<input[39m
+              [33mmaxlength[39m=[32m"200"[39m
+              [33mvalue[39m=[32m"김치찌개 레시피"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [0m이름 저장[0m
+          [36m</button>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"setting-row"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m외부 AI 사용 허용[0m
+            [36m</span>[39m
+            [36m<input[39m
+              [33mtype[39m=[32m"checkbox"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m휴지통으로 이동[0m
+          [36m</button>[39m
+        [36m</section>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+   × 텍스트 원본은 공백과 줄바꿈을 보존하며 스크립트를 실행하지 않는다 1056ms
+     → Unable to find a label with the text of: 텍스트 원본
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m김치찌개 레시피[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0mTXT · 2026-12-04 · 0.0 KB[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-arrow-left"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"24"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"24"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<path[39m
+            [33md[39m=[32m"m12 19-7-7 7-7"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M19 12H5"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [0m기록[0m
+      [36m</button>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"reader-layout"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"filters"[39m
+        [36m>[39m
+          [36m<select[39m
+            [33maria-label[39m=[32m"원문 버전"[39m
+            [33mclass[39m=[32m"field fit"[39m
+          [36m>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m""[39m
+            [36m>[39m
+              [0m현재 원문[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"old"[39m
+            [36m>[39m
+              [0m2026-12-03T00:00[0m
+              [0m · [0m
+              [0m이전.txt[0m
+            [36m</option>[39m
+          [36m</select>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m새 원문 버전 추가[0m
+          [36m</button>[39m
+          [36m<input[39m
+            [33mhidden[39m=[32m""[39m
+            [33mtype[39m=[32m"file"[39m
+          [36m/>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"document-toolbar"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"tabs"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m""[39m
+            [36m>[39m
+              [0m추출 본문[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"active"[39m
+            [36m>[39m
+              [0m원본 미리보기[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mhref[39m=[32m"/api/v1/documents/doc/original"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-download"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"7 10 12 15 17 10"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"15"[39m
+                [33my2[39m=[32m"3"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m원본 다운로드[0m
+          [36m</a>[39m
+        [36m</div>[39m
+        [36m<div>[39m
+          [36m<iframe[39m
+            [33mclass[39m=[32m"original-frame"[39m
+            [33msrc[39m=[32m"/api/v1/documents/doc/preview"[39m
+            [33mtitle[39m=[32m"원본 미리보기"[39m
+          [36m/>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"field-help"[39m
+          [36m>[39m
+            [0m미리보기가 지원되지 않으면 원본을 다운로드하세요. 서식은 원본 프로그램과 다를 수 있습니다.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<aside[39m
+        [33mclass[39m=[32m"reader-side panel"[39m
+      [36m>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m본문 발췌[0m
+          [36m</h3>[39m
+          [36m<p>[39m
+            [0m본문이 준비되면 발췌를 보여드립니다.[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"micro muted"[39m
+          [36m>[39m
+            [0m · [0m
+            [0m · AI [0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m자료 활용[0m
+          [36m</h3>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn primary"[39m
+          [36m>[39m
+            [0m이 자료에 질문[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m메모 작성·편집[0m
+          [36m</button>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"form-field"[39m
+          [36m>[39m
+            [0m자료 이름[0m
+            [36m<input[39m
+              [33mmaxlength[39m=[32m"200"[39m
+              [33mvalue[39m=[32m"김치찌개 레시피"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [0m이름 저장[0m
+          [36m</button>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"setting-row"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m외부 AI 사용 허용[0m
+            [36m</span>[39m
+            [36m<input[39m
+              [33mtype[39m=[32m"checkbox"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m휴지통으로 이동[0m
+          [36m</button>[39m
+        [36m</section>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m김치찌개 레시피[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0mTXT · 2026-12-04 · 0.0 KB[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-arrow-left"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"24"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"24"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<path[39m
+            [33md[39m=[32m"m12 19-7-7 7-7"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M19 12H5"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [0m기록[0m
+      [36m</button>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"reader-layout"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"filters"[39m
+        [36m>[39m
+          [36m<select[39m
+            [33maria-label[39m=[32m"원문 버전"[39m
+            [33mclass[39m=[32m"field fit"[39m
+          [36m>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m""[39m
+            [36m>[39m
+              [0m현재 원문[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"old"[39m
+            [36m>[39m
+              [0m2026-12-03T00:00[0m
+              [0m · [0m
+              [0m이전.txt[0m
+            [36m</option>[39m
+          [36m</select>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m새 원문 버전 추가[0m
+          [36m</button>[39m
+          [36m<input[39m
+            [33mhidden[39m=[32m""[39m
+            [33mtype[39m=[32m"file"[39m
+          [36m/>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"document-toolbar"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"tabs"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m""[39m
+            [36m>[39m
+              [0m추출 본문[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"active"[39m
+            [36m>[39m
+              [0m원본 미리보기[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mhref[39m=[32m"/api/v1/documents/doc/original"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-download"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"7 10 12 15 17 10"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"15"[39m
+                [33my2[39m=[32m"3"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m원본 다운로드[0m
+          [36m</a>[39m
+        [36m</div>[39m
+        [36m<div>[39m
+          [36m<iframe[39m
+            [33mclass[39m=[32m"original-frame"[39m
+            [33msrc[39m=[32m"/api/v1/documents/doc/preview"[39m
+            [33mtitle[39m=[32m"원본 미리보기"[39m
+          [36m/>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"field-help"[39m
+          [36m>[39m
+            [0m미리보기가 지원되지 않으면 원본을 다운로드하세요. 서식은 원본 프로그램과 다를 수 있습니다.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<aside[39m
+        [33mclass[39m=[32m"reader-side panel"[39m
+      [36m>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m본문 발췌[0m
+          [36m</h3>[39m
+          [36m<p>[39m
+            [0m본문이 준비되면 발췌를 보여드립니다.[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"micro muted"[39m
+          [36m>[39m
+            [0m · [0m
+            [0m · AI [0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m자료 활용[0m
+          [36m</h3>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn primary"[39m
+          [36m>[39m
+            [0m이 자료에 질문[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m메모 작성·편집[0m
+          [36m</button>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"form-field"[39m
+          [36m>[39m
+            [0m자료 이름[0m
+            [36m<input[39m
+              [33mmaxlength[39m=[32m"200"[39m
+              [33mvalue[39m=[32m"김치찌개 레시피"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [0m이름 저장[0m
+          [36m</button>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"setting-row"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m외부 AI 사용 허용[0m
+            [36m</span>[39m
+            [36m<input[39m
+              [33mtype[39m=[32m"checkbox"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m휴지통으로 이동[0m
+          [36m</button>[39m
+        [36m</section>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+   × 미지원 형식은 안내와 다운로드를 제공하며 오류 응답 iframe을 띄우지 않는다 1029ms
+     → Unable to find an element with the text: 이 형식은 원본 미리보기를 지원하지 않습니다. 추출 본문을 읽거나 원본을 다운로드하세요.. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m김치찌개 레시피[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0mTXT · 2026-12-04 · 0.0 KB[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-arrow-left"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"24"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"24"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<path[39m
+            [33md[39m=[32m"m12 19-7-7 7-7"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M19 12H5"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [0m기록[0m
+      [36m</button>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"reader-layout"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"filters"[39m
+        [36m>[39m
+          [36m<select[39m
+            [33maria-label[39m=[32m"원문 버전"[39m
+            [33mclass[39m=[32m"field fit"[39m
+          [36m>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m""[39m
+            [36m>[39m
+              [0m현재 원문[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"old"[39m
+            [36m>[39m
+              [0m2026-12-03T00:00[0m
+              [0m · [0m
+              [0m이전.txt[0m
+            [36m</option>[39m
+          [36m</select>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m새 원문 버전 추가[0m
+          [36m</button>[39m
+          [36m<input[39m
+            [33mhidden[39m=[32m""[39m
+            [33mtype[39m=[32m"file"[39m
+          [36m/>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"document-toolbar"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"tabs"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m""[39m
+            [36m>[39m
+              [0m추출 본문[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"active"[39m
+            [36m>[39m
+              [0m원본 미리보기[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mhref[39m=[32m"/api/v1/documents/doc/original"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-download"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"7 10 12 15 17 10"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"15"[39m
+                [33my2[39m=[32m"3"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m원본 다운로드[0m
+          [36m</a>[39m
+        [36m</div>[39m
+        [36m<div>[39m
+          [36m<iframe[39m
+            [33mclass[39m=[32m"original-frame"[39m
+            [33msrc[39m=[32m"/api/v1/documents/doc/preview"[39m
+            [33mtitle[39m=[32m"원본 미리보기"[39m
+          [36m/>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"field-help"[39m
+          [36m>[39m
+            [0m미리보기가 지원되지 않으면 원본을 다운로드하세요. 서식은 원본 프로그램과 다를 수 있습니다.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<aside[39m
+        [33mclass[39m=[32m"reader-side panel"[39m
+      [36m>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m본문 발췌[0m
+          [36m</h3>[39m
+          [36m<p>[39m
+            [0m본문이 준비되면 발췌를 보여드립니다.[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"micro muted"[39m
+          [36m>[39m
+            [0m · [0m
+            [0m · AI [0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m자료 활용[0m
+          [36m</h3>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn primary"[39m
+          [36m>[39m
+            [0m이 자료에 질문[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m메모 작성·편집[0m
+          [36m</button>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"form-field"[39m
+          [36m>[39m
+            [0m자료 이름[0m
+            [36m<input[39m
+              [33mmaxlength[39m=[32m"200"[39m
+              [33mvalue[39m=[32m"김치찌개 레시피"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [0m이름 저장[0m
+          [36m</button>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"setting-row"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m외부 AI 사용 허용[0m
+            [36m</span>[39m
+            [36m<input[39m
+              [33mtype[39m=[32m"checkbox"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m휴지통으로 이동[0m
+          [36m</button>[39m
+        [36m</section>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m김치찌개 레시피[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0mTXT · 2026-12-04 · 0.0 KB[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-arrow-left"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"24"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"24"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<path[39m
+            [33md[39m=[32m"m12 19-7-7 7-7"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M19 12H5"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [0m기록[0m
+      [36m</button>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"reader-layout"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"filters"[39m
+        [36m>[39m
+          [36m<select[39m
+            [33maria-label[39m=[32m"원문 버전"[39m
+            [33mclass[39m=[32m"field fit"[39m
+          [36m>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m""[39m
+            [36m>[39m
+              [0m현재 원문[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"old"[39m
+            [36m>[39m
+              [0m2026-12-03T00:00[0m
+              [0m · [0m
+              [0m이전.txt[0m
+            [36m</option>[39m
+          [36m</select>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m새 원문 버전 추가[0m
+          [36m</button>[39m
+          [36m<input[39m
+            [33mhidden[39m=[32m""[39m
+            [33mtype[39m=[32m"file"[39m
+          [36m/>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"document-toolbar"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"tabs"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m""[39m
+            [36m>[39m
+              [0m추출 본문[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"active"[39m
+            [36m>[39m
+              [0m원본 미리보기[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mhref[39m=[32m"/api/v1/documents/doc/original"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-download"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"7 10 12 15 17 10"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"15"[39m
+                [33my2[39m=[32m"3"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m원본 다운로드[0m
+          [36m</a>[39m
+        [36m</div>[39m
+        [36m<div>[39m
+          [36m<iframe[39m
+            [33mclass[39m=[32m"original-frame"[39m
+            [33msrc[39m=[32m"/api/v1/documents/doc/preview"[39m
+            [33mtitle[39m=[32m"원본 미리보기"[39m
+          [36m/>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"field-help"[39m
+          [36m>[39m
+            [0m미리보기가 지원되지 않으면 원본을 다운로드하세요. 서식은 원본 프로그램과 다를 수 있습니다.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<aside[39m
+        [33mclass[39m=[32m"reader-side panel"[39m
+      [36m>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m본문 발췌[0m
+          [36m</h3>[39m
+          [36m<p>[39m
+            [0m본문이 준비되면 발췌를 보여드립니다.[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"micro muted"[39m
+          [36m>[39m
+            [0m · [0m
+            [0m · AI [0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m자료 활용[0m
+          [36m</h3>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn primary"[39m
+          [36m>[39m
+            [0m이 자료에 질문[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m메모 작성·편집[0m
+          [36m</button>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"form-field"[39m
+          [36m>[39m
+            [0m자료 이름[0m
+            [36m<input[39m
+              [33mmaxlength[39m=[32m"200"[39m
+              [33mvalue[39m=[32m"김치찌개 레시피"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [0m이름 저장[0m
+          [36m</button>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"setting-row"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m외부 AI 사용 허용[0m
+            [36m</span>[39m
+            [36m<input[39m
+              [33mtype[39m=[32m"checkbox"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m휴지통으로 이동[0m
+          [36m</button>[39m
+        [36m</section>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+   × 빈 원본과 일부만 표시한 대용량 원본을 구별한다 1029ms
+     → Unable to find an element with the text: 빈 텍스트 파일입니다.. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m김치찌개 레시피[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0mTXT · 2026-12-04 · 0.0 KB[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-arrow-left"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"24"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"24"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<path[39m
+            [33md[39m=[32m"m12 19-7-7 7-7"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M19 12H5"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [0m기록[0m
+      [36m</button>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"reader-layout"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"filters"[39m
+        [36m>[39m
+          [36m<select[39m
+            [33maria-label[39m=[32m"원문 버전"[39m
+            [33mclass[39m=[32m"field fit"[39m
+          [36m>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m""[39m
+            [36m>[39m
+              [0m현재 원문[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"old"[39m
+            [36m>[39m
+              [0m2026-12-03T00:00[0m
+              [0m · [0m
+              [0m이전.txt[0m
+            [36m</option>[39m
+          [36m</select>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m새 원문 버전 추가[0m
+          [36m</button>[39m
+          [36m<input[39m
+            [33mhidden[39m=[32m""[39m
+            [33mtype[39m=[32m"file"[39m
+          [36m/>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"document-toolbar"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"tabs"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m""[39m
+            [36m>[39m
+              [0m추출 본문[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"active"[39m
+            [36m>[39m
+              [0m원본 미리보기[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mhref[39m=[32m"/api/v1/documents/doc/original"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-download"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"7 10 12 15 17 10"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"15"[39m
+                [33my2[39m=[32m"3"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m원본 다운로드[0m
+          [36m</a>[39m
+        [36m</div>[39m
+        [36m<div>[39m
+          [36m<iframe[39m
+            [33mclass[39m=[32m"original-frame"[39m
+            [33msrc[39m=[32m"/api/v1/documents/doc/preview"[39m
+            [33mtitle[39m=[32m"원본 미리보기"[39m
+          [36m/>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"field-help"[39m
+          [36m>[39m
+            [0m미리보기가 지원되지 않으면 원본을 다운로드하세요. 서식은 원본 프로그램과 다를 수 있습니다.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<aside[39m
+        [33mclass[39m=[32m"reader-side panel"[39m
+      [36m>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m본문 발췌[0m
+          [36m</h3>[39m
+          [36m<p>[39m
+            [0m본문이 준비되면 발췌를 보여드립니다.[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"micro muted"[39m
+          [36m>[39m
+            [0m · [0m
+            [0m · AI [0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m자료 활용[0m
+          [36m</h3>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn primary"[39m
+          [36m>[39m
+            [0m이 자료에 질문[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m메모 작성·편집[0m
+          [36m</button>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"form-field"[39m
+          [36m>[39m
+            [0m자료 이름[0m
+            [36m<input[39m
+              [33mmaxlength[39m=[32m"200"[39m
+              [33mvalue[39m=[32m"김치찌개 레시피"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [0m이름 저장[0m
+          [36m</button>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"setting-row"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m외부 AI 사용 허용[0m
+            [36m</span>[39m
+            [36m<input[39m
+              [33mtype[39m=[32m"checkbox"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m휴지통으로 이동[0m
+          [36m</button>[39m
+        [36m</section>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m김치찌개 레시피[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0mTXT · 2026-12-04 · 0.0 KB[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-arrow-left"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"24"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"24"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<path[39m
+            [33md[39m=[32m"m12 19-7-7 7-7"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M19 12H5"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [0m기록[0m
+      [36m</button>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"reader-layout"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"filters"[39m
+        [36m>[39m
+          [36m<select[39m
+            [33maria-label[39m=[32m"원문 버전"[39m
+            [33mclass[39m=[32m"field fit"[39m
+          [36m>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m""[39m
+            [36m>[39m
+              [0m현재 원문[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"old"[39m
+            [36m>[39m
+              [0m2026-12-03T00:00[0m
+              [0m · [0m
+              [0m이전.txt[0m
+            [36m</option>[39m
+          [36m</select>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m새 원문 버전 추가[0m
+          [36m</button>[39m
+          [36m<input[39m
+            [33mhidden[39m=[32m""[39m
+            [33mtype[39m=[32m"file"[39m
+          [36m/>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"document-toolbar"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"tabs"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m""[39m
+            [36m>[39m
+              [0m추출 본문[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"active"[39m
+            [36m>[39m
+              [0m원본 미리보기[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mhref[39m=[32m"/api/v1/documents/doc/original"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-download"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"7 10 12 15 17 10"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"15"[39m
+                [33my2[39m=[32m"3"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m원본 다운로드[0m
+          [36m</a>[39m
+        [36m</div>[39m
+        [36m<div>[39m
+          [36m<iframe[39m
+            [33mclass[39m=[32m"original-frame"[39m
+            [33msrc[39m=[32m"/api/v1/documents/doc/preview"[39m
+            [33mtitle[39m=[32m"원본 미리보기"[39m
+          [36m/>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"field-help"[39m
+          [36m>[39m
+            [0m미리보기가 지원되지 않으면 원본을 다운로드하세요. 서식은 원본 프로그램과 다를 수 있습니다.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<aside[39m
+        [33mclass[39m=[32m"reader-side panel"[39m
+      [36m>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m본문 발췌[0m
+          [36m</h3>[39m
+          [36m<p>[39m
+            [0m본문이 준비되면 발췌를 보여드립니다.[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"micro muted"[39m
+          [36m>[39m
+            [0m · [0m
+            [0m · AI [0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m자료 활용[0m
+          [36m</h3>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn primary"[39m
+          [36m>[39m
+            [0m이 자료에 질문[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m메모 작성·편집[0m
+          [36m</button>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"form-field"[39m
+          [36m>[39m
+            [0m자료 이름[0m
+            [36m<input[39m
+              [33mmaxlength[39m=[32m"200"[39m
+              [33mvalue[39m=[32m"김치찌개 레시피"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [0m이름 저장[0m
+          [36m</button>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"setting-row"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m외부 AI 사용 허용[0m
+            [36m</span>[39m
+            [36m<input[39m
+              [33mtype[39m=[32m"checkbox"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m휴지통으로 이동[0m
+          [36m</button>[39m
+        [36m</section>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+   × 조회 중과 실패를 표시하고 재시도로 복구한다 1027ms
+     → Unable to find an element with the text: 원본 미리보기를 불러오고 있습니다.. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m김치찌개 레시피[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0mTXT · 2026-12-04 · 0.0 KB[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-arrow-left"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"24"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"24"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<path[39m
+            [33md[39m=[32m"m12 19-7-7 7-7"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M19 12H5"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [0m기록[0m
+      [36m</button>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"reader-layout"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"filters"[39m
+        [36m>[39m
+          [36m<select[39m
+            [33maria-label[39m=[32m"원문 버전"[39m
+            [33mclass[39m=[32m"field fit"[39m
+          [36m>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m""[39m
+            [36m>[39m
+              [0m현재 원문[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"old"[39m
+            [36m>[39m
+              [0m2026-12-03T00:00[0m
+              [0m · [0m
+              [0m이전.txt[0m
+            [36m</option>[39m
+          [36m</select>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m새 원문 버전 추가[0m
+          [36m</button>[39m
+          [36m<input[39m
+            [33mhidden[39m=[32m""[39m
+            [33mtype[39m=[32m"file"[39m
+          [36m/>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"document-toolbar"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"tabs"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m""[39m
+            [36m>[39m
+              [0m추출 본문[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"active"[39m
+            [36m>[39m
+              [0m원본 미리보기[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mhref[39m=[32m"/api/v1/documents/doc/original"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-download"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"7 10 12 15 17 10"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"15"[39m
+                [33my2[39m=[32m"3"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m원본 다운로드[0m
+          [36m</a>[39m
+        [36m</div>[39m
+        [36m<div>[39m
+          [36m<iframe[39m
+            [33mclass[39m=[32m"original-frame"[39m
+            [33msrc[39m=[32m"/api/v1/documents/doc/preview"[39m
+            [33mtitle[39m=[32m"원본 미리보기"[39m
+          [36m/>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"field-help"[39m
+          [36m>[39m
+            [0m미리보기가 지원되지 않으면 원본을 다운로드하세요. 서식은 원본 프로그램과 다를 수 있습니다.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<aside[39m
+        [33mclass[39m=[32m"reader-side panel"[39m
+      [36m>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m본문 발췌[0m
+          [36m</h3>[39m
+          [36m<p>[39m
+            [0m본문이 준비되면 발췌를 보여드립니다.[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"micro muted"[39m
+          [36m>[39m
+            [0m · [0m
+            [0m · AI [0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m자료 활용[0m
+          [36m</h3>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn primary"[39m
+          [36m>[39m
+            [0m이 자료에 질문[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m메모 작성·편집[0m
+          [36m</button>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"form-field"[39m
+          [36m>[39m
+            [0m자료 이름[0m
+            [36m<input[39m
+              [33mmaxlength[39m=[32m"200"[39m
+              [33mvalue[39m=[32m"김치찌개 레시피"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [0m이름 저장[0m
+          [36m</button>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"setting-row"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m외부 AI 사용 허용[0m
+            [36m</span>[39m
+            [36m<input[39m
+              [33mtype[39m=[32m"checkbox"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m휴지통으로 이동[0m
+          [36m</button>[39m
+        [36m</section>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m김치찌개 레시피[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0mTXT · 2026-12-04 · 0.0 KB[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-arrow-left"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"24"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"24"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<path[39m
+            [33md[39m=[32m"m12 19-7-7 7-7"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M19 12H5"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [0m기록[0m
+      [36m</button>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"reader-layout"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"filters"[39m
+        [36m>[39m
+          [36m<select[39m
+            [33maria-label[39m=[32m"원문 버전"[39m
+            [33mclass[39m=[32m"field fit"[39m
+          [36m>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m""[39m
+            [36m>[39m
+              [0m현재 원문[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"old"[39m
+            [36m>[39m
+              [0m2026-12-03T00:00[0m
+              [0m · [0m
+              [0m이전.txt[0m
+            [36m</option>[39m
+          [36m</select>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m새 원문 버전 추가[0m
+          [36m</button>[39m
+          [36m<input[39m
+            [33mhidden[39m=[32m""[39m
+            [33mtype[39m=[32m"file"[39m
+          [36m/>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"document-toolbar"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"tabs"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m""[39m
+            [36m>[39m
+              [0m추출 본문[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"active"[39m
+            [36m>[39m
+              [0m원본 미리보기[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mhref[39m=[32m"/api/v1/documents/doc/original"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-download"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"7 10 12 15 17 10"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"15"[39m
+                [33my2[39m=[32m"3"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m원본 다운로드[0m
+          [36m</a>[39m
+        [36m</div>[39m
+        [36m<div>[39m
+          [36m<iframe[39m
+            [33mclass[39m=[32m"original-frame"[39m
+            [33msrc[39m=[32m"/api/v1/documents/doc/preview"[39m
+            [33mtitle[39m=[32m"원본 미리보기"[39m
+          [36m/>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"field-help"[39m
+          [36m>[39m
+            [0m미리보기가 지원되지 않으면 원본을 다운로드하세요. 서식은 원본 프로그램과 다를 수 있습니다.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<aside[39m
+        [33mclass[39m=[32m"reader-side panel"[39m
+      [36m>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m본문 발췌[0m
+          [36m</h3>[39m
+          [36m<p>[39m
+            [0m본문이 준비되면 발췌를 보여드립니다.[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"micro muted"[39m
+          [36m>[39m
+            [0m · [0m
+            [0m · AI [0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m자료 활용[0m
+          [36m</h3>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn primary"[39m
+          [36m>[39m
+            [0m이 자료에 질문[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m메모 작성·편집[0m
+          [36m</button>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"form-field"[39m
+          [36m>[39m
+            [0m자료 이름[0m
+            [36m<input[39m
+              [33mmaxlength[39m=[32m"200"[39m
+              [33mvalue[39m=[32m"김치찌개 레시피"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [0m이름 저장[0m
+          [36m</button>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"setting-row"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m외부 AI 사용 허용[0m
+            [36m</span>[39m
+            [36m<input[39m
+              [33mtype[39m=[32m"checkbox"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m휴지통으로 이동[0m
+          [36m</button>[39m
+        [36m</section>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+   × 선택 버전의 응답만 보이고 늦은 이전 응답은 무시한다 1032ms
+     → Unable to find an element with the text: 이전 버전 원문. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m김치찌개 레시피[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0mTXT · 2026-12-04 · 0.0 KB[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-arrow-left"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"24"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"24"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<path[39m
+            [33md[39m=[32m"m12 19-7-7 7-7"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M19 12H5"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [0m기록[0m
+      [36m</button>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"reader-layout"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"filters"[39m
+        [36m>[39m
+          [36m<select[39m
+            [33maria-label[39m=[32m"원문 버전"[39m
+            [33mclass[39m=[32m"field fit"[39m
+          [36m>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m""[39m
+            [36m>[39m
+              [0m현재 원문[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"old"[39m
+            [36m>[39m
+              [0m2026-12-03T00:00[0m
+              [0m · [0m
+              [0m이전.txt[0m
+            [36m</option>[39m
+          [36m</select>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m새 원문 버전 추가[0m
+          [36m</button>[39m
+          [36m<input[39m
+            [33mhidden[39m=[32m""[39m
+            [33mtype[39m=[32m"file"[39m
+          [36m/>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"document-toolbar"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"tabs"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m""[39m
+            [36m>[39m
+              [0m추출 본문[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"active"[39m
+            [36m>[39m
+              [0m원본 미리보기[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mhref[39m=[32m"/api/v1/documents/doc/original?revision_id=old"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-download"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"7 10 12 15 17 10"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"15"[39m
+                [33my2[39m=[32m"3"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m원본 다운로드[0m
+          [36m</a>[39m
+        [36m</div>[39m
+        [36m<div>[39m
+          [36m<iframe[39m
+            [33mclass[39m=[32m"original-frame"[39m
+            [33msrc[39m=[32m"/api/v1/documents/doc/preview?revision_id=old"[39m
+            [33mtitle[39m=[32m"원본 미리보기"[39m
+          [36m/>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"field-help"[39m
+          [36m>[39m
+            [0m미리보기가 지원되지 않으면 원본을 다운로드하세요. 서식은 원본 프로그램과 다를 수 있습니다.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<aside[39m
+        [33mclass[39m=[32m"reader-side panel"[39m
+      [36m>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m본문 발췌[0m
+          [36m</h3>[39m
+          [36m<p>[39m
+            [0m본문이 준비되면 발췌를 보여드립니다.[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"micro muted"[39m
+          [36m>[39m
+            [0m · [0m
+            [0m · AI [0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m자료 활용[0m
+          [36m</h3>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn primary"[39m
+          [36m>[39m
+            [0m이 자료에 질문[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m메모 작성·편집[0m
+          [36m</button>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"form-field"[39m
+          [36m>[39m
+            [0m자료 이름[0m
+            [36m<input[39m
+              [33mmaxlength[39m=[32m"200"[39m
+              [33mvalue[39m=[32m"김치찌개 레시피"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [0m이름 저장[0m
+          [36m</button>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"setting-row"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m외부 AI 사용 허용[0m
+            [36m</span>[39m
+            [36m<input[39m
+              [33mtype[39m=[32m"checkbox"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m휴지통으로 이동[0m
+          [36m</button>[39m
+        [36m</section>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m김치찌개 레시피[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0mTXT · 2026-12-04 · 0.0 KB[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-arrow-left"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"24"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"24"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<path[39m
+            [33md[39m=[32m"m12 19-7-7 7-7"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M19 12H5"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [0m기록[0m
+      [36m</button>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"reader-layout"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"filters"[39m
+        [36m>[39m
+          [36m<select[39m
+            [33maria-label[39m=[32m"원문 버전"[39m
+            [33mclass[39m=[32m"field fit"[39m
+          [36m>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m""[39m
+            [36m>[39m
+              [0m현재 원문[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"old"[39m
+            [36m>[39m
+              [0m2026-12-03T00:00[0m
+              [0m · [0m
+              [0m이전.txt[0m
+            [36m</option>[39m
+          [36m</select>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m새 원문 버전 추가[0m
+          [36m</button>[39m
+          [36m<input[39m
+            [33mhidden[39m=[32m""[39m
+            [33mtype[39m=[32m"file"[39m
+          [36m/>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"document-toolbar"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"tabs"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m""[39m
+            [36m>[39m
+              [0m추출 본문[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"active"[39m
+            [36m>[39m
+              [0m원본 미리보기[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mhref[39m=[32m"/api/v1/documents/doc/original?revision_id=old"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-download"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"7 10 12 15 17 10"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"15"[39m
+                [33my2[39m=[32m"3"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m원본 다운로드[0m
+          [36m</a>[39m
+        [36m</div>[39m
+        [36m<div>[39m
+          [36m<iframe[39m
+            [33mclass[39m=[32m"original-frame"[39m
+            [33msrc[39m=[32m"/api/v1/documents/doc/preview?revision_id=old"[39m
+            [33mtitle[39m=[32m"원본 미리보기"[39m
+          [36m/>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"field-help"[39m
+          [36m>[39m
+            [0m미리보기가 지원되지 않으면 원본을 다운로드하세요. 서식은 원본 프로그램과 다를 수 있습니다.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<aside[39m
+        [33mclass[39m=[32m"reader-side panel"[39m
+      [36m>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m본문 발췌[0m
+          [36m</h3>[39m
+          [36m<p>[39m
+            [0m본문이 준비되면 발췌를 보여드립니다.[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"micro muted"[39m
+          [36m>[39m
+            [0m · [0m
+            [0m · AI [0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m자료 활용[0m
+          [36m</h3>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn primary"[39m
+          [36m>[39m
+            [0m이 자료에 질문[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m메모 작성·편집[0m
+          [36m</button>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"form-field"[39m
+          [36m>[39m
+            [0m자료 이름[0m
+            [36m<input[39m
+              [33mmaxlength[39m=[32m"200"[39m
+              [33mvalue[39m=[32m"김치찌개 레시피"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [0m이름 저장[0m
+          [36m</button>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"setting-row"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m외부 AI 사용 허용[0m
+            [36m</span>[39m
+            [36m<input[39m
+              [33mtype[39m=[32m"checkbox"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m휴지통으로 이동[0m
+          [36m</button>[39m
+        [36m</section>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+   × PDF와 이미지는 검증된 미리보기 종류에 맞게 렌더한다 20ms
+     → expected '/api/v1/documents/doc/preview' to be '/api/v1/documents/doc/preview?revisio…' // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 7 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/screens/ReaderPreview.test.tsx > 작은 파일은 0.0KB 대신 실제 바이트를 표시한다
+TestingLibraryElementError: Unable to find an element with the text: TXT · 2026-12-04 · 22 B. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m김치찌개 레시피[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0mTXT · 2026-12-04 · 0.0 KB[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-arrow-left"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"24"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"24"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<path[39m
+            [33md[39m=[32m"m12 19-7-7 7-7"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M19 12H5"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [0m기록[0m
+      [36m</button>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"reader-layout"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"filters"[39m
+        [36m>[39m
+          [36m<select[39m
+            [33maria-label[39m=[32m"원문 버전"[39m
+            [33mclass[39m=[32m"field fit"[39m
+          [36m>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m""[39m
+            [36m>[39m
+              [0m현재 원문[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"old"[39m
+            [36m>[39m
+              [0m2026-12-03T00:00[0m
+              [0m · [0m
+              [0m이전.txt[0m
+            [36m</option>[39m
+          [36m</select>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m새 원문 버전 추가[0m
+          [36m</button>[39m
+          [36m<input[39m
+            [33mhidden[39m=[32m""[39m
+            [33mtype[39m=[32m"file"[39m
+          [36m/>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"document-toolbar"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"tabs"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"active"[39m
+            [36m>[39m
+              [0m추출 본문[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m""[39m
+            [36m>[39m
+              [0m원본 미리보기[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mhref[39m=[32m"/api/v1/documents/doc/original"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-download"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"7 10 12 15 17 10"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"15"[39m
+                [33my2[39m=[32m"3"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m원본 다운로드[0m
+          [36m</a>[39m
+        [36m</div>[39m
+        [36m<article[39m
+          [33mclass[39m=[32m"document-sheet"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"sheet-label"[39m
+          [36m>[39m
+            [0m추출 본문 · 원본과 별도 보관[0m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"empty-state"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-database"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"30"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"30"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<ellipse[39m
+                [33mcx[39m=[32m"12"[39m
+                [33mcy[39m=[32m"5"[39m
+                [33mrx[39m=[32m"9"[39m
+                [33mry[39m=[32m"3"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 5V19A9 3 0 0 0 21 19V5"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 12A9 3 0 0 0 21 12"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<p>[39m
+              [0m본문 추출을 기다리거나 원본 파일에서 확인하세요.[0m
+            [36m</p>[39m
+          [36m</div>[39m
+        [36m</article>[39m
+      [36m</section>[39m
+      [36m<aside[39m
+        [33mclass[39m=[32m"reader-side panel"[39m
+      [36m>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m본문 발췌[0m
+          [36m</h3>[39m
+          [36m<p>[39m
+            [0m본문이 준비되면 발췌를 보여드립니다.[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"micro muted"[39m
+          [36m>[39m
+            [0m · [0m
+            [0m · AI [0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m자료 활용[0m
+          [36m</h3>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn primary"[39m
+          [36m>[39m
+            [0m이 자료에 질문[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m메모 작성·편집[0m
+          [36m</button>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"form-field"[39m
+          [36m>[39m
+            [0m자료 이름[0m
+            [36m<input[39m
+              [33mmaxlength[39m=[32m"200"[39m
+              [33mvalue[39m=[32m"김치찌개 레시피"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [0m이름 저장[0m
+          [36m</button>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"setting-row"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m외부 AI 사용 허용[0m
+            [36m</span>[39m
+            [36m<input[39m
+              [33mtype[39m=[32m"checkbox"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m휴지통으로 이동[0m
+          [36m</button>[39m
+        [36m</section>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m김치찌개 레시피[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0mTXT · 2026-12-04 · 0.0 KB[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-arrow-left"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"24"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"24"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<path[39m
+            [33md[39m=[32m"m12 19-7-7 7-7"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M19 12H5"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [0m기록[0m
+      [36m</button>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"reader-layout"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"filters"[39m
+        [36m>[39m
+          [36m<select[39m
+            [33maria-label[39m=[32m"원문 버전"[39m
+            [33mclass[39m=[32m"field fit"[39m
+          [36m>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m""[39m
+            [36m>[39m
+              [0m현재 원문[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"old"[39m
+            [36m>[39m
+              [0m2026-12-03T00:00[0m
+              [0m · [0m
+              [0m이전.txt[0m
+            [36m</option>[39m
+          [36m</select>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m새 원문 버전 추가[0m
+          [36m</button>[39m
+          [36m<input[39m
+            [33mhidden[39m=[32m""[39m
+            [33mtype[39m=[32m"file"[39m
+          [36m/>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"document-toolbar"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"tabs"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"active"[39m
+            [36m>[39m
+              [0m추출 본문[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m""[39m
+            [36m>[39m
+              [0m원본 미리보기[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mhref[39m=[32m"/api/v1/documents/doc/original"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-download"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"7 10 12 15 17 10"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"15"[39m
+                [33my2[39m=[32m"3"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m원본 다운로드[0m
+          [36m</a>[39m
+        [36m</div>[39m
+        [36m<article[39m
+          [33mclass[39m=[32m"document-sheet"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"sheet-label"[39m
+          [36m>[39m
+            [0m추출 본문 · 원본과 별도 보관[0m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"empty-state"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-database"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"30"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"30"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<ellipse[39m
+                [33mcx[39m=[32m"12"[39m
+                [33mcy[39m=[32m"5"[39m
+                [33mrx[39m=[32m"9"[39m
+                [33mry[39m=[32m"3"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 5V19A9 3 0 0 0 21 19V5"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 12A9 3 0 0 0 21 12"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<p>[39m
+              [0m본문 추출을 기다리거나 원본 파일에서 확인하세요.[0m
+            [36m</p>[39m
+          [36m</div>[39m
+        [36m</article>[39m
+      [36m</section>[39m
+      [36m<aside[39m
+        [33mclass[39m=[32m"reader-side panel"[39m
+      [36m>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m본문 발췌[0m
+          [36m</h3>[39m
+          [36m<p>[39m
+            [0m본문이 준비되면 발췌를 보여드립니다.[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"micro muted"[39m
+          [36m>[39m
+            [0m · [0m
+            [0m · AI [0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m자료 활용[0m
+          [36m</h3>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn primary"[39m
+          [36m>[39m
+            [0m이 자료에 질문[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m메모 작성·편집[0m
+          [36m</button>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"form-field"[39m
+          [36m>[39m
+            [0m자료 이름[0m
+            [36m<input[39m
+              [33mmaxlength[39m=[32m"200"[39m
+              [33mvalue[39m=[32m"김치찌개 레시피"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [0m이름 저장[0m
+          [36m</button>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"setting-row"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m외부 AI 사용 허용[0m
+            [36m</span>[39m
+            [36m<input[39m
+              [33mtype[39m=[32m"checkbox"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m휴지통으로 이동[0m
+          [36m</button>[39m
+        [36m</section>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ waitForWrapper node_modules/@testing-library/dom/dist/wait-for.js:163:27
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:86:33
+ ❯ src/screens/ReaderPreview.test.tsx:24:16
+     22| it('작은 파일은 0.0KB 대신 실제 바이트를 표시한다',async()=>{
+     23|   render(<Reader id="doc" block={null} revision={null}/>);
+     24|   await screen.findByText('TXT · 2026-12-04 · 22 B');
+       |                ^
+     25| });
+     26| it('텍스트 원본은 공백과 줄바꿈을 보존하며 스크립트를 실행하지 않는다',async()=>{
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/7]⎯
+
+ FAIL  src/screens/ReaderPreview.test.tsx > 텍스트 원본은 공백과 줄바꿈을 보존하며 스크립트를 실행하지 않는다
+TestingLibraryElementError: Unable to find a label with the text of: 텍스트 원본
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m김치찌개 레시피[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0mTXT · 2026-12-04 · 0.0 KB[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-arrow-left"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"24"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"24"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<path[39m
+            [33md[39m=[32m"m12 19-7-7 7-7"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M19 12H5"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [0m기록[0m
+      [36m</button>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"reader-layout"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"filters"[39m
+        [36m>[39m
+          [36m<select[39m
+            [33maria-label[39m=[32m"원문 버전"[39m
+            [33mclass[39m=[32m"field fit"[39m
+          [36m>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m""[39m
+            [36m>[39m
+              [0m현재 원문[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"old"[39m
+            [36m>[39m
+              [0m2026-12-03T00:00[0m
+              [0m · [0m
+              [0m이전.txt[0m
+            [36m</option>[39m
+          [36m</select>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m새 원문 버전 추가[0m
+          [36m</button>[39m
+          [36m<input[39m
+            [33mhidden[39m=[32m""[39m
+            [33mtype[39m=[32m"file"[39m
+          [36m/>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"document-toolbar"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"tabs"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m""[39m
+            [36m>[39m
+              [0m추출 본문[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"active"[39m
+            [36m>[39m
+              [0m원본 미리보기[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mhref[39m=[32m"/api/v1/documents/doc/original"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-download"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"7 10 12 15 17 10"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"15"[39m
+                [33my2[39m=[32m"3"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m원본 다운로드[0m
+          [36m</a>[39m
+        [36m</div>[39m
+        [36m<div>[39m
+          [36m<iframe[39m
+            [33mclass[39m=[32m"original-frame"[39m
+            [33msrc[39m=[32m"/api/v1/documents/doc/preview"[39m
+            [33mtitle[39m=[32m"원본 미리보기"[39m
+          [36m/>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"field-help"[39m
+          [36m>[39m
+            [0m미리보기가 지원되지 않으면 원본을 다운로드하세요. 서식은 원본 프로그램과 다를 수 있습니다.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<aside[39m
+        [33mclass[39m=[32m"reader-side panel"[39m
+      [36m>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m본문 발췌[0m
+          [36m</h3>[39m
+          [36m<p>[39m
+            [0m본문이 준비되면 발췌를 보여드립니다.[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"micro muted"[39m
+          [36m>[39m
+            [0m · [0m
+            [0m · AI [0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m자료 활용[0m
+          [36m</h3>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn primary"[39m
+          [36m>[39m
+            [0m이 자료에 질문[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m메모 작성·편집[0m
+          [36m</button>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"form-field"[39m
+          [36m>[39m
+            [0m자료 이름[0m
+            [36m<input[39m
+              [33mmaxlength[39m=[32m"200"[39m
+              [33mvalue[39m=[32m"김치찌개 레시피"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [0m이름 저장[0m
+          [36m</button>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"setting-row"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m외부 AI 사용 허용[0m
+            [36m</span>[39m
+            [36m<input[39m
+              [33mtype[39m=[32m"checkbox"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m휴지통으로 이동[0m
+          [36m</button>[39m
+        [36m</section>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m김치찌개 레시피[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0mTXT · 2026-12-04 · 0.0 KB[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-arrow-left"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"24"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"24"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<path[39m
+            [33md[39m=[32m"m12 19-7-7 7-7"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M19 12H5"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [0m기록[0m
+      [36m</button>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"reader-layout"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"filters"[39m
+        [36m>[39m
+          [36m<select[39m
+            [33maria-label[39m=[32m"원문 버전"[39m
+            [33mclass[39m=[32m"field fit"[39m
+          [36m>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m""[39m
+            [36m>[39m
+              [0m현재 원문[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"old"[39m
+            [36m>[39m
+              [0m2026-12-03T00:00[0m
+              [0m · [0m
+              [0m이전.txt[0m
+            [36m</option>[39m
+          [36m</select>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m새 원문 버전 추가[0m
+          [36m</button>[39m
+          [36m<input[39m
+            [33mhidden[39m=[32m""[39m
+            [33mtype[39m=[32m"file"[39m
+          [36m/>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"document-toolbar"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"tabs"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m""[39m
+            [36m>[39m
+              [0m추출 본문[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"active"[39m
+            [36m>[39m
+              [0m원본 미리보기[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mhref[39m=[32m"/api/v1/documents/doc/original"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-download"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"7 10 12 15 17 10"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"15"[39m
+                [33my2[39m=[32m"3"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m원본 다운로드[0m
+          [36m</a>[39m
+        [36m</div>[39m
+        [36m<div>[39m
+          [36m<iframe[39m
+            [33mclass[39m=[32m"original-frame"[39m
+            [33msrc[39m=[32m"/api/v1/documents/doc/preview"[39m
+            [33mtitle[39m=[32m"원본 미리보기"[39m
+          [36m/>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"field-help"[39m
+          [36m>[39m
+            [0m미리보기가 지원되지 않으면 원본을 다운로드하세요. 서식은 원본 프로그램과 다를 수 있습니다.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<aside[39m
+        [33mclass[39m=[32m"reader-side panel"[39m
+      [36m>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m본문 발췌[0m
+          [36m</h3>[39m
+          [36m<p>[39m
+            [0m본문이 준비되면 발췌를 보여드립니다.[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"micro muted"[39m
+          [36m>[39m
+            [0m · [0m
+            [0m · AI [0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m자료 활용[0m
+          [36m</h3>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn primary"[39m
+          [36m>[39m
+            [0m이 자료에 질문[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m메모 작성·편집[0m
+          [36m</button>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"form-field"[39m
+          [36m>[39m
+            [0m자료 이름[0m
+            [36m<input[39m
+              [33mmaxlength[39m=[32m"200"[39m
+              [33mvalue[39m=[32m"김치찌개 레시피"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [0m이름 저장[0m
+          [36m</button>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"setting-row"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m외부 AI 사용 허용[0m
+            [36m</span>[39m
+            [36m<input[39m
+              [33mtype[39m=[32m"checkbox"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m휴지통으로 이동[0m
+          [36m</button>[39m
+        [36m</section>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ waitForWrapper node_modules/@testing-library/dom/dist/wait-for.js:163:27
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:86:33
+ ❯ src/screens/ReaderPreview.test.tsx:28:29
+     26| it('텍스트 원본은 공백과 줄바꿈을 보존하며 스크립트를 실행하지 않는다',async()=>{
+     27|   await open();
+     28|   const region=await screen.findByLabelText('텍스트 원본');
+       |                             ^
+     29|   expect(region.textContent).toBe((preview as {text:string}).text);
+     30|   expect(region.querySelector('script')).toBeNull();
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/7]⎯
+
+ FAIL  src/screens/ReaderPreview.test.tsx > 미지원 형식은 안내와 다운로드를 제공하며 오류 응답 iframe을 띄우지 않는다
+TestingLibraryElementError: Unable to find an element with the text: 이 형식은 원본 미리보기를 지원하지 않습니다. 추출 본문을 읽거나 원본을 다운로드하세요.. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m김치찌개 레시피[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0mTXT · 2026-12-04 · 0.0 KB[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-arrow-left"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"24"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"24"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<path[39m
+            [33md[39m=[32m"m12 19-7-7 7-7"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M19 12H5"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [0m기록[0m
+      [36m</button>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"reader-layout"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"filters"[39m
+        [36m>[39m
+          [36m<select[39m
+            [33maria-label[39m=[32m"원문 버전"[39m
+            [33mclass[39m=[32m"field fit"[39m
+          [36m>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m""[39m
+            [36m>[39m
+              [0m현재 원문[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"old"[39m
+            [36m>[39m
+              [0m2026-12-03T00:00[0m
+              [0m · [0m
+              [0m이전.txt[0m
+            [36m</option>[39m
+          [36m</select>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m새 원문 버전 추가[0m
+          [36m</button>[39m
+          [36m<input[39m
+            [33mhidden[39m=[32m""[39m
+            [33mtype[39m=[32m"file"[39m
+          [36m/>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"document-toolbar"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"tabs"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m""[39m
+            [36m>[39m
+              [0m추출 본문[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"active"[39m
+            [36m>[39m
+              [0m원본 미리보기[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mhref[39m=[32m"/api/v1/documents/doc/original"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-download"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"7 10 12 15 17 10"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"15"[39m
+                [33my2[39m=[32m"3"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m원본 다운로드[0m
+          [36m</a>[39m
+        [36m</div>[39m
+        [36m<div>[39m
+          [36m<iframe[39m
+            [33mclass[39m=[32m"original-frame"[39m
+            [33msrc[39m=[32m"/api/v1/documents/doc/preview"[39m
+            [33mtitle[39m=[32m"원본 미리보기"[39m
+          [36m/>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"field-help"[39m
+          [36m>[39m
+            [0m미리보기가 지원되지 않으면 원본을 다운로드하세요. 서식은 원본 프로그램과 다를 수 있습니다.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<aside[39m
+        [33mclass[39m=[32m"reader-side panel"[39m
+      [36m>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m본문 발췌[0m
+          [36m</h3>[39m
+          [36m<p>[39m
+            [0m본문이 준비되면 발췌를 보여드립니다.[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"micro muted"[39m
+          [36m>[39m
+            [0m · [0m
+            [0m · AI [0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m자료 활용[0m
+          [36m</h3>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn primary"[39m
+          [36m>[39m
+            [0m이 자료에 질문[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m메모 작성·편집[0m
+          [36m</button>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"form-field"[39m
+          [36m>[39m
+            [0m자료 이름[0m
+            [36m<input[39m
+              [33mmaxlength[39m=[32m"200"[39m
+              [33mvalue[39m=[32m"김치찌개 레시피"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [0m이름 저장[0m
+          [36m</button>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"setting-row"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m외부 AI 사용 허용[0m
+            [36m</span>[39m
+            [36m<input[39m
+              [33mtype[39m=[32m"checkbox"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m휴지통으로 이동[0m
+          [36m</button>[39m
+        [36m</section>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m김치찌개 레시피[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0mTXT · 2026-12-04 · 0.0 KB[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-arrow-left"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"24"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"24"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<path[39m
+            [33md[39m=[32m"m12 19-7-7 7-7"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M19 12H5"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [0m기록[0m
+      [36m</button>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"reader-layout"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"filters"[39m
+        [36m>[39m
+          [36m<select[39m
+            [33maria-label[39m=[32m"원문 버전"[39m
+            [33mclass[39m=[32m"field fit"[39m
+          [36m>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m""[39m
+            [36m>[39m
+              [0m현재 원문[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"old"[39m
+            [36m>[39m
+              [0m2026-12-03T00:00[0m
+              [0m · [0m
+              [0m이전.txt[0m
+            [36m</option>[39m
+          [36m</select>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m새 원문 버전 추가[0m
+          [36m</button>[39m
+          [36m<input[39m
+            [33mhidden[39m=[32m""[39m
+            [33mtype[39m=[32m"file"[39m
+          [36m/>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"document-toolbar"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"tabs"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m""[39m
+            [36m>[39m
+              [0m추출 본문[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"active"[39m
+            [36m>[39m
+              [0m원본 미리보기[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mhref[39m=[32m"/api/v1/documents/doc/original"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-download"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"7 10 12 15 17 10"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"15"[39m
+                [33my2[39m=[32m"3"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m원본 다운로드[0m
+          [36m</a>[39m
+        [36m</div>[39m
+        [36m<div>[39m
+          [36m<iframe[39m
+            [33mclass[39m=[32m"original-frame"[39m
+            [33msrc[39m=[32m"/api/v1/documents/doc/preview"[39m
+            [33mtitle[39m=[32m"원본 미리보기"[39m
+          [36m/>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"field-help"[39m
+          [36m>[39m
+            [0m미리보기가 지원되지 않으면 원본을 다운로드하세요. 서식은 원본 프로그램과 다를 수 있습니다.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<aside[39m
+        [33mclass[39m=[32m"reader-side panel"[39m
+      [36m>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m본문 발췌[0m
+          [36m</h3>[39m
+          [36m<p>[39m
+            [0m본문이 준비되면 발췌를 보여드립니다.[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"micro muted"[39m
+          [36m>[39m
+            [0m · [0m
+            [0m · AI [0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m자료 활용[0m
+          [36m</h3>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn primary"[39m
+          [36m>[39m
+            [0m이 자료에 질문[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m메모 작성·편집[0m
+          [36m</button>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"form-field"[39m
+          [36m>[39m
+            [0m자료 이름[0m
+            [36m<input[39m
+              [33mmaxlength[39m=[32m"200"[39m
+              [33mvalue[39m=[32m"김치찌개 레시피"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [0m이름 저장[0m
+          [36m</button>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"setting-row"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m외부 AI 사용 허용[0m
+            [36m</span>[39m
+            [36m<input[39m
+              [33mtype[39m=[32m"checkbox"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m휴지통으로 이동[0m
+          [36m</button>[39m
+        [36m</section>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ waitForWrapper node_modules/@testing-library/dom/dist/wait-for.js:163:27
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:86:33
+ ❯ src/screens/ReaderPreview.test.tsx:36:16
+     34| it('미지원 형식은 안내와 다운로드를 제공하며 오류 응답 iframe을 띄우지 않는다',async()=>{
+     35|   preview={kind:'unavailable'};await open();
+     36|   await screen.findByText('이 형식은 원본 미리보기를 지원하지 않습니다. 추출 본문을 읽거나 원본을 다운…
+       |                ^
+     37|   expect(screen.queryByTitle('원본 미리보기')).toBeNull();
+     38|   expect(screen.getByRole('link',{name:'원본 다운로드'})).toBeDefined();
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/7]⎯
+
+ FAIL  src/screens/ReaderPreview.test.tsx > 빈 원본과 일부만 표시한 대용량 원본을 구별한다
+TestingLibraryElementError: Unable to find an element with the text: 빈 텍스트 파일입니다.. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m김치찌개 레시피[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0mTXT · 2026-12-04 · 0.0 KB[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-arrow-left"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"24"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"24"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<path[39m
+            [33md[39m=[32m"m12 19-7-7 7-7"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M19 12H5"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [0m기록[0m
+      [36m</button>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"reader-layout"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"filters"[39m
+        [36m>[39m
+          [36m<select[39m
+            [33maria-label[39m=[32m"원문 버전"[39m
+            [33mclass[39m=[32m"field fit"[39m
+          [36m>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m""[39m
+            [36m>[39m
+              [0m현재 원문[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"old"[39m
+            [36m>[39m
+              [0m2026-12-03T00:00[0m
+              [0m · [0m
+              [0m이전.txt[0m
+            [36m</option>[39m
+          [36m</select>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m새 원문 버전 추가[0m
+          [36m</button>[39m
+          [36m<input[39m
+            [33mhidden[39m=[32m""[39m
+            [33mtype[39m=[32m"file"[39m
+          [36m/>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"document-toolbar"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"tabs"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m""[39m
+            [36m>[39m
+              [0m추출 본문[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"active"[39m
+            [36m>[39m
+              [0m원본 미리보기[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mhref[39m=[32m"/api/v1/documents/doc/original"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-download"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"7 10 12 15 17 10"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"15"[39m
+                [33my2[39m=[32m"3"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m원본 다운로드[0m
+          [36m</a>[39m
+        [36m</div>[39m
+        [36m<div>[39m
+          [36m<iframe[39m
+            [33mclass[39m=[32m"original-frame"[39m
+            [33msrc[39m=[32m"/api/v1/documents/doc/preview"[39m
+            [33mtitle[39m=[32m"원본 미리보기"[39m
+          [36m/>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"field-help"[39m
+          [36m>[39m
+            [0m미리보기가 지원되지 않으면 원본을 다운로드하세요. 서식은 원본 프로그램과 다를 수 있습니다.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<aside[39m
+        [33mclass[39m=[32m"reader-side panel"[39m
+      [36m>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m본문 발췌[0m
+          [36m</h3>[39m
+          [36m<p>[39m
+            [0m본문이 준비되면 발췌를 보여드립니다.[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"micro muted"[39m
+          [36m>[39m
+            [0m · [0m
+            [0m · AI [0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m자료 활용[0m
+          [36m</h3>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn primary"[39m
+          [36m>[39m
+            [0m이 자료에 질문[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m메모 작성·편집[0m
+          [36m</button>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"form-field"[39m
+          [36m>[39m
+            [0m자료 이름[0m
+            [36m<input[39m
+              [33mmaxlength[39m=[32m"200"[39m
+              [33mvalue[39m=[32m"김치찌개 레시피"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [0m이름 저장[0m
+          [36m</button>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"setting-row"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m외부 AI 사용 허용[0m
+            [36m</span>[39m
+            [36m<input[39m
+              [33mtype[39m=[32m"checkbox"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m휴지통으로 이동[0m
+          [36m</button>[39m
+        [36m</section>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m김치찌개 레시피[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0mTXT · 2026-12-04 · 0.0 KB[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-arrow-left"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"24"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"24"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<path[39m
+            [33md[39m=[32m"m12 19-7-7 7-7"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M19 12H5"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [0m기록[0m
+      [36m</button>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"reader-layout"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"filters"[39m
+        [36m>[39m
+          [36m<select[39m
+            [33maria-label[39m=[32m"원문 버전"[39m
+            [33mclass[39m=[32m"field fit"[39m
+          [36m>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m""[39m
+            [36m>[39m
+              [0m현재 원문[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"old"[39m
+            [36m>[39m
+              [0m2026-12-03T00:00[0m
+              [0m · [0m
+              [0m이전.txt[0m
+            [36m</option>[39m
+          [36m</select>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m새 원문 버전 추가[0m
+          [36m</button>[39m
+          [36m<input[39m
+            [33mhidden[39m=[32m""[39m
+            [33mtype[39m=[32m"file"[39m
+          [36m/>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"document-toolbar"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"tabs"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m""[39m
+            [36m>[39m
+              [0m추출 본문[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"active"[39m
+            [36m>[39m
+              [0m원본 미리보기[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mhref[39m=[32m"/api/v1/documents/doc/original"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-download"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"7 10 12 15 17 10"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"15"[39m
+                [33my2[39m=[32m"3"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m원본 다운로드[0m
+          [36m</a>[39m
+        [36m</div>[39m
+        [36m<div>[39m
+          [36m<iframe[39m
+            [33mclass[39m=[32m"original-frame"[39m
+            [33msrc[39m=[32m"/api/v1/documents/doc/preview"[39m
+            [33mtitle[39m=[32m"원본 미리보기"[39m
+          [36m/>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"field-help"[39m
+          [36m>[39m
+            [0m미리보기가 지원되지 않으면 원본을 다운로드하세요. 서식은 원본 프로그램과 다를 수 있습니다.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<aside[39m
+        [33mclass[39m=[32m"reader-side panel"[39m
+      [36m>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m본문 발췌[0m
+          [36m</h3>[39m
+          [36m<p>[39m
+            [0m본문이 준비되면 발췌를 보여드립니다.[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"micro muted"[39m
+          [36m>[39m
+            [0m · [0m
+            [0m · AI [0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m자료 활용[0m
+          [36m</h3>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn primary"[39m
+          [36m>[39m
+            [0m이 자료에 질문[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m메모 작성·편집[0m
+          [36m</button>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"form-field"[39m
+          [36m>[39m
+            [0m자료 이름[0m
+            [36m<input[39m
+              [33mmaxlength[39m=[32m"200"[39m
+              [33mvalue[39m=[32m"김치찌개 레시피"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [0m이름 저장[0m
+          [36m</button>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"setting-row"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m외부 AI 사용 허용[0m
+            [36m</span>[39m
+            [36m<input[39m
+              [33mtype[39m=[32m"checkbox"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m휴지통으로 이동[0m
+          [36m</button>[39m
+        [36m</section>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ waitForWrapper node_modules/@testing-library/dom/dist/wait-for.js:163:27
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:86:33
+ ❯ src/screens/ReaderPreview.test.tsx:42:16
+     40| it('빈 원본과 일부만 표시한 대용량 원본을 구별한다',async()=>{
+     41|   preview={kind:'text',text:'',truncated:false};await open();
+     42|   await screen.findByText('빈 텍스트 파일입니다.');cleanup();
+       |                ^
+     43|   preview={kind:'text',text:'큰 원문 일부',truncated:true};await open();
+     44|   await screen.findByText('미리보기는 처음 1 MiB까지만 표시합니다. 전체 내용은 원본을 다운로드하세요…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/7]⎯
+
+ FAIL  src/screens/ReaderPreview.test.tsx > 조회 중과 실패를 표시하고 재시도로 복구한다
+TestingLibraryElementError: Unable to find an element with the text: 원본 미리보기를 불러오고 있습니다.. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m김치찌개 레시피[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0mTXT · 2026-12-04 · 0.0 KB[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-arrow-left"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"24"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"24"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<path[39m
+            [33md[39m=[32m"m12 19-7-7 7-7"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M19 12H5"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [0m기록[0m
+      [36m</button>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"reader-layout"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"filters"[39m
+        [36m>[39m
+          [36m<select[39m
+            [33maria-label[39m=[32m"원문 버전"[39m
+            [33mclass[39m=[32m"field fit"[39m
+          [36m>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m""[39m
+            [36m>[39m
+              [0m현재 원문[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"old"[39m
+            [36m>[39m
+              [0m2026-12-03T00:00[0m
+              [0m · [0m
+              [0m이전.txt[0m
+            [36m</option>[39m
+          [36m</select>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m새 원문 버전 추가[0m
+          [36m</button>[39m
+          [36m<input[39m
+            [33mhidden[39m=[32m""[39m
+            [33mtype[39m=[32m"file"[39m
+          [36m/>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"document-toolbar"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"tabs"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m""[39m
+            [36m>[39m
+              [0m추출 본문[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"active"[39m
+            [36m>[39m
+              [0m원본 미리보기[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mhref[39m=[32m"/api/v1/documents/doc/original"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-download"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"7 10 12 15 17 10"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"15"[39m
+                [33my2[39m=[32m"3"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m원본 다운로드[0m
+          [36m</a>[39m
+        [36m</div>[39m
+        [36m<div>[39m
+          [36m<iframe[39m
+            [33mclass[39m=[32m"original-frame"[39m
+            [33msrc[39m=[32m"/api/v1/documents/doc/preview"[39m
+            [33mtitle[39m=[32m"원본 미리보기"[39m
+          [36m/>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"field-help"[39m
+          [36m>[39m
+            [0m미리보기가 지원되지 않으면 원본을 다운로드하세요. 서식은 원본 프로그램과 다를 수 있습니다.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<aside[39m
+        [33mclass[39m=[32m"reader-side panel"[39m
+      [36m>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m본문 발췌[0m
+          [36m</h3>[39m
+          [36m<p>[39m
+            [0m본문이 준비되면 발췌를 보여드립니다.[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"micro muted"[39m
+          [36m>[39m
+            [0m · [0m
+            [0m · AI [0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m자료 활용[0m
+          [36m</h3>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn primary"[39m
+          [36m>[39m
+            [0m이 자료에 질문[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m메모 작성·편집[0m
+          [36m</button>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"form-field"[39m
+          [36m>[39m
+            [0m자료 이름[0m
+            [36m<input[39m
+              [33mmaxlength[39m=[32m"200"[39m
+              [33mvalue[39m=[32m"김치찌개 레시피"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [0m이름 저장[0m
+          [36m</button>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"setting-row"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m외부 AI 사용 허용[0m
+            [36m</span>[39m
+            [36m<input[39m
+              [33mtype[39m=[32m"checkbox"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m휴지통으로 이동[0m
+          [36m</button>[39m
+        [36m</section>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m김치찌개 레시피[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0mTXT · 2026-12-04 · 0.0 KB[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-arrow-left"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"24"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"24"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<path[39m
+            [33md[39m=[32m"m12 19-7-7 7-7"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M19 12H5"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [0m기록[0m
+      [36m</button>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"reader-layout"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"filters"[39m
+        [36m>[39m
+          [36m<select[39m
+            [33maria-label[39m=[32m"원문 버전"[39m
+            [33mclass[39m=[32m"field fit"[39m
+          [36m>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m""[39m
+            [36m>[39m
+              [0m현재 원문[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"old"[39m
+            [36m>[39m
+              [0m2026-12-03T00:00[0m
+              [0m · [0m
+              [0m이전.txt[0m
+            [36m</option>[39m
+          [36m</select>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m새 원문 버전 추가[0m
+          [36m</button>[39m
+          [36m<input[39m
+            [33mhidden[39m=[32m""[39m
+            [33mtype[39m=[32m"file"[39m
+          [36m/>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"document-toolbar"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"tabs"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m""[39m
+            [36m>[39m
+              [0m추출 본문[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"active"[39m
+            [36m>[39m
+              [0m원본 미리보기[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mhref[39m=[32m"/api/v1/documents/doc/original"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-download"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"7 10 12 15 17 10"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"15"[39m
+                [33my2[39m=[32m"3"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m원본 다운로드[0m
+          [36m</a>[39m
+        [36m</div>[39m
+        [36m<div>[39m
+          [36m<iframe[39m
+            [33mclass[39m=[32m"original-frame"[39m
+            [33msrc[39m=[32m"/api/v1/documents/doc/preview"[39m
+            [33mtitle[39m=[32m"원본 미리보기"[39m
+          [36m/>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"field-help"[39m
+          [36m>[39m
+            [0m미리보기가 지원되지 않으면 원본을 다운로드하세요. 서식은 원본 프로그램과 다를 수 있습니다.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<aside[39m
+        [33mclass[39m=[32m"reader-side panel"[39m
+      [36m>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m본문 발췌[0m
+          [36m</h3>[39m
+          [36m<p>[39m
+            [0m본문이 준비되면 발췌를 보여드립니다.[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"micro muted"[39m
+          [36m>[39m
+            [0m · [0m
+            [0m · AI [0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m자료 활용[0m
+          [36m</h3>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn primary"[39m
+          [36m>[39m
+            [0m이 자료에 질문[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m메모 작성·편집[0m
+          [36m</button>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"form-field"[39m
+          [36m>[39m
+            [0m자료 이름[0m
+            [36m<input[39m
+              [33mmaxlength[39m=[32m"200"[39m
+              [33mvalue[39m=[32m"김치찌개 레시피"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [0m이름 저장[0m
+          [36m</button>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"setting-row"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m외부 AI 사용 허용[0m
+            [36m</span>[39m
+            [36m<input[39m
+              [33mtype[39m=[32m"checkbox"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m휴지통으로 이동[0m
+          [36m</button>[39m
+        [36m</section>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ waitForWrapper node_modules/@testing-library/dom/dist/wait-for.js:163:27
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:86:33
+ ❯ src/screens/ReaderPreview.test.tsx:49:16
+     47|   let reject!: (e:Error)=>void;
+     48|   preview=new Promise((_,r)=>{reject=r;});await open();
+     49|   await screen.findByText('원본 미리보기를 불러오고 있습니다.');
+       |                ^
+     50|   await act(async()=>{reject(new Error('연결을 확인하세요.'));});
+     51|   await screen.findByText('원본 미리보기를 불러오지 못했습니다. 원본 다운로드는 계속 사용할 수 있습니다…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/7]⎯
+
+ FAIL  src/screens/ReaderPreview.test.tsx > 선택 버전의 응답만 보이고 늦은 이전 응답은 무시한다
+TestingLibraryElementError: Unable to find an element with the text: 이전 버전 원문. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m김치찌개 레시피[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0mTXT · 2026-12-04 · 0.0 KB[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-arrow-left"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"24"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"24"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<path[39m
+            [33md[39m=[32m"m12 19-7-7 7-7"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M19 12H5"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [0m기록[0m
+      [36m</button>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"reader-layout"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"filters"[39m
+        [36m>[39m
+          [36m<select[39m
+            [33maria-label[39m=[32m"원문 버전"[39m
+            [33mclass[39m=[32m"field fit"[39m
+          [36m>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m""[39m
+            [36m>[39m
+              [0m현재 원문[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"old"[39m
+            [36m>[39m
+              [0m2026-12-03T00:00[0m
+              [0m · [0m
+              [0m이전.txt[0m
+            [36m</option>[39m
+          [36m</select>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m새 원문 버전 추가[0m
+          [36m</button>[39m
+          [36m<input[39m
+            [33mhidden[39m=[32m""[39m
+            [33mtype[39m=[32m"file"[39m
+          [36m/>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"document-toolbar"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"tabs"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m""[39m
+            [36m>[39m
+              [0m추출 본문[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"active"[39m
+            [36m>[39m
+              [0m원본 미리보기[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mhref[39m=[32m"/api/v1/documents/doc/original?revision_id=old"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-download"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"7 10 12 15 17 10"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"15"[39m
+                [33my2[39m=[32m"3"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m원본 다운로드[0m
+          [36m</a>[39m
+        [36m</div>[39m
+        [36m<div>[39m
+          [36m<iframe[39m
+            [33mclass[39m=[32m"original-frame"[39m
+            [33msrc[39m=[32m"/api/v1/documents/doc/preview?revision_id=old"[39m
+            [33mtitle[39m=[32m"원본 미리보기"[39m
+          [36m/>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"field-help"[39m
+          [36m>[39m
+            [0m미리보기가 지원되지 않으면 원본을 다운로드하세요. 서식은 원본 프로그램과 다를 수 있습니다.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<aside[39m
+        [33mclass[39m=[32m"reader-side panel"[39m
+      [36m>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m본문 발췌[0m
+          [36m</h3>[39m
+          [36m<p>[39m
+            [0m본문이 준비되면 발췌를 보여드립니다.[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"micro muted"[39m
+          [36m>[39m
+            [0m · [0m
+            [0m · AI [0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m자료 활용[0m
+          [36m</h3>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn primary"[39m
+          [36m>[39m
+            [0m이 자료에 질문[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m메모 작성·편집[0m
+          [36m</button>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"form-field"[39m
+          [36m>[39m
+            [0m자료 이름[0m
+            [36m<input[39m
+              [33mmaxlength[39m=[32m"200"[39m
+              [33mvalue[39m=[32m"김치찌개 레시피"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [0m이름 저장[0m
+          [36m</button>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"setting-row"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m외부 AI 사용 허용[0m
+            [36m</span>[39m
+            [36m<input[39m
+              [33mtype[39m=[32m"checkbox"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m휴지통으로 이동[0m
+          [36m</button>[39m
+        [36m</section>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m김치찌개 레시피[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0mTXT · 2026-12-04 · 0.0 KB[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33mclass[39m=[32m"lucide lucide-arrow-left"[39m
+          [33mfill[39m=[32m"none"[39m
+          [33mheight[39m=[32m"24"[39m
+          [33mstroke[39m=[32m"currentColor"[39m
+          [33mstroke-linecap[39m=[32m"round"[39m
+          [33mstroke-linejoin[39m=[32m"round"[39m
+          [33mstroke-width[39m=[32m"2"[39m
+          [33mviewBox[39m=[32m"0 0 24 24"[39m
+          [33mwidth[39m=[32m"24"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<path[39m
+            [33md[39m=[32m"m12 19-7-7 7-7"[39m
+          [36m/>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M19 12H5"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [0m기록[0m
+      [36m</button>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"reader-layout"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"filters"[39m
+        [36m>[39m
+          [36m<select[39m
+            [33maria-label[39m=[32m"원문 버전"[39m
+            [33mclass[39m=[32m"field fit"[39m
+          [36m>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m""[39m
+            [36m>[39m
+              [0m현재 원문[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"old"[39m
+            [36m>[39m
+              [0m2026-12-03T00:00[0m
+              [0m · [0m
+              [0m이전.txt[0m
+            [36m</option>[39m
+          [36m</select>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m새 원문 버전 추가[0m
+          [36m</button>[39m
+          [36m<input[39m
+            [33mhidden[39m=[32m""[39m
+            [33mtype[39m=[32m"file"[39m
+          [36m/>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"document-toolbar"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"tabs"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m""[39m
+            [36m>[39m
+              [0m추출 본문[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"active"[39m
+            [36m>[39m
+              [0m원본 미리보기[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mhref[39m=[32m"/api/v1/documents/doc/original?revision_id=old"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-download"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"7 10 12 15 17 10"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"12"[39m
+                [33mx2[39m=[32m"12"[39m
+                [33my1[39m=[32m"15"[39m
+                [33my2[39m=[32m"3"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0m원본 다운로드[0m
+          [36m</a>[39m
+        [36m</div>[39m
+        [36m<div>[39m
+          [36m<iframe[39m
+            [33mclass[39m=[32m"original-frame"[39m
+            [33msrc[39m=[32m"/api/v1/documents/doc/preview?revision_id=old"[39m
+            [33mtitle[39m=[32m"원본 미리보기"[39m
+          [36m/>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"field-help"[39m
+          [36m>[39m
+            [0m미리보기가 지원되지 않으면 원본을 다운로드하세요. 서식은 원본 프로그램과 다를 수 있습니다.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<aside[39m
+        [33mclass[39m=[32m"reader-side panel"[39m
+      [36m>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m본문 발췌[0m
+          [36m</h3>[39m
+          [36m<p>[39m
+            [0m본문이 준비되면 발췌를 보여드립니다.[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"micro muted"[39m
+          [36m>[39m
+            [0m · [0m
+            [0m · AI [0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<h3>[39m
+            [0m자료 활용[0m
+          [36m</h3>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn primary"[39m
+          [36m>[39m
+            [0m이 자료에 질문[0m
+          [36m</button>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m메모 작성·편집[0m
+          [36m</button>[39m
+        [36m</section>[39m
+        [36m<section>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"form-field"[39m
+          [36m>[39m
+            [0m자료 이름[0m
+            [36m<input[39m
+              [33mmaxlength[39m=[32m"200"[39m
+              [33mvalue[39m=[32m"김치찌개 레시피"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [0m이름 저장[0m
+          [36m</button>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"setting-row"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0m외부 AI 사용 허용[0m
+            [36m</span>[39m
+            [36m<input[39m
+              [33mtype[39m=[32m"checkbox"[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"btn"[39m
+          [36m>[39m
+            [0m휴지통으로 이동[0m
+          [36m</button>[39m
+        [36m</section>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ waitForWrapper node_modules/@testing-library/dom/dist/wait-for.js:163:27
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:86:33
+ ❯ src/screens/ReaderPreview.test.tsx:61:16
+     59|   preview={kind:'text',text:'이전 버전 원문',truncated:false};
+     60|   fireEvent.change(screen.getByLabelText('원문 버전'),{target:{value:'old'…
+     61|   await screen.findByText('이전 버전 원문');
+       |                ^
+     62|   await act(async()=>{resolve({kind:'text',text:'선택하지 않은 현재 원문',trunca…
+     63|   await waitFor(()=>expect(screen.queryByText('선택하지 않은 현재 원문')).toBeNu…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/7]⎯
+
+ FAIL  src/screens/ReaderPreview.test.tsx > PDF와 이미지는 검증된 미리보기 종류에 맞게 렌더한다
+AssertionError: expected '/api/v1/documents/doc/preview' to be '/api/v1/documents/doc/preview?revisio…' // Object.is equality
+
+Expected: "/api/v1/documents/doc/preview?revision_id=current"
+Received: "/api/v1/documents/doc/preview"
+
+ ❯ src/screens/ReaderPreview.test.tsx:68:37
+     66|   preview={kind:'pdf'};await open();
+     67|   const frame=await screen.findByTitle('원본 미리보기');
+     68|   expect(frame.getAttribute('src')).toBe('/api/v1/documents/doc/previe…
+       |                                     ^
+     69|   cleanup();preview={kind:'image'};await open();
+     70|   const img=await screen.findByAltText('김치찌개 레시피');
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/7]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  7 failed (7)
+   Start at  05:48:05
+   Duration  6.60s (transform 39ms, setup 0ms, collect 125ms, tests 6.22s, environment 118ms, prepare 28ms)
+

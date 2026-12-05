@@ -1,0 +1,79 @@
+{
+  "source": "/Users/kimkyunghan/Downloads/gecko-manual-12-eyeball-centers.blend",
+  "source_sha256": "d8dea74ca98c92a2a0ca88a6bba78731b89c0a788e8cbe2d5ca6c02ec8e39354",
+  "output": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/meshy-rig-review-2026-12-05/gecko-manual-13-eyeball-shells-review.blend",
+  "eyes": {
+    "Eye.L": {
+      "original_vertices": 1897,
+      "original_faces": 3326,
+      "before_boundary_edges": 146,
+      "before_boundary_loops": [
+        140,
+        3,
+        3
+      ],
+      "transferred_original_triangles": [
+        193159,
+        192622
+      ],
+      "center_world_m": [
+        0.15904000401496887,
+        -0.25519001483917236,
+        0.8824899792671204
+      ],
+      "radius_approx_m": 0.12478481978178024,
+      "added_back_vertices": 3221,
+      "new_faces": 9908,
+      "after_boundary_edges": 0,
+      "front_position_error_m": 0.0,
+      "front_uv_error": 0.0,
+      "front_normal_error": 0.00043505430221557617
+    },
+    "Eye.R": {
+      "original_vertices": 1875,
+      "original_faces": 3318,
+      "before_boundary_edges": 140,
+      "before_boundary_loops": [
+        137,
+        3
+      ],
+      "transferred_original_triangles": [
+        192694
+      ],
+      "center_world_m": [
+        -0.15786999464035034,
+        -0.25464001297950745,
+        0.8830499649047852
+      ],
+      "radius_approx_m": 0.12528949975967407,
+      "added_back_vertices": 3152,
+      "new_faces": 9758,
+      "after_boundary_edges": 0,
+      "front_position_error_m": 0.0,
+      "front_uv_error": 0.0,
+      "front_normal_error": 0.0005044937133789062
+    }
+  },
+  "screen_changes": false,
+  "responsive_regression": "N/A: Blender asset review only; application screens unchanged.",
+  "body_transferred_face_count": 3,
+  "rotation_tests": [
+    {
+      "bone": "Eye.L",
+      "yaw_degrees": 25,
+      "eye_motion_m": 0.054367147386074066,
+      "other_eye_motion_m": 0.0,
+      "body_motion_m": 0.0,
+      "pivot_shift_m": 0.0
+    },
+    {
+      "bone": "Eye.R",
+      "yaw_degrees": 25,
+      "eye_motion_m": 0.05451532080769539,
+      "other_eye_motion_m": 0.0,
+      "body_motion_m": 0.0,
+      "pivot_shift_m": 7.864199702184808e-08
+    }
+  ],
+  "source_unchanged": true
+}

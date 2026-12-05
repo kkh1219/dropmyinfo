@@ -1,0 +1,47 @@
+{
+  "feature": "HOME-001",
+  "frontend_tests": 40,
+  "architecture_tests": 1,
+  "responsive_combinations": 63,
+  "responsive_violations": 0,
+  "responsive_viewports": [
+    "320x740",
+    "390x844",
+    "768x1024",
+    "1024x768",
+    "1440x900",
+    "1920x1080",
+    "844x390"
+  ],
+  "reduced_motion_method": "development fixture forces production CSS reduced-motion rules; not an OS preference switch",
+  "actual_local_backend_flow": [
+    "semantic search",
+    "text capture committed",
+    "original body reader"
+  ],
+  "real_chatgpt_inference_tested": false,
+  "production_seeded": false,
+  "schema_changed": false,
+  "production_origin": "https://192.168.10.90:8443",
+  "deployment": {
+    "origin": "https://192.168.10.90:8443",
+    "tls_certificate_verified": true,
+    "source_parity": true,
+    "frontend_parity": true,
+    "owner_unconfigured": false,
+    "routes": {
+      "/": 200,
+      "/api/v1/app-state": 200,
+      "/api/v1/documents": 401,
+      "/local/ai/start": 403,
+      "/auth/callback": 403
+    },
+    "loopback_api_not_exposed": true
+  },
+  "rollback_image": "dropmyinfo-web:pre-home-20261202",
+  "limitations": [
+    "physical mobile/tablet and soft keyboard not tested",
+    "real OS reduced-motion toggle not tested",
+    "real ChatGPT subscription inference not tested this task"
+  ]
+}

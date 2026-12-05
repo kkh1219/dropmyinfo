@@ -1,0 +1,95 @@
+{
+  "source": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/meshy-rig-review-2026-12-05/gecko-manual-09-tail-skin-review.blend",
+  "output": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/meshy-rig-review-2026-12-05/gecko-manual-10-eye-controls-review.blend",
+  "type": "small-gaze surface-deformation review, no separated eyeball or face cuts",
+  "eyes": {
+    "L": {
+      "center": [
+        0.15902856568400603,
+        -0.25516131120575036,
+        0.8824928107670305
+      ],
+      "axis": [
+        0.22044016301868538,
+        -0.9729351682874258,
+        0.06930579223855499
+      ],
+      "inner_angle_rad": 0.7995590910393519,
+      "outer_angle_rad": 0.9795590910393519,
+      "vertices": 2217
+    },
+    "R": {
+      "center": [
+        -0.15787915255325874,
+        -0.25463501687486373,
+        0.8830470050129123
+      ],
+      "axis": [
+        -0.21076750071916708,
+        -0.9733432586929381,
+        0.09044313903004488
+      ],
+      "inner_angle_rad": 0.7878980997153008,
+      "outer_angle_rad": 0.9678980997153008,
+      "vertices": 2200
+    }
+  },
+  "neutral_surface_max_error_m": 1.1920928955078125e-07,
+  "geometry_uv_normals_unchanged": true,
+  "outside_eye_weights_unchanged": true,
+  "seam_mismatches": 0,
+  "tests": [
+    {
+      "case": "left_yaw",
+      "max_eye_motion_m": 0.014315676875412464,
+      "outside_eye_motion_m": 0.0
+    },
+    {
+      "case": "both_yaw",
+      "max_eye_motion_m": 0.014315676875412464,
+      "outside_eye_motion_m": 0.0
+    },
+    {
+      "case": "both_pitch",
+      "max_eye_motion_m": 0.012008951976895332,
+      "outside_eye_motion_m": 0.0
+    }
+  ],
+  "remaining": "visual review and usable gaze range; jaw/tongue controls; grouped wrinkle polish; no app integration",
+  "manual_rotation_operator_tests": [
+    {
+      "axis": "Z",
+      "degrees": 6,
+      "eye_motion_max_m": 0.014315668493509293,
+      "eye_joint_shift_local": 0.0,
+      "outside_eye_motion_m": 0.0
+    },
+    {
+      "axis": "Z",
+      "degrees": -6,
+      "eye_motion_max_m": 0.014315644279122353,
+      "eye_joint_shift_local": 0.0,
+      "outside_eye_motion_m": 0.0
+    },
+    {
+      "axis": "X",
+      "degrees": 5,
+      "eye_motion_max_m": 0.012008951976895332,
+      "eye_joint_shift_local": 0.0,
+      "outside_eye_motion_m": 0.0
+    },
+    {
+      "axis": "X",
+      "degrees": -5,
+      "eye_motion_max_m": 0.012009003199636936,
+      "eye_joint_shift_local": 0.0,
+      "outside_eye_motion_m": 0.0
+    }
+  ],
+  "default_selection": [
+    "Eye.L",
+    "Eye.R"
+  ],
+  "default_pivot": "INDIVIDUAL_ORIGINS",
+  "visual_review": "Neutral, +Z6 and +X5 fixed-camera images inspected; broad gaze and final facial polish remain unverified."
+}

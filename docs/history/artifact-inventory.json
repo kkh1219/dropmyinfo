@@ -1,0 +1,2796 @@
+{
+  "recorded_at": "2026-12-06",
+  "scope": "Generated project evidence inventory; original files remain local. Hashes do not imply acceptance.",
+  "files": [
+    {
+      "path": "test-results/ai-budget-2026-12-05/verification.json",
+      "bytes": 380,
+      "sha256": "1d22311f64577f529b30729ae9493b0f023e0c19df097d101d4dacde02e6421b",
+      "archived": false
+    },
+    {
+      "path": "test-results/ai-options-2026-12-05/AISettings-before.tsx",
+      "bytes": 4017,
+      "sha256": "bcb281fcc80bc6384c3a68eb289677ca8e6832e918c7295fbcc41f197f52e88b",
+      "archived": false
+    },
+    {
+      "path": "test-results/ai-options-2026-12-05/auth-before.py",
+      "bytes": 15827,
+      "sha256": "7eed5b7c8113d1b18e808058bb34cef714e2e61a1f3897d44a619439864f8b23",
+      "archived": "docs/history/evidence/ai-options-2026-12-05/auth-before.py"
+    },
+    {
+      "path": "test-results/ai-options-2026-12-05/backend-after.txt",
+      "bytes": 99,
+      "sha256": "c95d8d6ebbd0a644b9cdeec0f0ec79f52685a7e011cdddf9696c12b559e4d661",
+      "archived": "docs/history/evidence/ai-options-2026-12-05/backend-after.txt"
+    },
+    {
+      "path": "test-results/ai-options-2026-12-05/backend-before.txt",
+      "bytes": 12595,
+      "sha256": "94e0a983c71cb7094ab5c1cb7697f3a1027858496ccc258ea3466a5e4ebe62d4",
+      "archived": "docs/history/evidence/ai-options-2026-12-05/backend-before.txt"
+    },
+    {
+      "path": "test-results/ai-options-2026-12-05/backend-full.txt",
+      "bytes": 261,
+      "sha256": "95dd70c1fe6a98cb7059ea45efa2004ce0169967ff4e9669fca0b380ad36b882",
+      "archived": "docs/history/evidence/ai-options-2026-12-05/backend-full.txt"
+    },
+    {
+      "path": "test-results/ai-options-2026-12-05/build.txt",
+      "bytes": 622,
+      "sha256": "70b770fd348ff5e727ecd6d517e2fd0e9af0f5b6c7196238de5c309af7f03c58",
+      "archived": "docs/history/evidence/ai-options-2026-12-05/build.txt"
+    },
+    {
+      "path": "test-results/ai-options-2026-12-05/deploy.txt",
+      "bytes": 650,
+      "sha256": "4a248cd4b8a909a8cd3bfa9ed4d8a1f9c0197a984412ce4da2caa6623f8c17a4",
+      "archived": "docs/history/evidence/ai-options-2026-12-05/deploy.txt"
+    },
+    {
+      "path": "test-results/ai-options-2026-12-05/deployment-check.json",
+      "bytes": 345,
+      "sha256": "4ba6c02461255165136c4f6c03c03ad37c08f22294d49216939a20df615a1669",
+      "archived": "docs/history/evidence/ai-options-2026-12-05/deployment-check.json"
+    },
+    {
+      "path": "test-results/ai-options-2026-12-05/deployment-output.txt",
+      "bytes": 306,
+      "sha256": "1101304b872c71a267b1cc861da25dcd4da7f17e34393d930892dd4ac60c8ace",
+      "archived": "docs/history/evidence/ai-options-2026-12-05/deployment-output.txt"
+    },
+    {
+      "path": "test-results/ai-options-2026-12-05/docker-build.txt",
+      "bytes": 8068,
+      "sha256": "0dff561eb38fab0e0a18074f2b3867362faca63726ca295b9fbf61820cefc8fd",
+      "archived": "docs/history/evidence/ai-options-2026-12-05/docker-build.txt"
+    },
+    {
+      "path": "test-results/ai-options-2026-12-05/format-check.txt",
+      "bytes": 190,
+      "sha256": "e971debf47aaf2e88ebeeddc73de9fdbdf1d4cfbdd733a7d5251e3ddcad61eec",
+      "archived": "docs/history/evidence/ai-options-2026-12-05/format-check.txt"
+    },
+    {
+      "path": "test-results/ai-options-2026-12-05/format.txt",
+      "bytes": 2057,
+      "sha256": "50e45535294106b67791ff7e30e87e4a3e86cfb439546422ecc70fb22eed891a",
+      "archived": "docs/history/evidence/ai-options-2026-12-05/format.txt"
+    },
+    {
+      "path": "test-results/ai-options-2026-12-05/frontend-after.txt",
+      "bytes": 838,
+      "sha256": "1a1d5c7efb45fd7d368895359515cc8f5cf1bd7de25cc53715a6f65af9880209",
+      "archived": "docs/history/evidence/ai-options-2026-12-05/frontend-after.txt"
+    },
+    {
+      "path": "test-results/ai-options-2026-12-05/frontend-before.txt",
+      "bytes": 84338,
+      "sha256": "6658d32fa93e14b3d136f65357d929777aa49ca9d79201e1e29ee991659ed76c",
+      "archived": "docs/history/evidence/ai-options-2026-12-05/frontend-before.txt"
+    },
+    {
+      "path": "test-results/ai-options-2026-12-05/invalid-types-before.txt",
+      "bytes": 16031,
+      "sha256": "6bb962fb69df6044d078161be368ac1458bd992f509628effbda9a24c8279512",
+      "archived": "docs/history/evidence/ai-options-2026-12-05/invalid-types-before.txt"
+    },
+    {
+      "path": "test-results/ai-options-2026-12-05/review-format.txt",
+      "bytes": 30,
+      "sha256": "993e1b39818fe33b92f1076e2048a81d5c80b27f949007357dbde5729a788cf1",
+      "archived": "docs/history/evidence/ai-options-2026-12-05/review-format.txt"
+    },
+    {
+      "path": "test-results/ai-options-2026-12-05/rwd-actual.json",
+      "bytes": 1533,
+      "sha256": "077e64073f19f0e0c5acc38f7ee3317850f671c66bf50b0a3325e2cd80c88e40",
+      "archived": "docs/history/evidence/ai-options-2026-12-05/rwd-actual.json"
+    },
+    {
+      "path": "test-results/ai-options-2026-12-05/rwd-before.json",
+      "bytes": 8601,
+      "sha256": "640bb887d57a5b0d8974c60d0f9dbda96fbd6d7b88ac3d4a6055a18dbc8ffec8",
+      "archived": "docs/history/evidence/ai-options-2026-12-05/rwd-before.json"
+    },
+    {
+      "path": "test-results/ai-options-2026-12-05/rwd-states.json",
+      "bytes": 17498,
+      "sha256": "691878fb065c17abae8f35a65f3f15b6e53cd99e2b419dea74020e39aa7a4717",
+      "archived": "docs/history/evidence/ai-options-2026-12-05/rwd-states.json"
+    },
+    {
+      "path": "test-results/ai-tests.txt",
+      "bytes": 99,
+      "sha256": "532849828a5e22fa8b5716266faca281299668865fb908d52c81839629b6b597",
+      "archived": "docs/history/evidence/ai-tests.txt"
+    },
+    {
+      "path": "test-results/backend-tests.txt",
+      "bytes": 411,
+      "sha256": "7d591bc372d90ad77c54f8bbca55f3e784530d68ac40ea61d8d8b405bfea5e01",
+      "archived": "docs/history/evidence/backend-tests.txt"
+    },
+    {
+      "path": "test-results/calculations-red.txt",
+      "bytes": 719,
+      "sha256": "759a64623b90eeb072781b4cc912faa2893c5665df34ee756819853aae568d44",
+      "archived": "docs/history/evidence/calculations-red.txt"
+    },
+    {
+      "path": "test-results/cancel-red.txt",
+      "bytes": 700,
+      "sha256": "eff7fadb50bfef56029a79030a4898b78154ce2bbce954a7109ac0a0945c2de2",
+      "archived": "docs/history/evidence/cancel-red.txt"
+    },
+    {
+      "path": "test-results/coverage.json",
+      "bytes": 100543,
+      "sha256": "d977c86a4496bf5eb9173a0e89332586c842f1591c0ac2364249eeaa814af6cc",
+      "archived": "docs/history/evidence/coverage.json"
+    },
+    {
+      "path": "test-results/deployment-check.json",
+      "bytes": 346,
+      "sha256": "20af9afc8049d29fa6b560400218b27bb86450f7a5978a7a5fc8e4319c2f8d6c",
+      "archived": "docs/history/evidence/deployment-check.json"
+    },
+    {
+      "path": "test-results/design-craft-2026-12-03/Capture-before.tsx",
+      "bytes": 15034,
+      "sha256": "f93eb5db7ff49a5ac2381a4ed03502558474d3bbe6334586fbfd625333e45251",
+      "archived": false
+    },
+    {
+      "path": "test-results/design-craft-2026-12-03/after-desktop.jpg",
+      "bytes": 105283,
+      "sha256": "140c6641fafc3941f72ddc6c7de62a6c7a24a42825f0ff306f6aaa378ba02939",
+      "archived": false
+    },
+    {
+      "path": "test-results/design-craft-2026-12-03/after-mobile.jpg",
+      "bytes": 86862,
+      "sha256": "066c5b663101aec1aa2173b45a4faf43782e3565d3e00612af3b8d2a4ed0970b",
+      "archived": false
+    },
+    {
+      "path": "test-results/design-craft-2026-12-03/architecture.txt",
+      "bytes": 98,
+      "sha256": "99a24796443a1d07f66a424f8116a06a2079063af758e7d3c87801c191ad2ecd",
+      "archived": "docs/history/evidence/design-craft-2026-12-03/architecture.txt"
+    },
+    {
+      "path": "test-results/design-craft-2026-12-03/before-desktop.jpg",
+      "bytes": 105522,
+      "sha256": "aa4b0aa39bd3166b053d008944d674f9d8728f6074387b596af10ad7497fce24",
+      "archived": false
+    },
+    {
+      "path": "test-results/design-craft-2026-12-03/before-mobile.jpg",
+      "bytes": 79841,
+      "sha256": "b62caf9fb4de5627881be45262f78c301dcd3bdbff2b05ff9e755b5a2091e76d",
+      "archived": false
+    },
+    {
+      "path": "test-results/design-craft-2026-12-03/build.txt",
+      "bytes": 622,
+      "sha256": "1be5673d17660ff1877424c7b88c4826d2c850e97da10296a595f119f3b7c483",
+      "archived": "docs/history/evidence/design-craft-2026-12-03/build.txt"
+    },
+    {
+      "path": "test-results/design-craft-2026-12-03/colors-light.json",
+      "bytes": 1155,
+      "sha256": "53df666670ef348f9e2e2be11b056555c47ebce2401f1c11cb5869857cf6e2e3",
+      "archived": "docs/history/evidence/design-craft-2026-12-03/colors-light.json"
+    },
+    {
+      "path": "test-results/design-craft-2026-12-03/contrast.json",
+      "bytes": 3022,
+      "sha256": "17a80f06fa662d058abdb96bed358d390302ccbcb38c9f386f8466078a4d6152",
+      "archived": "docs/history/evidence/design-craft-2026-12-03/contrast.json"
+    },
+    {
+      "path": "test-results/design-craft-2026-12-03/deployment-check.json",
+      "bytes": 306,
+      "sha256": "1101304b872c71a267b1cc861da25dcd4da7f17e34393d930892dd4ac60c8ace",
+      "archived": "docs/history/evidence/design-craft-2026-12-03/deployment-check.json"
+    },
+    {
+      "path": "test-results/design-craft-2026-12-03/docker-build.txt",
+      "bytes": 3890,
+      "sha256": "375eb323734e0a0d42052874a97c3984d59252b167e7873ab0c4f1e75168efc0",
+      "archived": "docs/history/evidence/design-craft-2026-12-03/docker-build.txt"
+    },
+    {
+      "path": "test-results/design-craft-2026-12-03/format-check.txt",
+      "bytes": 175,
+      "sha256": "b011a10c3e8b5142b7125d65c71264f3aafcc35cc472a1351787b0b5ffbf1bd5",
+      "archived": "docs/history/evidence/design-craft-2026-12-03/format-check.txt"
+    },
+    {
+      "path": "test-results/design-craft-2026-12-03/format.txt",
+      "bytes": 1467,
+      "sha256": "ca25c3f5dff80421ae7326465d132035ad97a6728b416627500bd7cdbeb5d131",
+      "archived": "docs/history/evidence/design-craft-2026-12-03/format.txt"
+    },
+    {
+      "path": "test-results/design-craft-2026-12-03/frontend-tests.txt",
+      "bytes": 617,
+      "sha256": "69fdad74b1d5b1d03e5a7624c9c31e0cd228058b57b2b65ac8dbc2d60fe229ec",
+      "archived": "docs/history/evidence/design-craft-2026-12-03/frontend-tests.txt"
+    },
+    {
+      "path": "test-results/design-craft-2026-12-03/home-before.css",
+      "bytes": 10077,
+      "sha256": "cffd126e36bd89e1e18ce0ab5e4a0b99df1f5a776ad1b77c1a8bf8899740d06b",
+      "archived": false
+    },
+    {
+      "path": "test-results/design-craft-2026-12-03/live-flow.json",
+      "bytes": 561,
+      "sha256": "61a0a56f4beab709c975fc336fc50dc8405517628008c79c54a97da6db33d6cf",
+      "archived": "docs/history/evidence/design-craft-2026-12-03/live-flow.json"
+    },
+    {
+      "path": "test-results/design-craft-2026-12-03/mobile-column-before.jpg",
+      "bytes": 85274,
+      "sha256": "cc5aac253e067945e77a34cdec04c7073d892d217a7d058c1f0975579eff1d3f",
+      "archived": false
+    },
+    {
+      "path": "test-results/design-craft-2026-12-03/responsive-final.json",
+      "bytes": 33344,
+      "sha256": "c3638d3d78f8b72a9da61b6cca2f9de485db9911a248910ce5b2848b7e93be73",
+      "archived": "docs/history/evidence/design-craft-2026-12-03/responsive-final.json"
+    },
+    {
+      "path": "test-results/design-craft-2026-12-03/responsive.json",
+      "bytes": 39607,
+      "sha256": "4076306e6c36aaf3a702b90bd396c5475649a8d67cc802c7a6bede3685329211",
+      "archived": "docs/history/evidence/design-craft-2026-12-03/responsive.json"
+    },
+    {
+      "path": "test-results/design-craft-2026-12-03/summary.json",
+      "bytes": 1101,
+      "sha256": "07f55e080b34a5d26051f19ed0bba50c82e1aabfc971e6bf965bf08b631c6170",
+      "archived": "docs/history/evidence/design-craft-2026-12-03/summary.json"
+    },
+    {
+      "path": "test-results/design-craft-2026-12-03/tests-before.txt",
+      "bytes": 123145,
+      "sha256": "57e12abfa4b2c146d1dba8a0d52b04d121fbb9b6f1d4b1aeba6e11b179b0defb",
+      "archived": "docs/history/evidence/design-craft-2026-12-03/tests-before.txt"
+    },
+    {
+      "path": "test-results/docker-tests.txt",
+      "bytes": 1750,
+      "sha256": "acd8abb8bdb241e785d9abe54c6dca5039aae93af674666042fb2f65ba6b69f5",
+      "archived": "docs/history/evidence/docker-tests.txt"
+    },
+    {
+      "path": "test-results/experiments-red.txt",
+      "bytes": 677,
+      "sha256": "a3e05db50fee9784c7ccc78b45748282dc888176186748824e7e756125394810",
+      "archived": "docs/history/evidence/experiments-red.txt"
+    },
+    {
+      "path": "test-results/extension-backend-tests.txt",
+      "bytes": 192,
+      "sha256": "d8c62bdd45ee1db8ec61bb6dfa975e07c90e02cd89ec7f40b63fd31380dd365b",
+      "archived": "docs/history/evidence/extension-backend-tests.txt"
+    },
+    {
+      "path": "test-results/extension-build.txt",
+      "bytes": 622,
+      "sha256": "68b8cf1e09b84e0fd40ba812ff5967a63cd176c33354d7a7faa0751a741564b5",
+      "archived": "docs/history/evidence/extension-build.txt"
+    },
+    {
+      "path": "test-results/extension-docker-tests.txt",
+      "bytes": 181,
+      "sha256": "82f0a7d127e9523aa3c581f769095d4a86a10e79d1534acf5448938f933d15da",
+      "archived": "docs/history/evidence/extension-docker-tests.txt"
+    },
+    {
+      "path": "test-results/extension-format.txt",
+      "bytes": 1007,
+      "sha256": "bfa929b9d7fea8d21ae3a41fd326884c03f5370d03d1bc85d1097bef33164a01",
+      "archived": "docs/history/evidence/extension-format.txt"
+    },
+    {
+      "path": "test-results/extension-frontend-tests.txt",
+      "bytes": 456,
+      "sha256": "b69220779aeda2c990e0db08f77a58401e4ce5a0798ec110bce31dc3c88e4ccc",
+      "archived": "docs/history/evidence/extension-frontend-tests.txt"
+    },
+    {
+      "path": "test-results/extension-running-containers.json",
+      "bytes": 8833,
+      "sha256": "c033e5ea6bb5085a8422dcab17f8f654e6be8602b28883ddafd7979cc3b44c76",
+      "archived": false
+    },
+    {
+      "path": "test-results/feature-lab-preview.png",
+      "bytes": 59255,
+      "sha256": "f5dc0ce52297efb33b1ccfd869e25e44eb766917e4b976a0dd880927515ad1db",
+      "archived": false
+    },
+    {
+      "path": "test-results/fixes-2026-12-02/backend-after.txt",
+      "bytes": 181,
+      "sha256": "25f5c7d61f5db09eb1d71f8c6d22de25b7040408c2a8e43d33e7670a6e19fc97",
+      "archived": "docs/history/evidence/fixes-2026-12-02/backend-after.txt"
+    },
+    {
+      "path": "test-results/fixes-2026-12-02/backend-before.txt",
+      "bytes": 2809,
+      "sha256": "dce8f9b81f3da1a863d9da5841301f0f7630edeba4a3c674c2c34789a8889c25",
+      "archived": "docs/history/evidence/fixes-2026-12-02/backend-before.txt"
+    },
+    {
+      "path": "test-results/fixes-2026-12-02/build.txt",
+      "bytes": 622,
+      "sha256": "56222b59c039c87988e0ee558f0ac3c4f3867ea8a43609e84adcec243444d963",
+      "archived": "docs/history/evidence/fixes-2026-12-02/build.txt"
+    },
+    {
+      "path": "test-results/fixes-2026-12-02/deployment-check.json",
+      "bytes": 344,
+      "sha256": "297a30097391f0c8445ffdf64669a3f7600cf2d0fc18f1a2ec2a901c1691e4bd",
+      "archived": "docs/history/evidence/fixes-2026-12-02/deployment-check.json"
+    },
+    {
+      "path": "test-results/fixes-2026-12-02/deployment.txt",
+      "bytes": 10155,
+      "sha256": "e25b7a066ba7375c385e00a203cbdc9d041e93764170776a68928d3cf63ad58c",
+      "archived": "docs/history/evidence/fixes-2026-12-02/deployment.txt"
+    },
+    {
+      "path": "test-results/fixes-2026-12-02/draft-restored.png",
+      "bytes": 30339,
+      "sha256": "20e23cabd194a2793ace8958ea7477f500939964b235c12b344ce751e2c225d7",
+      "archived": false
+    },
+    {
+      "path": "test-results/fixes-2026-12-02/format.txt",
+      "bytes": 143,
+      "sha256": "9623d161adff8a8eef8eaeab0d5fa6468eaf78d50c4f8ab2ff3d236ee709cb9c",
+      "archived": "docs/history/evidence/fixes-2026-12-02/format.txt"
+    },
+    {
+      "path": "test-results/fixes-2026-12-02/frontend-after.txt",
+      "bytes": 517,
+      "sha256": "c2a1c2a53f89cc74b32909ab8caedebba8b2ab6d889cbe66543b5da6204583b1",
+      "archived": "docs/history/evidence/fixes-2026-12-02/frontend-after.txt"
+    },
+    {
+      "path": "test-results/fixes-2026-12-02/frontend-before.txt",
+      "bytes": 2849,
+      "sha256": "490fc6020eaa121414beaf768f0a6dd62e4806f6fd723e69b1674120be408d05",
+      "archived": "docs/history/evidence/fixes-2026-12-02/frontend-before.txt"
+    },
+    {
+      "path": "test-results/fixes-2026-12-02/network-before.txt",
+      "bytes": 846,
+      "sha256": "cf0002b7b744d1c601caf0c001f59a2ecb7b64a672daa33b9d445875755bdbac",
+      "archived": "docs/history/evidence/fixes-2026-12-02/network-before.txt"
+    },
+    {
+      "path": "test-results/fixes-2026-12-02/post-deploy-backup.json",
+      "bytes": 298,
+      "sha256": "fb12358e6c1d769d1660ca5e1bb1b972fc70a25d58a139fcbd97cec030ad790c",
+      "archived": false
+    },
+    {
+      "path": "test-results/fixes-2026-12-02/pre-deploy.json",
+      "bytes": 352,
+      "sha256": "24e1090cf2a3aacfe31f9011f72e2b6705d32d2ea6cdc1c6d850e6d39f5f2752",
+      "archived": false
+    },
+    {
+      "path": "test-results/fixes-2026-12-02/summary.json",
+      "bytes": 1547,
+      "sha256": "cfa832fac98a44d4c1fce36d7e1cfe1f2ddb651de973778a9d94b71e793d7c22",
+      "archived": "docs/history/evidence/fixes-2026-12-02/summary.json"
+    },
+    {
+      "path": "test-results/frontend-build.txt",
+      "bytes": 468,
+      "sha256": "9a482c5f80c32878adcaca9498b0b3646482e75e4e6dd03ef973cc45d1b1de37",
+      "archived": "docs/history/evidence/frontend-build.txt"
+    },
+    {
+      "path": "test-results/frontend-tests.txt",
+      "bytes": 335,
+      "sha256": "23db6633bfd5b04fa94dcc472805b1a046bd76c8868f6fd618b03e0bf0c2f524",
+      "archived": "docs/history/evidence/frontend-tests.txt"
+    },
+    {
+      "path": "test-results/home-2026-12-02/architecture-tests.txt",
+      "bytes": 98,
+      "sha256": "59907462a8d5fd93406cdf4c7d1eb2f7b7a96664ae85c4ec202693d419cd019e",
+      "archived": "docs/history/evidence/home-2026-12-02/architecture-tests.txt"
+    },
+    {
+      "path": "test-results/home-2026-12-02/build.txt",
+      "bytes": 622,
+      "sha256": "e2cf6268b6e0d9d6e9664ad968338caf988edec01ba3d90b639647d302a9ac7e",
+      "archived": "docs/history/evidence/home-2026-12-02/build.txt"
+    },
+    {
+      "path": "test-results/home-2026-12-02/deployment-check.json",
+      "bytes": 307,
+      "sha256": "474441cbd50dccec3e493c39c315d7fa83bd4a86de794ace22c096b964ab3e68",
+      "archived": "docs/history/evidence/home-2026-12-02/deployment-check.json"
+    },
+    {
+      "path": "test-results/home-2026-12-02/docker-build.txt",
+      "bytes": 4528,
+      "sha256": "716b78f47dc7393a0f468ff73e8d5ae20bb1a9f52a6f03c522611bd966dc992a",
+      "archived": "docs/history/evidence/home-2026-12-02/docker-build.txt"
+    },
+    {
+      "path": "test-results/home-2026-12-02/format-check.txt",
+      "bytes": 175,
+      "sha256": "b011a10c3e8b5142b7125d65c71264f3aafcc35cc472a1351787b0b5ffbf1bd5",
+      "archived": "docs/history/evidence/home-2026-12-02/format-check.txt"
+    },
+    {
+      "path": "test-results/home-2026-12-02/format.txt",
+      "bytes": 1239,
+      "sha256": "ee1cf52281b357e49512e81fd6b8ff80da23b6de34ea730a00a20c9bca0fedcf",
+      "archived": "docs/history/evidence/home-2026-12-02/format.txt"
+    },
+    {
+      "path": "test-results/home-2026-12-02/frontend-tests.txt",
+      "bytes": 616,
+      "sha256": "a059f661f21655942b3f0d7db4ff75188954878490b1a8500d88aac3f8c85b7d",
+      "archived": "docs/history/evidence/home-2026-12-02/frontend-tests.txt"
+    },
+    {
+      "path": "test-results/home-2026-12-02/home-desktop.jpg",
+      "bytes": 105522,
+      "sha256": "aa4b0aa39bd3166b053d008944d674f9d8728f6074387b596af10ad7497fce24",
+      "archived": false
+    },
+    {
+      "path": "test-results/home-2026-12-02/home-mobile.jpg",
+      "bytes": 79902,
+      "sha256": "7217b30708f4a291f3f03d81964c849d62f842699e3f65a6ce2903aeec58832e",
+      "archived": false
+    },
+    {
+      "path": "test-results/home-2026-12-02/keyboard.json",
+      "bytes": 97,
+      "sha256": "88d72f1cb46859bdd1debb23af3ef9da4d7f0c6b1f329bee30ed5d734ed56276",
+      "archived": "docs/history/evidence/home-2026-12-02/keyboard.json"
+    },
+    {
+      "path": "test-results/home-2026-12-02/mobile-drop.jpg",
+      "bytes": 27202,
+      "sha256": "531f26e8d9f5c4084cebd76f2b89167bc945084c34345a7abcd4c5ff1f2d3e6a",
+      "archived": false
+    },
+    {
+      "path": "test-results/home-2026-12-02/mobile-jump-before.txt",
+      "bytes": 48663,
+      "sha256": "01885672df706aca0e9c092abe4820c5d5065df8b1da8a2f17c4ceb057d861b7",
+      "archived": "docs/history/evidence/home-2026-12-02/mobile-jump-before.txt"
+    },
+    {
+      "path": "test-results/home-2026-12-02/related-before.json",
+      "bytes": 4585,
+      "sha256": "f9fb56c45ebffd984590ee3eda5b19e0db05a9ca5491bc324eddd5cfb471de52",
+      "archived": "docs/history/evidence/home-2026-12-02/related-before.json"
+    },
+    {
+      "path": "test-results/home-2026-12-02/responsive-after.json",
+      "bytes": 33526,
+      "sha256": "215b66d1b78befa2011e51e9b6284db042cc4ec2de8b7e5e67850230e73f04ac",
+      "archived": "docs/history/evidence/home-2026-12-02/responsive-after.json"
+    },
+    {
+      "path": "test-results/home-2026-12-02/responsive-before.json",
+      "bytes": 20573,
+      "sha256": "bf82dc0544c5e44a14903535030594e46723270ff927b1abe8422a004bf72d2f",
+      "archived": "docs/history/evidence/home-2026-12-02/responsive-before.json"
+    },
+    {
+      "path": "test-results/home-2026-12-02/summary.json",
+      "bytes": 1317,
+      "sha256": "623c5bad6b9609cc9e766b96f28053f6a2a160b320f31eb0b32194985df6546e",
+      "archived": "docs/history/evidence/home-2026-12-02/summary.json"
+    },
+    {
+      "path": "test-results/home-2026-12-02/tests-after.txt",
+      "bytes": 47735,
+      "sha256": "59402f8b578a16cc16f6ec32e296c07c4309fbdd6913b0168e6f216af980b55b",
+      "archived": "docs/history/evidence/home-2026-12-02/tests-after.txt"
+    },
+    {
+      "path": "test-results/home-2026-12-02/tests-before.txt",
+      "bytes": 171592,
+      "sha256": "12df47279dd674d3dc970bf21c8a3cc952799566f07b92f9080edebe5514c36f",
+      "archived": "docs/history/evidence/home-2026-12-02/tests-before.txt"
+    },
+    {
+      "path": "test-results/integration-tests.txt",
+      "bytes": 99,
+      "sha256": "77733b9fb461f8dff524749736fcc66ddf5f0ea5127da40c7328614809aa3dc9",
+      "archived": "docs/history/evidence/integration-tests.txt"
+    },
+    {
+      "path": "test-results/long-document-review-2026-12-05/check.py",
+      "bytes": 4493,
+      "sha256": "db5ac9fff7886d95615625e0a89879e7f8bb6f6d0b8cf8157b3ccbc5ef5fb951",
+      "archived": "docs/history/evidence/long-document-review-2026-12-05/check.py"
+    },
+    {
+      "path": "test-results/long-document-review-2026-12-05/image-only-text.png",
+      "bytes": 6996,
+      "sha256": "587ccd4c5d1ce4de58c9d44993c906099c61244f59067e54bbcae52ce6e6108e",
+      "archived": false
+    },
+    {
+      "path": "test-results/long-document-review-2026-12-05/network-security-60-slides.pptx",
+      "bytes": 93602,
+      "sha256": "7ac711c6dcccb670f4e474f08229434c74d0041f930521436416ad43530b9eb5",
+      "archived": false
+    },
+    {
+      "path": "test-results/long-document-review-2026-12-05/output.txt",
+      "bytes": 728,
+      "sha256": "b82190bf41fc7aa1fdb1377ca3c3dc8fb0e38333a862518cd8e21b4bd4b13872",
+      "archived": "docs/history/evidence/long-document-review-2026-12-05/output.txt"
+    },
+    {
+      "path": "test-results/long-document-review-2026-12-05/result.json",
+      "bytes": 819,
+      "sha256": "3bbdfdcff53760fa80610fcc1d198ce0ec52cdfa51807ea3ec7d367d84423ece",
+      "archived": "docs/history/evidence/long-document-review-2026-12-05/result.json"
+    },
+    {
+      "path": "test-results/long-summary-2026-12-05/Reader-before.tsx",
+      "bytes": 13703,
+      "sha256": "90c6ac9f3383eeb21f040301190a8b430bbc8714ef8ec4fdc3cb0ca268714911",
+      "archived": false
+    },
+    {
+      "path": "test-results/long-summary-2026-12-05/backend-additional-before.txt",
+      "bytes": 3228,
+      "sha256": "b3f22fdb0ef71fd064ae58108058a78661182aeb0fcc7cae34e02c2f8fc9521b",
+      "archived": "docs/history/evidence/long-summary-2026-12-05/backend-additional-before.txt"
+    },
+    {
+      "path": "test-results/long-summary-2026-12-05/backend-after.txt",
+      "bytes": 99,
+      "sha256": "d79d74156087c60fdbba0738665735819eace08561df1620d0b254f9d34eadc8",
+      "archived": "docs/history/evidence/long-summary-2026-12-05/backend-after.txt"
+    },
+    {
+      "path": "test-results/long-summary-2026-12-05/backend-before.txt",
+      "bytes": 11347,
+      "sha256": "336854c8940625f5982dc008760e994d43016c5e6c5075c19b1c1d906e95b62e",
+      "archived": "docs/history/evidence/long-summary-2026-12-05/backend-before.txt"
+    },
+    {
+      "path": "test-results/long-summary-2026-12-05/backend-full.txt",
+      "bytes": 261,
+      "sha256": "e8c361693024cb7196eabf31f2116f366e43f4ba448bd86a28f37ff0cf789ea4",
+      "archived": "docs/history/evidence/long-summary-2026-12-05/backend-full.txt"
+    },
+    {
+      "path": "test-results/long-summary-2026-12-05/build.txt",
+      "bytes": 622,
+      "sha256": "c03e29182583a27953b12e01d65e57990a9a634a1e2ac0a7ed554fe6d3acc045",
+      "archived": "docs/history/evidence/long-summary-2026-12-05/build.txt"
+    },
+    {
+      "path": "test-results/long-summary-2026-12-05/deploy.txt",
+      "bytes": 650,
+      "sha256": "04075946549846249d4d8b6367cbd2c4cc2eae9ea649d6000e20d166730c3b0d",
+      "archived": "docs/history/evidence/long-summary-2026-12-05/deploy.txt"
+    },
+    {
+      "path": "test-results/long-summary-2026-12-05/deployment-output.txt",
+      "bytes": 306,
+      "sha256": "1101304b872c71a267b1cc861da25dcd4da7f17e34393d930892dd4ac60c8ace",
+      "archived": "docs/history/evidence/long-summary-2026-12-05/deployment-output.txt"
+    },
+    {
+      "path": "test-results/long-summary-2026-12-05/docker-build.txt",
+      "bytes": 8043,
+      "sha256": "cefb4cd509e7303009540c55f799fa6f8b885a376f97faa18f9165385c704cc1",
+      "archived": "docs/history/evidence/long-summary-2026-12-05/docker-build.txt"
+    },
+    {
+      "path": "test-results/long-summary-2026-12-05/format.txt",
+      "bytes": 190,
+      "sha256": "e971debf47aaf2e88ebeeddc73de9fdbdf1d4cfbdd733a7d5251e3ddcad61eec",
+      "archived": "docs/history/evidence/long-summary-2026-12-05/format.txt"
+    },
+    {
+      "path": "test-results/long-summary-2026-12-05/frontend-after.txt",
+      "bytes": 595,
+      "sha256": "67d6364a5c4762b77239b6d1cc560095ef347d09be70b1fa8128c8bc5a6e5b31",
+      "archived": "docs/history/evidence/long-summary-2026-12-05/frontend-after.txt"
+    },
+    {
+      "path": "test-results/long-summary-2026-12-05/frontend-before.txt",
+      "bytes": 1981,
+      "sha256": "a68fc3a608754df605cac3a52a7d4a1a769c5316d3d641292ce7b7116d7f4402",
+      "archived": "docs/history/evidence/long-summary-2026-12-05/frontend-before.txt"
+    },
+    {
+      "path": "test-results/long-summary-2026-12-05/frontend-full.txt",
+      "bytes": 949,
+      "sha256": "29e7216c8ba4ec63ef6adcf798a6824442b12c5f72f18f84f61904e23eeb9e47",
+      "archived": "docs/history/evidence/long-summary-2026-12-05/frontend-full.txt"
+    },
+    {
+      "path": "test-results/long-summary-2026-12-05/maintenance-before.py",
+      "bytes": 21825,
+      "sha256": "729cfaeaee2f1be4ddcaf01d47585dfdd9402ffc1bc04c87e85b06bf8a27926b",
+      "archived": "docs/history/evidence/long-summary-2026-12-05/maintenance-before.py"
+    },
+    {
+      "path": "test-results/long-summary-2026-12-05/preview-log.txt",
+      "bytes": 349,
+      "sha256": "faf33c33d034a0af02a7991da4682b9a61f45a9eaf52e661f4099e20ead5197a",
+      "archived": "docs/history/evidence/long-summary-2026-12-05/preview-log.txt"
+    },
+    {
+      "path": "test-results/long-summary-2026-12-05/preview.py",
+      "bytes": 2342,
+      "sha256": "8276bbc6adcea666485f0cc86cc6bb22510856a87dabe78b55b2f6c2abc2640b",
+      "archived": "docs/history/evidence/long-summary-2026-12-05/preview.py"
+    },
+    {
+      "path": "test-results/long-summary-2026-12-05/production-verification.json",
+      "bytes": 224,
+      "sha256": "70094f234ced75853ef184d145e05d171833a49385f2f9b2f0030eae725162d8",
+      "archived": false
+    },
+    {
+      "path": "test-results/long-summary-2026-12-05/rwd-actual.json",
+      "bytes": 2476,
+      "sha256": "efd17999c7e88cc6594b3e0829346c222bbcd6bb87ab1d7347fda111e4509afd",
+      "archived": "docs/history/evidence/long-summary-2026-12-05/rwd-actual.json"
+    },
+    {
+      "path": "test-results/long-summary-2026-12-05/rwd-states.json",
+      "bytes": 41458,
+      "sha256": "081a60149c569af465ae90e6be39504f787fc49ba973a27fcfb41f996ffbad36",
+      "archived": "docs/history/evidence/long-summary-2026-12-05/rwd-states.json"
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/blender-head.png",
+      "bytes": 251031,
+      "sha256": "99de1d51cbb44bdcc721d2bcc3917caaaab96e679393c3e0bde832091afda217",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/blender-inspect.log",
+      "bytes": 949,
+      "sha256": "b68bdbdd2695797d776d8c46f3cf0104542183b1da4fd7ed1c80aa16271b1871",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/blender-inspect.py",
+      "bytes": 816,
+      "sha256": "c8626ff2fe42b4951f0f786c7fb95214d3a3909bcace786ffb26b402470940e9",
+      "archived": "docs/history/evidence/mascot-2026-12-05/blender-inspect.py"
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/blender-inspection.json",
+      "bytes": 558,
+      "sha256": "48539bb071bb891e8ef9d5617aae9bef62573ba8507f55cd6579bd13eeb429b6",
+      "archived": "docs/history/evidence/mascot-2026-12-05/blender-inspection.json"
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/blender-render.log",
+      "bytes": 1486,
+      "sha256": "b27bf057814d25730ce38b99be3f6ad4c2a5919e2a2bf0b593aaf4e0b0b4dbf5",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/blender-rest.png",
+      "bytes": 250168,
+      "sha256": "3d42a07263c3a19b5f5377e08894f07b2118a43e745a192cfc266c58d0ca3548",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/blender-tail.png",
+      "bytes": 250228,
+      "sha256": "542b3464d6e6af135e5f9d30eab998debb00578eff607a63fd14b7217e442cfa",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/build.txt",
+      "bytes": 622,
+      "sha256": "73f8c8f0916b8dccebcaa6f30d401694f13880a08431d0dba8c7087b696851b8",
+      "archived": "docs/history/evidence/mascot-2026-12-05/build.txt"
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/format.txt",
+      "bytes": 190,
+      "sha256": "e971debf47aaf2e88ebeeddc73de9fdbdf1d4cfbdd733a7d5251e3ddcad61eec",
+      "archived": "docs/history/evidence/mascot-2026-12-05/format.txt"
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/frontend-after.txt",
+      "bytes": 1079,
+      "sha256": "27097e854921347f64754eb949dd6e9dab6c08927d19e7deea690cbd2c83623e",
+      "archived": "docs/history/evidence/mascot-2026-12-05/frontend-after.txt"
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/geometry-inspection.json",
+      "bytes": 297,
+      "sha256": "f1f3780436b66792a5146080972b8babd2c5f2827911256080472f64fdccf500",
+      "archived": "docs/history/evidence/mascot-2026-12-05/geometry-inspection.json"
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/home-dark-reduced-1440.png",
+      "bytes": 93646,
+      "sha256": "4f00e49910a8b63e83e4410059524de80dc2c2576c4076269f768ad2600f68d9",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/home-normal-1440.png",
+      "bytes": 92500,
+      "sha256": "1eacadb93ca3898c77bfcc9e1cc70ec2aee92c6626b29c36923a83aa507c459e",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/home-normal-390.png",
+      "bytes": 45530,
+      "sha256": "b03837e828804e43120e43fcc3920877a96b5c5b3ef76dfa8cdafee17fc45060",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/model-inspection.json",
+      "bytes": 1449,
+      "sha256": "26286c97b3cb5cf881027574b277102400563ace00762befffee9bd50f4ba5e1",
+      "archived": "docs/history/evidence/mascot-2026-12-05/model-inspection.json"
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/network-deployment.txt",
+      "bytes": 307,
+      "sha256": "474441cbd50dccec3e493c39c315d7fa83bd4a86de794ace22c096b964ab3e68",
+      "archived": "docs/history/evidence/mascot-2026-12-05/network-deployment.txt"
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/network-state-after.json",
+      "bytes": 519,
+      "sha256": "95b4680848dae2e009db63f077ceeecbf588a02d960358b7ceb2675c4a86b944",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/network-state-before.json",
+      "bytes": 519,
+      "sha256": "95b4680848dae2e009db63f077ceeecbf588a02d960358b7ceb2675c4a86b944",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/prepare-view.log",
+      "bytes": 653,
+      "sha256": "4420290cd3b74fe69dda2bd81e25437ab6be5b8dbeb86a48c8e15e87c51c5cf5",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/prepare-view.py",
+      "bytes": 878,
+      "sha256": "4a33fcc61842ed8249bf6415512e4bbe3aa947f1fbe7ecf9678d0f444ad0fd83",
+      "archived": "docs/history/evidence/mascot-2026-12-05/prepare-view.py"
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/render-errors.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "archived": "docs/history/evidence/mascot-2026-12-05/render-errors.json"
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/render-model.mjs",
+      "bytes": 1524,
+      "sha256": "5a7d554994ad19fc62dd750507f4b9199ba815c911d82b47206c0108aa10cec5",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/rig-after.log",
+      "bytes": 817,
+      "sha256": "9e521ed3925a06c56cad736d5059b890213aaf894e419457c5f5969bc754f91e",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/rig-before.log",
+      "bytes": 684,
+      "sha256": "7af9a5b1e72a8838d6af8a4a903b5acfce3df65b751ad2be944e5b933757d49a",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/rig-build.json",
+      "bytes": 509,
+      "sha256": "74cb5cf0545b67ef2bcc186797e9d066d7aa392b86bb1428b0cf516448a80756",
+      "archived": "docs/history/evidence/mascot-2026-12-05/rig-build.json"
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/rig-build.log",
+      "bytes": 1888,
+      "sha256": "e0feb562c7e0e0ab1331cb9a56cf1fff2c789adaacdafd0b2e8a261a6c9e754a",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/rig-head.png",
+      "bytes": 273221,
+      "sha256": "e3a3e0f255f3f6356d6b2fa5b27a072a4940d619217e5c98dd99cc14da25b9cb",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/rig-idle.png",
+      "bytes": 272985,
+      "sha256": "ffce9b65c7d5e329aa998fbfb84d7f9f0cf314ad08317800bce2d54d2b22187a",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/rig-rest.png",
+      "bytes": 273248,
+      "sha256": "6b1004c556c366663c6b1f8c7bb5bc3bd146c759012497dceb42d09c55008847",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/rig-tail.png",
+      "bytes": 274368,
+      "sha256": "b3c6c21204bc9510433efdb0b515793cf898c6ee61ceca0f86f1e910fb1c430f",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/rig-validation.json",
+      "bytes": 393,
+      "sha256": "b4ef4df42e6ebc696a977c127786076b5fd8074069516fb8ea66f687b553179d",
+      "archived": "docs/history/evidence/mascot-2026-12-05/rig-validation.json"
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/rig-viewer.png",
+      "bytes": 223196,
+      "sha256": "b4bdccfde9d5d071d456486f14d0737f508a342552e4c15a514b9e64784d8d57",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/rwd-results.json",
+      "bytes": 130602,
+      "sha256": "654680cb121c5fdf1740410ce78162dab9be354d08c454676c0d8f031be53ed7",
+      "archived": "docs/history/evidence/mascot-2026-12-05/rwd-results.json"
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/rwd-run.txt",
+      "bytes": 93,
+      "sha256": "da67e2e3b5fda52a443e080131800f1e74c8e5178d6cd7baa93f0bcadc4c4ecc",
+      "archived": "docs/history/evidence/mascot-2026-12-05/rwd-run.txt"
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/rwd.mjs",
+      "bytes": 5008,
+      "sha256": "47de2a7c9fb9b6fddb91ec43695811b2cadbf7f07bc5d22327eedd10c6fc7636",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/tdd-before.txt",
+      "bytes": 2040,
+      "sha256": "5b8eb7f7adeb7663b8ba4fbabec944d338e5e727c78544099cd5b39078c842a0",
+      "archived": "docs/history/evidence/mascot-2026-12-05/tdd-before.txt"
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/test-web-rig.mjs",
+      "bytes": 2597,
+      "sha256": "f69916ecac51772fe581e6488af633c692347af607d9833be538fe6b9e00f299",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/web-rig-run.txt",
+      "bytes": 28,
+      "sha256": "dc89462e786c9c7ef1ec54500bf4df31a0ced04342a994d22df2ee881a344aad",
+      "archived": "docs/history/evidence/mascot-2026-12-05/web-rig-run.txt"
+    },
+    {
+      "path": "test-results/mascot-2026-12-05/web-rig-validation.json",
+      "bytes": 1874,
+      "sha256": "b2fb5f13a2db58929c973d99d52f68ea4962604dba197e4d220eaae91215a3f1",
+      "archived": "docs/history/evidence/mascot-2026-12-05/web-rig-validation.json"
+    },
+    {
+      "path": "test-results/mascot-marker-guide-2026-12-05/marker-guide.html",
+      "bytes": 2044404,
+      "sha256": "af9056d1b6885ff5f520546d147d1a8d3e1a02f414ee2709a4db6d89fa0215ba",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-marker-guide-2026-12-05/marker-guide.png",
+      "bytes": 770204,
+      "sha256": "74315e95f0139fcb744d81cfa689c768aa5b2e739149cb459b760d48924ff282",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-marker-guide-2026-12-05/marker-guide.svg",
+      "bytes": 2044238,
+      "sha256": "491ab7ca4b513b1cdee3bb8f255aaa8a6b9834834929c03cbeb5e8f1f72399b7",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-marker-guide-2026-12-05/render.mjs",
+      "bytes": 740,
+      "sha256": "dae692c7f6bb30a52ba7907f9940d8561f5b23dece2f062db40104ac6a752b86",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/articulation-validation.json",
+      "bytes": 528,
+      "sha256": "8c2b5a5720692b8564504457ad1471f2788ab24863bb40e6f5f52cb013106d8f",
+      "archived": "docs/history/evidence/mascot-motion-2026-12-05/articulation-validation.json"
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/blender-after.log",
+      "bytes": 744,
+      "sha256": "a10791533d962c03d7232d504f08552f6d7a0a9bdd8851360530b15143c56b1a",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/blender-before.log",
+      "bytes": 699,
+      "sha256": "cb5ce7160df6fb77a275c359455f71af9e290e9e21c8b1a38b3a4377cffb6494",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/blender-build.log",
+      "bytes": 2572,
+      "sha256": "1bbbafab0675aed1deeb223f5f6f5eab8b637f52864f5fb4a4654b0d565a200c",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/blender-validation.txt",
+      "bytes": 953,
+      "sha256": "f615d6dbd635f849253c050cc44b0374dacceef19d3cc394d99b0b6f8eed4a8c",
+      "archived": "docs/history/evidence/mascot-motion-2026-12-05/blender-validation.txt"
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/build-articulated.json",
+      "bytes": 545,
+      "sha256": "2ac9a2e4e11bdbf9daf06a67bc9a1dc7ecfc647e8909e30743df40903ed327ee",
+      "archived": "docs/history/evidence/mascot-motion-2026-12-05/build-articulated.json"
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/cut-diagnostic.txt",
+      "bytes": 510,
+      "sha256": "5cbd7c5a0f0968bfb5602b8e6abaacd630428536ca33e16e971badfccb92aaff",
+      "archived": "docs/history/evidence/mascot-motion-2026-12-05/cut-diagnostic.txt"
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/diagnostic-bisect.png",
+      "bytes": 249951,
+      "sha256": "7105f057dbe426b7c893bda097cac369644aac1eadd88680eb58db8100036846",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/diagnostic-extract.png",
+      "bytes": 253539,
+      "sha256": "18e5eb24faa29f04506b9447f282a921be8b9979df44b523991ffa602d1af091",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/diagnostic-solid.png",
+      "bytes": 274738,
+      "sha256": "4ded69c3faeb63d98cfa4a6d2760c0aa60546c96dc3b06f0069083fd6bbbb2c0",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/foot-after.json",
+      "bytes": 926,
+      "sha256": "1daef253ac15bb49d527c1b8ff555ac9e58d6e4f2936ff96bb763ea81fb099ed",
+      "archived": "docs/history/evidence/mascot-motion-2026-12-05/foot-after.json"
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/foot-after.txt",
+      "bytes": 674,
+      "sha256": "b2d4c5ee1642d4c9ce9edc613c5888bf9cb24254e4cd127d4a3e851cc380129e",
+      "archived": "docs/history/evidence/mascot-motion-2026-12-05/foot-after.txt"
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/foot-before.json",
+      "bytes": 887,
+      "sha256": "8997e6bb545bbc9d206f55e643de3cd821feba34c47d6779c0ffcf2894427407",
+      "archived": "docs/history/evidence/mascot-motion-2026-12-05/foot-before.json"
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/foot-before.txt",
+      "bytes": 635,
+      "sha256": "06aed53665d92ddd0fb659723b3b977dce28e1a65106823b1d57fba3cb797677",
+      "archived": "docs/history/evidence/mascot-motion-2026-12-05/foot-before.txt"
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/foot-contact-1440.png",
+      "bytes": 92500,
+      "sha256": "1eacadb93ca3898c77bfcc9e1cc70ec2aee92c6626b29c36923a83aa507c459e",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/foot-contact-390.png",
+      "bytes": 45530,
+      "sha256": "b03837e828804e43120e43fcc3920877a96b5c5b3ef76dfa8cdafee17fc45060",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/foot-contact.mjs",
+      "bytes": 1679,
+      "sha256": "66ec7e40c941c279d35282792fc833bc1e3c2de9065036ab096c22685bae396b",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/frontend-build.txt",
+      "bytes": 622,
+      "sha256": "d960c459d37675521f3076b53c6f9f36386ea63a753cf5c520e3974998bcb016",
+      "archived": "docs/history/evidence/mascot-motion-2026-12-05/frontend-build.txt"
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/frontend-tests.txt",
+      "bytes": 1132,
+      "sha256": "d2c4669aa40c82bbb410e0d9ab20837f3ccdb1f91a09f6888307bc2e248cda66",
+      "archived": "docs/history/evidence/mascot-motion-2026-12-05/frontend-tests.txt"
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/home-rwd.txt",
+      "bytes": 93,
+      "sha256": "da67e2e3b5fda52a443e080131800f1e74c8e5178d6cd7baa93f0bcadc4c4ecc",
+      "archived": "docs/history/evidence/mascot-motion-2026-12-05/home-rwd.txt"
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/motion-after.txt",
+      "bytes": 389,
+      "sha256": "10e35e6e4cdc28545493c0597d732344379e63fd5cd1563dcad8982f9dc1528a",
+      "archived": "docs/history/evidence/mascot-motion-2026-12-05/motion-after.txt"
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/motion-before.txt",
+      "bytes": 1327,
+      "sha256": "e4eef9f3de630bf1c8f360dba4656c8d3faa284d42e0ede4177a85cd3a695323",
+      "archived": "docs/history/evidence/mascot-motion-2026-12-05/motion-before.txt"
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/parts-arms.png",
+      "bytes": 265323,
+      "sha256": "c9f0e8cdd4820edcadb6ad3ca8dc9c348314a27961d7bb18ca5bc461fcd6087b",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/parts-eyes.png",
+      "bytes": 265564,
+      "sha256": "bb033c507dd5b886eda37c3736efa9d694cf9fe581cd6756a99ae6b7e5011b18",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/parts-jaw.png",
+      "bytes": 268490,
+      "sha256": "db92dedeff8b3ee3c86958148ba40444800761b1dadaa68462bf2fffa309b2a4",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/parts-rest.png",
+      "bytes": 264576,
+      "sha256": "1901fe0eb941350e8a4ee18ff564230c64e88cb68fe871345dd370bb9816335d",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/parts-spin.png",
+      "bytes": 259956,
+      "sha256": "675cd1da903fc8c04150d4a190d90dbd17c3e8edf8e7dc03ac7d8e0740f9ab12",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/parts-tongue.png",
+      "bytes": 270072,
+      "sha256": "d08b957dcf565787234c2b60f4b1b12a188980d4b78c06451ffa9d60a16d354d",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/render-parts.log",
+      "bytes": 1093,
+      "sha256": "9bd1eb50038eec74f2a7ab134d2ac4c072c71cd5b3fdb94ae3c95435ce760aa4",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/render-parts.py",
+      "bytes": 1191,
+      "sha256": "0431966dace7dd093beb21f49fb625a351e0d87852d2f3869e8fc3359fffd2be",
+      "archived": "docs/history/evidence/mascot-motion-2026-12-05/render-parts.py"
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/review-typecheck.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archived": "docs/history/evidence/mascot-motion-2026-12-05/review-typecheck.txt"
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/rig-arms.png",
+      "bytes": 261189,
+      "sha256": "7b27178f0f42b2d19d96d9c36315ccb3501bdeabb65447684fc4a1c9533e325f",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/rig-eyes.png",
+      "bytes": 262830,
+      "sha256": "ed76147993c187fd09e81958ebf69f749526fb5a11eaf61df77fd336fd7b964b",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/rig-jaw.png",
+      "bytes": 256047,
+      "sha256": "4146a80e651fbb5675c773642b52b62785e363e9cd5da36d5a1008d26b28a506",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/rig-rest.png",
+      "bytes": 262144,
+      "sha256": "4afbbfa90588e1891836893c6684cab41e387570feb9fdc224ab72d5d11d76c1",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/rig-spin.png",
+      "bytes": 254063,
+      "sha256": "c0d91047509fe2ea7d8e79431ee171889840d24b030a9847e3369e9294bd65a0",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/rig-tongue.png",
+      "bytes": 254795,
+      "sha256": "1b9b5218b69a08fb613fc40f717e2f3ff24d8d45c47344e1bec030b28d1cd31b",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/rig-viewer.png",
+      "bytes": 219801,
+      "sha256": "8c2c9e42c69aa24c17f19b04f9266fe24923488ff3318dc3fae15af517ea8ea1",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/test-web-articulation.mjs",
+      "bytes": 5038,
+      "sha256": "0c887069beafc6e0d578f1f413aad569605ea40b5d3180fdd58c7a0349692c17",
+      "archived": false
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/web-after.txt",
+      "bytes": 29,
+      "sha256": "cff9d8f7de8bc9c9450504dcbbcf62a48d04b86517216762ff9b1a98de305abb",
+      "archived": "docs/history/evidence/mascot-motion-2026-12-05/web-after.txt"
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/web-articulation-validation.json",
+      "bytes": 5631,
+      "sha256": "a1fa167102dd72f1449647e135a807b8c120d16bfec8a387000f9acac9e4138d",
+      "archived": "docs/history/evidence/mascot-motion-2026-12-05/web-articulation-validation.json"
+    },
+    {
+      "path": "test-results/mascot-motion-2026-12-05/web-before.txt",
+      "bytes": 497,
+      "sha256": "3a3371c9fd4fc10fdd535544716ed506e136ec485f06b88741d6b53e13f374d7",
+      "archived": "docs/history/evidence/mascot-motion-2026-12-05/web-before.txt"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/analyze-iris-circle.py",
+      "bytes": 4666,
+      "sha256": "e4d0dbead59d76e727263e65a7553410f935d2c77c586ba7a66fae14a9b313b1",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/analyze-iris-circle.py"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/bind-tail-skin.py",
+      "bytes": 7793,
+      "sha256": "37d5a97e8caddccfbaa496fb63c427d60c5e7be90d2a70a82789eac3c03093e6",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/bind-tail-skin.py"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/blender-inspection.json",
+      "bytes": 9352,
+      "sha256": "2e6ef58ba82a04ce6e9299ed852fb1ecf15b69b102490511f5e99f27d3f9645e",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/blender-inspection.json"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/build-eye-source-and-bones.py",
+      "bytes": 11627,
+      "sha256": "9d48796829885a8f7043db55c8e61fb3cccade4a883e323687facbcd6aec21a2",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/build-eye-source-and-bones.py"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/build-spherical-eyes.py",
+      "bytes": 6329,
+      "sha256": "4bffac87aea74d5380b4ec20462fd6f1542b74469b8da4936498fbf7e74c1738",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/build-spherical-eyes.py"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/check-import-settings.py",
+      "bytes": 1014,
+      "sha256": "1908bc9d609b13c0a6f674d3c33ab9e2d27534655458b8832db82e67ec31e5ad",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/check-import-settings.py"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/closed-eye-neutral.png",
+      "bytes": 788587,
+      "sha256": "9741cc800385b52066806f130fc534e3ded68b5e58c72a14e190b82f86bb8914",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/closed-eye-oblique.png",
+      "bytes": 760263,
+      "sha256": "81c2a3da1d0c74cb65f22e3c16c233e4a238d29ecdcebe81636ff96fc524c962",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/closed-eye-pitch-15.png",
+      "bytes": 785813,
+      "sha256": "434096e9227c8c3ee4014e906314d6a37100c236c0e55ba0fb432f6fe1154c6d",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/closed-eye-pitch15.png",
+      "bytes": 782626,
+      "sha256": "0f5ec503bab6edca92801783e78678600590538c27d554b065c021a320b447cd",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/closed-eye-yaw-25.png",
+      "bytes": 776454,
+      "sha256": "50dfd24515f1a8ef959626858bb48dd5d0022f4ee16714569bef2d2e23fbd944",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/closed-eye-yaw25.png",
+      "bytes": 777069,
+      "sha256": "34cb0b4118322c75d8c14a4b736f091160341cf888cf7e0d58b9874ef837b44c",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/compare-manual-weights.py",
+      "bytes": 2292,
+      "sha256": "45c48fb071e42031f7908204f0df0a18f30396f258d0c153456a1e3576e996a6",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/compare-manual-weights.py"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/comparison.html",
+      "bytes": 992997,
+      "sha256": "b3e3b35daa03713215ee2fc25d4250116eada9478e96201082aae46e49469e28",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/comparison.png",
+      "bytes": 147524,
+      "sha256": "844df7bb1ae015d24714c4e7a8cd9fffb97cff6bbe253b225a3319307cfe597e",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/eye-control-validation.json",
+      "bytes": 2729,
+      "sha256": "0e5391aee4e40e4a5688569fe65f68e427b1d97e9b252f0262675f23c22f1ad7",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/eye-control-validation.json"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/eye-l-continuous.png",
+      "bytes": 797899,
+      "sha256": "55cd1fde1e710a27e95b84453ad622dd526dcead86759beceb99ee9bb1c2157d",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/eye-l-full-round-iris.png",
+      "bytes": 602750,
+      "sha256": "10ddaabe827ce6b5762cf44a47011d4d1bdd870409684cb6cd75587896c3ca34",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/eye-look-neutral.png",
+      "bytes": 880466,
+      "sha256": "73824a4343c0c398284b7be3a2051ef40e2c75dfb9a37e41cd77a567a8fbed3d",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/eye-look-pitch5.png",
+      "bytes": 879839,
+      "sha256": "aa6f76c6603bb5ee7a5ed2b10b9f10424136c8b3542f7302c26ee74fba607d2a",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/eye-look-yaw6.png",
+      "bytes": 880292,
+      "sha256": "7dbec18c39d949522e94b85479b33ba4faff00085389ba481b0e83b21584253d",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/eye-r-continuous.png",
+      "bytes": 791381,
+      "sha256": "b84b6e15a4268e4e5833ba840962ecfe022ac294d46d59b29fb015af76cde845",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/eye-r-full-round-iris.png",
+      "bytes": 570990,
+      "sha256": "5f1e4c000e1166d35be10f6ae80dfbbe2c61ff7465f42838d96f7ae40ba8ff0c",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/eye-raw-island-inspection.json",
+      "bytes": 10689,
+      "sha256": "f46f3f4836c564dee60dacc12b9172235bd8c300cda44459a73bc101898ce365",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/eye-raw-island-inspection.json"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/eye-surface-fit.json",
+      "bytes": 1132,
+      "sha256": "816ba5d638ca4d22023b3302bb0d86706f75036dcebf2587820d3fc839135f1e",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/eye-surface-fit.json"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/eye-surface-samples.npz",
+      "bytes": 1425193,
+      "sha256": "2887d8252156bb9db1ed3dcb2c610b407281957d5ab941976999daa860ff9853",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/eye-topology-inspection.json",
+      "bytes": 609,
+      "sha256": "6fef65f88460560dcf476f544969847980f0a809d09a478ccdcf0497edf84a74",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/eye-topology-inspection.json"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/eyeball-shell-validation.json",
+      "bytes": 2239,
+      "sha256": "d840fa92934071a894fdeab8312ac7ae950d9d0aadda54e15568cd8bed37e293",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/eyeball-shell-validation.json"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/gecko-manual-02-import-fixed.blend",
+      "bytes": 37966775,
+      "sha256": "02e755eca25219f0bf8189c6c8436010c85345a148a825ef2adb790c89acda43",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/gecko-manual-04-local-weights-review.blend",
+      "bytes": 37987330,
+      "sha256": "8f7d3a27c8015705b63ef8e8848476d17bc66403821b5bd3ba04de287344d92d",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/gecko-manual-04-shared-weights-review.blend",
+      "bytes": 37980695,
+      "sha256": "02c1176bcf43783365d411e943f9e1369e8fdd97ffc25056fde359c35144c45a",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/gecko-manual-05-knee-refine-review.blend",
+      "bytes": 37984182,
+      "sha256": "11c669f1873bd5f01b831a4db531a17e8d892bc670a8c4e5b503aab028ebec43",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/gecko-manual-08-tail-structure-fixed.blend",
+      "bytes": 37983026,
+      "sha256": "ed0fcebb7054b4b23b017bdf7dda9f99b1ebae44b199dee8857297ce743c8281",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/gecko-manual-09-tail-skin-initial-review.blend",
+      "bytes": 37993930,
+      "sha256": "f8130d3a77c266deee0b9fd453b0f08e39f7520cd3fd980f0c577f1dbc7dcded",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/gecko-manual-09-tail-skin-review.blend",
+      "bytes": 38000181,
+      "sha256": "a15db64fe375bb39dfa8e0ef31e9f44d9f54f152587b4cd0ae8b7f13a7001a74",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/gecko-manual-10-eye-controls-review.blend",
+      "bytes": 37997743,
+      "sha256": "29f949ca039f85dd1790eec05a64bb8c151f038d7e702003edd7361b1c12b0cc",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/gecko-manual-10-eye-controls-review.blend1",
+      "bytes": 37997733,
+      "sha256": "f3dda80296c5594db7e1ab50c84ba7a5d711153fe12bb506e3f152dbe4ea1a8c",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/gecko-manual-13-eyeball-shells-review.blend",
+      "bytes": 38153228,
+      "sha256": "fb3480021cfff8e949ca070bf3b045ea359f7e304ae882c21f4c4269a960a5bf",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/gecko-manual-13-eyeball-spheres-review.blend",
+      "bytes": 39647078,
+      "sha256": "375cc5e54c0e171952acf356499cccc000df0d93f349e220bd987ed21ee068db",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/gecko-manual-13-eyeball-spheres-review.blend1",
+      "bytes": 39644627,
+      "sha256": "8b001f91c564b014bb4b741470e01ee2a0c76ab1c474862933e8d594b78f1446",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/gecko-manual-14-round-iris-review.blend",
+      "bytes": 40688013,
+      "sha256": "1c9f24a36046a1d4984517f5019440c5d5f3cfe8c527423a8638f6865904f949",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/gecko-manual-14-round-iris-review.blend1",
+      "bytes": 40858538,
+      "sha256": "113fba305716012e3a2dbacd09fb21f9ec11ddbad11cb4e87f17e8e42e7a0def",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/gecko-manual-15-mouth-tongue-review.blend",
+      "bytes": 39363406,
+      "sha256": "7910898a0f12801059455739f62f508d77686b38b10ed954192bda0604191431",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/gecko-manual-15-mouth-tongue-review.blend1",
+      "bytes": 39363404,
+      "sha256": "c04f735b9361c2d20c793f48e6fba8ced88b276e3594fc84432fe2eecb05ff6f",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/glb-inspection.json",
+      "bytes": 2032,
+      "sha256": "50cea41a3b99a112d3fdf106c48d182b715f13596d274e7f2971e6428f5dc529",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/glb-inspection.json"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/inspect.log",
+      "bytes": 5575,
+      "sha256": "c3fa9dc8e259d54f087c8a23ca508e58b01378f3e3fcda20ed96b9fe05b38ff9",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/inspect.py",
+      "bytes": 1330,
+      "sha256": "3f4c04d7fde7e28de66e3da6de8fc8aa0706022e08c04dc75149fed52d72521e",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/inspect.py"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/inspection.blend",
+      "bytes": 37970431,
+      "sha256": "bc86b786d16d2a4fd5914c9ae5430f719cab3cb201e761103f933602369f2c52",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/iris-circle-analysis.json",
+      "bytes": 1311,
+      "sha256": "143e890eb006f59aed81214e9564850cf6ac3e09aebbbe2339f5dbeaed7e215e",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/iris-circle-analysis.json"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/knee-04-60-close.png",
+      "bytes": 764375,
+      "sha256": "bdaa9e4ca737e4c455ac20c53b04aaf2db64e322ead0af743ac2b53c8a0e253c",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/knee-05-60-close.png",
+      "bytes": 763181,
+      "sha256": "d161d95adf813d7635207841902edc649d1589d7f1f6f3066da823802697ea57",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/knee-local-smooth-close.png",
+      "bytes": 760360,
+      "sha256": "105037c5b67228ecf6a15d382143f8a4559108a770198427e247eccd903cc836",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/knee-manual-blur-close.png",
+      "bytes": 759404,
+      "sha256": "da69307a5c3f90cc28b23f6459876ee60daf46c95c21ad0db20f4c276e44976e",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/knee-review.json",
+      "bytes": 128,
+      "sha256": "052c38d444bc4fa60c3750e316f29f74de7017819d62817cb0707ba299eda204",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/knee-review.json"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/knee-shared-smooth-close.png",
+      "bytes": 757566,
+      "sha256": "3d2d4ed3b6b68ad2ebd481a62698cd2646608408ce82878c99ea637fddcc094f",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/knee60-weight-candidate-review.json",
+      "bytes": 279,
+      "sha256": "fcc83bcef14c649013d94158f8b840c38ce7f4be22f14bbef48c8aa5c9068fce",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/knee60-weight-candidate-review.json"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/knee60-weight-validation.json",
+      "bytes": 697,
+      "sha256": "5a1334b2abeb5f0d9a88add7b6f149d3e858808fa48c9d73e0df1fe34f877673",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/knee60-weight-validation.json"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/local-weight-candidate-review.json",
+      "bytes": 354,
+      "sha256": "41a2b74e0ec785d898d384e9bc09bfd233f8d20b4b3e7ef2ead3a6df4c4792e5",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/local-weight-candidate-review.json"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/manual-knee-weight-compare.npz",
+      "bytes": 4261699,
+      "sha256": "a7af3bc0c5ac0db29f450b3c1477762d127fd0680f20b66d0e42a594ee4a2a9d",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/manual-knee-weight-review.json",
+      "bytes": 2654,
+      "sha256": "e0495fef3f6ac74dd787fd8a3dc57c3d9344a5950d71885f36d8ac9b361ba735",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/manual-knee-weight-review.json"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/manual-tail-chain-plan.json",
+      "bytes": 2282,
+      "sha256": "dc57f5c14d493f28972bffafa7b692df94572b7658f51211063bc3123ee3ad31",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/manual-tail-chain-plan.json"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/mouth-cut-plan.json",
+      "bytes": 560,
+      "sha256": "f3682262fe896314947367e0581190c341f8734559687ae616feab1e912e1c6d",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/mouth-cut-plan.json"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/mouth-path-front.png",
+      "bytes": 818541,
+      "sha256": "f4adfd0a5fe4d95a9327ae84ffef7fc5f87654b8145c8fa5dfc9c12ee47c6e0c",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/mouth-path-oblique.png",
+      "bytes": 773890,
+      "sha256": "ed301adc175f9c68ae84ae5cafaff58bcea852d583dab97bbd74d9262ded86d4",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/mouth-structure-inspection.json",
+      "bytes": 20056,
+      "sha256": "847f30661a2a9234b378cce778c334ef7227fe9457f0a36765e0224e25702856",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/mouth-structure-inspection.json"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/mouth-tongue-closed-front.png",
+      "bytes": 1080643,
+      "sha256": "d1be53f21a5615628da9b1d80f6bb05df2cc75cbd8fd9c60fc9e1fe5b71701ec",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/mouth-tongue-open-front.png",
+      "bytes": 1117524,
+      "sha256": "0a9090c1c1c638ccb164e85b6f79798207c69034e1348c73aadd499148e815dc",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/mouth-tongue-open-oblique.png",
+      "bytes": 1088529,
+      "sha256": "0a186cf2509dcec171e17137875db86ee805e59e87af22f40b6b053ad1ada73f",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/mouth-tongue-tongue-side.png",
+      "bytes": 855231,
+      "sha256": "b5604e14bb7f196eb93539abd5df34fd8532bea11f6f522bbb7570c8d2f85bfc",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/mouth-tongue-validation.json",
+      "bytes": 1216,
+      "sha256": "3a3367f628fe91dbbd47e9d9e3b63090cc9b4d7d315fe576b0ebaf8564cf8f91",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/mouth-tongue-validation.json"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/raw-surface-components.npz",
+      "bytes": 1301671,
+      "sha256": "ad296d31aaa842acab2b4ba64168b3832f728fd42768fe2d62a29841a7b80ad7",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/rear-knee45-clay.png",
+      "bytes": 494975,
+      "sha256": "1ab0680a331d3367111659b0dc52430a52e7ad379ee9d46fc78df509da3cb88e",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/rear-knee45-textured.png",
+      "bytes": 637138,
+      "sha256": "2f552694de952ab619dc9730b153a7b2f5dfbcff2ac758358a8b40361c996984",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/rear-rest-clay.png",
+      "bytes": 489703,
+      "sha256": "837af6fca0a2c3337be39f486c7c7341af8fab6ca62e8ff4258183b416d4240f",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/rear-rest-textured.png",
+      "bytes": 630934,
+      "sha256": "9ee0562a4619adc3ad363a300ef99d8fe430b3b720ae6bd4668b3bb7a4491ae2",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/render-comparison.mjs",
+      "bytes": 735,
+      "sha256": "0a6f5fc80d269aaf51ff4c2f97099054946d9eb50cc3c5d6cefbc136935b9e7d",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/render-inspection.json",
+      "bytes": 5716,
+      "sha256": "fdb041226557335d7775db31896793ef3476a60301e3dbcbd4759a605b706d65",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/render-inspection.json"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/render-review.py",
+      "bytes": 3649,
+      "sha256": "195d08f17d6fe0750b1dbd2e79748d6f909535ac5f543994370804549cbd2127",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/render-review.py"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/render.log",
+      "bytes": 5153,
+      "sha256": "2af90acb9eb9f11178ab0efd1d426e32f113416a2f1c7a5ebebd72b3968b6766",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/repair-tail-structure.py",
+      "bytes": 7286,
+      "sha256": "555a7ebefdacbfa0621d4f50d7a49659737334a20438bb496d11765e7c588bad",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/repair-tail-structure.py"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/rest.png",
+      "bytes": 247485,
+      "sha256": "050a9f070a0b6b4f14e5cd43ca7a626b462c008ef35f9d6db7cea2d42031522c",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/restore-round-irises.py",
+      "bytes": 7324,
+      "sha256": "2fe4279bef2797ab38d38b6a0450213b7665ff4623c52d0ee84b17036bd6e654",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/restore-round-irises.py"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/review-knee-deformation.py",
+      "bytes": 2810,
+      "sha256": "a1c5b807c7a5af8c2b711175698292051d59fe9e07216ba65ca779bbfe4306a5",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/review-knee-deformation.py"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/review-knee60-weights.py",
+      "bytes": 4652,
+      "sha256": "eb23a8f3efc22df4ee8c7d9708dd1579150ef1ce7eaf305c592953369191d057",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/review-knee60-weights.py"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/review-shared-weights.py",
+      "bytes": 4268,
+      "sha256": "27d3a3db67b1e986932ac96e10c6e7443572d1b93cbc6141438529d253994319",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/review-shared-weights.py"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/review.json",
+      "bytes": 1177,
+      "sha256": "4ed34382ea5f2b135b4983687ec38ce9f6e4e4d07baf1525cbe482d1e29f6d40",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/review.json"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/round-iris-isolated-L.png",
+      "bytes": 574418,
+      "sha256": "108a310993e59c3603fdca2c0532a8695626bc058d1d82f83c4cff2569330cab",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/round-iris-isolated-R.png",
+      "bytes": 563809,
+      "sha256": "aaa201bf4a64b96e7f0c1e81fde6d981cbfdda3799d57b8978c2da7845b9ec17",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/round-iris-isolated-pair-pitch-15.png",
+      "bytes": 571649,
+      "sha256": "304296bad5fd71da2698978e8b8207530787a6100b0aa8be38f08bf53e0d863b",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/round-iris-isolated-pair-yaw25.png",
+      "bytes": 569756,
+      "sha256": "72b1a5981da90edf39b3d7256b02e423460f6171298561f4651e6a41a16eca9b",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/round-iris-isolated-pair.png",
+      "bytes": 572121,
+      "sha256": "973428f15b1e90116eb22043f7a2acb4fe4c398d4694935b4c8ab7a7c9b4e3cd",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/round-iris-neutral.png",
+      "bytes": 784024,
+      "sha256": "287fcfc6208a2c99cab16ba6333bb1890d767a8950d4e7322aa36ac1a740c98f",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/round-iris-oblique.png",
+      "bytes": 754682,
+      "sha256": "e44a9edb47b547eb2bbd4366bc5fb417c2e6d837259e9f167fe1af5aba28e960",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/round-iris-pitch-15.png",
+      "bytes": 785197,
+      "sha256": "78aa7e705dafa17592ff7b732d378df641f3cf63d565ad45af6eb8bbdb0f8b65",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/round-iris-pitch15.png",
+      "bytes": 778850,
+      "sha256": "c632853e479ae11c56ec98b986d9c3c226ac1a0ea32d197849da871924e3309e",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/round-iris-restoration-notes.md",
+      "bytes": 2197,
+      "sha256": "14dd9ff0c5084f0200be80001e7158d8cc0f34a17694af069200a9c80234aec0",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/round-iris-restoration-notes.md"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/round-iris-restoration-validation.json",
+      "bytes": 6415,
+      "sha256": "dd89026945a0990e69b69c8b633bdc8da0946b841d0e14fb6f3359f08dc0e15d",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/round-iris-restoration-validation.json"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/round-iris-yaw-25.png",
+      "bytes": 778307,
+      "sha256": "e8fc8462cba8c4faf891a07432a53eb225f9fc3b9366674cf956e5cd6512d8db",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/round-iris-yaw25.png",
+      "bytes": 782528,
+      "sha256": "7c27bfc58005b958364354bf0163277e66def6f0fbf88f1d6b5defdfe2a9be52",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/running-0.png",
+      "bytes": 248039,
+      "sha256": "083cc53fc9ed1033c469745ed57018ebf77c734ca7cae67220201cf3ba16e503",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/running-12.png",
+      "bytes": 247021,
+      "sha256": "787b4b6dd0bb75d67b0b06e593e0d63cb40f4634078d2813e99c3dab04ff139d",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/running-4.png",
+      "bytes": 241901,
+      "sha256": "ec8c0082833d25cfa789e2330bc7ee14d5ac7c67728725039aac7c7a4de612c2",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/running-8.png",
+      "bytes": 246665,
+      "sha256": "98ecec1e0e83fea644a50ffc82d94ab7bfa25da74d013aecba3bd73a6deb67cb",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/separated-eye-inspection.json",
+      "bytes": 4414,
+      "sha256": "ea6f0790ca209cf09c160b96f9d5fac0f730e85418034159f29e7eb45a187f7d",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/separated-eye-inspection.json"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/separated-eye-trial-0.png",
+      "bytes": 830428,
+      "sha256": "23002065c8f40d6b88c5934d9b346a69244fcae2e427bd4e2ba0e7bee1c71121",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/separated-eye-trial-25.png",
+      "bytes": 824587,
+      "sha256": "4c9b6ae4ced0a8e8e0113f5718f2d26cdc632beeec991ef24a0ed2142330daf2",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/shared-weight-candidate-review.json",
+      "bytes": 595,
+      "sha256": "25c3e6932a664991fca8922d0b22087e273e104cc09b9ab00c9e77329f0ef66b",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/shared-weight-candidate-review.json"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/shared-weight-validation.json",
+      "bytes": 698,
+      "sha256": "736bbc870ab0ac43a8e6d5f4943adb3f862aa6d7347a5970496312a0290ed7e2",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/shared-weight-validation.json"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/sphere-eye-neutral.png",
+      "bytes": 788455,
+      "sha256": "f3fc568ac7052b631f0583c4a39f3dd9dac7bfcc4c093533ff8b5cd55063ccb7",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/sphere-eye-oblique.png",
+      "bytes": 759142,
+      "sha256": "1f8b526c7d7a5927f946028f1a84d228661ca02431e443b58b7c6cb0c218af32",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/sphere-eye-pitch-15.png",
+      "bytes": 784782,
+      "sha256": "ffff7c0d24a51239c152949087d661307faa929f14185858e76c23e63c728fbc",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/sphere-eye-pitch15.png",
+      "bytes": 782603,
+      "sha256": "660f7c6eab872d33c7ee8ca23a88ba238a04990b3f2da5630be7a3c88a18cbfd",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/sphere-eye-yaw-25.png",
+      "bytes": 775876,
+      "sha256": "f0de4aea44c2ddb432c16075c628ad139918e916f628713d7744947e5a7045ff",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/sphere-eye-yaw25.png",
+      "bytes": 776400,
+      "sha256": "7e5f20e401f9e740c99eeb8a29688a6be38cfe605278a1f3fd393c83fc37e795",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/spherical-eye-review-notes.md",
+      "bytes": 2248,
+      "sha256": "0e270137a79afd1f99302328ef8d98d301c9fa79c796289ddb547e5168cb6544",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/spherical-eye-review-notes.md"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/spherical-eye-validation.json",
+      "bytes": 4642,
+      "sha256": "0874b2c47f68ba661b60be1de15cd8e9d09656f3219c1a3872094d61be300b9c",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/spherical-eye-validation.json"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/surface-components.npz",
+      "bytes": 1340783,
+      "sha256": "4370e681af5ee2c2286789ef749339b26e24018ffbc08ef59c1693a4e761d0ba",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/tail-skin-binding-notes.md",
+      "bytes": 1399,
+      "sha256": "10228ff36fbbe6b4e52764eeaeaeaf1494a20a5c3050392e527b73b857e623e7",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/tail-skin-binding-notes.md"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/tail-skin-binding-validation.json",
+      "bytes": 1443,
+      "sha256": "3f3b3ed8318af97ee0d5928794da634cabadbb309edc0e3dd25f0cbd425a457c",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/tail-skin-binding-validation.json"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/tail-skin-middle8.png",
+      "bytes": 513247,
+      "sha256": "05cd6e14e771de9a0d4389126653122a80780d835780d0e094f3f98a24939eea",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/tail-skin-neutral.png",
+      "bytes": 513194,
+      "sha256": "59210f423c487a2828440343d934d6beb35140df3b7f9688e087cf710734e5e2",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/tail-skin-root10.png",
+      "bytes": 515072,
+      "sha256": "b373e2d4e08a9d61acfa5e58574cdca1773100a6ac92a7ec716f79edbfeac80c",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/tail-skin-tip10.png",
+      "bytes": 513544,
+      "sha256": "43e279abadeae5d83597040d1d6a67c7ba72fdc353f380a81fa786d19e7b3e76",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/tail-structure-repair-notes.md",
+      "bytes": 1333,
+      "sha256": "c0290659731f98de02f8c309d35b4f1d2a322752ce70b4d940119530a356e75d",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/tail-structure-repair-notes.md"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/tail-structure-repair-validation.json",
+      "bytes": 1096,
+      "sha256": "300cee968e37062dcbd61862352e6a412e758f77f1ea45751b56241cd6d1229e",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/tail-structure-repair-validation.json"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/validate-knee60-weights.py",
+      "bytes": 2573,
+      "sha256": "df864abe9659025a3a878943844c29d279d92c6b3956f8b7ed754e27263e7522",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/validate-knee60-weights.py"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/validate-round-irises.py",
+      "bytes": 3976,
+      "sha256": "1068a58382040ce783edfd2e1872a70f00e01a219e0f29d4be49bcae8905013e",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/validate-round-irises.py"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/validate-shared-weights.py",
+      "bytes": 2588,
+      "sha256": "197257ebb3db31df2615ffde2c43604be658eff806eacc8f42eadb0e5b9aa9b1",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/validate-shared-weights.py"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/validate-spherical-eyes.py",
+      "bytes": 3963,
+      "sha256": "face96850380615cdba706e59cebae141586e166c2f4a0e09f25b85cfdcab194",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/validate-spherical-eyes.py"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/verify-round-iris-geometry.py",
+      "bytes": 1605,
+      "sha256": "e5fbd89d38704ea9ff088a385c0ec930eacd44e821f1ac49d7a9b33417c1b554",
+      "archived": "docs/history/evidence/meshy-rig-review-2026-12-05/verify-round-iris-geometry.py"
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/walking-0.png",
+      "bytes": 252725,
+      "sha256": "c4de9b2f53a3270859af66cd3ec2ecc846230edf88a0665daf0e46c3173e43d5",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/walking-12.png",
+      "bytes": 251774,
+      "sha256": "a7900126cbbf18012c4db2a7de9873aeb9bb7b91f65d2ed1d1ddeff90d2d7a8b",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/walking-18.png",
+      "bytes": 242387,
+      "sha256": "d661ca1d50c75daca0a2d89fa894d3f4dcc8f01cbda235e754dbd763e4103096",
+      "archived": false
+    },
+    {
+      "path": "test-results/meshy-rig-review-2026-12-05/walking-6.png",
+      "bytes": 249866,
+      "sha256": "d16e4e6812a70d1fe99f891d367d6c5b70a5f1d6f8e252a2694dd5415bd848d6",
+      "archived": false
+    },
+    {
+      "path": "test-results/navigation-2026-12-05/build.txt",
+      "bytes": 622,
+      "sha256": "73f8c8f0916b8dccebcaa6f30d401694f13880a08431d0dba8c7087b696851b8",
+      "archived": "docs/history/evidence/navigation-2026-12-05/build.txt"
+    },
+    {
+      "path": "test-results/navigation-2026-12-05/deployment.txt",
+      "bytes": 306,
+      "sha256": "1101304b872c71a267b1cc861da25dcd4da7f17e34393d930892dd4ac60c8ace",
+      "archived": "docs/history/evidence/navigation-2026-12-05/deployment.txt"
+    },
+    {
+      "path": "test-results/navigation-2026-12-05/docker-build.txt",
+      "bytes": 3750,
+      "sha256": "b933f9fcd076126e6e0c664c8b7ec217e4a290f5bf200f4112f73669bab05848",
+      "archived": "docs/history/evidence/navigation-2026-12-05/docker-build.txt"
+    },
+    {
+      "path": "test-results/navigation-2026-12-05/format.txt",
+      "bytes": 190,
+      "sha256": "e971debf47aaf2e88ebeeddc73de9fdbdf1d4cfbdd733a7d5251e3ddcad61eec",
+      "archived": "docs/history/evidence/navigation-2026-12-05/format.txt"
+    },
+    {
+      "path": "test-results/navigation-2026-12-05/frontend-after.txt",
+      "bytes": 1013,
+      "sha256": "eb5a42f8d1ef3faa0da1e7b9f5c7bdb3fc6b43e30b9c6cc4decb48095eb7643f",
+      "archived": "docs/history/evidence/navigation-2026-12-05/frontend-after.txt"
+    },
+    {
+      "path": "test-results/navigation-2026-12-05/keyboard.json",
+      "bytes": 279,
+      "sha256": "c903ef78830fb819e3eb0268e8eed44d67d1e73d6d4c7a5a6f75e6d92a41c56b",
+      "archived": "docs/history/evidence/navigation-2026-12-05/keyboard.json"
+    },
+    {
+      "path": "test-results/navigation-2026-12-05/keyboard.mjs",
+      "bytes": 2586,
+      "sha256": "5510d1a311928afa5e834f0008b7687b89a48de92f8558c1caaf4199593dff92",
+      "archived": false
+    },
+    {
+      "path": "test-results/navigation-2026-12-05/rwd-before.json",
+      "bytes": 99090,
+      "sha256": "5b1358b70fc52a91535e6f827d102817b0f13a25a7e8ec4771d93dbc9c7addb1",
+      "archived": "docs/history/evidence/navigation-2026-12-05/rwd-before.json"
+    },
+    {
+      "path": "test-results/navigation-2026-12-05/rwd-results.json",
+      "bytes": 80946,
+      "sha256": "44b1d9e8190575fcf12c0fd50cd7a7ba9bcaafc4acd270f70554b367e83efd21",
+      "archived": "docs/history/evidence/navigation-2026-12-05/rwd-results.json"
+    },
+    {
+      "path": "test-results/navigation-2026-12-05/rwd.mjs",
+      "bytes": 7401,
+      "sha256": "d76c739f7510f9b9d68477ecfdebc6f479f751af0ea17454983458421e0a58a8",
+      "archived": false
+    },
+    {
+      "path": "test-results/navigation-2026-12-05/settings-desktop.png",
+      "bytes": 75169,
+      "sha256": "ab0cd363b2c3956c4c8390778912cf0feee12f12773b8e1f4a373f7f0e2dd88e",
+      "archived": false
+    },
+    {
+      "path": "test-results/navigation-2026-12-05/settings-tools.png",
+      "bytes": 32652,
+      "sha256": "321c35695ed69b2d45513273e8e1212fc547e422632aa5a0285b10a5ec104cb7",
+      "archived": false
+    },
+    {
+      "path": "test-results/navigation-2026-12-05/sidebar-mobile.png",
+      "bytes": 14947,
+      "sha256": "8b6fc0256cddd4f574f6d15f93876d1cb1c43702463bc9340b5f50d9250080e9",
+      "archived": false
+    },
+    {
+      "path": "test-results/navigation-2026-12-05/state-after.json",
+      "bytes": 519,
+      "sha256": "024cbc50bc114ce9dba506773cf447e3924e50312abfa9f1c6d85968e5d7b170",
+      "archived": false
+    },
+    {
+      "path": "test-results/navigation-2026-12-05/state-before.json",
+      "bytes": 519,
+      "sha256": "024cbc50bc114ce9dba506773cf447e3924e50312abfa9f1c6d85968e5d7b170",
+      "archived": false
+    },
+    {
+      "path": "test-results/navigation-2026-12-05/state_check.py",
+      "bytes": 1439,
+      "sha256": "ef30d7bd09a3c71984d4f1c46affe275c2e12bc225e869bb56822e521bdf54fb",
+      "archived": "docs/history/evidence/navigation-2026-12-05/state_check.py"
+    },
+    {
+      "path": "test-results/navigation-2026-12-05/tdd-before.txt",
+      "bytes": 155901,
+      "sha256": "9edc815cf5e666e6d8a2aeeb7eb0fa9212fc30aa01ed73e5fac2616e2881e3a8",
+      "archived": "docs/history/evidence/navigation-2026-12-05/tdd-before.txt"
+    },
+    {
+      "path": "test-results/navigation-2026-12-05/usage-1440.png",
+      "bytes": 67735,
+      "sha256": "7ae9aaf1c9177404da6b01bfd4b6faf9f34d34551b332a328f5336b012dbfc5f",
+      "archived": false
+    },
+    {
+      "path": "test-results/navigation-2026-12-05/usage-390.png",
+      "bytes": 48771,
+      "sha256": "e5d629a28966d7df4ba9efa43297814108a3b64ef17c36e8a92dc00c24d873cf",
+      "archived": false
+    },
+    {
+      "path": "test-results/new-features-red.txt",
+      "bytes": 678,
+      "sha256": "a73bc651f698de8707b1a4cfb4e3137f0caa058a9b9ca2bd9f99b3b19c1449cb",
+      "archived": "docs/history/evidence/new-features-red.txt"
+    },
+    {
+      "path": "test-results/projection-red.txt",
+      "bytes": 2146,
+      "sha256": "d83de9a79839df2626d3dfbc4a6eaab4bdc1e5d2511e02713405ed3d5625694d",
+      "archived": "docs/history/evidence/projection-red.txt"
+    },
+    {
+      "path": "test-results/projection-tests.txt",
+      "bytes": 926,
+      "sha256": "caa9549e118b9dfcb3fe6826e8a4caabbf31d5708cf9c7daa9a6adb1ddedbc38",
+      "archived": "docs/history/evidence/projection-tests.txt"
+    },
+    {
+      "path": "test-results/quiet-canvas-2026-12-05/App-before.tsx",
+      "bytes": 4069,
+      "sha256": "0c2f55057e983c0478e07fa5de316648c0be414d57baa04a77dc82d547f3a86c",
+      "archived": false
+    },
+    {
+      "path": "test-results/quiet-canvas-2026-12-05/Capture-before.tsx",
+      "bytes": 4286,
+      "sha256": "e0d74d4e76cd607f51cd68d123a7a6aa5aa1e67873c696df9f154925be1d2b3e",
+      "archived": false
+    },
+    {
+      "path": "test-results/quiet-canvas-2026-12-05/backend-after.txt",
+      "bytes": 99,
+      "sha256": "c7eba4c014af2d61d7d81bc03b3c545c7d723287d35aeb4197e22dbf5d8f1793",
+      "archived": "docs/history/evidence/quiet-canvas-2026-12-05/backend-after.txt"
+    },
+    {
+      "path": "test-results/quiet-canvas-2026-12-05/backend-before.txt",
+      "bytes": 5721,
+      "sha256": "c25b838d1de7aa688993a8641a7d5dea7b6045d35342584be58211836cbaff71",
+      "archived": "docs/history/evidence/quiet-canvas-2026-12-05/backend-before.txt"
+    },
+    {
+      "path": "test-results/quiet-canvas-2026-12-05/backend-full.txt",
+      "bytes": 181,
+      "sha256": "8573b608d3fdb3fcd1dd97f5b90dd26558d36ff00d6db433b8218d9c83a3a5cb",
+      "archived": "docs/history/evidence/quiet-canvas-2026-12-05/backend-full.txt"
+    },
+    {
+      "path": "test-results/quiet-canvas-2026-12-05/build.txt",
+      "bytes": 622,
+      "sha256": "3411c8f14a4f65610940d9112bdf24621227f6233115cc42c5776386b7cc51a1",
+      "archived": "docs/history/evidence/quiet-canvas-2026-12-05/build.txt"
+    },
+    {
+      "path": "test-results/quiet-canvas-2026-12-05/canvas-before.css",
+      "bytes": 13365,
+      "sha256": "8b1e31e39315095695eee5a7c70e5c0375168d06d3e3c1e2315c8309e1fc5e07",
+      "archived": false
+    },
+    {
+      "path": "test-results/quiet-canvas-2026-12-05/controller-before.ts",
+      "bytes": 4522,
+      "sha256": "7489ec21b1972b966e8474de30eacf3bd203749fd407cc0ecf399a3ca2cff7e8",
+      "archived": false
+    },
+    {
+      "path": "test-results/quiet-canvas-2026-12-05/deploy.txt",
+      "bytes": 650,
+      "sha256": "4a248cd4b8a909a8cd3bfa9ed4d8a1f9c0197a984412ce4da2caa6623f8c17a4",
+      "archived": "docs/history/evidence/quiet-canvas-2026-12-05/deploy.txt"
+    },
+    {
+      "path": "test-results/quiet-canvas-2026-12-05/deployment-check.json",
+      "bytes": 345,
+      "sha256": "4ba6c02461255165136c4f6c03c03ad37c08f22294d49216939a20df615a1669",
+      "archived": "docs/history/evidence/quiet-canvas-2026-12-05/deployment-check.json"
+    },
+    {
+      "path": "test-results/quiet-canvas-2026-12-05/deployment-output.txt",
+      "bytes": 306,
+      "sha256": "1101304b872c71a267b1cc861da25dcd4da7f17e34393d930892dd4ac60c8ace",
+      "archived": "docs/history/evidence/quiet-canvas-2026-12-05/deployment-output.txt"
+    },
+    {
+      "path": "test-results/quiet-canvas-2026-12-05/desktop-home.jpg",
+      "bytes": 21569,
+      "sha256": "2978f226149b862d7827a4d9caec416dfcff6a2e72f320fafb0365527ad077fd",
+      "archived": false
+    },
+    {
+      "path": "test-results/quiet-canvas-2026-12-05/desktop-notice.jpg",
+      "bytes": 24754,
+      "sha256": "f492f5fdb3b464adbc97800bbbadfccef65a689bf3a623c9891b36074a46463d",
+      "archived": false
+    },
+    {
+      "path": "test-results/quiet-canvas-2026-12-05/docker-build.txt",
+      "bytes": 8565,
+      "sha256": "f7c78a61bd304e59396c1cbcd63686676513b1cf6592cdf60cbf3486f3d2d688",
+      "archived": "docs/history/evidence/quiet-canvas-2026-12-05/docker-build.txt"
+    },
+    {
+      "path": "test-results/quiet-canvas-2026-12-05/format-check.txt",
+      "bytes": 190,
+      "sha256": "e971debf47aaf2e88ebeeddc73de9fdbdf1d4cfbdd733a7d5251e3ddcad61eec",
+      "archived": "docs/history/evidence/quiet-canvas-2026-12-05/format-check.txt"
+    },
+    {
+      "path": "test-results/quiet-canvas-2026-12-05/format.txt",
+      "bytes": 1924,
+      "sha256": "c629f50614a6b1e18a14fa6fa44b0bb7b1b78d7ce49e11eb6107ffb46071c087",
+      "archived": "docs/history/evidence/quiet-canvas-2026-12-05/format.txt"
+    },
+    {
+      "path": "test-results/quiet-canvas-2026-12-05/frontend-after.txt",
+      "bytes": 783,
+      "sha256": "3d8e3ac311192285a2d4526b4233f2ba20ea6b0fc37d53e2f78066f920b9b0e3",
+      "archived": "docs/history/evidence/quiet-canvas-2026-12-05/frontend-after.txt"
+    },
+    {
+      "path": "test-results/quiet-canvas-2026-12-05/frontend-before.txt",
+      "bytes": 71340,
+      "sha256": "82a9f6507914d49ac9971425455351153c22b56791b5379c2c77eafbe174f47a",
+      "archived": "docs/history/evidence/quiet-canvas-2026-12-05/frontend-before.txt"
+    },
+    {
+      "path": "test-results/quiet-canvas-2026-12-05/live-home.jpg",
+      "bytes": 18785,
+      "sha256": "d3222e664217aa017d19a8946c88332a46ca0c3b98730ca603b1ce700447827c",
+      "archived": false
+    },
+    {
+      "path": "test-results/quiet-canvas-2026-12-05/maintenance-before.py",
+      "bytes": 21644,
+      "sha256": "2734df57cf78de2699f559cf2e3e21453b943978d3e972f5f7a1822660731db6",
+      "archived": "docs/history/evidence/quiet-canvas-2026-12-05/maintenance-before.py"
+    },
+    {
+      "path": "test-results/quiet-canvas-2026-12-05/mobile-home.jpg",
+      "bytes": 11898,
+      "sha256": "aae4fd79def345465f2bb07642839a49991d64e92415e74bc415c5c7a6a93bc9",
+      "archived": false
+    },
+    {
+      "path": "test-results/quiet-canvas-2026-12-05/mobile-notice.jpg",
+      "bytes": 14532,
+      "sha256": "e737adbf04671f497e278ec3ef97f5d46804d50dcf318df6f54bdc48f5802af9",
+      "archived": false
+    },
+    {
+      "path": "test-results/quiet-canvas-2026-12-05/review-format.txt",
+      "bytes": 30,
+      "sha256": "932a20d13672e55e188732d344f132efe9f7f50d16200a063b108800d62b4d87",
+      "archived": "docs/history/evidence/quiet-canvas-2026-12-05/review-format.txt"
+    },
+    {
+      "path": "test-results/quiet-canvas-2026-12-05/rwd-ai-notices.json",
+      "bytes": 40842,
+      "sha256": "2da15e3bd1845f28630272298b8de4553706df45aa5bbc740f2df652875527ee",
+      "archived": "docs/history/evidence/quiet-canvas-2026-12-05/rwd-ai-notices.json"
+    },
+    {
+      "path": "test-results/quiet-canvas-2026-12-05/rwd-app.json",
+      "bytes": 20533,
+      "sha256": "6b31d7727b79267b020ca916cd56eb6fdf9a797226edbe2f241d4e0cd1b00787",
+      "archived": "docs/history/evidence/quiet-canvas-2026-12-05/rwd-app.json"
+    },
+    {
+      "path": "test-results/quiet-canvas-2026-12-05/rwd-capture.json",
+      "bytes": 56144,
+      "sha256": "300368a1f53c2baba651c4c39b02f4539093b66423df1760e090bbd0b41eaa6e",
+      "archived": "docs/history/evidence/quiet-canvas-2026-12-05/rwd-capture.json"
+    },
+    {
+      "path": "test-results/quiet-canvas-2026-12-05/rwd-dark-reduced.json",
+      "bytes": 9546,
+      "sha256": "8ca7b674fc9d30d3934019b6197b905e46e272e4b815e4ab678795beb5e75355",
+      "archived": "docs/history/evidence/quiet-canvas-2026-12-05/rwd-dark-reduced.json"
+    },
+    {
+      "path": "test-results/quiet-canvas-2026-12-05/rwd-search.json",
+      "bytes": 18721,
+      "sha256": "af94e5e5e46a4c57b28ceff696a3029e37c30bdbaae9f949567a0abbd903db84",
+      "archived": "docs/history/evidence/quiet-canvas-2026-12-05/rwd-search.json"
+    },
+    {
+      "path": "test-results/reader-preview-2026-12-05/Reader-before.tsx",
+      "bytes": 14518,
+      "sha256": "f3a110a27be1ba4f470b00ee33711c72c037f6306dd463efeda6cec531525bbc",
+      "archived": false
+    },
+    {
+      "path": "test-results/reader-preview-2026-12-05/backend-after.txt",
+      "bytes": 1933,
+      "sha256": "b1478eb3d6f433b1a21b69cb43b2a9b030aacbdffca406e4033a09c19e6e08d3",
+      "archived": "docs/history/evidence/reader-preview-2026-12-05/backend-after.txt"
+    },
+    {
+      "path": "test-results/reader-preview-2026-12-05/backend-before.txt",
+      "bytes": 9269,
+      "sha256": "457f84c9d8865465ce8c09083525051432bba17f1f3ee01a222bdc228ed05935",
+      "archived": "docs/history/evidence/reader-preview-2026-12-05/backend-before.txt"
+    },
+    {
+      "path": "test-results/reader-preview-2026-12-05/backend-full.txt",
+      "bytes": 272,
+      "sha256": "0ec67b4f1df2b1b5b60baf7717cafbec4fe3b6c831b42883494138ee9553898e",
+      "archived": "docs/history/evidence/reader-preview-2026-12-05/backend-full.txt"
+    },
+    {
+      "path": "test-results/reader-preview-2026-12-05/build.txt",
+      "bytes": 622,
+      "sha256": "4a2f09bc6c665728ab7529586b10a926c22a4e9043d052c7cb978a1224baee22",
+      "archived": "docs/history/evidence/reader-preview-2026-12-05/build.txt"
+    },
+    {
+      "path": "test-results/reader-preview-2026-12-05/deploy.txt",
+      "bytes": 650,
+      "sha256": "26e763b9964fa8076f0d420b9d240db4468b35cf7568a4926ea1926f1056c693",
+      "archived": "docs/history/evidence/reader-preview-2026-12-05/deploy.txt"
+    },
+    {
+      "path": "test-results/reader-preview-2026-12-05/deployment-output.txt",
+      "bytes": 306,
+      "sha256": "1101304b872c71a267b1cc861da25dcd4da7f17e34393d930892dd4ac60c8ace",
+      "archived": "docs/history/evidence/reader-preview-2026-12-05/deployment-output.txt"
+    },
+    {
+      "path": "test-results/reader-preview-2026-12-05/docker-build.txt",
+      "bytes": 8170,
+      "sha256": "a58bb6954f96317fa2afb753d7f5bc26e7c8b0d24f648597e3815dcae9508bc9",
+      "archived": "docs/history/evidence/reader-preview-2026-12-05/docker-build.txt"
+    },
+    {
+      "path": "test-results/reader-preview-2026-12-05/format.txt",
+      "bytes": 190,
+      "sha256": "e971debf47aaf2e88ebeeddc73de9fdbdf1d4cfbdd733a7d5251e3ddcad61eec",
+      "archived": "docs/history/evidence/reader-preview-2026-12-05/format.txt"
+    },
+    {
+      "path": "test-results/reader-preview-2026-12-05/frontend-after.txt",
+      "bytes": 503,
+      "sha256": "59b8381070fc62a30c72e77d360e8b9e5ea6fef34880f8e897cd9bc71c509d87",
+      "archived": "docs/history/evidence/reader-preview-2026-12-05/frontend-after.txt"
+    },
+    {
+      "path": "test-results/reader-preview-2026-12-05/frontend-before.txt",
+      "bytes": 192536,
+      "sha256": "0a36f6b4179546c0a0f19701e913f9041079e194c0ad9fe670728950e6e9bf66",
+      "archived": "docs/history/evidence/reader-preview-2026-12-05/frontend-before.txt"
+    },
+    {
+      "path": "test-results/reader-preview-2026-12-05/frontend-full.txt",
+      "bytes": 894,
+      "sha256": "579e73cb28f96b66e5632a9e50107a82583089b8d72f94b0da08d7ae89773815",
+      "archived": "docs/history/evidence/reader-preview-2026-12-05/frontend-full.txt"
+    },
+    {
+      "path": "test-results/reader-preview-2026-12-05/model-test.txt",
+      "bytes": 98,
+      "sha256": "f8a4f5e573ea82ca4dab00db27ea7831c76a9b16cc32c7be0bb47d24dd147608",
+      "archived": "docs/history/evidence/reader-preview-2026-12-05/model-test.txt"
+    },
+    {
+      "path": "test-results/reader-preview-2026-12-05/preview-server.txt",
+      "bytes": 638,
+      "sha256": "6a70af53d8c1033f960ad5799ae3eee594edc980a23e355bfa6ca8d88e3a76bb",
+      "archived": "docs/history/evidence/reader-preview-2026-12-05/preview-server.txt"
+    },
+    {
+      "path": "test-results/reader-preview-2026-12-05/production-verification.json",
+      "bytes": 172,
+      "sha256": "35d86cb6cecbf41dfff61b326978d357f433d7610b27bee64f61db495372bbab",
+      "archived": false
+    },
+    {
+      "path": "test-results/reader-preview-2026-12-05/rollback-build.txt",
+      "bytes": 2989,
+      "sha256": "7a992cab3a249e02cc30e11adf9810574ed6e0ca46216bd527f35837b86c853f",
+      "archived": "docs/history/evidence/reader-preview-2026-12-05/rollback-build.txt"
+    },
+    {
+      "path": "test-results/reader-preview-2026-12-05/rwd-actual.json",
+      "bytes": 2548,
+      "sha256": "15665d8f05f77255ddb83da2b98f87bc75dbae74a931785365536e222295731f",
+      "archived": "docs/history/evidence/reader-preview-2026-12-05/rwd-actual.json"
+    },
+    {
+      "path": "test-results/reader-preview-2026-12-05/rwd-states.json",
+      "bytes": 18352,
+      "sha256": "3faa3382699acbf14e1fbd93303eebae4197c507caed512357e01ef8b517c9c2",
+      "archived": "docs/history/evidence/reader-preview-2026-12-05/rwd-states.json"
+    },
+    {
+      "path": "test-results/responsive-2026-12-02/after.json",
+      "bytes": 23130,
+      "sha256": "a003f620a2ea13ca57f41c7c402645f656356e963c594d1322ef79c6091c0ac1",
+      "archived": "docs/history/evidence/responsive-2026-12-02/after.json"
+    },
+    {
+      "path": "test-results/responsive-2026-12-02/before-backups-320.jpg",
+      "bytes": 18804,
+      "sha256": "5f5246d8d7c737900ae9cd2858086011a33bd9ae33084946540ff3e3da495788",
+      "archived": false
+    },
+    {
+      "path": "test-results/responsive-2026-12-02/before.json",
+      "bytes": 7641,
+      "sha256": "ab041a01f46029edbf40c3f837d908a5c7c9df01f804ab52ef7a19f0a9f365df",
+      "archived": "docs/history/evidence/responsive-2026-12-02/before.json"
+    },
+    {
+      "path": "test-results/responsive-2026-12-02/build.txt",
+      "bytes": 622,
+      "sha256": "0368a02689a1e918865357d9cb56897e259252bf3ed556f0a77fab87ef41ec9a",
+      "archived": "docs/history/evidence/responsive-2026-12-02/build.txt"
+    },
+    {
+      "path": "test-results/responsive-2026-12-02/deployment-check.json",
+      "bytes": 344,
+      "sha256": "297a30097391f0c8445ffdf64669a3f7600cf2d0fc18f1a2ec2a901c1691e4bd",
+      "archived": "docs/history/evidence/responsive-2026-12-02/deployment-check.json"
+    },
+    {
+      "path": "test-results/responsive-2026-12-02/deployment.txt",
+      "bytes": 4825,
+      "sha256": "3e9fceae06e4801add0ff1d88cdf087c2d439f7d1b304ea8da65a859a068a3f5",
+      "archived": "docs/history/evidence/responsive-2026-12-02/deployment.txt"
+    },
+    {
+      "path": "test-results/responsive-2026-12-02/desktop-1440.jpg",
+      "bytes": 43252,
+      "sha256": "3d56e288ca2ed99c5f2bf0a6ffd022e5aa419404e68f0e46d34833646022fdec",
+      "archived": false
+    },
+    {
+      "path": "test-results/responsive-2026-12-02/focus-before.txt",
+      "bytes": 1475,
+      "sha256": "ff3075cff2e7281fe2e09ac137eca44b503ac783c39508160bcf99f54e1a234a",
+      "archived": "docs/history/evidence/responsive-2026-12-02/focus-before.txt"
+    },
+    {
+      "path": "test-results/responsive-2026-12-02/format-write.txt",
+      "bytes": 1163,
+      "sha256": "c42b2d5669b079f1d5c272e309e38f7aad49d9d4785a879fdc3e06437a5ff115",
+      "archived": "docs/history/evidence/responsive-2026-12-02/format-write.txt"
+    },
+    {
+      "path": "test-results/responsive-2026-12-02/format.txt",
+      "bytes": 162,
+      "sha256": "b76cef820caf0534966251619e695d4109b157b44467fe295d3157030d6e38f8",
+      "archived": "docs/history/evidence/responsive-2026-12-02/format.txt"
+    },
+    {
+      "path": "test-results/responsive-2026-12-02/frontend-tests.txt",
+      "bytes": 569,
+      "sha256": "92eecbd861ff6f6e4aa9fe235589099ee0e699a468ccab7ac0243a166eef1c5e",
+      "archived": "docs/history/evidence/responsive-2026-12-02/frontend-tests.txt"
+    },
+    {
+      "path": "test-results/responsive-2026-12-02/login.json",
+      "bytes": 1242,
+      "sha256": "a2777438517e377a8c6084c843b1ec2b6194f71c212549b21eef7e09ddd56b6f",
+      "archived": "docs/history/evidence/responsive-2026-12-02/login.json"
+    },
+    {
+      "path": "test-results/responsive-2026-12-02/phone-proof.jpg",
+      "bytes": 28749,
+      "sha256": "98f80e2d510844012bd02ef9f9e4ad0876e3c99b177685da621ffb0a850345f5",
+      "archived": false
+    },
+    {
+      "path": "test-results/responsive-2026-12-02/processing-phone.jpg",
+      "bytes": 28578,
+      "sha256": "dc6a88a9afa0ddd4bf2e2849f5b260787aa728fcee7baf05cf00b9bde0bcf68c",
+      "archived": false
+    },
+    {
+      "path": "test-results/responsive-2026-12-02/space-phone.jpg",
+      "bytes": 23899,
+      "sha256": "3081c11e1ff8c2fd417ebb0b4de30d6e5abb3db8104d5d90fb7476ad2918d965",
+      "archived": false
+    },
+    {
+      "path": "test-results/responsive-2026-12-02/summary.json",
+      "bytes": 1147,
+      "sha256": "83cb6d6de0afba793e950b04e24d01ac3c58d13a3f3840cac357116bb91fb7bf",
+      "archived": "docs/history/evidence/responsive-2026-12-02/summary.json"
+    },
+    {
+      "path": "test-results/responsive-2026-12-02/tablet-768.jpg",
+      "bytes": 37101,
+      "sha256": "2dcf078fa78c3653bbe31d29bc74b2fb5dab7422d78daea65fe5eab37d6931cd",
+      "archived": false
+    },
+    {
+      "path": "test-results/responsive-build-before.txt",
+      "bytes": 622,
+      "sha256": "9278881ad966c797d3328d3d3caf2371344d1f0d0b173bb2d1b0b6076ec917ca",
+      "archived": "docs/history/evidence/responsive-build-before.txt"
+    },
+    {
+      "path": "test-results/review-2026-12-02/running-service-check.json",
+      "bytes": 478,
+      "sha256": "de86da2bcf784cf1b05fff07984619320aa19475a6c48a8dbb23206df3f60dc6",
+      "archived": false
+    },
+    {
+      "path": "test-results/review-2026-12-02/summary.json",
+      "bytes": 1075,
+      "sha256": "89909b118406acaa70cb3796ac70898e3918c625329c2cd4eccc8a408edf5b4d",
+      "archived": "docs/history/evidence/review-2026-12-02/summary.json"
+    },
+    {
+      "path": "test-results/revision-tests.txt",
+      "bytes": 99,
+      "sha256": "770952d18b790d7b2474d2826fc807922c21967423578c1c19a0af1a6b362468",
+      "archived": "docs/history/evidence/revision-tests.txt"
+    },
+    {
+      "path": "test-results/running-containers.json",
+      "bytes": 8867,
+      "sha256": "fab6890028293111025243811cd5bb040141a0942b98e697e816b1817bfb55f4",
+      "archived": false
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/App-before.tsx",
+      "bytes": 5181,
+      "sha256": "4aeaa7365a0fd57b1b75b94d456bf39e7c455443c2375ad7486b9f7a79b7e417",
+      "archived": false
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/Capture-before.tsx",
+      "bytes": 1602,
+      "sha256": "f7333afe31f318e54093b76f127fa56ea6639308117a8e8bee54ad482579859e",
+      "archived": false
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/ai-navigation-before.txt",
+      "bytes": 4125,
+      "sha256": "9d6c019cedb53bb082a8c3a708512bb4e283e253bcb23e405f1d1ca486b7b5c1",
+      "archived": "docs/history/evidence/sketch-2026-12-05/ai-navigation-before.txt"
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/backend-after.txt",
+      "bytes": 99,
+      "sha256": "6bca72e5c6f1f02da1867798565f9154dd1bac5e742f5bfd289c449b1c84cc2c",
+      "archived": "docs/history/evidence/sketch-2026-12-05/backend-after.txt"
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/backend-before.txt",
+      "bytes": 6592,
+      "sha256": "119e8608434f1c9c80a5a4bbe70517668522b5c99bc3201a924c9c7f2e2ee682",
+      "archived": "docs/history/evidence/sketch-2026-12-05/backend-before.txt"
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/backend-full.txt",
+      "bytes": 192,
+      "sha256": "617585f6d54e663efc2a2bf1f0bf568ff267edc65b428d1892d506f5eea298c5",
+      "archived": "docs/history/evidence/sketch-2026-12-05/backend-full.txt"
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/backend-linux-full.txt",
+      "bytes": 181,
+      "sha256": "1a19bf3f04270a0ac94d7e90c2490566e1ed2b54b526369eff734d56c61cc9cd",
+      "archived": "docs/history/evidence/sketch-2026-12-05/backend-linux-full.txt"
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/build.txt",
+      "bytes": 622,
+      "sha256": "5cc80d0ef763be6134f17c1183bb0071fd0777f0acd0d2782dbb5e850a1e2acf",
+      "archived": "docs/history/evidence/sketch-2026-12-05/build.txt"
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/calendar-after.txt",
+      "bytes": 99,
+      "sha256": "17757756293df8c2f2f28ce42100aa85e8c7d96d3fb31ea31dd65abc176389ee",
+      "archived": "docs/history/evidence/sketch-2026-12-05/calendar-after.txt"
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/calendar-backup-before.txt",
+      "bytes": 1517,
+      "sha256": "8c75b4442507fe23591221609b8f4127b0ed92ad46b7891f56f4ce6b97f3d1da",
+      "archived": "docs/history/evidence/sketch-2026-12-05/calendar-backup-before.txt"
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/calendar-ui-before.txt",
+      "bytes": 11941,
+      "sha256": "5a45ea278bc4f0567d77c12ca94a12f25035141cc51daadf27230021cf18576c",
+      "archived": "docs/history/evidence/sketch-2026-12-05/calendar-ui-before.txt"
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/controller-before.ts",
+      "bytes": 4340,
+      "sha256": "a8fbec5af590ab120438fdcb9b17428f204896c85cc2e5627793b95a1cffbc5e",
+      "archived": false
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/deploy.txt",
+      "bytes": 650,
+      "sha256": "4a248cd4b8a909a8cd3bfa9ed4d8a1f9c0197a984412ce4da2caa6623f8c17a4",
+      "archived": "docs/history/evidence/sketch-2026-12-05/deploy.txt"
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/deployment-check.json",
+      "bytes": 424,
+      "sha256": "6d48b673da223742afa413c33ad26a0abe63a62c5fabe33d0af0606f30234883",
+      "archived": "docs/history/evidence/sketch-2026-12-05/deployment-check.json"
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/deployment-output.txt",
+      "bytes": 306,
+      "sha256": "1101304b872c71a267b1cc861da25dcd4da7f17e34393d930892dd4ac60c8ace",
+      "archived": "docs/history/evidence/sketch-2026-12-05/deployment-output.txt"
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/desktop-home.jpg",
+      "bytes": 25274,
+      "sha256": "3d73a1b06f6905b6b3de659c181dbbf7a68e40ddad8d737fbbc2fd9bcdbc2090",
+      "archived": false
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/docker-build.txt",
+      "bytes": 5998,
+      "sha256": "ebfe3321ab8f1826bc343bb456e52e19f048812ac729d7cd7b8ef5e36b8f4d1c",
+      "archived": "docs/history/evidence/sketch-2026-12-05/docker-build.txt"
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/format-check.txt",
+      "bytes": 190,
+      "sha256": "e971debf47aaf2e88ebeeddc73de9fdbdf1d4cfbdd733a7d5251e3ddcad61eec",
+      "archived": "docs/history/evidence/sketch-2026-12-05/format-check.txt"
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/format.txt",
+      "bytes": 1904,
+      "sha256": "cb02ca15d09309c57b62fd3f203d9cb9078b457ca59101863bd387f6cb71627e",
+      "archived": "docs/history/evidence/sketch-2026-12-05/format.txt"
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/frontend-after.txt",
+      "bytes": 723,
+      "sha256": "0b926ac54a0f964628af192bcf708579bdc9f672b587963fca86d883290cd0d0",
+      "archived": "docs/history/evidence/sketch-2026-12-05/frontend-after.txt"
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/frontend-before.txt",
+      "bytes": 106650,
+      "sha256": "f12210a44e08397f8e9beb859512487eae81424bd59add1288930f4c242df96d",
+      "archived": "docs/history/evidence/sketch-2026-12-05/frontend-before.txt"
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/home-before.css",
+      "bytes": 14722,
+      "sha256": "5220a46d300d7d74c50f8ab060ecf5d160828c0fe7f3ffefe0ab9051555ed606",
+      "archived": false
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/live-home.jpg",
+      "bytes": 19264,
+      "sha256": "f2749c8dfdc0db6881c311bcf6865f6135cdd56f0887a8246f034709e721cfa2",
+      "archived": false
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/mobile-home.jpg",
+      "bytes": 16165,
+      "sha256": "64e4f2570130340c771379cdfdebc28d0ef78b78d2ac24f94ce217a8c077c92c",
+      "archived": false
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/rwd-before-global.json",
+      "bytes": 35299,
+      "sha256": "8a6a693b4e83c7e16ebc419f67db4bad18432dfa133e06e244e22e3087891cf5",
+      "archived": "docs/history/evidence/sketch-2026-12-05/rwd-before-global.json"
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/rwd-center-final.json",
+      "bytes": 3236,
+      "sha256": "75130399701ab2ffd7069e2c4e6730855bd41de66f1eab2d1f2c5e314a223a83",
+      "archived": "docs/history/evidence/sketch-2026-12-05/rwd-center-final.json"
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/rwd-detail-theme.json",
+      "bytes": 8792,
+      "sha256": "a125f7e5a014edfc45876e62d7fe245a2accada5678f1d8b845bb83099084862",
+      "archived": "docs/history/evidence/sketch-2026-12-05/rwd-detail-theme.json"
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/rwd-global-after.json",
+      "bytes": 22858,
+      "sha256": "3c606259baf8a1fcbe223f0791748925d0dda6e2c291891c215dccbbb6b8f03a",
+      "archived": "docs/history/evidence/sketch-2026-12-05/rwd-global-after.json"
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/rwd-global-final.json",
+      "bytes": 20533,
+      "sha256": "6b31d7727b79267b020ca916cd56eb6fdf9a797226edbe2f241d4e0cd1b00787",
+      "archived": "docs/history/evidence/sketch-2026-12-05/rwd-global-final.json"
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/rwd-home-final.json",
+      "bytes": 14688,
+      "sha256": "47d11dfa86d0c8ad63c5f7f94a0ffc02ac0d805a27c2bf809d2ff9a12bc26e35",
+      "archived": "docs/history/evidence/sketch-2026-12-05/rwd-home-final.json"
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/rwd-login-final.json",
+      "bytes": 1359,
+      "sha256": "971b6dec6f4ae6a6dd55a56f074c0b45f0e143856209110b8650a1891383b6f4",
+      "archived": "docs/history/evidence/sketch-2026-12-05/rwd-login-final.json"
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/rwd-states.json",
+      "bytes": 38980,
+      "sha256": "f6ef7761f214f91c4981e5534c7481914a3a5c17d95d70aa6f093979555d860c",
+      "archived": "docs/history/evidence/sketch-2026-12-05/rwd-states.json"
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/rwd-tree.json",
+      "bytes": 17903,
+      "sha256": "8118b4a221d165230f2cc8c5ffe11d347960163dc267c8a986ceb3434f96e78d",
+      "archived": "docs/history/evidence/sketch-2026-12-05/rwd-tree.json"
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/sidebar-hover-before.txt",
+      "bytes": 1875,
+      "sha256": "4fd7f8bd1361c684462630619452e894f9b92eaa4b09ffadd93549b86f1bb11e",
+      "archived": "docs/history/evidence/sketch-2026-12-05/sidebar-hover-before.txt"
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/subprocess-check.txt",
+      "bytes": 98,
+      "sha256": "c952b5c568a02b83362e5cf5a0f46f1c733434977b415fd71a83aa63e7031707",
+      "archived": "docs/history/evidence/sketch-2026-12-05/subprocess-check.txt"
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/upload-check.md",
+      "bytes": 116,
+      "sha256": "45ea1f95ca9b1f51c4a48d3933b2ace623c2e757f3e67acb00e0ff87ee97a607",
+      "archived": "docs/history/evidence/sketch-2026-12-05/upload-check.md"
+    },
+    {
+      "path": "test-results/sketch-2026-12-05/upload-check.txt",
+      "bytes": 108,
+      "sha256": "68ad54d32f697e2bfe9d2974f0debff1cbd5ef0119e48095120c2c16cbad221f",
+      "archived": "docs/history/evidence/sketch-2026-12-05/upload-check.txt"
+    },
+    {
+      "path": "test-results/space-browser.png",
+      "bytes": 46594,
+      "sha256": "09554a11cfb0fe0e4346c8395093fa9652004463822cb2625ee06e7949ebd41b",
+      "archived": false
+    },
+    {
+      "path": "test-results/unlock-red.txt",
+      "bytes": 682,
+      "sha256": "0100fc811844fb4a653ef6c69e022e40a06f6db550daaacdc7ff637b67865252",
+      "archived": "docs/history/evidence/unlock-red.txt"
+    },
+    {
+      "path": "test-results/unlock-tests.txt",
+      "bytes": 99,
+      "sha256": "1ef8d09fe9181e532c835b123004d88b0370e5cf161567b8031aab774f2f488e",
+      "archived": "docs/history/evidence/unlock-tests.txt"
+    },
+    {
+      "path": "test-results/utf16-red.txt",
+      "bytes": 679,
+      "sha256": "90f54f718d8f48be06336a59b2831fe2f262496f405698d85fcca3d03c2e160c",
+      "archived": "docs/history/evidence/utf16-red.txt"
+    },
+    {
+      "path": "test-results/worker-tests.txt",
+      "bytes": 98,
+      "sha256": "884c771516d82afbf1c81181fcd1182306d04fb44615cf063da9336bd0322b22",
+      "archived": "docs/history/evidence/worker-tests.txt"
+    }
+  ]
+}

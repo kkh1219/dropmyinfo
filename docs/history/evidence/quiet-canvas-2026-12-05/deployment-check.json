@@ -1,0 +1,15 @@
+{
+  "origin": "https://172.20.10.10:8443",
+  "tls_certificate_verified": true,
+  "source_parity": true,
+  "frontend_parity": true,
+  "owner_unconfigured": false,
+  "routes": {
+    "/": 200,
+    "/api/v1/app-state": 200,
+    "/api/v1/documents": 401,
+    "/local/ai/start": 403,
+    "/auth/callback": 403
+  },
+  "loopback_api_not_exposed": true
+}

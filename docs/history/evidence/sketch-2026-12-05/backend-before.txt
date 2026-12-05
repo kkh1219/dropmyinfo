@@ -1,0 +1,127 @@
+.FFFFFFFFF                                                               [100%]
+=================================== FAILURES ===================================
+___________ test_calendar_uses_explicit_dates_with_source_and_no_ai ____________
+
+owner = <starlette.testclient.TestClient object at 0x1141731a0>
+
+    def test_calendar_uses_explicit_dates_with_source_and_no_ai(owner):
+        d = capture(owner, '최종 발표 일정은 2026년 12월 21일입니다. 제출 마감은 2026-12-20입니다.')
+        r = owner.get('/api/v1/calendar?month=2026-12')
+>       assert r.status_code == 200
+E       assert 404 == 200
+E        +  where 404 = <Response [404 Not Found]>.status_code
+
+tests/test_calendar.py:15: AssertionError
+_________ test_calendar_does_not_invent_years_or_accept_invalid_dates __________
+
+owner = <starlette.testclient.TestClient object at 0x1142e5d90>
+
+    def test_calendar_does_not_invent_years_or_accept_invalid_dates(owner):
+        capture(owner, '행사 12월 9일. 회의 2026-02-30. 단순 데이터 2026-12-01.')
+>       assert owner.get('/api/v1/calendar?month=2026-12').json()['items'] == []
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'items'
+
+tests/test_calendar.py:24: KeyError
+_________________ test_calendar_rejects_invalid_month[2026-13] _________________
+
+owner = <starlette.testclient.TestClient object at 0x1143c7fe0>
+month = '2026-13'
+
+    @pytest.mark.parametrize('month', ['2026-13', '2026-2', 'nonsense'])
+    def test_calendar_rejects_invalid_month(owner, month):
+>       assert owner.get('/api/v1/calendar', params={'month': month}).status_code == 422
+E       AssertionError: assert 404 == 422
+E        +  where 404 = <Response [404 Not Found]>.status_code
+E        +    where <Response [404 Not Found]> = get('/api/v1/calendar', params={'month': '2026-13'})
+E        +      where get = <starlette.testclient.TestClient object at 0x1143c7fe0>.get
+
+tests/test_calendar.py:29: AssertionError
+_________________ test_calendar_rejects_invalid_month[2026-2] __________________
+
+owner = <starlette.testclient.TestClient object at 0x1144c56d0>
+month = '2026-2'
+
+    @pytest.mark.parametrize('month', ['2026-13', '2026-2', 'nonsense'])
+    def test_calendar_rejects_invalid_month(owner, month):
+>       assert owner.get('/api/v1/calendar', params={'month': month}).status_code == 422
+E       AssertionError: assert 404 == 422
+E        +  where 404 = <Response [404 Not Found]>.status_code
+E        +    where <Response [404 Not Found]> = get('/api/v1/calendar', params={'month': '2026-2'})
+E        +      where get = <starlette.testclient.TestClient object at 0x1144c56d0>.get
+
+tests/test_calendar.py:29: AssertionError
+________________ test_calendar_rejects_invalid_month[nonsense] _________________
+
+owner = <starlette.testclient.TestClient object at 0x114576b70>
+month = 'nonsense'
+
+    @pytest.mark.parametrize('month', ['2026-13', '2026-2', 'nonsense'])
+    def test_calendar_rejects_invalid_month(owner, month):
+>       assert owner.get('/api/v1/calendar', params={'month': month}).status_code == 422
+E       AssertionError: assert 404 == 422
+E        +  where 404 = <Response [404 Not Found]>.status_code
+E        +    where <Response [404 Not Found]> = get('/api/v1/calendar', params={'month': 'nonsense'})
+E        +      where get = <starlette.testclient.TestClient object at 0x114576b70>.get
+
+tests/test_calendar.py:29: AssertionError
+__________ test_calendar_confirm_is_versioned_and_preserves_original ___________
+
+owner = <starlette.testclient.TestClient object at 0x1141f3c80>
+
+    def test_calendar_confirm_is_versioned_and_preserves_original(owner):
+        d = capture(owner, '회의 일정 2026-12-18')
+        before = owner.app_container.library.blobs.path(d['sha256']).read_bytes()
+        view = owner.get('/api/v1/calendar?month=2026-12').json()
+>       item = view['items'][0]
+               ^^^^^^^^^^^^^
+E       KeyError: 'items'
+
+tests/test_calendar.py:36: KeyError
+__________________ test_calendar_dismiss_hides_only_candidate __________________
+
+owner = <starlette.testclient.TestClient object at 0x11478e2d0>
+
+    def test_calendar_dismiss_hides_only_candidate(owner):
+        d = capture(owner, '세미나 일정 2026.12.09')
+        view = owner.get('/api/v1/calendar?month=2026-12').json()
+>       r = owner.post('/api/v1/calendar/entries', json={'document_id': d['id'], 'candidate_id': view['items'][0]['id'], 'state': 'dismissed', 'expected_version': view['version']})
+                                                                                                 ^^^^^^^^^^^^^
+E       KeyError: 'items'
+
+tests/test_calendar.py:50: KeyError
+___________ test_trashed_source_does_not_generate_calendar_candidate ___________
+
+owner = <starlette.testclient.TestClient object at 0x1148980e0>
+
+    def test_trashed_source_does_not_generate_calendar_candidate(owner):
+        d = capture(owner, '발표 일정 2026-12-10')
+        owner.app_container.library.trash(d['id'], d['version'])
+>       assert owner.get('/api/v1/calendar?month=2026-12').json()['items'] == []
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'items'
+
+tests/test_calendar.py:59: KeyError
+_______ test_navigation_tree_contains_real_group_and_format_without_body _______
+
+owner = <starlette.testclient.TestClient object at 0x1147a5af0>
+
+    def test_navigation_tree_contains_real_group_and_format_without_body(owner):
+        capture(owner, '학교 과제 메모')
+        r = owner.get('/api/v1/navigation/tree')
+>       assert r.status_code == 200
+E       assert 404 == 200
+E        +  where 404 = <Response [404 Not Found]>.status_code
+
+tests/test_calendar.py:65: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_calendar.py::test_calendar_uses_explicit_dates_with_source_and_no_ai
+FAILED tests/test_calendar.py::test_calendar_does_not_invent_years_or_accept_invalid_dates
+FAILED tests/test_calendar.py::test_calendar_rejects_invalid_month[2026-13]
+FAILED tests/test_calendar.py::test_calendar_rejects_invalid_month[2026-2] - ...
+FAILED tests/test_calendar.py::test_calendar_rejects_invalid_month[nonsense]
+FAILED tests/test_calendar.py::test_calendar_confirm_is_versioned_and_preserves_original
+FAILED tests/test_calendar.py::test_calendar_dismiss_hides_only_candidate - K...
+FAILED tests/test_calendar.py::test_trashed_source_does_not_generate_calendar_candidate
+FAILED tests/test_calendar.py::test_navigation_tree_contains_real_group_and_format_without_body
+9 failed, 1 passed in 1.53s
