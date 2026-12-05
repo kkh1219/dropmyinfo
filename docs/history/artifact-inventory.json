@@ -3091,6 +3091,294 @@
       "bytes": 67007,
       "sha256": "b2974236820686ed98133557ff0692401221ef78b85b74abfcdc6ecbb774465d",
       "archived": "docs/history/evidence/gecko-tongue-smooth/validation.json"
+    },
+    {
+      "path": "assets/mascot/checkpoints/gecko-19-joint-polish.blend",
+      "bytes": 39987695,
+      "sha256": "dbc94de14065993048ae4c33183fa9bbada0b570da2c4f5fd05b88ba492f5d62",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/add_polish_review.txt",
+      "bytes": 740,
+      "sha256": "6001bb384262882fa0af5e57aab13f3ca49444dcc9a9c7176fcb3a7f55383d92",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/after-eyes-side.png",
+      "bytes": 1104727,
+      "sha256": "1e021e3305a964948b4a529312843455f560617823de0c407c91a561ba442125",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/after-eyes-up.png",
+      "bytes": 1108016,
+      "sha256": "e1a81b29ec78c66a383c7e7d4e65a43d52fc07d5769f2d08e118fbd3f5ea5081",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/after-head-down.png",
+      "bytes": 1119544,
+      "sha256": "22e33bbe9a174802293068fa529831ea2410d045dd19d27bf39db4b6bda69dea",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/after-head-turn.png",
+      "bytes": 1053189,
+      "sha256": "0681b338e341158b6d85b77d140073fa9ad8df9292c5ce6e414a735d6f18cd94",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/after-left-hip.png",
+      "bytes": 966133,
+      "sha256": "345c4b17e5c9a81b89b6db8c883daef1afc2af70e2cf9035555f47e3138594b5",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/after-left-knee-back.png",
+      "bytes": 902420,
+      "sha256": "78227d863bdae491719c84ad4e92071679c1dc8d04bb848b2736f24b4e5c3631",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/after-left-knee.png",
+      "bytes": 874597,
+      "sha256": "c0e6d9d1c0f1c1a20d38f7c0946fc0720ce5b28b78f98f45fbfcfa229052c07b",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/after-neck-bend-back.png",
+      "bytes": 987254,
+      "sha256": "c50e59b575cdb4815ac5116a8e1fe66df9d43ec717cab255fb1f3e2d65a750c5",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/after-neck-bend.png",
+      "bytes": 1070001,
+      "sha256": "c39121d249714940a33d49296be9914134f7c46160fd083e4306302d42aa6714",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/after-neutral.png",
+      "bytes": 1030087,
+      "sha256": "d9f003abbbe253e29cdb553ba0436a8b7944171a6f7585baa997807b94ac25da",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/after-right-hip.png",
+      "bytes": 931830,
+      "sha256": "ca4796398b9776fe6179a1a71d57829d7e93c69968f811ad2db96c85aa281923",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/after-right-knee-back.png",
+      "bytes": 889382,
+      "sha256": "9850319d4737772272de3a975b29d5281d1da1d8e830040e74164e468f16fde8",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/after-right-knee.png",
+      "bytes": 849365,
+      "sha256": "1e7b7e2b4fb39162bdea4cd93c59b0ab421dc6d7755fea85774474d4c0d2488e",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/after-waist-bend-back.png",
+      "bytes": 1016278,
+      "sha256": "0def920acc8fd094898f2d44e355b3943e15d1e289559a76d344c0c79e34cb52",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/after-waist-bend.png",
+      "bytes": 1010318,
+      "sha256": "9ccac20f5bde6bd1458023435b9bd300592d1949bdaeec25fd148e1b88ce22af",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/after-waist-twist.png",
+      "bytes": 970014,
+      "sha256": "692858dd1c4046149ddf323d96f5d7636849a2625d3c20046fcbc85a6d9270b6",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/before-eyes-side.png",
+      "bytes": 1113890,
+      "sha256": "4131e822ec1dc598d8cac03886ef219c11d95561a73a115a9cdc302f366fffc6",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/before-eyes-up.png",
+      "bytes": 1117059,
+      "sha256": "e401346290c8bfcc17a892c8962faf8d144ae83f34ea4f7363ccd706901df377",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/before-head-down.png",
+      "bytes": 1131913,
+      "sha256": "d414e155e5a30f6555227e0f27441bea480c1ac76732f443869e9c03c8727225",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/before-head-turn.png",
+      "bytes": 1059929,
+      "sha256": "03ce16a732ce05df4cd2a1b7633eb50b4d85cac5b68987908d13d797e3838b2e",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/before-left-hip.png",
+      "bytes": 965965,
+      "sha256": "4980f4cb316c10fb990dd0f3fb97a436be86d97e2dc729db376978775a76c018",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/before-left-knee-back.png",
+      "bytes": 902429,
+      "sha256": "d4ae3cb48fb1a4e03476b88adbab8a90c7abbbc66985fad14ffa97cb10e8b055",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/before-left-knee.png",
+      "bytes": 874191,
+      "sha256": "c3441d9989def8a2ece52c4cf1ff540db6ef8998d213f1de09600427299ffceb",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/before-neck-bend-back.png",
+      "bytes": 987838,
+      "sha256": "c36186c21775eca374d79e2c498641610d8500b7521ec993558fa80b563930fe",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/before-neck-bend.png",
+      "bytes": 1077760,
+      "sha256": "f7d305f9c96333d61da79a4b4e08402e960a59703b0c0d5c54723e756df91caa",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/before-neutral.png",
+      "bytes": 1035235,
+      "sha256": "ebcd67109fc92e4fe9626b0d2ea40b247abdff783fa4aae2d7926f208ed17be2",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/before-right-hip.png",
+      "bytes": 932385,
+      "sha256": "3f8d3a4c4dba5090cf1231f7edccba277e624395b0d264724003e652154872a1",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/before-right-knee-back.png",
+      "bytes": 889194,
+      "sha256": "d9d5048b757f1642e3e0f610602bbe2a237d1835c83e405b3d377cd210783080",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/before-right-knee.png",
+      "bytes": 849087,
+      "sha256": "23d3f8e0a19ca8790cef624368819ccb063b262254bb785d653e8d34bc004e23",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/before-waist-bend-back.png",
+      "bytes": 1017760,
+      "sha256": "9dcc23a9a941440c64f8103ffd3626f66c19ae1209da15785b51e0421ea81c6a",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/before-waist-bend.png",
+      "bytes": 1012626,
+      "sha256": "1617ef584ab873488305eafb3ab806fdc2b9e7ccc2a7c974af6e77f236ef37b7",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/before-waist-twist.png",
+      "bytes": 970101,
+      "sha256": "07e984e58a6c6461bcc4103d1533b36a7f9f6bff097cf6984376da9c4dd463d9",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/build.json",
+      "bytes": 999,
+      "sha256": "3860cad26cb96bd75856af7e2dbad0ed39f77f77d97a86611887298f4ecb168e",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/build_joint_polish.txt",
+      "bytes": 1618,
+      "sha256": "e19173d653d2859636c0f15412b33382915aee873715f0a4782eaf68970f2ad3",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/diagnostic.json",
+      "bytes": 12707,
+      "sha256": "4ce34bb5949152a9f5b84385175d1a7f890cac5cf7276e1f37bbb30cd25e3231",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/inspection.json",
+      "bytes": 14248,
+      "sha256": "5ae8dd526f79dbb0c94604e0e4b4a5796844554365ebdea317606e5fbe86d8ae",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/measure-after.json",
+      "bytes": 2087,
+      "sha256": "d10f013a039be952b95223851d2e87c44364c44b0791552f2c4352d1de6633af",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/measure-before.json",
+      "bytes": 2119,
+      "sha256": "7554bbcaa4ce3377ba5001c820622d44c1698a97278f9ecbecc02370928c675d",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/measure_joint_polish.txt",
+      "bytes": 2105,
+      "sha256": "bcbe4c43ea46b8e9604aa901dfae204e8ec7c2fb054a381788fa23f6d04c998f",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/rebuild.txt",
+      "bytes": 203,
+      "sha256": "88266ca9a5f6440a4d9c60bbc9546282cf51efa45c00ba4e5140bed0d133a0b0",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/render_joint_polish.txt",
+      "bytes": 2720,
+      "sha256": "d6ac88b94d5cc7bd1339f359aaba039b01e9c38c9dc4f3b4bdb5538c330592c8",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/review-timeline.json",
+      "bytes": 497,
+      "sha256": "0f5132695da786b3dcdf457ab22dd62af7bb508226a5d82fb896d105ef68e299",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/validate_joint_polish-baseline.txt",
+      "bytes": 3942,
+      "sha256": "b594424b941cfbdba0f08a4025b20ae25ec9d8e6fa03ca4e0b95d91ed3fdc698",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/validate_joint_polish.txt",
+      "bytes": 3438,
+      "sha256": "220344428bb7d901a7a06b68df375aa8864355272f9f050e949b80c6b19bd80b",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/validation-after.json",
+      "bytes": 3059,
+      "sha256": "9495eec873923167a29683c58f273f326387ff1a2eaf2c907e951432c9341731",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-joint-polish/validation-before.json",
+      "bytes": 2580,
+      "sha256": "acf020a82dc8b0ac7c23eebd3daccbf38d551bcc44a8550f0a822741f4f32020",
+      "archived": true
     }
   ]
 }

@@ -1,5 +1,9 @@
 # Meshy 캐릭터 입·혀 검토본 재생성
 
+## 최신 18→19: 2단계 관절 주름과 눈 경계
+
+`python3 scripts/mascot/gecko/rebuild_joint_polish.py`는 승인한 18번에서 시작한다. 변형 거칠기·입술 접합·눈 경계의 실패를 재현하고, 국소 가중치와 눈 절단 띠를 다듬어 저장한 뒤 원래 입·혀 보존을 포함한 34개 검사를 실행한다. `--no-render`는 정지 렌더만 생략한다. 점검 액션의 11개 관절 자세와 원래 입·혀 액션을 모두 보존하며 출력은 `test-results/gecko-polish/`다. 변경 범위·되돌리기·웹 연결의 남은 검증은 `docs/reviews/2026-12-06/gecko-joint-polish.md`를 따른다.
+
 입력은 보존된 `assets/mascot/checkpoints/gecko-14-round-iris.blend`다. 원본을 덮어쓰지 않고 `test-results/gecko-mouth-review/`에 15번 검토본·검증 JSON·렌더를 만든다. Blender 5.3과 Blender에 포함된 NumPy를 사용한다.
 
 저장소 최상위 폴더에서 `python3 scripts/mascot/gecko/rebuild.py`를 실행한다. macOS 기본 Blender 경로를 사용하며 다른 설치는 `BLENDER_BIN` 환경 변수로 지정할 수 있다. 출력은 Git에서 제외된 작업 폴더이고, 검토 후 주요 결과만 checkpoints와 evidence에 별도로 보관한다.

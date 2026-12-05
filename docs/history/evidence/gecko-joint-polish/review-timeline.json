@@ -1,0 +1,23 @@
+{
+  "joint_peaks": {
+    "head-turn": 16,
+    "head-down": 46,
+    "neck-bend": 76,
+    "waist-bend": 106,
+    "waist-twist": 136,
+    "left-hip": 166,
+    "right-hip": 196,
+    "left-knee": 226,
+    "right-knee": 256,
+    "eyes-side": 286,
+    "eyes-up": 316
+  },
+  "mouth_start": 341,
+  "mouth_peak": 350,
+  "mouth_returned": 355,
+  "mouth_closed": 369,
+  "last_frame": 388,
+  "fps": 30,
+  "original_action": "Review_Mouth_Tongue_Smooth",
+  "review_action": "Review_Joints_And_Approved_Tongue"
+}

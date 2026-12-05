@@ -1,0 +1,25 @@
+{
+  "source": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/checkpoints/gecko-18-smooth-tongue.blend",
+  "source_sha256": "dcb4d90e32f11bfa50b5b6adbeb248970bdde21f65468a551d1923a4a18106e3",
+  "output": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-polish/gecko-manual-19-joint-polish-review.blend",
+  "changed_weight_vertices": 66444,
+  "changed_geometry_vertices": 2325,
+  "geometry_max_adjustment_m": 0.013894446427581439,
+  "reprojected_inner_eyelid_uv_corners": 1612,
+  "eyes": {
+    "L": {
+      "boundary_vertices": 140,
+      "maximum_edge_adjustment_m": 0.013519264638216257,
+      "eye_radius_m": 0.12478478466711435
+    },
+    "R": {
+      "boundary_vertices": 137,
+      "maximum_edge_adjustment_m": 0.012841065930513759,
+      "eye_radius_m": 0.1252894634209022
+    }
+  },
+  "original_jaw_weights_preserved": true,
+  "original_tail_weights_preserved": true,
+  "weight_sum_max_error": 1.3853423297405243e-07,
+  "web_integration": false
+}

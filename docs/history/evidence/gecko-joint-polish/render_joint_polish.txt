@@ -1,0 +1,24 @@
+00:00.236  blend            | Read blend: "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-polish/gecko-manual-19-joint-polish-review.blend"
+00:03.219  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-polish/after-neutral.png'
+00:06.615  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-polish/after-head-turn.png'
+00:10.266  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-polish/after-head-down.png'
+00:13.634  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-polish/after-neck-bend.png'
+00:16.616  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-polish/after-waist-bend.png'
+00:19.762  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-polish/after-waist-twist.png'
+00:22.909  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-polish/after-left-hip.png'
+00:25.624  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-polish/after-right-hip.png'
+00:28.132  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-polish/after-left-knee.png'
+00:30.381  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-polish/after-right-knee.png'
+00:33.603  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-polish/after-eyes-side.png'
+00:36.902  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-polish/after-eyes-up.png'
+00:39.709  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-polish/after-neck-bend-back.png'
+00:42.427  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-polish/after-waist-bend-back.png'
+00:44.820  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-polish/after-left-knee-back.png'
+00:47.334  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-polish/after-right-knee-back.png'
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/jonas/blender-dev-deps/build_darwin/deps_arm64/build/usd/src/external_usd/pxr/base/arch/assumptions.cpp
+     Line: 140
