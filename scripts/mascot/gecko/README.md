@@ -9,3 +9,7 @@
 ## 15→16: 참고 이미지에 맞춘 입체적인 혀
 
 사용자가 승인한 15번의 입 모양을 그대로 두고 혀만 수정한다. `python3 scripts/mascot/gecko/rebuild_volumetric_tongue.py`는 보관된 15번에서 시작해 넓고 도톰한 혀, 아래로 휘는 기본 모양, 발사 때의 펴짐과 회수를 만들고 저장 파일을 검사·렌더한다. 결과는 `test-results/gecko-tongue-volume/`에 생기며 15번을 덮어쓰지 않는다. 검토 후 16번 사본을 checkpoints에 보관한다.
+
+## 16→17: 혀 전체 늘이기와 좁아지는 끝
+
+16번의 삽 모양을 수정하는 후속 단계다. `python3 scripts/mascot/gecko/rebuild_whole_tongue.py`는 보존된 16번에서 혀 표면만 바꾸고 `test-results/gecko-tongue-taper/`에 17번 검토본·검사·렌더를 만든다. 새 형태는 노출된 혀 전체가 늘어나며 짧을 때와 길 때 모두 끝으로 좁아진다. 기존 입·눈·몸·뼈 동작은 유지한다. 입 절반 열림부터 혀가 나오는 웹 타이밍은 후속 작업이다.

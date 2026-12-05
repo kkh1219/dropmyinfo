@@ -1,0 +1,11 @@
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/jonas/blender-dev-deps/build_darwin/deps_arm64/build/usd/src/external_usd/pxr/base/arch/assumptions.cpp
+     Line: 140
+00:00.525  blend            | Read blend: "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/checkpoints/gecko-16-volumetric-tongue.blend"
+00:00.619  image.write      | ERROR OpenImageIO write failed: Could not open file "/Users/kimkyunghan/.thumbnails/large/blender_73299_7b46c55c276fc88d26208cb5c8cd458e.png.png"
+정보: 저장함: "gecko-manual-17-whole-tongue-review.blend"임
+WHOLE_TONGUE_READY {"source": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/checkpoints/gecko-16-volumetric-tongue.blend", "source_sha256": "cb6af13e8826920933f4b71e22d1032411136d8938e1037da75ce8d5122919e7", "output": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-tongue-taper/gecko-manual-17-whole-tongue-review.blend", "modified_objects": ["Tongue"], "source_preserved": true, "method": "Whole visible surface changes length and tapered silhouette; no rigid front paddle.", "control": "Tongue.Stretch Y scale 1..12 drives whole-surface extension; Tongue.Root aims/follows the head.", "rest_visible_length_m": 0.185, "launched_visible_length_m": 0.705, "screen_changes": false, "web_half_open_timing": "Recorded for the next task, not changed here."}
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

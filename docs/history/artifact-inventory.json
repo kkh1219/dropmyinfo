@@ -2935,6 +2935,102 @@
       "bytes": 1911,
       "sha256": "1b823aca07e9bf68d909fb522c5d8500af812554691af2534c697d5fd473bdb5",
       "archived": "docs/history/evidence/gecko-tongue-volume/validation.json"
+    },
+    {
+      "path": "test-results/gecko-tongue-taper/build.json",
+      "bytes": 815,
+      "sha256": "d3bcb1be50b9ff6466893ead6d58fe5da21d704f27888ddf1d997f28acf13a6b",
+      "archived": "docs/history/evidence/gecko-tongue-taper/build.json"
+    },
+    {
+      "path": "test-results/gecko-tongue-taper/closed-front.png",
+      "bytes": 1080564,
+      "sha256": "b6faadadc8575550280eebf77a58537deeedb094ec28cc049a8c498db31571fe",
+      "archived": "docs/history/evidence/gecko-tongue-taper/closed-front.png"
+    },
+    {
+      "path": "test-results/gecko-tongue-taper/gecko-manual-17-whole-tongue-review.blend",
+      "bytes": 39681810,
+      "sha256": "dfe2cb7aea080fd2546acfa4fc985167a1d0d5279ac126f712595f3f2cf92b51",
+      "archived": false
+    },
+    {
+      "path": "test-results/gecko-tongue-taper/gecko-manual-17-whole-tongue-review.blend1",
+      "bytes": 39680458,
+      "sha256": "82e75e2840abdc1adccab147446175189f3c9942bf19d2d94feae5b5280593f8",
+      "archived": false
+    },
+    {
+      "path": "test-results/gecko-tongue-taper/launch-oblique.png",
+      "bytes": 903645,
+      "sha256": "45dd724d25b275531a3ded3a18aa25ba8211e744c770e76712aeb1af87cb6540",
+      "archived": "docs/history/evidence/gecko-tongue-taper/launch-oblique.png"
+    },
+    {
+      "path": "test-results/gecko-tongue-taper/launch-side.png",
+      "bytes": 824224,
+      "sha256": "276ccd96d360c76459ea8487a8e60edea962832c2b9a74a5e9f957d7499681d8",
+      "archived": "docs/history/evidence/gecko-tongue-taper/launch-side.png"
+    },
+    {
+      "path": "test-results/gecko-tongue-taper/long-silhouette.png",
+      "bytes": 696680,
+      "sha256": "6b342549f4346eb6dd7f0b83839155cf79865f6ddd8cac67a4ca2bcd55f5c6a9",
+      "archived": "docs/history/evidence/gecko-tongue-taper/long-silhouette.png"
+    },
+    {
+      "path": "test-results/gecko-tongue-taper/occlusion-before.json",
+      "bytes": 2351,
+      "sha256": "ae23c7d7aad64f6bd9559343229c262aff48ae839a6b904e9fa26d0023bebaf8",
+      "archived": "docs/history/evidence/gecko-tongue-taper/occlusion-before.json"
+    },
+    {
+      "path": "test-results/gecko-tongue-taper/relaxed-front.png",
+      "bytes": 1131690,
+      "sha256": "5158ed69370c569d0e0294fdd979298e50b756645ee5ee84f834580938b6cf13",
+      "archived": "docs/history/evidence/gecko-tongue-taper/relaxed-front.png"
+    },
+    {
+      "path": "test-results/gecko-tongue-taper/relaxed-oblique.png",
+      "bytes": 1095759,
+      "sha256": "1691e6baae1fc09fe0808874dbd89720e4d5f44f7cc3139429655a4e2bc7415c",
+      "archived": "docs/history/evidence/gecko-tongue-taper/relaxed-oblique.png"
+    },
+    {
+      "path": "test-results/gecko-tongue-taper/relaxed-side.png",
+      "bytes": 982985,
+      "sha256": "b1ccaea8ba3fc9f0bc984f9fcccec59f1f6d344c8e1c1a3d7aaa7d4c74042fe8",
+      "archived": "docs/history/evidence/gecko-tongue-taper/relaxed-side.png"
+    },
+    {
+      "path": "test-results/gecko-tongue-taper/returned-oblique.png",
+      "bytes": 1095750,
+      "sha256": "e859b99fb9945d71fd835ce00fad3632b4e3b3d33b7a3631f467976e193446fb",
+      "archived": "docs/history/evidence/gecko-tongue-taper/returned-oblique.png"
+    },
+    {
+      "path": "test-results/gecko-tongue-taper/shape-comparison.png",
+      "bytes": 723445,
+      "sha256": "6c7e0d16b7001f51e950b68e77abe3fdb88ea1596aabe54b285ba5e11710a098",
+      "archived": "docs/history/evidence/gecko-tongue-taper/shape-comparison.png"
+    },
+    {
+      "path": "test-results/gecko-tongue-taper/short-silhouette.png",
+      "bytes": 804457,
+      "sha256": "6591d5e2a82b12795514108d58b1758e398037619b9bffa08dddf9d5b1b643b7",
+      "archived": "docs/history/evidence/gecko-tongue-taper/short-silhouette.png"
+    },
+    {
+      "path": "test-results/gecko-tongue-taper/validation-before.json",
+      "bytes": 2265,
+      "sha256": "6ecb4e77e2418d65e535bee7e87ea85a93d1d10b16f5e6be4e01819037a77c8e",
+      "archived": "docs/history/evidence/gecko-tongue-taper/validation-before.json"
+    },
+    {
+      "path": "test-results/gecko-tongue-taper/validation.json",
+      "bytes": 2348,
+      "sha256": "fb3117218b0822eaf1d4db491823007d5f9b9572eb1bba3e297ea3afa5c9a28e",
+      "archived": "docs/history/evidence/gecko-tongue-taper/validation.json"
     }
   ]
 }

@@ -1,0 +1,17 @@
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/jonas/blender-dev-deps/build_darwin/deps_arm64/build/usd/src/external_usd/pxr/base/arch/assumptions.cpp
+     Line: 140
+00:00.219  blend            | Read blend: "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/checkpoints/gecko-16-volumetric-tongue.blend"
+00:01.279  blend            | Read blend: "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/checkpoints/gecko-16-volumetric-tongue.blend"
+Traceback (most recent call last):
+  File "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/scripts/mascot/gecko/validate_whole_tongue.py", line 129, in <module>
+    assert not failed, "Failed requirements: " + ", ".join(failed)
+           ^^^^^^^^^^
+AssertionError: Failed requirements: short_tongue_tapers_toward_tip, long_tongue_has_no_distal_paddle, extended_shaft_stays_broad, long_tip_narrows, visible_front_itself_elongates
+WHOLE_TONGUE_CHECKS {"source": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/checkpoints/gecko-16-volumetric-tongue.blend", "source_sha256": "cb6af13e8826920933f4b71e22d1032411136d8938e1037da75ce8d5122919e7", "target": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/checkpoints/gecko-16-volumetric-tongue.blend", "checks": {"approved_char1_unchanged": true, "approved_Eye.L_unchanged": true, "approved_Eye.R_unchanged": true, "approved_Mouth.Interior_unchanged": true, "approved_bones_unchanged": true, "rest_bones_unchanged": true, "short_tongue_tapers_toward_tip": false, "long_tongue_has_no_distal_paddle": false, "extended_shaft_stays_broad": false, "long_tip_narrows": false, "short_tongue_is_broad": true, "short_tongue_curves_down": true, "shoot_extends_during_launch": true, "visible_front_itself_elongates": false, "retraction_restores_curved_shape": true, "closing_retracts_tongue_inside": true, "normalized_weights": true, "closed_manifold_tongue": true, "source16_preserved": true, "native_stretch_control_and_return": true, "tongue_follows_head": true}, "preserved_pose_max_errors_m": {"char1": 0.0, "Eye.L": 0.0, "Eye.R": 0.0, "Mouth.Interior": 0.0, "bones": 0.0}, "relaxed_profile_widths_m": [0.16716891527175903, 0.17993251979351044, 0.18459641933441162, 0.18977433443069458, 0.1899997889995575, 0.18698585033416748, 0.18064925074577332, 0.1755319982767105, 0.15436215698719025], "extended_profile_widths_m": [0.05806858837604523, 0.05879189446568489, 0.0597652867436409, 0.06060478463768959, 0.061090078204870224, 0.06170644238591194, 0.0620429702103138, 0.11030372232198715, 0.15579982101917267], "visible_front_length_ratio": 1.1177877187728882, "relaxed_tongue_front_y_m": -0.6499999165534973, "shot_tongue_front_y_m": -1.4199997186660767, "tongue_frames_checked": 48, "preserved_pose_frames_checked": [1, 5, 10, 18, 19, 20, 21, 23, 32, 42, 48], "screen_changes": false, "responsive_regression": "N/A: Blender asset only; no application UI changed."}
+
+Error: script failed, file: 'scripts/mascot/gecko/validate_whole_tongue.py', exiting.
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

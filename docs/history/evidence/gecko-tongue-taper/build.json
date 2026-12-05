@@ -1,0 +1,15 @@
+{
+  "source": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/checkpoints/gecko-16-volumetric-tongue.blend",
+  "source_sha256": "cb6af13e8826920933f4b71e22d1032411136d8938e1037da75ce8d5122919e7",
+  "output": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-tongue-taper/gecko-manual-17-whole-tongue-review.blend",
+  "modified_objects": [
+    "Tongue"
+  ],
+  "source_preserved": true,
+  "method": "Whole visible surface changes length and tapered silhouette; no rigid front paddle.",
+  "control": "Tongue.Stretch Y scale 1..12 drives whole-surface extension; Tongue.Root aims/follows the head.",
+  "rest_visible_length_m": 0.185,
+  "launched_visible_length_m": 0.705,
+  "screen_changes": false,
+  "web_half_open_timing": "Recorded for the next task, not changed here."
+}
