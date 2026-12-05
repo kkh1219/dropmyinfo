@@ -1,0 +1,12 @@
+"""Build and check the tongue revision without changing the approved mouth source."""
+import os
+from pathlib import Path
+import shutil
+import subprocess
+
+here = Path(__file__).resolve().parent
+blender = os.environ.get("BLENDER_BIN") or shutil.which("blender")
+if not blender:
+    blender = "/Applications/Blender.app/Contents/MacOS/Blender"
+for script in ("build_volumetric_tongue.py", "validate_volumetric_tongue.py", "render_volumetric_tongue.py"):
+    subprocess.run([blender, "-b", "--python-exit-code", "1", "--python", str(here / script)], check=True)

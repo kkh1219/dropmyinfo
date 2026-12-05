@@ -1,0 +1,15 @@
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/jonas/blender-dev-deps/build_darwin/deps_arm64/build/usd/src/external_usd/pxr/base/arch/assumptions.cpp
+     Line: 140
+00:00.177  blend            | Read blend: "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-tongue-volume/gecko-manual-16-volumetric-tongue-review.blend"
+00:03.863  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-tongue-volume/closed-front.png'
+00:07.415  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-tongue-volume/relaxed-front.png'
+00:10.815  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-tongue-volume/relaxed-oblique.png'
+00:13.569  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-tongue-volume/relaxed-side.png'
+00:15.914  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-tongue-volume/launch-oblique.png'
+00:17.863  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-tongue-volume/launch-side.png'
+00:21.267  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-tongue-volume/returned-oblique.png'
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

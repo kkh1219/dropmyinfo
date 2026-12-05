@@ -1,0 +1,16 @@
+{
+  "source": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/checkpoints/gecko-15-mouth-tongue.blend",
+  "source_sha256": "55718c7c2ad1ee2d2ddf12b7e9a395c91672ee7ddfbdd1f6aec26cfe084fde1f",
+  "output": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-tongue-volume/gecko-manual-16-volumetric-tongue-review.blend",
+  "modified_objects": [
+    "Tongue"
+  ],
+  "approved_mouth_kept": true,
+  "tongue_vertices": 5634,
+  "tongue_faces": 5696,
+  "opens_at_frame": 10,
+  "method": "Closed volumetric paddle with elliptical cross sections, jaw-driven unfolding, and launch-driven straightening. Original stretch/tip bones retained.",
+  "reference": "User-provided rounded, thick, drooping cartoon gecko tongue.",
+  "source_unchanged": true,
+  "screen_changes": false
+}

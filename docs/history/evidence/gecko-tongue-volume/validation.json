@@ -1,0 +1,59 @@
+{
+  "source": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/checkpoints/gecko-15-mouth-tongue.blend",
+  "source_sha256": "55718c7c2ad1ee2d2ddf12b7e9a395c91672ee7ddfbdd1f6aec26cfe084fde1f",
+  "target": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-tongue-volume/gecko-manual-16-volumetric-tongue-review.blend",
+  "checks": {
+    "approved_char1_unchanged": true,
+    "approved_Eye.L_unchanged": true,
+    "approved_Eye.R_unchanged": true,
+    "approved_Mouth.Interior_unchanged": true,
+    "approved_bones_unchanged": true,
+    "rest_bones_unchanged": true,
+    "relaxed_tip_width_at_least_14cm": true,
+    "relaxed_tip_has_broad_profile": true,
+    "relaxed_tip_droops_below_root": true,
+    "fleshy_cross_section_thickness": true,
+    "flattened_rounded_cross_section": true,
+    "shoot_extends_only_during_launch": true,
+    "shot_retains_broad_tip": true,
+    "retraction_restores_curved_shape": true,
+    "closing_retracts_tongue_inside": true,
+    "normalized_weights": true,
+    "closed_manifold_tongue": true,
+    "source15_preserved": true,
+    "native_stretch_control_and_return": true,
+    "tongue_follows_head": true
+  },
+  "preserved_pose_max_errors_m": {
+    "char1": 0.0,
+    "Eye.L": 0.0,
+    "Eye.R": 0.0,
+    "Mouth.Interior": 0.0,
+    "bones": 0.0
+  },
+  "relaxed_tip_dimensions_m": [
+    0.1899997889995575,
+    0.22999995946884155,
+    0.11276549100875854
+  ],
+  "widest_cross_section_width_m": 0.1899997889995575,
+  "widest_cross_section_thickness_m": 0.05200004577636719,
+  "relaxed_tongue_front_y_m": -0.6499999165534973,
+  "shot_tongue_front_y_m": -1.4199997186660767,
+  "tongue_frames_checked": 48,
+  "preserved_pose_frames_checked": [
+    1,
+    5,
+    10,
+    18,
+    19,
+    20,
+    21,
+    23,
+    32,
+    42,
+    48
+  ],
+  "screen_changes": false,
+  "responsive_regression": "N/A: Blender asset only; no application UI changed."
+}

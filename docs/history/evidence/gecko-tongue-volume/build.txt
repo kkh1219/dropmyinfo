@@ -1,0 +1,13 @@
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/jonas/blender-dev-deps/build_darwin/deps_arm64/build/usd/src/external_usd/pxr/base/arch/assumptions.cpp
+     Line: 140
+00:00.499  blend            | Read blend: "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/checkpoints/gecko-15-mouth-tongue.blend"
+/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/scripts/mascot/gecko/build_volumetric_tongue.py:143: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  material.use_nodes = True
+00:00.588  image.write      | ERROR OpenImageIO write failed: Could not open file "/Users/kimkyunghan/.thumbnails/large/blender_67516_95f419e09a564595124aa871f572fb38.png.png"
+정보: 저장함: "gecko-manual-16-volumetric-tongue-review.blend"임
+VOLUMETRIC_TONGUE_READY {"source": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/checkpoints/gecko-15-mouth-tongue.blend", "source_sha256": "55718c7c2ad1ee2d2ddf12b7e9a395c91672ee7ddfbdd1f6aec26cfe084fde1f", "output": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-tongue-volume/gecko-manual-16-volumetric-tongue-review.blend", "modified_objects": ["Tongue"], "approved_mouth_kept": true, "tongue_vertices": 5634, "tongue_faces": 5696, "opens_at_frame": 10, "method": "Closed volumetric paddle with elliptical cross sections, jaw-driven unfolding, and launch-driven straightening. Original stretch/tip bones retained.", "reference": "User-provided rounded, thick, drooping cartoon gecko tongue.", "source_unchanged": true, "screen_changes": false}
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit
