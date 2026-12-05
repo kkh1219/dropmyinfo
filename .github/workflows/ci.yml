@@ -1,0 +1,25 @@
+name: regression
+on: [push, pull_request]
+permissions: {contents: read}
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: pgvector/pgvector:pg17@sha256:b513c48566e4777cd3370451400000c78eda6a08131d68f4c31d4a76f27bd8fd
+        env: {POSTGRES_DB: dropmyinfo_test, POSTGRES_USER: postgres, POSTGRES_PASSWORD: isolated-test-password}
+        ports: ["55432:5432"]
+        options: --health-cmd "pg_isready -U postgres -d dropmyinfo_test" --health-interval 5s --health-retries 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12', cache: pip}
+      - uses: actions/setup-node@v4
+        with: {node-version: '24', cache: npm, cache-dependency-path: frontend/package-lock.json}
+      - run: pip install --no-deps --index-url https://download.pytorch.org/whl/cpu torch==2.15.0+cpu
+      - run: pip install -r requirements.lock && pip install --no-deps -e .
+      - run: pytest tests -m 'not model' -q --cov=dropmyinfo --cov-report=xml
+      - run: npm --prefix frontend ci && npm --prefix frontend test && npm --prefix frontend run format:check && npm --prefix frontend run build
+      - run: docker build -t dropmyinfo-test .
+      - run: docker run --rm --network none --read-only --tmpfs /tmp:size=1g,uid=1000,gid=1000 -v "$PWD/tests:/check/tests:ro" dropmyinfo-test python -m pytest /check/tests/test_container_formats.py -q -p no:cacheprovider

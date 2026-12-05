@@ -1,0 +1,222 @@
+// @vitest-environment jsdom
+import { afterEach, beforeEach, expect, it, vi } from 'vitest';
+import {
+  act,
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+} from '@testing-library/react';
+import App from '../../App';
+import Capture from '../../screens/Capture';
+import { api } from '../../api';
+import { Ctx } from '../../ui';
+vi.mock('../../api', async (original) => ({
+  ...(await original<typeof import('../../api')>()),
+  api: vi.fn(),
+}));
+let source: { onmessage: ((event: { data: string }) => void) | null };
+beforeEach(() => {
+  location.hash = '#/capture';
+  vi.stubGlobal(
+    'EventSource',
+    class {
+      onmessage = null;
+      constructor() {
+        source = this;
+      }
+      close() {}
+    },
+  );
+  vi.mocked(api)
+    .mockReset()
+    .mockImplementation(async (path) => {
+      if (path === '/app-state')
+        return {
+          authenticated: true,
+          owner_configured: true,
+          event_cursor: 100,
+        };
+      if (path === '/ai/status') return { state: 'WAITING_AUTH' };
+      if (path === '/captures') return { id: 'real', title: '김치찌개 레시피' };
+      return { items: [] };
+    });
+});
+afterEach(() => {
+  cleanup();
+  vi.useRealTimers();
+  vi.unstubAllGlobals();
+});
+it('중앙은 설명·아이콘 없는 접근 가능한 파일 선택 버튼이다', () => {
+  const view = render(<Capture />);
+  const button = screen.getByRole('button', {
+    name: '빈 공간을 눌러 파일 추가',
+  });
+  expect(button.textContent).toBe('');
+  expect(button.querySelector('svg')).toBeNull();
+  const click = vi
+    .spyOn(
+      view.container.querySelector<HTMLInputElement>('input[type=file]')!,
+      'click',
+    )
+    .mockImplementation(() => {});
+  fireEvent.click(button);
+  expect(click).toHaveBeenCalledOnce();
+  button.focus();
+  expect(document.activeElement).toBe(button);
+});
+it('반복 저장 후에도 중앙에 영수증이 쌓이지 않고 확정 후 상단 알림만 표시한다', async () => {
+  render(<App />);
+  const memo = await screen.findByRole('textbox', { name: '링크 또는 메모' });
+  for (let i = 0; i < 3; i++) {
+    fireEvent.change(memo, { target: { value: '김치찌개 레시피' } });
+    fireEvent.click(screen.getByRole('button', { name: '자료 저장' }));
+    await waitFor(() => expect((memo as HTMLTextAreaElement).value).toBe(''));
+  }
+  expect(screen.getByRole('region', { name: '자료 넣기' }).textContent).toBe(
+    '',
+  );
+  expect(document.querySelectorAll('.capture-receipt')).toHaveLength(0);
+  expect(
+    document.querySelector('.workspace-notification')?.textContent,
+  ).toContain('원본 저장 완료');
+});
+it('저장 확정 전 알림이 없고 실패시 입력을 유지한다', async () => {
+  const notify = vi.fn();
+  let rejectSave!: (e: Error) => void;
+  vi.mocked(api).mockImplementation(async (path) =>
+    path === '/captures'
+      ? new Promise((_r, reject) => {
+          rejectSave = reject;
+        })
+      : { items: [] },
+  );
+  render(
+    <Ctx.Provider value={{ notify, changed: () => {}, tick: 0 }}>
+      <Capture />
+    </Ctx.Provider>,
+  );
+  const memo = screen.getByRole('textbox', { name: '링크 또는 메모' });
+  fireEvent.change(memo, { target: { value: '아직 저장되지 않은 메모' } });
+  fireEvent.click(screen.getByRole('button', { name: '자료 저장' }));
+  expect(notify).not.toHaveBeenCalled();
+  await act(async () => rejectSave(new Error('저장 서버 연결 실패')));
+  await waitFor(() =>
+    expect(notify).toHaveBeenCalledWith(
+      expect.stringContaining('저장 서버 연결 실패'),
+    ),
+  );
+  expect((memo as HTMLTextAreaElement).value).toBe('아직 저장되지 않은 메모');
+  expect(screen.getByRole('region', { name: '자료 넣기' }).textContent).toBe(
+    '',
+  );
+});
+it('다중 업로드 일부 실패를 합쳐 알리며 나머지는 계속 저장한다', async () => {
+  const notify = vi.fn();
+  vi.mocked(api).mockImplementation(async (path, _method, body) => {
+    if (path === '/uploads') {
+      const file = (body as FormData).get('file') as File;
+      if (file.name === '실패.txt') throw new Error('저장 실패');
+      return { id: file.name, title: file.name };
+    }
+    return { items: [] };
+  });
+  const view = render(
+    <Ctx.Provider value={{ notify, changed: () => {}, tick: 0 }}>
+      <Capture />
+    </Ctx.Provider>,
+  );
+  fireEvent.change(view.container.querySelector('input[type=file]')!, {
+    target: {
+      files: ['처음.txt', '실패.txt', '마지막.txt'].map(
+        (n) => new File(['원본'], n),
+      ),
+    },
+  });
+  await waitFor(() =>
+    expect(notify).toHaveBeenCalledWith(
+      expect.stringMatching(/2개 원본 저장 완료.*1개 저장 실패/),
+    ),
+  );
+  expect(
+    vi.mocked(api).mock.calls.filter(([p]) => p === '/uploads'),
+  ).toHaveLength(3);
+  expect(document.querySelectorAll('.capture-receipt')).toHaveLength(0);
+});
+it('AI 실제 이벤트만 알리고 과거·중복·잘못된 이벤트는 재알림하지 않는다', async () => {
+  render(<App />);
+  await screen.findByRole('textbox', { name: '링크 또는 메모' });
+  const emit = (event: unknown) =>
+    act(() => source.onmessage?.({ data: JSON.stringify(event) }));
+  emit({
+    id: 99,
+    kind: 'job.changed',
+    data: { stage: 'SUMMARY', state: 'READY' },
+  });
+  expect(document.querySelector('.workspace-notification')).toBeNull();
+  emit({
+    id: 101,
+    kind: 'job.changed',
+    data: { stage: 'SUMMARY', state: 'RUNNING' },
+  });
+  expect(
+    document.querySelector('.workspace-notification')?.textContent,
+  ).toContain('AI 요약·분류를 시작');
+  emit({
+    id: 102,
+    kind: 'job.changed',
+    data: { stage: 'SUMMARY', state: 'READY' },
+  });
+  expect(
+    document.querySelector('.workspace-notification')?.textContent,
+  ).toContain('AI 요약·분류가 완료');
+  emit({
+    id: 102,
+    kind: 'job.changed',
+    data: { stage: 'SUMMARY', state: 'FAILED' },
+  });
+  expect(
+    document.querySelector('.workspace-notification')?.textContent,
+  ).toContain('AI 요약·분류가 완료');
+  act(() => source.onmessage?.({ data: 'not-json' }));
+  emit({
+    id: 103,
+    kind: 'job.changed',
+    data: { stage: 'INDEX', state: 'READY' },
+  });
+  expect(
+    document.querySelector('.workspace-notification')?.textContent,
+  ).toContain('AI 요약·분류가 완료');
+  emit({
+    id: 104,
+    kind: 'job.changed',
+    data: { stage: 'SUMMARY', state: 'COST_POLICY_UNVERIFIED' },
+  });
+  expect(
+    document.querySelector('.workspace-notification')?.textContent,
+  ).toContain('비용 조건 확인');
+});
+it('반복된 같은 알림도 시간을 다시 세며 자동 숨김과 닫기를 제공한다', async () => {
+  vi.useFakeTimers();
+  await act(async () => {
+    render(<App />);
+  });
+  const memo = screen.getByRole('textbox', { name: '링크 또는 메모' });
+  const save = async () => {
+    fireEvent.change(memo, { target: { value: '김치찌개 레시피' } });
+    await act(async () => {
+      fireEvent.click(screen.getByRole('button', { name: '자료 저장' }));
+    });
+  };
+  await save();
+  act(() => vi.advanceTimersByTime(3000));
+  await save();
+  act(() => vi.advanceTimersByTime(1500));
+  expect(document.querySelector('.workspace-notification')).not.toBeNull();
+  act(() => vi.advanceTimersByTime(2500));
+  expect(document.querySelector('.workspace-notification')).toBeNull();
+  await save();
+  fireEvent.click(screen.getByRole('button', { name: '알림 닫기' }));
+  expect(document.querySelector('.workspace-notification')).toBeNull();
+});

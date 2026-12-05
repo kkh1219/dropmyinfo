@@ -1,0 +1,164 @@
+import { useContext, useEffect, useRef, useState } from 'react';
+import { api, Row, key, go } from '../../api';
+import { useData, useAction, Ctx } from '../../ui';
+
+export function useHomeWorkspace() {
+  const [text, setText] = useState(''),
+    [allowed, setAllowed] = useState(true),
+    [drag, setDrag] = useState(false),
+    [query, setQuery] = useState(''),
+    [result, setResult] = useState<Row | null>(null),
+    [searching, setSearching] = useState(false),
+    [searchError, setSearchError] = useState('');
+  const input = useRef<HTMLInputElement>(null);
+  const dropTarget = useRef<HTMLButtonElement>(null);
+  const searchInput = useRef<HTMLInputElement>(null);
+  const request = useRef<AbortController | null>(null);
+  const a = useAction(),
+    question = useAction();
+  const { changed, notify } = useContext(Ctx);
+  const writeBusy = useRef(false);
+  const { data: ai, error: aiError } = useData('/ai/status');
+  const aiReady = ai?.state === 'READY';
+  const alive = useRef(true);
+  useEffect(() => {
+    alive.current = true;
+    return () => {
+      alive.current = false;
+      request.current?.abort();
+    };
+  }, []);
+
+  const search = async () => {
+    const value = query.trim();
+    if (!value || value.length > 2000 || searching) return;
+    request.current?.abort();
+    const controller = new AbortController();
+    request.current = controller;
+    setSearching(true);
+    setSearchError('');
+    setResult(null);
+    try {
+      const found = await api(
+        '/search',
+        'POST',
+        { query: value, filters: {}, cursor: 0, limit: 6 },
+        controller.signal,
+      );
+      if (!controller.signal.aborted)
+        setResult({ ...found, submitted_query: value });
+    } catch (error) {
+      if (!controller.signal.aborted) setSearchError((error as Error).message);
+    } finally {
+      if (!controller.signal.aborted) setSearching(false);
+    }
+  };
+  const ask = () => {
+    if (!aiReady || !result?.total || !result.search_token || question.busy)
+      return;
+    question.run(
+      async () => {
+        const scope = await api('/scope-snapshots', 'POST', {
+          search_token: result.search_token,
+        });
+        if (!alive.current) return;
+        if (!scope.eligible_count)
+          throw new Error(
+            '이 결과에는 외부 AI 사용이 허용된 본문이 없습니다. 원문은 계속 열람할 수 있습니다.',
+          );
+        sessionStorage.setItem('dropmyinfo:scope', JSON.stringify(scope));
+        go('/ask?question=' + encodeURIComponent(result.submitted_query));
+      },
+      undefined,
+      false,
+    );
+  };
+  const upload = async (files: FileList | null) => {
+    if (!files?.length || writeBusy.current) return;
+    writeBusy.current = true;
+    try {
+      await a.run(async () => {
+        let stored = 0;
+        const failed: string[] = [];
+        for (const f of Array.from(files)) {
+          const fd = new FormData();
+          fd.set('file', f);
+          fd.set('idempotency_key', key());
+          fd.set('ai_allowed', String(allowed));
+          try {
+            await api('/uploads', 'POST', fd);
+            stored++;
+          } catch (e) {
+            failed.push(f.name + ': ' + (e as Error).message);
+          }
+        }
+        const success = stored ? stored + '개 원본 저장 완료' : '';
+        const errors = failed.length
+          ? failed.length +
+            '개 저장 실패 (' +
+            failed.slice(0, 3).join(', ') +
+            (failed.length > 3 ? ' 외' : '') +
+            ')'
+          : '';
+        notify([success, errors].filter(Boolean).join(' · '));
+      });
+    } finally {
+      writeBusy.current = false;
+      if (input.current) input.current.value = '';
+    }
+  };
+  const saveContent = async (content: string, clearDraft = false) => {
+    const value = content.trim();
+    if (!value || writeBusy.current) return;
+    writeBusy.current = true;
+    try {
+      return await a.run(async () => {
+        try {
+          const d = await api('/captures', 'POST', {
+            kind: /^https?:\/\/\S+$/.test(value) ? 'url' : 'text',
+            content: /^https?:\/\/\S+$/.test(value) ? value : content,
+            ai_allowed: allowed,
+            idempotency_key: key(),
+          });
+          notify(d.title + ' · 원본 저장 완료');
+          if (clearDraft)
+            setText((current) => (current === content ? '' : current));
+          return d;
+        } catch (e) {
+          notify('저장 실패 · ' + (e as Error).message);
+          throw e;
+        }
+      });
+    } finally {
+      writeBusy.current = false;
+    }
+  };
+  const save = () => saveContent(text, true);
+  return {
+    text,
+    setText,
+    allowed,
+    setAllowed,
+    drag,
+    setDrag,
+    query,
+    setQuery,
+    result,
+    searching,
+    searchError,
+    input,
+    dropTarget,
+    searchInput,
+    a,
+    question,
+    aiReady,
+    aiError,
+    changed,
+    search,
+    ask,
+    upload,
+    save,
+    saveContent,
+  };
+}
+export type HomeWorkspace = ReturnType<typeof useHomeWorkspace>;

@@ -1,0 +1,39 @@
+{
+    auto_https disable_redirects
+    admin off
+    skip_install_trust
+    default_sni {$APP_HOST}
+}
+https://{$APP_HOST}:443 {
+    tls internal
+    header {
+        X-Content-Type-Options nosniff
+        Referrer-Policy no-referrer
+        X-Frame-Options SAMEORIGIN
+        Permissions-Policy "camera=(),microphone=(),geolocation=()"
+        Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self'; connect-src 'self'; frame-src 'self' blob:; object-src 'none'; base-uri 'self'; frame-ancestors 'self'"
+    }
+    @private path /local/* /internal/* /auth/callback
+    handle @private {
+        respond 403
+    }
+    handle /api/* {
+        reverse_proxy api:8000 {
+            header_up -X-DMI-Local
+        }
+    }
+    handle {
+        root * /srv
+        try_files {path} /index.html
+        file_server
+    }
+}
+http://:8080 {
+    @local path /local/* /auth/callback
+    handle @local {
+        reverse_proxy api:8000 {
+            header_up X-DMI-Local {$LOCAL_GATEWAY_TOKEN}
+        }
+    }
+    respond 404
+}

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>dropmyinfo · 캐릭터 관절 확인</title>
+    <style>
+      :root {
+        font: 16px system-ui;
+        color: #222b35;
+        background: #f4f7f7;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        height: 100dvh;
+        min-height: 100dvh;
+        display: flex;
+        flex-direction: column;
+      }
+      header {
+        padding: 12px 16px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+      }
+      header strong {
+        font-size: 14px;
+      }
+      a {
+        color: #167e6c;
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+        font-size: 13px;
+      }
+      main {
+        flex: 1;
+        min-height: 120px;
+        display: grid;
+        place-items: center;
+        overflow: hidden;
+      }
+      canvas {
+        display: block;
+        max-width: 100%;
+        touch-action: none;
+      }
+      footer {
+        padding: 8px 16px 16px;
+        width: min(100%, 760px);
+        margin: auto;
+      }
+      p {
+        margin: 8px 0;
+        font-size: 13px;
+        line-height: 1.6;
+        overflow-wrap: anywhere;
+      }
+      [role='toolbar'] {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      button {
+        font: inherit;
+        font-size: 14px;
+        min-height: 44px;
+        min-width: 44px;
+        padding: 8px 12px;
+        border: 1px solid #dfe5e8;
+        border-radius: 10px;
+        background: white;
+        color: #222b35;
+      }
+      button[aria-pressed='true'] {
+        background: #e6f2ee;
+        border-color: #167e6c;
+        color: #167e6c;
+      }
+      button:focus-visible,
+      a:focus-visible {
+        outline: 2px solid #167e6c;
+        outline-offset: 3px;
+      }
+      button:disabled {
+        opacity: 0.45;
+      }
+      small {
+        font-size: 12px;
+        color: #637080;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <strong>캐릭터 관절 확인 · 시안</strong>
+      <nav style="display: flex; flex-wrap: wrap; gap: 8px">
+        <a href="/review/mascot-model.html?asset=articulated">새 동작 작업본</a
+        ><a href="/review/mascot-model.html?asset=rig">관절 모델</a> ·
+        <a href="/review/mascot-model.html">원본</a> ·
+        <a href="/review/home.html?mascot=1#/capture">화면 배치</a>
+      </nav>
+    </header>
+    <main id="model-host" aria-label="캐릭터 모델 확인"></main>
+    <footer>
+      <div role="toolbar" aria-label="캐릭터 동작 시험">
+        <button data-motion="rest" aria-pressed="true">정지</button
+        ><button data-motion="idle" aria-pressed="false" disabled>호흡</button
+        ><button data-motion="head" aria-pressed="false" disabled>머리</button
+        ><button data-motion="tail" aria-pressed="false" disabled>꼬리</button
+        ><button
+          data-motion="jaw"
+          data-articulation="true"
+          aria-pressed="false"
+          disabled
+        >
+          입</button
+        ><button
+          data-motion="eyes"
+          data-articulation="true"
+          aria-pressed="false"
+          disabled
+        >
+          눈</button
+        ><button
+          data-motion="gaze"
+          data-articulation="true"
+          aria-pressed="false"
+          disabled
+        >
+          시선 따라가기</button
+        ><button
+          data-motion="arms"
+          data-articulation="true"
+          aria-pressed="false"
+          disabled
+        >
+          팔</button
+        ><button
+          data-motion="spin"
+          data-articulation="true"
+          aria-pressed="false"
+          disabled
+        >
+          꼬리 회전</button
+        ><button
+          data-motion="tongue"
+          data-articulation="true"
+          aria-pressed="false"
+          disabled
+        >
+          혀 시험
+        </button>
+      </div>
+      <p id="model-status" role="status">
+        실제 모델을 불러오고 있습니다. 자료 저장·AI 사용은 없습니다.
+      </p>
+      <small
+        >동작용 표면을 보완하는 작업본입니다. 시험 버튼은 실제 파일 저장이나 AI
+        분석을 실행하지 않습니다. 동작 줄이기 설정에서는 정지 자세로
+        확인합니다.</small
+      >
+    </footer>
+    <script type="module" src="./mascot/model.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,18 @@
+# 캐릭터 작업 파일
+
+- source/mascot-original.glb: 사용자가 제공한 원본. 덮어쓰지 않는다.
+- work/mascot-rig.blend: Blender 5.3에서 만든 기본 관절 작업본. 원본과 별도이며 텍스처가 포함돼 있다.
+- export/mascot-rig.glb: 30,000개 삼각형, 10개 관절, 1024px 텍스처를 가진 약 1.83MB의 웹 시험용 모델. 애니메이션 클립은 넣지 않았고 관절을 코드로 제어한다.
+- export/mascot-color.jpg: 작업본의 작은 색상 텍스처.
+
+현재 확인한 범위는 머리·목·몸·꼬리의 작은 움직임이다. Idle_Breathe, Look_Test, Tail_Test 액션은 .blend에 포함한다. Blender를 직접 조작하지 않아도 격리된 관절 시험 페이지에서 정지/호흡/머리/꼬리를 볼 수 있다.
+
+입·눈의 독립 관절, 붙은 팔 분리, 혀, 꼬리 프로펠러 전체 회전, 업로드/실제 AI 작업과의 연결은 아직 준비되지 않았다. 현재 파일을 최종 캐릭터 리깅 완료본으로 설명하지 않는다. 기존 손을 모은 자세는 유지한다.
+
+작업 절차는 docs/features/mascot-placement.md와 docs/reviews/2026-12-05/mascot-placement.md를 따른다. scripts/mascot의 스크립트는 맥북 Blender 전용이며 Docker 서버에서 실행하지 않는다. 생성된 시안은 운영 빌드에 포함되지 않는다.
+
+## 추가: 독립 관절 작업본 (MASCOT-002)
+
+work/mascot-articulated.blend와 export/mascot-articulated.glb는 22개 관절을 가진 별도 작업본이다. 입·혀·눈·팔·꼬리 회전의 시험 액션/브라우저 제어를 추가했다. 얼굴·발·꼬리는 기존 형상을 사용하고, 붙었던 팔과 가슴 접촉 면은 새로 만들었다. 이 면을 원본과 완전히 같은 표면이라고 설명하지 않는다. 접합선의 시각적 다듬기와 운영의 저장/분석 이벤트 연결은 남아 있다.
+
+/review/mascot-model.html?asset=articulated에서 확인한다. 실제 저장·AI 분석이 없는 격리된 작업본이며, 기본 작업본은 위의 mascot-rig 파일로 계속 보존한다. 상세 범위: docs/features/mascot-articulation.md.

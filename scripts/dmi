@@ -1,0 +1,23 @@
+#!/bin/sh
+set -eu
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+cd "$ROOT"
+if [ -d /Applications/Docker.app/Contents/Resources/bin ]; then PATH="/Applications/Docker.app/Contents/Resources/bin:$PATH"; export PATH; fi
+case "${1:-help}" in
+ start)
+   python3 scripts/prepare_runtime.py
+   python3 scripts/configure_network.py
+   mkdir -p .runtime/models
+   docker compose up -d --build
+   python3 scripts/configure_network.py --check
+   ;;
+ stop) docker compose stop ;;
+ status) docker compose ps; python3 scripts/configure_network.py --check ;;
+ logs) docker compose logs --tail=100 ;;
+ bootstrap) cat .runtime/bootstrap; printf '\n' ;;
+ certificate) docker compose cp web:/data/caddy/pki/authorities/local/root.crt .runtime/dropmyinfo-root.crt; printf 'Certificate: %s/.runtime/dropmyinfo-root.crt\n' "$ROOT" ;;
+ model) mkdir -p .runtime/models; docker compose --profile setup run --rm model-setup; docker compose restart api worker ;;
+ verify-cost) shift; docker compose exec -T api python -m dropmyinfo.bootstrap.manage verify-cost "$@" ;;
+ clear-cost) docker compose exec -T api python -m dropmyinfo.bootstrap.manage clear-cost-verification ;;
+ *) printf '%s\n' 'Usage: scripts/dmi start|stop|status|logs|bootstrap|certificate|model|verify-cost|clear-cost' ;;
+esac

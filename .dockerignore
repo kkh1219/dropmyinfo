@@ -1,0 +1,18 @@
+.git
+.venv
+.runtime
+docs
+node_modules
+frontend/node_modules
+frontend/dist
+test-results
+__pycache__
+*.zip
+prototype/index.html
+
+# Local mascot source and isolated design previews are not production assets.
+assets/mascot/source
+frontend/review
+assets/mascot/work
+assets/mascot/export
+scripts/mascot

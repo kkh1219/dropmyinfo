@@ -1,0 +1,17 @@
+# 격리된 홈 화면 검증
+
+`npm run dev -- --port 8767 --strictPort` 후 `/review/home.html?state=normal`로 확인한다.
+운영 빌드의 진입점이 아니며, API를 호출하거나 자료를 DB에 저장하지 않는다. 실제 검색·저장은 `scripts/dev_preview.py`의 일회용 test DB에서 별도로 확인한다.
+
+- state: normal / empty / loading / error / long
+- screen: home / login / ask (ask는 hash `#/ask?question=...`도 지정)
+- theme=dark: 기존 어두운 테마
+- motion=reduce: 운영 home.css의 reduced-motion 조건을 화면 검증에만 강제 적용. 실제 OS 설정 변경이나 브라우저 환경 에뮬레이션이 아니다.
+
+운영 자료의 시안 자동 입력과 실제 AI 호출은 없다. 테스트 페이지의 상태를 실제 운영 로그인·AI 연결 상태로 해석하지 않는다.
+
+## 캐릭터 정지 배치 시안 — MASCOT-001
+
+`/review/home.html?state=normal&mascot=1#/capture`에서 실제 사용자 GLB를 렌더한 정지 이미지를 확인한다. `mascotState=loading/error/empty`, `theme=dark`, `motion=reduce`로 상태를 검증한다. 기본 운영 화면에는 추가하지 않는다. 검색 결과를 읽거나 화면 높이가 부족하면 캐릭터가 숨겨진다. 원본 3D 회전 확인은 `/review/mascot-model.html`이며 이 페이지는 35MB 고해상도 모델을 읽는다.
+
+실제 저장/AI 호출 없이 기존 검토용 응답을 사용한다. 다운로드 원본은 assets/mascot/source에 보존한다. 정지 배치와 리깅/애니메이션 완료를 구분한다.

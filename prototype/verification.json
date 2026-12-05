@@ -1,0 +1,28 @@
+{
+  "revision": "capture-first-original-theme",
+  "html": "index.html",
+  "route_count": 14,
+  "default_route": "capture",
+  "original_design": {
+    "stylesheet": "style.css",
+    "accent": "#1a806e",
+    "background": "#f5f7f8",
+    "font": "original system font stack",
+    "base_theme_overridden": false
+  },
+  "current_revision_browser_checks": [
+    "Default capture home instead of map",
+    "Capture text save and completion notice without leaving home",
+    "Saved note found through search and original reader",
+    "URL quick save with Control+Enter",
+    "Record list navigation",
+    "3D map as separate Space menu",
+    "Desktop 1280px layout without horizontal overflow",
+    "Mobile 390px capture and search views without horizontal overflow",
+    "Browser error log empty"
+  ],
+  "external_runtime_resources": false,
+  "server_components": "not connected",
+  "docker_execution": "not tested; Docker unavailable in this environment",
+  "direct_file_browser_test": "not performed; browser automation allows HTTP(S) only"
+}

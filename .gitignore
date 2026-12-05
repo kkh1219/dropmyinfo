@@ -1,0 +1,27 @@
+.env
+.venv/
+node_modules/
+frontend/dist/
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+.runtime/
+test-results/
+*.pyc
+*.log
+.DS_Store
+*.egg-info/
+.hypothesis/
+
+# Local secrets, runtime data and generated caches
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.sqlite
+*.sqlite3
+*.db
+*.blend1
+*.blend2

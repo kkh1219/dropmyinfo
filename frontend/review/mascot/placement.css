@@ -1,0 +1,91 @@
+/* Review-only composition. No production shell or original asset is modified. */
+.capture-canvas {
+  position: relative;
+}
+.mascot-review-layer {
+  --mascot-size: min(clamp(148px, 24vw, 320px), var(--mascot-room, 320px));
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;
+}
+.mascot-placement {
+  position: absolute;
+  right: clamp(12px, 2.5vw, 48px);
+  bottom: var(--mascot-search-height, 96px);
+  width: var(--mascot-size);
+  height: var(--mascot-size);
+  max-width: calc(100% - 32px);
+  pointer-events: auto;
+  user-select: none;
+  overflow: hidden;
+}
+.mascot-placement img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  /* Opaque feet end at row 628 of the 680px model render. */
+  transform: translateY(7.6470588235%);
+}
+.mascot-placement-status {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  bottom: 8px;
+  padding: 8px;
+  color: var(--muted);
+  background: var(--surface);
+  border-radius: 8px;
+  font-size: 0.75rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  max-height: calc(100% - 16px);
+  overflow: auto;
+}
+.mascot-review-note {
+  position: absolute;
+  left: clamp(16px, 2.5vw, 40px);
+  bottom: calc(var(--mascot-search-height, 96px) + 20px);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  width: min(220px, calc(100% - var(--mascot-size) - 64px));
+  max-height: calc(var(--mascot-room, 320px) - 20px);
+  overflow: auto;
+  color: var(--muted);
+  font-size: 0.75rem;
+  line-height: 1.65;
+  pointer-events: auto;
+}
+.mascot-review-note > span {
+  color: var(--accent);
+  font-weight: 600;
+}
+.mascot-review-note small {
+  font-size: inherit;
+}
+.mascot-review-note a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--accent);
+}
+.capture-canvas:has(.home-results) .mascot-review-layer,
+.capture-canvas:has(.home-search-status) .mascot-review-layer,
+.capture-canvas:has(.home-error) .mascot-review-layer,
+.mascot-review-layer[data-compact='true'] {
+  display: none;
+}
+@media (max-width: 767px) {
+  .mascot-review-layer {
+    --mascot-size: min(clamp(120px, 40vw, 180px), var(--mascot-room, 180px));
+  }
+  .mascot-placement {
+    right: 8px;
+  }
+  .mascot-review-note {
+    width: min(180px, calc(100% - var(--mascot-size) - 40px));
+  }
+}
