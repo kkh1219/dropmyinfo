@@ -1,0 +1,206 @@
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+import { GeckoRig } from './gecko-rig';
+import { pointerTarget } from './gecko-motion';
+import type { HomeMood } from './home-feedback';
+
+export function createHomeViewer(
+  host: HTMLElement,
+  url: string,
+  onReady: () => void,
+  onError: () => void,
+) {
+  const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5));
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.05;
+  renderer.domElement.setAttribute('aria-hidden', 'true');
+  host.append(renderer.domElement);
+  const scene = new THREE.Scene();
+  const camera = new THREE.OrthographicCamera(
+    -0.875,
+    0.875,
+    0.875,
+    -0.875,
+    0.01,
+    100,
+  );
+  camera.position.set(0, 0.72, 3.5);
+  camera.lookAt(0, 0.72, 0);
+  scene.add(new THREE.HemisphereLight(0xf3f8ff, 0xd6c5a8, 2.1));
+  const key = new THREE.DirectionalLight(0xfff2de, 2.5);
+  key.position.set(-3, 5, 5);
+  scene.add(key);
+  const fill = new THREE.DirectionalLight(0xffffff, 1.1);
+  fill.position.set(3, 2, -2);
+  scene.add(fill);
+  let disposed = false,
+    broken = false,
+    visible = false,
+    paused = false,
+    raf = 0,
+    last = 0,
+    rig: GeckoRig | undefined,
+    root: THREE.Group | undefined,
+    mood: HomeMood = 'idle',
+    source: 'save' | 'job' = 'save';
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const release = (object: THREE.Object3D) =>
+    object.traverse((o) => {
+      const mesh = o as THREE.Mesh;
+      if (!mesh.isMesh) return;
+      mesh.geometry.dispose();
+      for (const material of Array.isArray(mesh.material)
+        ? mesh.material
+        : [mesh.material]) {
+        for (const value of Object.values(material))
+          if (value instanceof THREE.Texture) value.dispose();
+        material.dispose();
+      }
+      if ((mesh as THREE.SkinnedMesh).isSkinnedMesh)
+        (mesh as THREE.SkinnedMesh).skeleton.dispose();
+    });
+  const frame = (now: number) => {
+    raf = 0;
+    if (disposed || broken || !visible || document.hidden) return;
+    const delta = last ? Math.min((now - last) / 1000, 0.05) : 0;
+    last = now;
+    rig?.update(delta);
+    renderer.render(scene, camera);
+    host.dataset.activeClip =
+      rig?.activeClip ||
+      (rig?.mouthActive
+        ? 'Mouth_Tongue'
+        : rig?.tailOn
+          ? 'Tail_Orbit_Loop'
+          : 'rest');
+    host.dataset.renderCount = String(
+      Number(host.dataset.renderCount || 0) + 1,
+    );
+    if (rig?.running && !paused && !reduced.matches)
+      raf = requestAnimationFrame(frame);
+  };
+  const wake = () => {
+    if (!raf && !disposed && !broken && visible && !document.hidden) {
+      last = 0;
+      raf = requestAnimationFrame(frame);
+    }
+  };
+  const apply = (celebrate = false) => {
+    if (!rig) return;
+    rig.stop();
+    rig.reduced = reduced.matches;
+    rig.gaze = !paused && !reduced.matches;
+    if (!paused && !reduced.matches) {
+      if (mood === 'saving' || mood === 'processing') rig.setTail(true);
+      else if (mood === 'saved' && celebrate) {
+        if (source === 'job') rig.play('Wave_Left');
+        else rig.shoot({ x: 0, y: 0 });
+      }
+    }
+    wake();
+  };
+  const resize = new ResizeObserver(() => {
+    const rect = host.getBoundingClientRect();
+    if (rect.width <= 0 || rect.height <= 0) return;
+    renderer.setSize(rect.width, rect.height, false);
+    camera.left = (-0.875 * rect.width) / rect.height;
+    camera.right = -camera.left;
+    camera.updateProjectionMatrix();
+    wake();
+  });
+  resize.observe(host);
+  const visibility = new IntersectionObserver((entries) => {
+    visible = entries[0]?.isIntersecting ?? false;
+    if (!visible) {
+      cancelAnimationFrame(raf);
+      raf = 0;
+      last = 0;
+    } else wake();
+  });
+  visibility.observe(host);
+  const pageVisibility = () => {
+    cancelAnimationFrame(raf);
+    raf = 0;
+    last = 0;
+    wake();
+  };
+  const move = (event: PointerEvent) => {
+    if (
+      !rig ||
+      paused ||
+      reduced.matches ||
+      event.pointerType !== 'mouse' ||
+      !visible
+    )
+      return;
+    rig.setTarget(
+      pointerTarget(
+        event.clientX,
+        event.clientY,
+        document.documentElement.getBoundingClientRect(),
+      ),
+    );
+    wake();
+  };
+  const center = () => {
+    rig?.setTarget({ x: 0, y: 0 });
+    wake();
+  };
+  const lost = (event: Event) => {
+    event.preventDefault();
+    broken = true;
+    cancelAnimationFrame(raf);
+    raf = 0;
+    onError();
+  };
+  document.addEventListener('visibilitychange', pageVisibility);
+  window.addEventListener('pointermove', move, { passive: true });
+  document.documentElement.addEventListener('pointerleave', center);
+  const motionChanged = () => apply();
+  reduced.addEventListener('change', motionChanged);
+  renderer.domElement.addEventListener('webglcontextlost', lost);
+  void new GLTFLoader()
+    .loadAsync(url)
+    .then((gltf) => {
+      if (disposed) {
+        release(gltf.scene);
+        return;
+      }
+      root = gltf.scene;
+      scene.add(root);
+      rig = new GeckoRig(root, gltf);
+      apply();
+      onReady();
+    })
+    .catch(() => {
+      if (!disposed) onError();
+    });
+  return {
+    setMood(next: HomeMood, origin: 'save' | 'job') {
+      mood = next;
+      source = origin;
+      apply(true);
+    },
+    setPaused(value: boolean) {
+      paused = value;
+      apply();
+    },
+    dispose() {
+      disposed = true;
+      cancelAnimationFrame(raf);
+      resize.disconnect();
+      visibility.disconnect();
+      document.removeEventListener('visibilitychange', pageVisibility);
+      window.removeEventListener('pointermove', move);
+      document.documentElement.removeEventListener('pointerleave', center);
+      reduced.removeEventListener('change', motionChanged);
+      renderer.domElement.removeEventListener('webglcontextlost', lost);
+      rig?.dispose();
+      if (root) release(root);
+      renderer.dispose();
+      renderer.domElement.remove();
+    },
+  };
+}

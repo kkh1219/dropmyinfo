@@ -1,0 +1,92 @@
+import { createContext } from 'react';
+
+export type HomeFeedback =
+  | {
+      kind: 'save';
+      id: string;
+      state: 'saving' | 'saved' | 'error' | 'canceled';
+    }
+  | { kind: 'job'; id: string; state: string };
+export type HomeMood =
+  | 'idle'
+  | 'saving'
+  | 'saved'
+  | 'processing'
+  | 'waiting'
+  | 'error';
+export type FeedbackState = {
+  saves: Record<string, string>;
+  jobs: Record<string, string>;
+  mood: HomeMood;
+  revision: number;
+  source: 'save' | 'job';
+};
+export const initialFeedback: FeedbackState = {
+  saves: {},
+  jobs: {},
+  mood: 'idle',
+  revision: 0,
+  source: 'save',
+};
+/** Default is inert: only an explicitly mounted review provider consumes events. */
+export const HomeFeedbackContext = createContext<(event: HomeFeedback) => void>(
+  () => {},
+);
+export function feedbackReducer(
+  state: FeedbackState,
+  event: HomeFeedback,
+): FeedbackState {
+  if (!event.id) return state;
+  const saves = { ...state.saves },
+    jobs = { ...state.jobs };
+  let mood: HomeMood;
+  if (event.kind === 'save') {
+    if (event.state !== 'saving' && !saves[event.id]) return state;
+    if (event.state === 'saving') saves[event.id] = 'saving';
+    else delete saves[event.id];
+    mood = event.state === 'canceled' ? 'idle' : event.state;
+  } else {
+    if (
+      ![
+        'PENDING',
+        'RUNNING',
+        'READY',
+        'FAILED',
+        'UNKNOWN',
+        'WAITING_AUTH',
+        'WAITING_LIMIT',
+        'COST_POLICY_UNVERIFIED',
+        'CANCELED',
+      ].includes(event.state)
+    )
+      return state;
+    if (event.state === 'READY' || event.state === 'CANCELED')
+      delete jobs[event.id];
+    else jobs[event.id] = event.state;
+    mood =
+      event.state === 'READY'
+        ? 'saved'
+        : event.state === 'CANCELED'
+          ? 'idle'
+          : 'processing';
+  }
+  const values = Object.values(jobs);
+  if (values.some((v) => ['FAILED', 'UNKNOWN'].includes(v))) mood = 'error';
+  else if (
+    values.some((v) =>
+      ['WAITING_AUTH', 'WAITING_LIMIT', 'COST_POLICY_UNVERIFIED'].includes(v),
+    )
+  )
+    mood = 'waiting';
+  else if (values.some((v) => ['RUNNING', 'PENDING'].includes(v)))
+    mood = 'processing';
+  if (Object.keys(saves).length) mood = 'saving';
+  else if (event.kind === 'save' && event.state === 'error') mood = 'error';
+  return {
+    saves,
+    jobs,
+    mood,
+    revision: state.revision + 1,
+    source: event.kind,
+  };
+}

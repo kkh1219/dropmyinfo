@@ -1,5 +1,5 @@
 /* Development-only visual fixtures. Not an entry in the production build. */
-import React from 'react';
+import React, { useReducer } from 'react';
 import { createRoot } from 'react-dom/client';
 import App from '../src/App';
 import '../src/style.css';
@@ -9,6 +9,11 @@ import '../src/canvas.css';
 import motionSource from '../src/home.css?raw';
 import canvasMotionSource from '../src/canvas.css?raw';
 import PlacementReview from './mascot/PlacementReview';
+import {
+  HomeFeedbackContext,
+  feedbackReducer,
+  initialFeedback,
+} from '../src/features/mascot/home-feedback';
 
 const params = new URLSearchParams(location.search);
 const scenario = params.get('state') || 'normal';
@@ -89,6 +94,7 @@ window.EventSource = class {
 } as unknown as typeof EventSource;
 if (params.get('controls') === '1') {
   let eventId = 900;
+  let eventStep = 0;
   const control = document.createElement('button');
   control.textContent = '검증용 AI 알림';
   control.setAttribute('aria-label', '검증용 AI 알림 전송');
@@ -99,7 +105,14 @@ if (params.get('controls') === '1') {
       data: JSON.stringify({
         id: ++eventId,
         kind: 'job.changed',
-        data: { stage: 'SUMMARY', state: params.get('noticeState') || 'READY' },
+        data: {
+          job_id: 'review-job',
+          stage: 'SUMMARY',
+          state:
+            params.get('noticeState') === 'cycle'
+              ? ['RUNNING', 'READY', 'WAITING_LIMIT', 'FAILED'][eventStep++ % 4]
+              : params.get('noticeState') || 'READY',
+        },
       }),
     });
   document.body.append(control);
@@ -112,8 +125,14 @@ let aiOptionsFixture = {
   daily_request_limit: 50,
   fallback_policy: 'disabled',
 };
+const nativeFetch = window.fetch.bind(window);
 window.fetch = async (input, options) => {
-  const path = String(input).replace('/api/v1', '');
+  const address = input instanceof Request ? input.url : String(input);
+  if (!new URL(address, location.href).pathname.startsWith('/api/v1/'))
+    return nativeFetch(input, options);
+  const path =
+    new URL(address, location.href).pathname.replace('/api/v1', '') +
+    new URL(address, location.href).search;
   const response = (value: unknown, status = 200) =>
     new Response(JSON.stringify(value), {
       status,
@@ -277,7 +296,7 @@ window.fetch = async (input, options) => {
       ],
     });
   }
-  if (path === '/captures') {
+  if (path === '/captures' || path === '/uploads') {
     if (params.get('save') === 'loading') return new Promise(() => {});
     if (params.get('save') === 'error')
       return response(
@@ -464,9 +483,22 @@ window.fetch = async (input, options) => {
 };
 if (view === 'ask')
   sessionStorage.setItem('dropmyinfo:scope', JSON.stringify(scope));
+function ReviewHome() {
+  const [feedback, dispatch] = useReducer(feedbackReducer, initialFeedback);
+  return (
+    <HomeFeedbackContext.Provider value={dispatch}>
+      <App />
+      <PlacementReview live feedback={feedback} />
+    </HomeFeedbackContext.Provider>
+  );
+}
 createRoot(document.getElementById('root')!).render(
-  <>
-    <App />
-    {params.get('mascot') === '1' && <PlacementReview />}
-  </>,
+  params.get('mascot') === 'live' ? (
+    <ReviewHome />
+  ) : (
+    <>
+      <App />
+      {params.get('mascot') === '1' && <PlacementReview />}
+    </>
+  ),
 );

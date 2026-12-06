@@ -12,6 +12,7 @@ import App from '../../App';
 import Capture from '../../screens/Capture';
 import { api } from '../../api';
 import { Ctx } from '../../ui';
+import { HomeFeedbackContext } from '../mascot/home-feedback';
 vi.mock('../../api', async (original) => ({
   ...(await original<typeof import('../../api')>()),
   api: vi.fn(),
@@ -47,6 +48,43 @@ afterEach(() => {
   cleanup();
   vi.useRealTimers();
   vi.unstubAllGlobals();
+});
+it('캐릭터는 저장 응답 전 성공하지 않고 실패 시 입력과 오류 상태를 보존한다', async () => {
+  const feedback = vi.fn();
+  let rejectSave!: (error: Error) => void;
+  vi.mocked(api).mockImplementation(async (path) => {
+    if (path === '/captures')
+      return new Promise((_resolve, reject) => {
+        rejectSave = reject;
+      });
+    return { state: 'COST_POLICY_UNVERIFIED' };
+  });
+  render(
+    <HomeFeedbackContext.Provider value={feedback}>
+      <Capture />
+    </HomeFeedbackContext.Provider>,
+  );
+  fireEvent.change(screen.getByRole('textbox', { name: '링크 또는 메모' }), {
+    target: { value: '보존할 메모' },
+  });
+  fireEvent.click(screen.getByRole('button', { name: '자료 저장' }));
+  expect(feedback).toHaveBeenCalledWith(
+    expect.objectContaining({ kind: 'save', state: 'saving' }),
+  );
+  expect(feedback).not.toHaveBeenCalledWith(
+    expect.objectContaining({ state: 'saved' }),
+  );
+  await act(async () => rejectSave(new Error('저장 실패')));
+  expect(feedback).toHaveBeenLastCalledWith(
+    expect.objectContaining({ state: 'error' }),
+  );
+  expect(
+    (
+      screen.getByRole('textbox', {
+        name: '링크 또는 메모',
+      }) as HTMLTextAreaElement
+    ).value,
+  ).toBe('보존할 메모');
 });
 it('중앙은 설명·아이콘 없는 접근 가능한 파일 선택 버튼이다', () => {
   const view = render(<Capture />);
@@ -114,6 +152,7 @@ it('저장 확정 전 알림이 없고 실패시 입력을 유지한다', async 
 });
 it('다중 업로드 일부 실패를 합쳐 알리며 나머지는 계속 저장한다', async () => {
   const notify = vi.fn();
+  const feedback = vi.fn();
   vi.mocked(api).mockImplementation(async (path, _method, body) => {
     if (path === '/uploads') {
       const file = (body as FormData).get('file') as File;
@@ -123,9 +162,11 @@ it('다중 업로드 일부 실패를 합쳐 알리며 나머지는 계속 저�
     return { items: [] };
   });
   const view = render(
-    <Ctx.Provider value={{ notify, changed: () => {}, tick: 0 }}>
-      <Capture />
-    </Ctx.Provider>,
+    <HomeFeedbackContext.Provider value={feedback}>
+      <Ctx.Provider value={{ notify, changed: () => {}, tick: 0 }}>
+        <Capture />
+      </Ctx.Provider>
+    </HomeFeedbackContext.Provider>,
   );
   fireEvent.change(view.container.querySelector('input[type=file]')!, {
     target: {
@@ -143,6 +184,60 @@ it('다중 업로드 일부 실패를 합쳐 알리며 나머지는 계속 저�
     vi.mocked(api).mock.calls.filter(([p]) => p === '/uploads'),
   ).toHaveLength(3);
   expect(document.querySelectorAll('.capture-receipt')).toHaveLength(0);
+  expect(feedback.mock.calls.map(([e]) => e.state)).toEqual([
+    'saving',
+    'error',
+  ]);
+});
+it('캐릭터 처리 상태는 식별된 실제 이벤트만 전달하고 취소·중복도 구분한다', async () => {
+  const feedback = vi.fn();
+  render(
+    <HomeFeedbackContext.Provider value={feedback}>
+      <App />
+    </HomeFeedbackContext.Provider>,
+  );
+  await screen.findByRole('textbox', { name: '링크 또는 메모' });
+  const emit = (id: number, data: unknown) =>
+    act(() =>
+      source.onmessage?.({
+        data: JSON.stringify({ id, kind: 'job.changed', data }),
+      }),
+    );
+  emit(101, { stage: 'SUMMARY', state: 'RUNNING', job_id: 'a' });
+  emit(101, { stage: 'SUMMARY', state: 'READY', job_id: 'a' });
+  emit(102, { stage: 'SUMMARY', state: 'READY' });
+  emit(103, { stage: 'UNKNOWN', state: 'READY', job_id: 'a' });
+  emit(104, { stage: 'SUMMARY', state: 'CANCELED', job_id: 'a' });
+  expect(feedback.mock.calls.map(([e]) => e)).toEqual([
+    { kind: 'job', id: 'a', state: 'RUNNING' },
+    { kind: 'job', id: 'a', state: 'CANCELED' },
+  ]);
+});
+it('홈을 떠난 뒤 늦게 끝난 저장은 캐릭터를 다시 작동시키지 않는다', async () => {
+  const feedback = vi.fn();
+  let resolveSave!: (value: unknown) => void;
+  vi.mocked(api).mockImplementation(async (path) =>
+    path === '/captures'
+      ? new Promise((resolve) => {
+          resolveSave = resolve;
+        })
+      : { items: [] },
+  );
+  const view = render(
+    <HomeFeedbackContext.Provider value={feedback}>
+      <Capture />
+    </HomeFeedbackContext.Provider>,
+  );
+  fireEvent.change(screen.getByRole('textbox', { name: '링크 또는 메모' }), {
+    target: { value: '저장 중 화면 이동' },
+  });
+  fireEvent.click(screen.getByRole('button', { name: '자료 저장' }));
+  view.unmount();
+  await act(async () => resolveSave({ id: 'confirmed', title: '저장 확인' }));
+  expect(feedback.mock.calls.map(([event]) => event.state)).toEqual([
+    'saving',
+    'canceled',
+  ]);
 });
 it('AI 실제 이벤트만 알리고 과거·중복·잘못된 이벤트는 재알림하지 않는다', async () => {
   render(<App />);

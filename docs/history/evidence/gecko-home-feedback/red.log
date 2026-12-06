@@ -1,0 +1,52 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run src/features/mascot/home-feedback.test.ts
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/features/mascot/home-feedback.test.ts (2 tests | 2 failed) 4ms
+   × does not celebrate until storage confirms; a late response cannot replace a newer save 3ms
+     → expected 'idle' to be 'saving' // Object.is equality
+   × tracks concurrent jobs and blocks unknown, waiting and failed states from success 0ms
+     → expected 'idle' to be 'processing' // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/mascot/home-feedback.test.ts > does not celebrate until storage confirms; a late response cannot replace a newer save
+AssertionError: expected 'idle' to be 'saving' // Object.is equality
+
+Expected: "saving"
+Received: "idle"
+
+ ❯ src/features/mascot/home-feedback.test.ts:5:18
+      3| it('does not celebrate until storage confirms; a late response cannot …
+      4|   const a = reduce(start, {kind:'save',id:'a',state:'saving'});
+      5|   expect(a.mood).toBe('saving');
+       |                  ^
+      6|   expect(reduce(a,{kind:'save',id:'unknown',state:'saved'})).toBe(a);
+      7|   const b = reduce(a,{kind:'save',id:'b',state:'saving'});
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  src/features/mascot/home-feedback.test.ts > tracks concurrent jobs and blocks unknown, waiting and failed states from success
+AssertionError: expected 'idle' to be 'processing' // Object.is equality
+
+Expected: "processing"
+Received: "idle"
+
+ ❯ src/features/mascot/home-feedback.test.ts:15:60
+     13|   let s=reduce(start,{kind:'job',id:'a',state:'RUNNING'});
+     14|   s=reduce(s,{kind:'job',id:'b',state:'RUNNING'});
+     15|   expect(reduce(s,{kind:'job',id:'a',state:'READY'}).mood).toBe('proce…
+       |                                                            ^
+     16|   expect(reduce(s,{kind:'job',id:'a',state:'FAILED'}).mood).toBe('erro…
+     17|   expect(reduce(start,{kind:'job',id:'x',state:'COST_POLICY_UNVERIFIED…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  2 failed (2)
+   Start at  16:39:37
+   Duration  160ms (transform 15ms, setup 0ms, collect 16ms, tests 4ms, environment 0ms, prepare 33ms)

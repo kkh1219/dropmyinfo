@@ -1,4 +1,5 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useContext, useEffect, useRef, useState } from 'react';
+import { HomeFeedbackContext } from './features/mascot/home-feedback';
 import { ShieldCheck } from 'lucide-react';
 import { api, setCSRF, Row } from './api';
 import { Ctx, Empty, Notice } from './ui';
@@ -9,6 +10,7 @@ import NotificationToast, {
   aiProcessingNotice,
 } from './features/workspace/NotificationToast';
 export default function App() {
+  const feedback = useContext(HomeFeedbackContext);
   const [state, setState] = useState<Row | null>(null),
     [route, setRoute] = useState(location.hash.slice(1) || '/capture'),
     [toast, setToast] = useState<{ id: number; message: string } | null>(null),
@@ -63,6 +65,16 @@ export default function App() {
         cursor = event.id;
         const text = aiProcessingNotice(event);
         if (text) notify(text);
+        if (
+          event.kind === 'job.changed' &&
+          ['SUMMARY', 'ANSWER', 'EDIT'].includes(event.data?.stage) &&
+          typeof event.data?.job_id === 'string'
+        )
+          feedback({
+            kind: 'job',
+            id: event.data.job_id,
+            state: event.data.state,
+          });
       } catch {
         return;
       }
@@ -73,7 +85,7 @@ export default function App() {
       s.close();
       clearTimeout(timer);
     };
-  }, [state?.authenticated]);
+  }, [state?.authenticated, feedback]);
   const [path, query = ''] = route.split('?'),
     q = new URLSearchParams(query),
     screen = path.split('/')[1] || 'capture',

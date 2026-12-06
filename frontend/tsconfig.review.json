@@ -1,5 +1,10 @@
 {
   "extends": "./tsconfig.json",
   "compilerOptions": { "types": ["vite/client"] },
-  "include": ["review/mascot/**/*.ts", "src/features/mascot/gecko-*.ts"]
+  "include": [
+    "review/home.tsx",
+    "review/mascot/**/*.ts",
+    "review/mascot/**/*.tsx",
+    "src/features/mascot/gecko-*.ts"
+  ]
 }

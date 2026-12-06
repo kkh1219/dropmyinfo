@@ -1,0 +1,42 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run src/features/home/QuietCanvas.test.tsx
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/features/home/QuietCanvas.test.tsx (7 tests | 1 failed) 167ms
+   × 캐릭터는 저장 응답 전 성공하지 않고 실패 시 입력과 오류 상태를 보존한다 49ms
+     → expected "spy" to be called with arguments: [ ObjectContaining{…} ]
+
+Number of calls: 0
+
+   ✓ 중앙은 설명·아이콘 없는 접근 가능한 파일 선택 버튼이다 5ms
+   ✓ 반복 저장 후에도 중앙에 영수증이 쌓이지 않고 확정 후 상단 알림만 표시한다 42ms
+   ✓ 저장 확정 전 알림이 없고 실패시 입력을 유지한다 22ms
+   ✓ 다중 업로드 일부 실패를 합쳐 알리며 나머지는 계속 저장한다 5ms
+   ✓ AI 실제 이벤트만 알리고 과거·중복·잘못된 이벤트는 재알림하지 않는다 11ms
+   ✓ 반복된 같은 알림도 시간을 다시 세며 자동 숨김과 닫기를 제공한다 33ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/home/QuietCanvas.test.tsx > 캐릭터는 저장 응답 전 성공하지 않고 실패 시 입력과 오류 상태를 보존한다
+AssertionError: expected "spy" to be called with arguments: [ ObjectContaining{…} ]
+
+Number of calls: 0
+
+ ❯ src/features/home/QuietCanvas.test.tsx:62:20
+     60|   fireEvent.change(screen.getByRole('textbox', {name:'링크 또는 메모'}), {ta…
+     61|   fireEvent.click(screen.getByRole('button', {name:'자료 저장'}));
+     62|   expect(feedback).toHaveBeenCalledWith(expect.objectContaining({kind:…
+       |                    ^
+     63|   expect(feedback).not.toHaveBeenCalledWith(expect.objectContaining({s…
+     64|   await act(async () => rejectSave(new Error('저장 실패')));
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 6 passed (7)
+   Start at  16:39:55
+   Duration  785ms (transform 116ms, setup 0ms, collect 250ms, tests 167ms, environment 215ms, prepare 26ms)

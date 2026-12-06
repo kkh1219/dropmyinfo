@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-06",
+  "scope": "Isolated opt-in home review; production disabled",
+  "unit_tests": 102,
+  "unit_files": 18,
+  "review_browser_checks": 97,
+  "compatibility_checks": 12,
+  "static_home_checks": 176,
+  "service_requests": 0,
+  "page_errors": 0,
+  "asset_sha256": "25a9a05fd4a3f2f8f31926b1cc36e2776b5a7ffabf502e5886a1aa93dc30e0bb",
+  "production_deployment": false,
+  "actual_ai_calls": 0,
+  "database_changes": false,
+  "limitations": [
+    "Software Chrome/SwiftShader, not physical mobile GPU performance",
+    "Review API and processing events are isolated fixtures",
+    "Production initial job snapshot/authentication resync and activation remain a later integration stage"
+  ]
+}

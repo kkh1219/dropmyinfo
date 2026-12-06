@@ -1,6 +1,7 @@
 import { useContext, useEffect, useRef, useState } from 'react';
 import { api, Row, key, go } from '../../api';
 import { useData, useAction, Ctx } from '../../ui';
+import { HomeFeedbackContext } from '../mascot/home-feedback';
 
 export function useHomeWorkspace() {
   const [text, setText] = useState(''),
@@ -17,7 +18,9 @@ export function useHomeWorkspace() {
   const a = useAction(),
     question = useAction();
   const { changed, notify } = useContext(Ctx);
+  const feedback = useContext(HomeFeedbackContext);
   const writeBusy = useRef(false);
+  const operationId = useRef<string | null>(null);
   const { data: ai, error: aiError } = useData('/ai/status');
   const aiReady = ai?.state === 'READY';
   const alive = useRef(true);
@@ -26,6 +29,8 @@ export function useHomeWorkspace() {
     return () => {
       alive.current = false;
       request.current?.abort();
+      if (operationId.current)
+        feedback({ kind: 'save', id: operationId.current, state: 'canceled' });
     };
   }, []);
 
@@ -76,6 +81,9 @@ export function useHomeWorkspace() {
   const upload = async (files: FileList | null) => {
     if (!files?.length || writeBusy.current) return;
     writeBusy.current = true;
+    const operation = key();
+    operationId.current = operation;
+    feedback({ kind: 'save', id: operation, state: 'saving' });
     try {
       await a.run(async () => {
         let stored = 0;
@@ -101,8 +109,15 @@ export function useHomeWorkspace() {
             ')'
           : '';
         notify([success, errors].filter(Boolean).join(' · '));
+        if (alive.current)
+          feedback({
+            kind: 'save',
+            id: operation,
+            state: failed.length ? 'error' : 'saved',
+          });
       });
     } finally {
+      operationId.current = null;
       writeBusy.current = false;
       if (input.current) input.current.value = '';
     }
@@ -111,6 +126,9 @@ export function useHomeWorkspace() {
     const value = content.trim();
     if (!value || writeBusy.current) return;
     writeBusy.current = true;
+    const operation = key();
+    operationId.current = operation;
+    feedback({ kind: 'save', id: operation, state: 'saving' });
     try {
       return await a.run(async () => {
         try {
@@ -121,15 +139,20 @@ export function useHomeWorkspace() {
             idempotency_key: key(),
           });
           notify(d.title + ' · 원본 저장 완료');
+          if (alive.current)
+            feedback({ kind: 'save', id: operation, state: 'saved' });
           if (clearDraft)
             setText((current) => (current === content ? '' : current));
           return d;
         } catch (e) {
           notify('저장 실패 · ' + (e as Error).message);
+          if (alive.current)
+            feedback({ kind: 'save', id: operation, state: 'error' });
           throw e;
         }
       });
     } finally {
+      operationId.current = null;
       writeBusy.current = false;
     }
   };

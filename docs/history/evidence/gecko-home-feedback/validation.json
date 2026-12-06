@@ -1,0 +1,1116 @@
+{
+  "results": [
+    {
+      "kind": "RWD-001",
+      "size": [
+        320,
+        568
+      ],
+      "state": "normal",
+      "width": 320,
+      "height": 568,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 1
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        320,
+        568
+      ],
+      "state": "empty",
+      "width": 320,
+      "height": 568,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 0
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        320,
+        568
+      ],
+      "state": "loading",
+      "width": 320,
+      "height": 568,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 0
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        320,
+        568
+      ],
+      "state": "error",
+      "width": 320,
+      "height": 568,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 0
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        320,
+        568
+      ],
+      "state": "long",
+      "width": 320,
+      "height": 568,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 1
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        375,
+        812
+      ],
+      "state": "normal",
+      "width": 375,
+      "height": 812,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 1
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        375,
+        812
+      ],
+      "state": "empty",
+      "width": 375,
+      "height": 812,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 0
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        375,
+        812
+      ],
+      "state": "loading",
+      "width": 375,
+      "height": 812,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 0
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        375,
+        812
+      ],
+      "state": "error",
+      "width": 375,
+      "height": 812,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 0
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        375,
+        812
+      ],
+      "state": "long",
+      "width": 375,
+      "height": 812,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 1
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        390,
+        844
+      ],
+      "state": "normal",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 1
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        390,
+        844
+      ],
+      "state": "empty",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 0
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        390,
+        844
+      ],
+      "state": "loading",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 0
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        390,
+        844
+      ],
+      "state": "error",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 0
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        390,
+        844
+      ],
+      "state": "long",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 1
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        768,
+        1024
+      ],
+      "state": "normal",
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 1
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        768,
+        1024
+      ],
+      "state": "empty",
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 0
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        768,
+        1024
+      ],
+      "state": "loading",
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 0
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        768,
+        1024
+      ],
+      "state": "error",
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 0
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        768,
+        1024
+      ],
+      "state": "long",
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 1
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1024,
+        768
+      ],
+      "state": "normal",
+      "width": 1024,
+      "height": 768,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 1
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1024,
+        768
+      ],
+      "state": "empty",
+      "width": 1024,
+      "height": 768,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 0
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1024,
+        768
+      ],
+      "state": "loading",
+      "width": 1024,
+      "height": 768,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 0
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1024,
+        768
+      ],
+      "state": "error",
+      "width": 1024,
+      "height": 768,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 0
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1024,
+        768
+      ],
+      "state": "long",
+      "width": 1024,
+      "height": 768,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 1
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1440,
+        900
+      ],
+      "state": "normal",
+      "width": 1440,
+      "height": 900,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 1
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1440,
+        900
+      ],
+      "state": "empty",
+      "width": 1440,
+      "height": 900,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 0
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1440,
+        900
+      ],
+      "state": "loading",
+      "width": 1440,
+      "height": 900,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 0
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1440,
+        900
+      ],
+      "state": "error",
+      "width": 1440,
+      "height": 900,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 0
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1440,
+        900
+      ],
+      "state": "long",
+      "width": 1440,
+      "height": 900,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 1
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1920,
+        1080
+      ],
+      "state": "normal",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 1
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1920,
+        1080
+      ],
+      "state": "empty",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 0
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1920,
+        1080
+      ],
+      "state": "loading",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 0
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1920,
+        1080
+      ],
+      "state": "error",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 0
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1920,
+        1080
+      ],
+      "state": "long",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 1
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        844,
+        390
+      ],
+      "state": "normal",
+      "width": 844,
+      "height": 390,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 1
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        844,
+        390
+      ],
+      "state": "empty",
+      "width": 844,
+      "height": 390,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 0
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        844,
+        390
+      ],
+      "state": "loading",
+      "width": 844,
+      "height": 390,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 0
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        844,
+        390
+      ],
+      "state": "error",
+      "width": 844,
+      "height": 390,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 0
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        844,
+        390
+      ],
+      "state": "long",
+      "width": 844,
+      "height": 390,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 1
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        320,
+        740
+      ],
+      "state": "normal",
+      "width": 320,
+      "height": 740,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 1
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        320,
+        740
+      ],
+      "state": "empty",
+      "width": 320,
+      "height": 740,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 0
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        320,
+        740
+      ],
+      "state": "loading",
+      "width": 320,
+      "height": 740,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 0
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        320,
+        740
+      ],
+      "state": "error",
+      "width": 320,
+      "height": 740,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 0
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        320,
+        740
+      ],
+      "state": "long",
+      "width": 320,
+      "height": 740,
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "overlap": false,
+      "modelVisible": true,
+      "canvases": 1
+    },
+    {
+      "kind": "pending-save",
+      "mood": "saving",
+      "clip": "Tail_Orbit_Loop"
+    },
+    {
+      "kind": "failed-save",
+      "draftPreserved": true
+    },
+    {
+      "kind": "confirmed-save",
+      "clip": "Mouth_Tongue"
+    },
+    {
+      "kind": "search-priority",
+      "modelHidden": true
+    },
+    {
+      "kind": "job-event",
+      "state": "processing",
+      "clip": "Tail_Orbit_Loop"
+    },
+    {
+      "kind": "job-event",
+      "state": "saved",
+      "clip": "Wave_Left"
+    },
+    {
+      "kind": "job-event",
+      "state": "waiting",
+      "clip": "rest"
+    },
+    {
+      "kind": "job-event",
+      "state": "error",
+      "clip": "rest"
+    },
+    {
+      "kind": "stop-control"
+    },
+    {
+      "kind": "reduced-motion",
+      "automaticAnimation": false
+    },
+    {
+      "kind": "actual-model-failure-and-touch-retry",
+      "canvases": 1
+    },
+    {
+      "kind": "context-loss",
+      "inputAvailable": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        320,
+        568
+      ],
+      "state": "empty",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        320,
+        568
+      ],
+      "state": "loading",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        320,
+        568
+      ],
+      "state": "error",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        320,
+        568
+      ],
+      "state": "long",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        375,
+        812
+      ],
+      "state": "empty",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        375,
+        812
+      ],
+      "state": "loading",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        375,
+        812
+      ],
+      "state": "error",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        375,
+        812
+      ],
+      "state": "long",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        390,
+        844
+      ],
+      "state": "empty",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        390,
+        844
+      ],
+      "state": "loading",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        390,
+        844
+      ],
+      "state": "error",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        390,
+        844
+      ],
+      "state": "long",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        768,
+        1024
+      ],
+      "state": "empty",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        768,
+        1024
+      ],
+      "state": "loading",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        768,
+        1024
+      ],
+      "state": "error",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        768,
+        1024
+      ],
+      "state": "long",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        1024,
+        768
+      ],
+      "state": "empty",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        1024,
+        768
+      ],
+      "state": "loading",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        1024,
+        768
+      ],
+      "state": "error",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        1024,
+        768
+      ],
+      "state": "long",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        1440,
+        900
+      ],
+      "state": "empty",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        1440,
+        900
+      ],
+      "state": "loading",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        1440,
+        900
+      ],
+      "state": "error",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        1440,
+        900
+      ],
+      "state": "long",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        1920,
+        1080
+      ],
+      "state": "empty",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        1920,
+        1080
+      ],
+      "state": "loading",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        1920,
+        1080
+      ],
+      "state": "error",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        1920,
+        1080
+      ],
+      "state": "long",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        844,
+        390
+      ],
+      "state": "empty",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        844,
+        390
+      ],
+      "state": "loading",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        844,
+        390
+      ],
+      "state": "error",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        844,
+        390
+      ],
+      "state": "long",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        320,
+        740
+      ],
+      "state": "empty",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        320,
+        740
+      ],
+      "state": "loading",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        320,
+        740
+      ],
+      "state": "error",
+      "modelHidden": true
+    },
+    {
+      "kind": "RWD-001-home-content",
+      "size": [
+        320,
+        740
+      ],
+      "state": "long",
+      "modelHidden": true
+    },
+    {
+      "kind": "hidden-tab-pause-resume",
+      "renderingStopped": true
+    },
+    {
+      "kind": "keyboard-pause-resume-no-duplicate-celebration"
+    },
+    {
+      "kind": "route-unmount-remount",
+      "canvases": 1
+    },
+    {
+      "kind": "runtime-reduced-motion-change"
+    }
+  ],
+  "pageErrors": [],
+  "serviceRequests": []
+}
