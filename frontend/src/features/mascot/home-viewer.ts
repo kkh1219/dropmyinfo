@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { GeckoRig } from './gecko-rig';
-import { pointerTarget } from './gecko-motion';
+import { GeckoScreenGaze } from './gecko-screen-gaze';
 import type { HomeMood } from './home-feedback';
 
 export function createHomeViewer(
@@ -42,6 +42,7 @@ export function createHomeViewer(
     raf = 0,
     last = 0,
     rig: GeckoRig | undefined,
+    screenGaze: GeckoScreenGaze | undefined,
     root: THREE.Group | undefined,
     mood: HomeMood = 'idle',
     source: 'save' | 'job' = 'save';
@@ -61,12 +62,27 @@ export function createHomeViewer(
       if ((mesh as THREE.SkinnedMesh).isSkinnedMesh)
         (mesh as THREE.SkinnedMesh).skeleton.dispose();
     });
+  const syncGaze = () => {
+    if (!rig || !screenGaze) return;
+    const sample = screenGaze.sample(host.getBoundingClientRect());
+    const target = paused || reduced.matches ? { x: 0, y: 0 } : sample.target;
+    if (rig.gaze) rig.setTarget(target);
+    host.dataset.gazeOriginX = String(sample.origin.x);
+    host.dataset.gazeOriginY = String(sample.origin.y);
+    host.dataset.gazeRadius = String(sample.radius);
+    host.dataset.gazeTargetX = String(target.x);
+    host.dataset.gazeTargetY = String(target.y);
+  };
   const frame = (now: number) => {
     raf = 0;
     if (disposed || broken || !visible || document.hidden) return;
     const delta = last ? Math.min((now - last) / 1000, 0.05) : 0;
     last = now;
+    syncGaze();
     rig?.update(delta);
+    const look = rig?.currentLook;
+    host.dataset.gazeLookX = String(look?.x ?? 0);
+    host.dataset.gazeLookY = String(look?.y ?? 0);
     renderer.render(scene, camera);
     host.dataset.activeClip =
       rig?.activeClip ||
@@ -114,6 +130,7 @@ export function createHomeViewer(
   const visibility = new IntersectionObserver((entries) => {
     visible = entries[0]?.isIntersecting ?? false;
     if (!visible) {
+      screenGaze?.clear();
       cancelAnimationFrame(raf);
       raf = 0;
       last = 0;
@@ -124,27 +141,20 @@ export function createHomeViewer(
     cancelAnimationFrame(raf);
     raf = 0;
     last = 0;
+    if (document.hidden) screenGaze?.clear();
     wake();
   };
   const move = (event: PointerEvent) => {
-    if (
-      !rig ||
-      paused ||
-      reduced.matches ||
-      event.pointerType !== 'mouse' ||
-      !visible
-    )
+    if (!rig || paused || reduced.matches || !visible) return;
+    if (event.pointerType !== 'mouse') {
+      if (screenGaze?.hasPointer) center();
       return;
-    rig.setTarget(
-      pointerTarget(
-        event.clientX,
-        event.clientY,
-        document.documentElement.getBoundingClientRect(),
-      ),
-    );
+    }
+    screenGaze?.setPointer(event.clientX, event.clientY);
     wake();
   };
   const center = () => {
+    screenGaze?.clear();
     rig?.setTarget({ x: 0, y: 0 });
     wake();
   };
@@ -158,7 +168,19 @@ export function createHomeViewer(
   document.addEventListener('visibilitychange', pageVisibility);
   window.addEventListener('pointermove', move, { passive: true });
   document.documentElement.addEventListener('pointerleave', center);
-  const motionChanged = () => apply();
+  window.addEventListener('blur', center);
+  const reproject = () => {
+    if (screenGaze?.hasPointer) wake();
+  };
+  window.addEventListener('resize', reproject);
+  window.addEventListener('scroll', reproject, {
+    capture: true,
+    passive: true,
+  });
+  const motionChanged = () => {
+    if (reduced.matches) screenGaze?.clear();
+    apply();
+  };
   reduced.addEventListener('change', motionChanged);
   renderer.domElement.addEventListener('webglcontextlost', lost);
   void new GLTFLoader()
@@ -171,6 +193,7 @@ export function createHomeViewer(
       root = gltf.scene;
       scene.add(root);
       rig = new GeckoRig(root, gltf);
+      screenGaze = new GeckoScreenGaze(root, rig.bones, camera);
       apply();
       onReady();
     })
@@ -195,6 +218,9 @@ export function createHomeViewer(
       document.removeEventListener('visibilitychange', pageVisibility);
       window.removeEventListener('pointermove', move);
       document.documentElement.removeEventListener('pointerleave', center);
+      window.removeEventListener('blur', center);
+      window.removeEventListener('resize', reproject);
+      window.removeEventListener('scroll', reproject, true);
       reduced.removeEventListener('change', motionChanged);
       renderer.domElement.removeEventListener('webglcontextlost', lost);
       rig?.dispose();

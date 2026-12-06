@@ -3,6 +3,7 @@ import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import modelUrl from '../../../assets/mascot/export/gecko-22-web.glb?url';
 import posterUrl from '../../../docs/history/evidence/gecko-web-export/web-neutral.png?url';
 import { GeckoRig } from '../../src/features/mascot/gecko-rig';
+import { GeckoScreenGaze } from '../../src/features/mascot/gecko-screen-gaze';
 import {
   pointerTarget,
   type Target,
@@ -89,6 +90,7 @@ if (['empty', 'error', 'loading'].includes(scenario || '')) {
     const root = gltf.scene;
     scene.add(root);
     const rig = new GeckoRig(root, gltf);
+    const screenGaze = new GeckoScreenGaze(root, rig.bones, camera);
     rig.reduced = reduced.matches;
     let raf = 0,
       last = performance.now(),
@@ -96,6 +98,7 @@ if (['empty', 'error', 'loading'].includes(scenario || '')) {
       aiming = false,
       view = 'front';
     let pointer: Target = { x: 0, y: 0 };
+    let pointerGaze = false;
     let announcedClip: string | null = null;
     const clipLabels: Record<string, string> = Object.fromEntries(
       [
@@ -106,6 +109,13 @@ if (['empty', 'error', 'loading'].includes(scenario || '')) {
       renderer!.render(scene, camera);
       frames++;
       host.dataset.renderCount = String(frames);
+    };
+    const syncGaze = () => {
+      const sample = screenGaze.sample(host.getBoundingClientRect());
+      if (pointerGaze && rig.gaze) rig.setTarget(sample.target);
+      host.dataset.gazeOriginX = String(sample.origin.x);
+      host.dataset.gazeOriginY = String(sample.origin.y);
+      host.dataset.gazeRadius = String(sample.radius);
     };
     const sync = () => {
       button('gaze').setAttribute('aria-pressed', String(rig.gaze));
@@ -149,6 +159,7 @@ if (['empty', 'error', 'loading'].includes(scenario || '')) {
     const animate = (now: number) => {
       raf = 0;
       if (document.hidden) return;
+      syncGaze();
       rig.update(Math.min((now - last) / 1000, 0.05));
       last = now;
       draw();
@@ -159,6 +170,7 @@ if (['empty', 'error', 'loading'].includes(scenario || '')) {
     const wake = () => {
       if (document.hidden) return;
       if (rig.reduced) {
+        syncGaze();
         rig.update(0);
         draw();
         sync();
@@ -191,7 +203,9 @@ if (['empty', 'error', 'loading'].includes(scenario || '')) {
       camera.top = h / 2;
       camera.bottom = -h / 2;
       camera.updateProjectionMatrix();
+      syncGaze();
       draw();
+      if (pointerGaze && rig.gaze) wake();
     });
     resize.observe(host);
     setView('front');
@@ -207,7 +221,14 @@ if (['empty', 'error', 'loading'].includes(scenario || '')) {
         event.clientY,
         host.getBoundingClientRect(),
       );
-      rig.setTarget(pointer);
+      pointerGaze = event.pointerType === 'mouse';
+      if (pointerGaze) {
+        screenGaze.setPointer(event.clientX, event.clientY);
+        syncGaze();
+      } else {
+        screenGaze.clear();
+        rig.setTarget(pointer);
+      }
       if (!rig.shooting) mark();
       if (rig.gaze) wake();
     };
@@ -222,6 +243,8 @@ if (['empty', 'error', 'loading'].includes(scenario || '')) {
     };
     host.addEventListener('pointermove', move);
     host.addEventListener('pointerleave', () => {
+      pointerGaze = false;
+      screenGaze.clear();
       pointer = { x: 0, y: 0 };
       rig.setTarget(pointer);
       if (!rig.shooting) mark();
@@ -255,6 +278,8 @@ if (['empty', 'error', 'loading'].includes(scenario || '')) {
       };
       if (arrows[event.key]) {
         event.preventDefault();
+        pointerGaze = false;
+        screenGaze.clear();
         const [x, y] = arrows[event.key];
         pointer = {
           x: Math.max(-1, Math.min(1, pointer.x + x)),
@@ -350,9 +375,22 @@ if (['empty', 'error', 'loading'].includes(scenario || '')) {
       cancelAnimationFrame(raf);
       raf = 0;
       last = performance.now();
+      if (document.hidden) {
+        screenGaze.clear();
+        pointerGaze = false;
+        rig.setTarget({ x: 0, y: 0 });
+      }
       if (!document.hidden) wake();
     };
     document.addEventListener('visibilitychange', visibility);
+    const reproject = () => {
+      if (pointerGaze && rig.gaze) wake();
+    };
+    window.addEventListener('scroll', reproject, {
+      capture: true,
+      passive: true,
+    });
+    window.addEventListener('resize', reproject);
     renderer.domElement.addEventListener('webglcontextlost', (event) => {
       event.preventDefault();
       rig.stop();
@@ -367,6 +405,8 @@ if (['empty', 'error', 'loading'].includes(scenario || '')) {
         resize.disconnect();
         reduced.removeEventListener('change', mediaChange);
         document.removeEventListener('visibilitychange', visibility);
+        window.removeEventListener('scroll', reproject, true);
+        window.removeEventListener('resize', reproject);
         rig.dispose();
         root.traverse((o) => {
           const mesh = o as THREE.Mesh;

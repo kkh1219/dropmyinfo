@@ -27,6 +27,19 @@ export function gazePose(target: Target) {
     eyePitch: y * 0.22,
   };
 }
+export function facePointerTarget(
+  x: number,
+  y: number,
+  origin: Target,
+  radius: number,
+): Target {
+  if (![x, y, origin.x, origin.y, radius].every(Number.isFinite) || radius <= 0)
+    return { x: 0, y: 0 };
+  return {
+    x: clamp((x - origin.x) / radius),
+    y: clamp((origin.y - y) / radius),
+  };
+}
 export function smoothTowards(
   current: number,
   target: number,

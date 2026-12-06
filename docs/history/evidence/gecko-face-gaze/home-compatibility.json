@@ -1,0 +1,82 @@
+{
+  "results": [
+    {
+      "kind": "dark-reduced-RWD",
+      "size": [
+        320,
+        568
+      ]
+    },
+    {
+      "kind": "dark-reduced-RWD",
+      "size": [
+        375,
+        812
+      ]
+    },
+    {
+      "kind": "dark-reduced-RWD",
+      "size": [
+        390,
+        844
+      ]
+    },
+    {
+      "kind": "dark-reduced-RWD",
+      "size": [
+        768,
+        1024
+      ]
+    },
+    {
+      "kind": "dark-reduced-RWD",
+      "size": [
+        1024,
+        768
+      ]
+    },
+    {
+      "kind": "dark-reduced-RWD",
+      "size": [
+        1440,
+        900
+      ]
+    },
+    {
+      "kind": "dark-reduced-RWD",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "kind": "dark-reduced-RWD",
+      "size": [
+        844,
+        390
+      ]
+    },
+    {
+      "kind": "dark-reduced-RWD",
+      "size": [
+        320,
+        740
+      ]
+    },
+    {
+      "kind": "idle-no-continuous-render"
+    },
+    {
+      "kind": "explicit-opt-in",
+      "query": "",
+      "liveModelFetches": 0
+    },
+    {
+      "kind": "explicit-opt-in",
+      "query": "?mascot=1",
+      "liveModelFetches": 0
+    }
+  ],
+  "pageErrors": [],
+  "serviceRequests": []
+}

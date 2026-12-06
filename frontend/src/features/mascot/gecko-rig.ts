@@ -245,6 +245,9 @@ export class GeckoRig {
   get activeClip() {
     return this.gesture?.getClip().name ?? null;
   }
+  get currentLook() {
+    return { ...this.look };
+  }
   get mouthActive() {
     return !!this.mouth;
   }

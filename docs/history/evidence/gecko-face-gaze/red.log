@@ -1,0 +1,83 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run src/features/mascot/gecko-screen-gaze.test.ts
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/features/mascot/gecko-screen-gaze.test.ts (4 tests | 4 failed) 5ms
+   × 화면 중앙이 아니라 실제 눈 사이의 화면 위치가 정면 기준이다 4ms
+     → expected { x: 0.6000000000000001, y: -0.25 } to deeply equal { x: +0, y: +0 }
+   × 기준점 양쪽·위아래를 대칭으로 추적하고 먼 포인터는 안전 범위로 제한한다 0ms
+     → expected 0.8 to be close to 0.4, received difference is 0.4, but expected 0.005
+   × 고개 자체의 시선 회전은 기준점을 흔들지 않고 몸 이동·레이아웃 변화는 반영한다 0ms
+     → expected 0.6000000000000001 to be less than 0
+   × 리사이즈 후 새 얼굴 위치를 사용하고 포인터 해제·잘못된 크기는 중립이다 0ms
+     → expected 0.8500000000000001 to be close to 0.5, received difference is 0.3500000000000001, but expected 0.005
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 4 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/mascot/gecko-screen-gaze.test.ts > 화면 중앙이 아니라 실제 눈 사이의 화면 위치가 정면 기준이다
+AssertionError: expected { x: 0.6000000000000001, y: -0.25 } to deeply equal { x: +0, y: +0 }
+
+- Expected
++ Received
+
+  {
+-   "x": 0,
+-   "y": 0,
++   "x": 0.6000000000000001,
++   "y": -0.25,
+  }
+
+ ❯ src/features/mascot/gecko-screen-gaze.test.ts:14:70
+     12|  const{gaze,rect}=fixture();const{origin}=gaze.sample(rect);
+     13|  expect(origin.x).toBeCloseTo(900);expect(origin.y).toBeCloseTo(550);
+     14|  gaze.setPointer(origin.x,origin.y);expect(gaze.sample(rect).target).t…
+       |                                                                      ^
+     15|  gaze.setPointer(rect.left+rect.width/2,rect.top+rect.height/2);
+     16|  expect(gaze.sample(rect).target.x).toBeLessThan(-.5);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/4]⎯
+
+ FAIL  src/features/mascot/gecko-screen-gaze.test.ts > 기준점 양쪽·위아래를 대칭으로 추적하고 먼 포인터는 안전 범위로 제한한다
+AssertionError: expected 0.8 to be close to 0.4, received difference is 0.4, but expected 0.005
+ ❯ src/features/mascot/gecko-screen-gaze.test.ts:22:14
+     20|  gaze.setPointer(origin.x+radius*.4,origin.y-radius*.25);const a=gaze.…
+     21|  gaze.setPointer(origin.x-radius*.4,origin.y+radius*.25);const b=gaze.…
+     22|  expect(a.x).toBeCloseTo(.4);expect(a.y).toBeCloseTo(.25);expect(b.x).…
+       |              ^
+     23|  gaze.setPointer(origin.x+1e6,origin.y+1e6);expect(gaze.sample(rect).t…
+     24| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/4]⎯
+
+ FAIL  src/features/mascot/gecko-screen-gaze.test.ts > 고개 자체의 시선 회전은 기준점을 흔들지 않고 몸 이동·레이아웃 변화는 반영한다
+AssertionError: expected 0.6000000000000001 to be less than 0
+ ❯ src/features/mascot/gecko-screen-gaze.test.ts:28:118
+     26|  const{root,head,gaze,rect}=fixture();const{origin}=gaze.sample(rect);…
+     27|  head.rotation.y=.3;expect(gaze.sample(rect).origin).toEqual(origin);
+     28|  root.position.x+=.2;expect(gaze.sample(rect).origin.x).toBeCloseTo(or…
+       |                                                                                                                      ^
+     29|  expect(gaze.sample({...rect,left:200}).origin.x).toBeCloseTo(origin.x…
+     30| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/4]⎯
+
+ FAIL  src/features/mascot/gecko-screen-gaze.test.ts > 리사이즈 후 새 얼굴 위치를 사용하고 포인터 해제·잘못된 크기는 중립이다
+AssertionError: expected 0.8500000000000001 to be close to 0.5, received difference is 0.3500000000000001, but expected 0.005
+ ❯ src/features/mascot/gecko-screen-gaze.test.ts:33:85
+     31| it('리사이즈 후 새 얼굴 위치를 사용하고 포인터 해제·잘못된 크기는 중립이다',()=>{
+     32|  const{gaze,rect}=fixture();const resized={...rect,width:400,height:30…
+     33|  gaze.setPointer(origin.x+radius*.5,origin.y);expect(gaze.sample(resiz…
+       |                                                                                     ^
+     34|  gaze.clear();expect(gaze.sample(resized).target).toEqual({x:0,y:0});
+     35|  gaze.setPointer(NaN,1);expect(gaze.hasPointer).toBe(false);expect(gaz…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/4]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  4 failed (4)
+   Start at  17:57:41
+   Duration  167ms (transform 19ms, setup 0ms, collect 31ms, tests 5ms, environment 0ms, prepare 30ms)

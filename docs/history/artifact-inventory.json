@@ -4261,6 +4261,132 @@
       "bytes": 860,
       "sha256": "f12028b8aa170c841b849fc0941c0b44f07f7d5418c20626e845a61c249caeba",
       "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-face-gaze/browser.log",
+      "bytes": 36,
+      "sha256": "6609fbcf0a27795d7dff4bae7dac4d090c9f8a84a9a2629456461d06b37a0d21",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-face-gaze/build.log",
+      "bytes": 622,
+      "sha256": "30d1df06c3e180974e134eeb174ec0fe7e39977c050262b5320647e4d42866e0",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-face-gaze/compatibility.log",
+      "bytes": 31,
+      "sha256": "d28c988a83eef667fb46dc51924dfaf82c2284dbf1a5539bf08dc6c353db1219",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-face-gaze/existing-poses.log",
+      "bytes": 26,
+      "sha256": "4b8bd5a755d4d333c8aca5083583e41f140cbeceff7e658343ab7f1f64dd0806",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-face-gaze/existing-ui-poses.json",
+      "bytes": 47880,
+      "sha256": "8a87c47bd494a906f231c09fd9b3be00aeef86dcbd0ea9fcc41eb130bc5fedf3",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-face-gaze/face-neutral-1440.png",
+      "bytes": 75760,
+      "sha256": "22a4084dd2d1f686f263f8cd6b9629aadf169019aa566f1db0e889b14e30ce54",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-face-gaze/face-neutral-390.png",
+      "bytes": 43999,
+      "sha256": "8a860e298c407d0cb4c31d5a03843223b153f879f2aac1daaf5898993f29f303",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-face-gaze/format.log",
+      "bytes": 256,
+      "sha256": "a2040c5401162258b606d2e801b823fcaaca235b81bac901d63e68a30b1d5645",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-face-gaze/gaze-validation.json",
+      "bytes": 22363,
+      "sha256": "d8439f9154cbc86fb33445bfe3a7f26be6dd63f3e3bca63e01b5a0da343968db",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-face-gaze/green.log",
+      "bytes": 1439,
+      "sha256": "dd038fd20b83beb60069a6c026482a19ea2a3bb1136fd992ce61997604243048",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-face-gaze/home-browser.json",
+      "bytes": 20035,
+      "sha256": "eaf924925298f24ba06fe64a8e9c742b866e40b6ad2ab6d154220cad2c501935",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-face-gaze/home-compatibility.json",
+      "bytes": 1185,
+      "sha256": "2c3305e1a6c0154052574ada7c29b4e0ae042c7cdcc2b662e439656e11c1014a",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-face-gaze/lifecycle.log",
+      "bytes": 13,
+      "sha256": "39fcfd99a62178c18f894c47433dd515c1d6da9e0ad246ffb93994c447458eab",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-face-gaze/model-browser.json",
+      "bytes": 51732,
+      "sha256": "f81222ead91e9ec9b7c25aa610c96954c304625d393ded7f9824c2be11cbec72",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-face-gaze/model-lifecycle.json",
+      "bytes": 11938,
+      "sha256": "d6ef7a2acd021405dd10ad6e8121193cf3495c6416c9560f9c3d1b3e4afd922a",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-face-gaze/page-center-look-left.png",
+      "bytes": 75725,
+      "sha256": "d08f60d53120c895ddf7e27cb69ec525c42bc1d228a331f18e49ff4a783601f5",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-face-gaze/red.log",
+      "bytes": 4772,
+      "sha256": "42880216ff123d0aa4e25021f024f26f3ca0248e973e128d048f3b91e99d22b8",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-face-gaze/rwd-home.log",
+      "bytes": 52,
+      "sha256": "9480174d65145dda2b78c9f4cca9da1bcf4d2a223989f41b723eb12fcc10eeb0",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-face-gaze/rwd-model.log",
+      "bytes": 48,
+      "sha256": "6e68ddbf42b00336900f9c2b884b875b48a8650b39220ac61c83f702eb535296",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-face-gaze/types.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-face-gaze/verification.json",
+      "bytes": 945,
+      "sha256": "9b88f8d992f3c13dec636b7c93f5c7b893191b15f4ac48005e604968659010dc",
+      "archived": true
     }
   ]
 }

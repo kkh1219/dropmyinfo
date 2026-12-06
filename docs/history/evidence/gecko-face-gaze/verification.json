@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-06",
+  "scope": "Face-relative mouse gaze in existing opt-in home/model reviews",
+  "unit_files": 20,
+  "unit_tests": 109,
+  "browser_checks": {
+    "face_projection_and_input": 61,
+    "existing_clip_ui": 16,
+    "model_review": 48,
+    "model_lifecycle": 6,
+    "home_review": 97,
+    "home_compatibility": 12
+  },
+  "browser_total": 240,
+  "recorded_service_requests": 0,
+  "recorded_page_errors": 0,
+  "production_deployment": false,
+  "asset_sha256": "25a9a05fd4a3f2f8f31926b1cc36e2776b5a7ffabf502e5886a1aa93dc30e0bb",
+  "unchanged": [
+    "gathered idle pose",
+    "native clips",
+    "tongue aim coordinates and length",
+    "source Blender/GLB",
+    "DB/server/AI cost boundary"
+  ],
+  "limitations": [
+    "Software Chrome/SwiftShader, not physical mobile GPU performance",
+    "Body translation projection is unit-tested; walking is not implemented",
+    "Home server responses are isolated review fixtures"
+  ]
+}
