@@ -1,0 +1,31 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ✓ src/screens/AnalysisPanel.test.tsx (4 tests) 79ms
+ ✓ src/ResponsiveControls.test.tsx (3 tests) 73ms
+ ✓ src/screens/Calendar.test.tsx (2 tests) 132ms
+ ✓ src/features/experiments/Experiments.test.tsx (4 tests) 131ms
+ ✓ src/screens/AISettings.test.tsx (5 tests) 160ms
+ ✓ src/screens/ReviewRegressions.test.tsx (7 tests) 220ms
+ ✓ src/screens/ReaderPreview.test.tsx (7 tests) 286ms
+ ✓ src/api.test.ts (9 tests) 3ms
+ ✓ src/features/mascot/gecko-rig.test.ts (5 tests) 10ms
+ ✓ src/features/mascot/gecko-motion.test.ts (4 tests) 2ms
+ ✓ src/features/workspace/Navigation.test.tsx (7 tests) 230ms
+ ✓ src/features/mascot/gecko-idle-pose.test.ts (3 tests) 7ms
+ ✓ src/features/mascot/motion.test.ts (2 tests) 2ms
+ ✓ src/screens/Home.test.tsx (19 tests) 384ms
+ ✓ src/features/home/Sketch.test.tsx (7 tests) 311ms
+ ✓ src/features/mascot/home-feedback.test.ts (2 tests) 1ms
+ ✓ src/features/home/QuietCanvas.test.tsx (9 tests) 339ms
+ ✓ src/features/mascot/MascotPlacement.test.tsx (3 tests) 39ms
+ ✓ src/screenRegistry.test.ts (3 tests) 1ms
+
+ Test Files  19 passed (19)
+      Tests  105 passed (105)
+   Start at  17:45:03
+   Duration  1.49s (transform 1000ms, setup 0ms, collect 4.03s, tests 2.41s, environment 4.55s, prepare 936ms)

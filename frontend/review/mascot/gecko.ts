@@ -312,6 +312,7 @@ if (['empty', 'error', 'loading'].includes(scenario || '')) {
       raf = 0;
       draw();
       sync();
+      wake();
       status.textContent = '모든 동작을 멈췄어요.';
     };
     document.querySelectorAll<HTMLButtonElement>('[data-gecko-view]').forEach(
@@ -322,6 +323,7 @@ if (['empty', 'error', 'loading'].includes(scenario || '')) {
           targetMark.hidden = true;
           sync();
           setView(b.dataset.geckoView!);
+          wake();
           status.textContent = `${b.textContent!.trim()}에서 캐릭터를 보고 있어요.`;
         }),
     );

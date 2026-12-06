@@ -4141,6 +4141,126 @@
       "bytes": 705,
       "sha256": "9c8726626c1c82efd819e3db1e67c33aac69c3846c1905e945533be66002b03f",
       "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-idle-pose/browser.log",
+      "bytes": 54,
+      "sha256": "abedd33e138712fc502285f40885782af51027eb87a20298b07fbe025abc8b66",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-idle-pose/build.log",
+      "bytes": 622,
+      "sha256": "e7b0f24a2736205fe77a19782aa446b2bc5476d07e2fe71e38278927f16a6326",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-idle-pose/compatibility.log",
+      "bytes": 31,
+      "sha256": "d28c988a83eef667fb46dc51924dfaf82c2284dbf1a5539bf08dc6c353db1219",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-idle-pose/existing-poses.log",
+      "bytes": 26,
+      "sha256": "4b8bd5a755d4d333c8aca5083583e41f140cbeceff7e658343ab7f1f64dd0806",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-idle-pose/existing-ui-poses.json",
+      "bytes": 47872,
+      "sha256": "d1e2e1c655aded1b4b036ceb0da999dec56e810e24743944d2c8178a6f333128",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-idle-pose/format.log",
+      "bytes": 256,
+      "sha256": "a2040c5401162258b606d2e801b823fcaaca235b81bac901d63e68a30b1d5645",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-idle-pose/green.log",
+      "bytes": 1376,
+      "sha256": "2ea80a8f2cc6038acc74b37ef5260082bac0daa9e312fa92a1ebf99336e90166",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-idle-pose/home-browser.json",
+      "bytes": 20035,
+      "sha256": "eaf924925298f24ba06fe64a8e9c742b866e40b6ad2ab6d154220cad2c501935",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-idle-pose/home-compatibility.json",
+      "bytes": 1185,
+      "sha256": "2c3305e1a6c0154052574ada7c29b4e0ae042c7cdcc2b662e439656e11c1014a",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-idle-pose/idle-back.png",
+      "bytes": 135268,
+      "sha256": "0d9da52afe6b29aeb6aa0f88bdf6782909f4b47de6f1db69dfc2f55458107fa3",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-idle-pose/idle-front.png",
+      "bytes": 148234,
+      "sha256": "347bf00ae24ea7769bc8c569ec3e7e208ee22bfe5db156a870091acc44d92f6e",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-idle-pose/idle-home.png",
+      "bytes": 75624,
+      "sha256": "46a6f58b76966af7959e08a90a80acf30ea231e175a9c68c4105ba9600e44bad",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-idle-pose/idle-side.png",
+      "bytes": 133105,
+      "sha256": "fe9a0be03c8ee5f789c1038c3cf0fea61e0ea06d215cdd9a2cf874c3ca3b41f6",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-idle-pose/model-browser.json",
+      "bytes": 51729,
+      "sha256": "558e44f5981f0aacdab62ecaf09ceead8fd789e8cdb44cd630464067bd9123a2",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-idle-pose/pose-validation.json",
+      "bytes": 1761,
+      "sha256": "706529bda093259520853a19f4c9ebc89ba55b2c7293e8ab86c5532a174af69b",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-idle-pose/red.log",
+      "bytes": 2474,
+      "sha256": "d3cc678bb4fbe9d97b5062be9653ff6ba6ebe9dadf30d883712e2783e999fade",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-idle-pose/rwd-home.log",
+      "bytes": 52,
+      "sha256": "9480174d65145dda2b78c9f4cca9da1bcf4d2a223989f41b723eb12fcc10eeb0",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-idle-pose/rwd-model.log",
+      "bytes": 48,
+      "sha256": "6e68ddbf42b00336900f9c2b884b875b48a8650b39220ac61c83f702eb535296",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-idle-pose/types.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-idle-pose/verification.json",
+      "bytes": 860,
+      "sha256": "f12028b8aa170c841b849fc0941c0b44f07f7d5418c20626e845a61c249caeba",
+      "archived": true
     }
   ]
 }

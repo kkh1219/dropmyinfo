@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-06",
+  "scope": "Web-only gathered hands resting pose in existing opt-in home/model reviews",
+  "unit_tests": 105,
+  "unit_files": 19,
+  "browser_checks": {
+    "rest_native_comparison_and_return": 11,
+    "existing_clip_ui": 16,
+    "model_review": 48,
+    "home_review": 97,
+    "home_compatibility": 12
+  },
+  "browser_total": 184,
+  "service_requests": 0,
+  "page_errors": 0,
+  "production_deployment": false,
+  "asset_sha256": "25a9a05fd4a3f2f8f31926b1cc36e2776b5a7ffabf502e5886a1aa93dc30e0bb",
+  "transition_seconds": {
+    "into_authored_motion": 0.22,
+    "return_to_rest": 0.38
+  },
+  "limitations": [
+    "No separate finger joints; no interlocking finger pose",
+    "Software Chrome/SwiftShader, not physical mobile GPU performance",
+    "No gaze origin, long tongue, breathing, blinking, expressions, or walking changes"
+  ]
+}

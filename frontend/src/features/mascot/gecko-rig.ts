@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import type { GLTF } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { aimBlend, gazePose, smoothTowards, type Target } from './gecko-motion';
+import { GeckoIdleArms } from './gecko-idle-pose';
 
 const Y = new THREE.Vector3(0, 1, 0),
   X = new THREE.Vector3(1, 0, 0);
@@ -9,6 +10,7 @@ export class GeckoRig {
   readonly bones = new Map<string, THREE.Bone>();
   readonly clips: Map<string, THREE.AnimationClip>;
   private rests = new Map<THREE.Bone, THREE.Quaternion>();
+  private idle: GeckoIdleArms;
   private tail?: THREE.AnimationAction;
   private gesture?: THREE.AnimationAction;
   private mouth?: THREE.AnimationAction;
@@ -39,6 +41,9 @@ export class GeckoRig {
       !this.clips.has('Tail_Orbit_Loop')
     )
       throw new Error('승인한 최신 모델의 관절과 동작이 없습니다.');
+    this.idle = new GeckoIdleArms(root, this.bones);
+    this.idle.update(0, false, false);
+    root.updateMatrixWorld(true);
     this.mixer.addEventListener('finished', (event) => {
       if (event.action === this.mouth) {
         this.shooting = false;
@@ -52,6 +57,7 @@ export class GeckoRig {
     });
   }
   private action(name: string) {
+    this.idle.restore();
     const clip = this.clips.get(name);
     if (!clip) throw new Error('동작을 찾지 못했습니다: ' + name);
     return this.mixer
@@ -70,16 +76,19 @@ export class GeckoRig {
     this.target = { ...target };
   }
   setReduced(value: boolean) {
-    this.stop();
+    this.stop(value);
     this.reduced = value;
   }
-  stop() {
+  stop(immediate = false) {
+    this.idle.restore();
     this.mixer.stopAllAction();
     this.tail = this.gesture = this.mouth = undefined;
     this.releaseTail = 0;
     this.tailOn = this.shooting = this.gaze = false;
     this.look = this.target = { x: 0, y: 0 };
     for (const [b, q] of this.rests) b.quaternion.copy(q);
+    this.idle.capture();
+    this.idle.update(0, false, this.reduced || immediate);
     this.root.updateMatrixWorld(true);
   }
   setTail(enabled: boolean) {
@@ -107,6 +116,8 @@ export class GeckoRig {
       this.tail.paused = true;
     } else this.tail.fadeIn(0.35);
     this.mixer.update(0);
+    this.idle.capture();
+    this.idle.update(0, true, this.reduced);
   }
   play(name: string) {
     this.gesture?.stop();
@@ -132,6 +143,8 @@ export class GeckoRig {
       this.gesture.paused = true;
     }
     this.mixer.update(0);
+    this.idle.capture();
+    this.idle.update(0, true, this.reduced);
   }
   shoot(target = this.target) {
     if (this.shooting) return false;
@@ -164,6 +177,7 @@ export class GeckoRig {
     b.updateWorldMatrix(false, true);
   }
   update(delta: number) {
+    this.idle.restore();
     // Three's mixer skips writing unchanged cached values. While a clip owns
     // these bones, clearing them here would erase held or paused keyframes.
     // Only procedural gaze/aim needs its previous offset cleared each frame.
@@ -176,6 +190,12 @@ export class GeckoRig {
         this.tail = undefined;
       }
     }
+    this.idle.capture();
+    this.idle.update(
+      delta,
+      !!(this.gesture || this.mouth || this.tail),
+      this.reduced,
+    );
     const target = this.shooting
       ? this.shotTarget
       : this.gaze
@@ -215,6 +235,7 @@ export class GeckoRig {
     return (
       !this.reduced &&
       (this.shooting ||
+        this.idle.running ||
         (!!this.gesture && !this.gesture.paused) ||
         (this.tailOn && !!this.tail && !this.tail.paused) ||
         this.releaseTail > 0 ||
@@ -237,6 +258,17 @@ export class GeckoRig {
       tail: this.tailOn,
       shooting: this.shooting,
       reduced: this.reduced,
+      restingPose: 'hands-gathered',
+      poseSettling: this.idle.running,
+      wrists: Object.fromEntries(
+        ['Left', 'Right'].map((side) => [
+          side,
+          this.bones
+            .get(`mixamorig${side}Hand`)
+            ?.getWorldPosition(new THREE.Vector3())
+            .toArray(),
+        ]),
+      ),
       look: { ...this.look },
       head: quaternion('mixamorigHead'),
       leftEye: quaternion('EyeL'),

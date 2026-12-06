@@ -89,7 +89,7 @@ export function createHomeViewer(
   };
   const apply = (celebrate = false) => {
     if (!rig) return;
-    rig.stop();
+    rig.stop(paused || reduced.matches);
     rig.reduced = reduced.matches;
     rig.gaze = !paused && !reduced.matches;
     if (!paused && !reduced.matches) {

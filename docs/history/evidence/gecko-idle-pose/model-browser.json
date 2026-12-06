@@ -1,0 +1,2354 @@
+{
+  "results": [
+    {
+      "kind": "RWD-001",
+      "size": [
+        320,
+        740
+      ],
+      "state": "normal",
+      "viewport": [
+        320,
+        740
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "canvas": {
+        "x": 13,
+        "y": 147,
+        "width": 294,
+        "height": 412.390625,
+        "top": 147,
+        "right": 307,
+        "bottom": 559.390625,
+        "left": 13
+      },
+      "stage": {
+        "x": 12,
+        "y": 146,
+        "width": 296,
+        "height": 414.390625,
+        "top": 146,
+        "right": 308,
+        "bottom": 560.390625,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        320,
+        740
+      ],
+      "state": "empty",
+      "viewport": [
+        320,
+        740
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "stage": {
+        "x": 12,
+        "y": 146,
+        "width": 296,
+        "height": 414.390625,
+        "top": 146,
+        "right": 308,
+        "bottom": 560.390625,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        320,
+        740
+      ],
+      "state": "loading",
+      "viewport": [
+        320,
+        740
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "stage": {
+        "x": 12,
+        "y": 146,
+        "width": 296,
+        "height": 414.390625,
+        "top": 146,
+        "right": 308,
+        "bottom": 560.390625,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        320,
+        740
+      ],
+      "state": "error",
+      "viewport": [
+        320,
+        740
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "stage": {
+        "x": 12,
+        "y": 146,
+        "width": 296,
+        "height": 414.390625,
+        "top": 146,
+        "right": 308,
+        "bottom": 560.390625,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        320,
+        740
+      ],
+      "state": "long",
+      "viewport": [
+        320,
+        740
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "canvas": {
+        "x": 13,
+        "y": 147,
+        "width": 294,
+        "height": 412.390625,
+        "top": 147,
+        "right": 307,
+        "bottom": 559.390625,
+        "left": 13
+      },
+      "stage": {
+        "x": 12,
+        "y": 146,
+        "width": 296,
+        "height": 414.390625,
+        "top": 146,
+        "right": 308,
+        "bottom": 560.390625,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        375,
+        812
+      ],
+      "state": "normal",
+      "viewport": [
+        375,
+        812
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "canvas": {
+        "x": 13,
+        "y": 95,
+        "width": 349,
+        "height": 452.71875,
+        "top": 95,
+        "right": 362,
+        "bottom": 547.71875,
+        "left": 13
+      },
+      "stage": {
+        "x": 12,
+        "y": 94,
+        "width": 351,
+        "height": 454.71875,
+        "top": 94,
+        "right": 363,
+        "bottom": 548.71875,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        375,
+        812
+      ],
+      "state": "empty",
+      "viewport": [
+        375,
+        812
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "stage": {
+        "x": 12,
+        "y": 94,
+        "width": 351,
+        "height": 454.71875,
+        "top": 94,
+        "right": 363,
+        "bottom": 548.71875,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        375,
+        812
+      ],
+      "state": "loading",
+      "viewport": [
+        375,
+        812
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "stage": {
+        "x": 12,
+        "y": 94,
+        "width": 351,
+        "height": 454.71875,
+        "top": 94,
+        "right": 363,
+        "bottom": 548.71875,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        375,
+        812
+      ],
+      "state": "error",
+      "viewport": [
+        375,
+        812
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "stage": {
+        "x": 12,
+        "y": 94,
+        "width": 351,
+        "height": 454.71875,
+        "top": 94,
+        "right": 363,
+        "bottom": 548.71875,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        375,
+        812
+      ],
+      "state": "long",
+      "viewport": [
+        375,
+        812
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "canvas": {
+        "x": 13,
+        "y": 95,
+        "width": 349,
+        "height": 452.71875,
+        "top": 95,
+        "right": 362,
+        "bottom": 547.71875,
+        "left": 13
+      },
+      "stage": {
+        "x": 12,
+        "y": 94,
+        "width": 351,
+        "height": 454.71875,
+        "top": 94,
+        "right": 363,
+        "bottom": 548.71875,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        390,
+        844
+      ],
+      "state": "normal",
+      "viewport": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "canvas": {
+        "x": 13,
+        "y": 95,
+        "width": 364,
+        "height": 470.625,
+        "top": 95,
+        "right": 377,
+        "bottom": 565.625,
+        "left": 13
+      },
+      "stage": {
+        "x": 12,
+        "y": 94,
+        "width": 366,
+        "height": 472.625,
+        "top": 94,
+        "right": 378,
+        "bottom": 566.625,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        390,
+        844
+      ],
+      "state": "empty",
+      "viewport": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "stage": {
+        "x": 12,
+        "y": 94,
+        "width": 366,
+        "height": 472.625,
+        "top": 94,
+        "right": 378,
+        "bottom": 566.625,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        390,
+        844
+      ],
+      "state": "loading",
+      "viewport": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "stage": {
+        "x": 12,
+        "y": 94,
+        "width": 366,
+        "height": 472.625,
+        "top": 94,
+        "right": 378,
+        "bottom": 566.625,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        390,
+        844
+      ],
+      "state": "error",
+      "viewport": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "stage": {
+        "x": 12,
+        "y": 94,
+        "width": 366,
+        "height": 472.625,
+        "top": 94,
+        "right": 378,
+        "bottom": 566.625,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        390,
+        844
+      ],
+      "state": "long",
+      "viewport": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "canvas": {
+        "x": 13,
+        "y": 95,
+        "width": 364,
+        "height": 470.625,
+        "top": 95,
+        "right": 377,
+        "bottom": 565.625,
+        "left": 13
+      },
+      "stage": {
+        "x": 12,
+        "y": 94,
+        "width": 366,
+        "height": 472.625,
+        "top": 94,
+        "right": 378,
+        "bottom": 566.625,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        768,
+        1024
+      ],
+      "state": "normal",
+      "viewport": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "canvas": {
+        "x": 13,
+        "y": 69,
+        "width": 742,
+        "height": 571.453125,
+        "top": 69,
+        "right": 755,
+        "bottom": 640.453125,
+        "left": 13
+      },
+      "stage": {
+        "x": 12,
+        "y": 68,
+        "width": 744,
+        "height": 573.4375,
+        "top": 68,
+        "right": 756,
+        "bottom": 641.4375,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        768,
+        1024
+      ],
+      "state": "empty",
+      "viewport": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "stage": {
+        "x": 12,
+        "y": 68,
+        "width": 744,
+        "height": 573.4375,
+        "top": 68,
+        "right": 756,
+        "bottom": 641.4375,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        768,
+        1024
+      ],
+      "state": "loading",
+      "viewport": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "stage": {
+        "x": 12,
+        "y": 68,
+        "width": 744,
+        "height": 573.4375,
+        "top": 68,
+        "right": 756,
+        "bottom": 641.4375,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        768,
+        1024
+      ],
+      "state": "error",
+      "viewport": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "stage": {
+        "x": 12,
+        "y": 68,
+        "width": 744,
+        "height": 573.4375,
+        "top": 68,
+        "right": 756,
+        "bottom": 641.4375,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        768,
+        1024
+      ],
+      "state": "long",
+      "viewport": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "canvas": {
+        "x": 13,
+        "y": 69,
+        "width": 742,
+        "height": 571.453125,
+        "top": 69,
+        "right": 755,
+        "bottom": 640.453125,
+        "left": 13
+      },
+      "stage": {
+        "x": 12,
+        "y": 68,
+        "width": 744,
+        "height": 573.4375,
+        "top": 68,
+        "right": 756,
+        "bottom": 641.4375,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1024,
+        768
+      ],
+      "state": "normal",
+      "viewport": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "canvas": {
+        "x": 13,
+        "y": 69,
+        "width": 998,
+        "height": 429.125,
+        "top": 69,
+        "right": 1011,
+        "bottom": 498.125,
+        "left": 13
+      },
+      "stage": {
+        "x": 12,
+        "y": 68,
+        "width": 1000,
+        "height": 430.078125,
+        "top": 68,
+        "right": 1012,
+        "bottom": 498.078125,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1024,
+        768
+      ],
+      "state": "empty",
+      "viewport": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "stage": {
+        "x": 12,
+        "y": 68,
+        "width": 1000,
+        "height": 430.078125,
+        "top": 68,
+        "right": 1012,
+        "bottom": 498.078125,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1024,
+        768
+      ],
+      "state": "loading",
+      "viewport": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "stage": {
+        "x": 12,
+        "y": 68,
+        "width": 1000,
+        "height": 430.078125,
+        "top": 68,
+        "right": 1012,
+        "bottom": 498.078125,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1024,
+        768
+      ],
+      "state": "error",
+      "viewport": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "stage": {
+        "x": 12,
+        "y": 68,
+        "width": 1000,
+        "height": 430.078125,
+        "top": 68,
+        "right": 1012,
+        "bottom": 498.078125,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1024,
+        768
+      ],
+      "state": "long",
+      "viewport": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "canvas": {
+        "x": 13,
+        "y": 69,
+        "width": 998,
+        "height": 429.125,
+        "top": 69,
+        "right": 1011,
+        "bottom": 498.125,
+        "left": 13
+      },
+      "stage": {
+        "x": 12,
+        "y": 68,
+        "width": 1000,
+        "height": 430.078125,
+        "top": 68,
+        "right": 1012,
+        "bottom": 498.078125,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1440,
+        900
+      ],
+      "state": "normal",
+      "viewport": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "canvas": {
+        "x": 171,
+        "y": 69,
+        "width": 1098,
+        "height": 503.078125,
+        "top": 69,
+        "right": 1269,
+        "bottom": 572.078125,
+        "left": 171
+      },
+      "stage": {
+        "x": 170,
+        "y": 68,
+        "width": 1100,
+        "height": 504,
+        "top": 68,
+        "right": 1270,
+        "bottom": 572,
+        "left": 170
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1440,
+        900
+      ],
+      "state": "empty",
+      "viewport": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "stage": {
+        "x": 170,
+        "y": 68,
+        "width": 1100,
+        "height": 504,
+        "top": 68,
+        "right": 1270,
+        "bottom": 572,
+        "left": 170
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1440,
+        900
+      ],
+      "state": "loading",
+      "viewport": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "stage": {
+        "x": 170,
+        "y": 68,
+        "width": 1100,
+        "height": 504,
+        "top": 68,
+        "right": 1270,
+        "bottom": 572,
+        "left": 170
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1440,
+        900
+      ],
+      "state": "error",
+      "viewport": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "stage": {
+        "x": 170,
+        "y": 68,
+        "width": 1100,
+        "height": 504,
+        "top": 68,
+        "right": 1270,
+        "bottom": 572,
+        "left": 170
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1440,
+        900
+      ],
+      "state": "long",
+      "viewport": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "canvas": {
+        "x": 171,
+        "y": 69,
+        "width": 1098,
+        "height": 503.078125,
+        "top": 69,
+        "right": 1269,
+        "bottom": 572.078125,
+        "left": 171
+      },
+      "stage": {
+        "x": 170,
+        "y": 68,
+        "width": 1100,
+        "height": 504,
+        "top": 68,
+        "right": 1270,
+        "bottom": 572,
+        "left": 170
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1920,
+        1080
+      ],
+      "state": "normal",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "canvas": {
+        "x": 411,
+        "y": 69,
+        "width": 1098,
+        "height": 602.890625,
+        "top": 69,
+        "right": 1509,
+        "bottom": 671.890625,
+        "left": 411
+      },
+      "stage": {
+        "x": 410,
+        "y": 68,
+        "width": 1100,
+        "height": 604.796875,
+        "top": 68,
+        "right": 1510,
+        "bottom": 672.796875,
+        "left": 410
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1920,
+        1080
+      ],
+      "state": "empty",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "stage": {
+        "x": 410,
+        "y": 68,
+        "width": 1100,
+        "height": 604.796875,
+        "top": 68,
+        "right": 1510,
+        "bottom": 672.796875,
+        "left": 410
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1920,
+        1080
+      ],
+      "state": "loading",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "stage": {
+        "x": 410,
+        "y": 68,
+        "width": 1100,
+        "height": 604.796875,
+        "top": 68,
+        "right": 1510,
+        "bottom": 672.796875,
+        "left": 410
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1920,
+        1080
+      ],
+      "state": "error",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "stage": {
+        "x": 410,
+        "y": 68,
+        "width": 1100,
+        "height": 604.796875,
+        "top": 68,
+        "right": 1510,
+        "bottom": 672.796875,
+        "left": 410
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        1920,
+        1080
+      ],
+      "state": "long",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "canvas": {
+        "x": 411,
+        "y": 69,
+        "width": 1098,
+        "height": 602.890625,
+        "top": 69,
+        "right": 1509,
+        "bottom": 671.890625,
+        "left": 411
+      },
+      "stage": {
+        "x": 410,
+        "y": 68,
+        "width": 1100,
+        "height": 604.796875,
+        "top": 68,
+        "right": 1510,
+        "bottom": 672.796875,
+        "left": 410
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        844,
+        390
+      ],
+      "state": "normal",
+      "viewport": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "canvas": {
+        "x": 13,
+        "y": 69,
+        "width": 818,
+        "height": 329.1875,
+        "top": 69,
+        "right": 831,
+        "bottom": 398.1875,
+        "left": 13
+      },
+      "stage": {
+        "x": 12,
+        "y": 68,
+        "width": 820,
+        "height": 330,
+        "top": 68,
+        "right": 832,
+        "bottom": 398,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        844,
+        390
+      ],
+      "state": "empty",
+      "viewport": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "stage": {
+        "x": 12,
+        "y": 68,
+        "width": 820,
+        "height": 330,
+        "top": 68,
+        "right": 832,
+        "bottom": 398,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        844,
+        390
+      ],
+      "state": "loading",
+      "viewport": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "stage": {
+        "x": 12,
+        "y": 68,
+        "width": 820,
+        "height": 330,
+        "top": 68,
+        "right": 832,
+        "bottom": 398,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        844,
+        390
+      ],
+      "state": "error",
+      "viewport": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "stage": {
+        "x": 12,
+        "y": 68,
+        "width": 820,
+        "height": 330,
+        "top": 68,
+        "right": 832,
+        "bottom": 398,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        844,
+        390
+      ],
+      "state": "long",
+      "viewport": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "canvas": {
+        "x": 13,
+        "y": 69,
+        "width": 818,
+        "height": 329.1875,
+        "top": 69,
+        "right": 831,
+        "bottom": 398.1875,
+        "left": 13
+      },
+      "stage": {
+        "x": 12,
+        "y": 68,
+        "width": 820,
+        "height": 330,
+        "top": 68,
+        "right": 832,
+        "bottom": 398,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        320,
+        568
+      ],
+      "state": "normal",
+      "viewport": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "canvas": {
+        "x": 13,
+        "y": 147,
+        "width": 294,
+        "height": 316.078125,
+        "top": 147,
+        "right": 307,
+        "bottom": 463.078125,
+        "left": 13
+      },
+      "stage": {
+        "x": 12,
+        "y": 146,
+        "width": 296,
+        "height": 318.078125,
+        "top": 146,
+        "right": 308,
+        "bottom": 464.078125,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        320,
+        568
+      ],
+      "state": "empty",
+      "viewport": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "stage": {
+        "x": 12,
+        "y": 146,
+        "width": 296,
+        "height": 318.078125,
+        "top": 146,
+        "right": 308,
+        "bottom": 464.078125,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        320,
+        568
+      ],
+      "state": "loading",
+      "viewport": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "stage": {
+        "x": 12,
+        "y": 146,
+        "width": 296,
+        "height": 318.078125,
+        "top": 146,
+        "right": 308,
+        "bottom": 464.078125,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        320,
+        568
+      ],
+      "state": "error",
+      "viewport": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "stage": {
+        "x": 12,
+        "y": 146,
+        "width": 296,
+        "height": 318.078125,
+        "top": 146,
+        "right": 308,
+        "bottom": 464.078125,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "RWD-001",
+      "size": [
+        320,
+        568
+      ],
+      "state": "long",
+      "viewport": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "smallInputs": 0,
+      "canvas": {
+        "x": 13,
+        "y": 147,
+        "width": 294,
+        "height": 316.078125,
+        "top": 147,
+        "right": 307,
+        "bottom": 463.078125,
+        "left": 13
+      },
+      "stage": {
+        "x": 12,
+        "y": 146,
+        "width": 296,
+        "height": 318.078125,
+        "top": 146,
+        "right": 308,
+        "bottom": 464.078125,
+        "left": 12
+      },
+      "lastControlReachable": true
+    },
+    {
+      "kind": "behavior",
+      "passed": true,
+      "right": {
+        "boneCount": 39,
+        "clipNames": [
+          "Fullbody_Review",
+          "Wave_Left",
+          "Wave_Right",
+          "Arms_Forward",
+          "Body_Combined",
+          "Tail_Circular_Sway",
+          "Mouth_Tongue",
+          "Tail_Orbit_Loop"
+        ],
+        "gaze": true,
+        "tail": false,
+        "shooting": false,
+        "reduced": false,
+        "restingPose": "hands-gathered",
+        "poseSettling": false,
+        "wrists": {
+          "Left": [
+            0.050767969647208255,
+            0.38935099945193224,
+            0.3533683472864767
+          ],
+          "Right": [
+            -0.05076810700121864,
+            0.389350970274047,
+            0.3533683356279286
+          ]
+        },
+        "look": {
+          "x": 0.7525789657563726,
+          "y": 0.594141288755031
+        },
+        "head": [
+          0.02475553767377637,
+          0.05277552955228746,
+          -0.012250322362589109,
+          0.9982243871338292
+        ],
+        "leftEye": [
+          -0.07593807133148904,
+          -0.7642597045825128,
+          -0.6319091123719485,
+          0.10407380418080753
+        ],
+        "rightEye": [
+          -0.07593808218722499,
+          -0.7642596534693085,
+          -0.6319092349471085,
+          0.10407379987382842
+        ],
+        "tongueRoot": [
+          -1.540116301157468e-8,
+          -0.7256510853767395,
+          -0.6876848340034485,
+          0.022806212306022644
+        ],
+        "tailRoot": [
+          -0.7907403111457825,
+          -0.038313765078783035,
+          -0.03991946578025818,
+          0.6096460223197937
+        ],
+        "jaw": [
+          -7.70058239396576e-9,
+          -0.7256510257720947,
+          -0.6876848936080933,
+          0.022806208580732346
+        ],
+        "mouthTime": 0,
+        "tailTime": 0,
+        "tailSpeed": 0,
+        "activeClip": null,
+        "clipTime": 0,
+        "poses": {
+          "mixamorigLeftArm": [
+            0.17925848061841668,
+            -0.3547812020446587,
+            0.7226485939505886,
+            -0.5654871399628473
+          ],
+          "mixamorigRightArm": [
+            -0.18570506502485723,
+            -0.3604808822191317,
+            0.716432352428438,
+            0.567707536300589
+          ],
+          "mixamorigSpine": [
+            3.1675202905034894e-8,
+            -1.7453205103379332e-8,
+            2.7466742769099994e-10,
+            1
+          ],
+          "Tail03": [
+            0.08214948326349258,
+            -0.007572832517325878,
+            -0.053290411829948425,
+            0.9951654672622681
+          ],
+          "Tail04": [
+            0.12124459445476532,
+            -0.038941506296396255,
+            -0.045916542410850525,
+            0.9907951354980469
+          ]
+        },
+        "frames": 31,
+        "view": "front",
+        "aiming": false,
+        "visible": true
+      },
+      "left": {
+        "boneCount": 39,
+        "clipNames": [
+          "Fullbody_Review",
+          "Wave_Left",
+          "Wave_Right",
+          "Arms_Forward",
+          "Body_Combined",
+          "Tail_Circular_Sway",
+          "Mouth_Tongue",
+          "Tail_Orbit_Loop"
+        ],
+        "gaze": true,
+        "tail": false,
+        "shooting": false,
+        "reduced": false,
+        "restingPose": "hands-gathered",
+        "poseSettling": false,
+        "wrists": {
+          "Left": [
+            0.050767969647208255,
+            0.38935099945193224,
+            0.3533683472864767
+          ],
+          "Right": [
+            -0.05076810700121864,
+            0.389350970274047,
+            0.3533683356279286
+          ]
+        },
+        "look": {
+          "x": -0.7457811095016262,
+          "y": -0.5887745601328629
+        },
+        "head": [
+          0.09180598165249237,
+          -0.0807072664022844,
+          -0.014053006388467772,
+          0.9924014321462241
+        ],
+        "leftEye": [
+          0.08322481545381902,
+          -0.6749762385331038,
+          -0.7314433357063956,
+          -0.04971241192404271
+        ],
+        "rightEye": [
+          0.08322483051723184,
+          -0.6749761714374144,
+          -0.7314434495425256,
+          -0.04971240263834643
+        ],
+        "tongueRoot": [
+          -1.540116301157468e-8,
+          -0.7256510853767395,
+          -0.6876848340034485,
+          0.022806212306022644
+        ],
+        "tailRoot": [
+          -0.7907403111457825,
+          -0.038313765078783035,
+          -0.03991946578025818,
+          0.6096460223197937
+        ],
+        "jaw": [
+          -7.70058239396576e-9,
+          -0.7256510257720947,
+          -0.6876848936080933,
+          0.022806208580732346
+        ],
+        "mouthTime": 0,
+        "tailTime": 0,
+        "tailSpeed": 0,
+        "activeClip": null,
+        "clipTime": 0,
+        "poses": {
+          "mixamorigLeftArm": [
+            0.17925848061841668,
+            -0.3547812020446587,
+            0.7226485939505886,
+            -0.5654871399628473
+          ],
+          "mixamorigRightArm": [
+            -0.18570506502485723,
+            -0.3604808822191317,
+            0.716432352428438,
+            0.567707536300589
+          ],
+          "mixamorigSpine": [
+            3.1675202905034894e-8,
+            -1.7453205103379332e-8,
+            2.7466742769099994e-10,
+            1
+          ],
+          "Tail03": [
+            0.08214948326349258,
+            -0.007572832517325878,
+            -0.053290411829948425,
+            0.9951654672622681
+          ],
+          "Tail04": [
+            0.12124459445476532,
+            -0.038941506296396255,
+            -0.045916542410850525,
+            0.9907951354980469
+          ]
+        },
+        "frames": 59,
+        "view": "front",
+        "aiming": false,
+        "visible": true
+      },
+      "shot": {
+        "boneCount": 39,
+        "clipNames": [
+          "Fullbody_Review",
+          "Wave_Left",
+          "Wave_Right",
+          "Arms_Forward",
+          "Body_Combined",
+          "Tail_Circular_Sway",
+          "Mouth_Tongue",
+          "Tail_Orbit_Loop"
+        ],
+        "gaze": true,
+        "tail": true,
+        "shooting": true,
+        "reduced": false,
+        "restingPose": "hands-gathered",
+        "poseSettling": false,
+        "wrists": {
+          "Left": [
+            0.42137583557369485,
+            0.3588267181606879,
+            0.1584444828617789
+          ],
+          "Right": [
+            -0.42261898212528226,
+            0.354252294860059,
+            0.1621310126434038
+          ]
+        },
+        "look": {
+          "x": 0.5207520245508039,
+          "y": 0.0634179931543972
+        },
+        "head": [
+          0.05422558443702489,
+          0.03249285385608496,
+          -0.01491911973112964,
+          0.9978884260972951
+        ],
+        "leftEye": [
+          -0.056164346085700464,
+          -0.7282075045148482,
+          -0.6787301265702984,
+          0.07671233029405411
+        ],
+        "rightEye": [
+          -0.05616435259743346,
+          -0.728207446094522,
+          -0.6787302461875206,
+          0.07671232713026463
+        ],
+        "tongueRoot": [
+          -0.03032463952569352,
+          -0.7280928695798229,
+          -0.6828527975480092,
+          0.05170394912444862
+        ],
+        "tailRoot": [
+          -0.7907403111457825,
+          -0.038313765078783035,
+          -0.03991946578025818,
+          0.6096460223197937
+        ],
+        "jaw": [
+          -0.00391467239503531,
+          -0.5968405742890075,
+          -0.8020356973543263,
+          0.022467723154498725
+        ],
+        "mouthTime": 0.26659999999999995,
+        "tailTime": 0.45,
+        "tailSpeed": 1.5,
+        "activeClip": null,
+        "clipTime": 0,
+        "poses": {
+          "mixamorigLeftArm": [
+            -0.21891267597675323,
+            0.6704427599906921,
+            -0.14213134348392487,
+            0.6945375800132751
+          ],
+          "mixamorigRightArm": [
+            -0.21867848932743073,
+            -0.6704327464103699,
+            0.14236700534820557,
+            0.6945727467536926
+          ],
+          "mixamorigSpine": [
+            3.1675202905034894e-8,
+            -1.7453205103379332e-8,
+            2.7466742769099994e-10,
+            1
+          ],
+          "Tail03": [
+            0.10300518559676297,
+            -0.005263117792122505,
+            -0.11145838299083531,
+            0.9884023654317708
+          ],
+          "Tail04": [
+            0.13373272298789027,
+            -0.03595950254228031,
+            -0.07744594563708744,
+            0.9873320663293893
+          ]
+        },
+        "frames": 82,
+        "view": "front",
+        "aiming": true,
+        "visible": true
+      },
+      "poses": [
+        {
+          "boneCount": 39,
+          "clipNames": [
+            "Fullbody_Review",
+            "Wave_Left",
+            "Wave_Right",
+            "Arms_Forward",
+            "Body_Combined",
+            "Tail_Circular_Sway",
+            "Mouth_Tongue",
+            "Tail_Orbit_Loop"
+          ],
+          "gaze": false,
+          "tail": false,
+          "shooting": false,
+          "reduced": true,
+          "restingPose": "hands-gathered",
+          "poseSettling": false,
+          "wrists": {
+            "Left": [
+              0.42137583557369485,
+              0.3588267181606879,
+              0.1584444828617789
+            ],
+            "Right": [
+              -0.42261898212528226,
+              0.354252294860059,
+              0.1621310126434038
+            ]
+          },
+          "look": {
+            "x": 0,
+            "y": 0
+          },
+          "head": [
+            0.05855692923069,
+            -0.014297296293079853,
+            -0.015389523468911648,
+            0.9980630874633789
+          ],
+          "leftEye": [
+            -1.0267442007716454e-8,
+            -0.7256510853767395,
+            -0.6876847743988037,
+            0.022806206718087196
+          ],
+          "rightEye": [
+            -7.70058239396576e-9,
+            -0.7256510257720947,
+            -0.6876848936080933,
+            0.022806208580732346
+          ],
+          "tongueRoot": [
+            -1.540116301157468e-8,
+            -0.7256510853767395,
+            -0.6876848340034485,
+            0.022806212306022644
+          ],
+          "tailRoot": [
+            -0.7907403111457825,
+            -0.038313765078783035,
+            -0.03991946578025818,
+            0.6096460223197937
+          ],
+          "jaw": [
+            -7.70058239396576e-9,
+            -0.7256510257720947,
+            -0.6876848936080933,
+            0.022806210443377495
+          ],
+          "mouthTime": 0,
+          "tailTime": 0,
+          "tailSpeed": 0,
+          "activeClip": "Mouth_Tongue",
+          "clipTime": 0,
+          "poses": {
+            "mixamorigLeftArm": [
+              -0.21891267597675323,
+              0.6704427599906921,
+              -0.14213134348392487,
+              0.6945375800132751
+            ],
+            "mixamorigRightArm": [
+              -0.21867848932743073,
+              -0.6704327464103699,
+              0.14236700534820557,
+              0.6945727467536926
+            ],
+            "mixamorigSpine": [
+              3.1675202905034894e-8,
+              -1.7453205103379332e-8,
+              2.7466742769099994e-10,
+              1
+            ],
+            "Tail03": [
+              0.08214948326349258,
+              -0.007572832517325878,
+              -0.053290411829948425,
+              0.9951654672622681
+            ],
+            "Tail04": [
+              0.12124459445476532,
+              -0.038941506296396255,
+              -0.045916542410850525,
+              0.9907951354980469
+            ]
+          }
+        },
+        {
+          "boneCount": 39,
+          "clipNames": [
+            "Fullbody_Review",
+            "Wave_Left",
+            "Wave_Right",
+            "Arms_Forward",
+            "Body_Combined",
+            "Tail_Circular_Sway",
+            "Mouth_Tongue",
+            "Tail_Orbit_Loop"
+          ],
+          "gaze": false,
+          "tail": false,
+          "shooting": false,
+          "reduced": true,
+          "restingPose": "hands-gathered",
+          "poseSettling": false,
+          "wrists": {
+            "Left": [
+              0.42137583557369485,
+              0.3588267181606879,
+              0.1584444828617789
+            ],
+            "Right": [
+              -0.42261898212528226,
+              0.354252294860059,
+              0.1621310126434038
+            ]
+          },
+          "look": {
+            "x": 0,
+            "y": 0
+          },
+          "head": [
+            0.05855692923069,
+            -0.014297296293079853,
+            -0.015389523468911648,
+            0.9980630874633789
+          ],
+          "leftEye": [
+            -1.0267442007716454e-8,
+            -0.7256510853767395,
+            -0.6876847743988037,
+            0.022806206718087196
+          ],
+          "rightEye": [
+            -7.70058239396576e-9,
+            -0.7256510257720947,
+            -0.6876848936080933,
+            0.022806208580732346
+          ],
+          "tongueRoot": [
+            -1.540116301157468e-8,
+            -0.7256510853767395,
+            -0.6876848340034485,
+            0.022806212306022644
+          ],
+          "tailRoot": [
+            -0.7907403111457825,
+            -0.038313765078783035,
+            -0.03991946578025818,
+            0.6096460223197937
+          ],
+          "jaw": [
+            -0.0019057600442335702,
+            -0.6656480777415453,
+            -0.7459172283951601,
+            0.022726445074781977
+          ],
+          "mouthTime": 0,
+          "tailTime": 0,
+          "tailSpeed": 0,
+          "activeClip": "Mouth_Tongue",
+          "clipTime": 0.1466666667,
+          "poses": {
+            "mixamorigLeftArm": [
+              -0.21891267597675323,
+              0.6704427599906921,
+              -0.14213134348392487,
+              0.6945375800132751
+            ],
+            "mixamorigRightArm": [
+              -0.21867848932743073,
+              -0.6704327464103699,
+              0.14236700534820557,
+              0.6945727467536926
+            ],
+            "mixamorigSpine": [
+              3.1675202905034894e-8,
+              -1.7453205103379332e-8,
+              2.7466742769099994e-10,
+              1
+            ],
+            "Tail03": [
+              0.08214948326349258,
+              -0.007572832517325878,
+              -0.053290411829948425,
+              0.9951654672622681
+            ],
+            "Tail04": [
+              0.12124459445476532,
+              -0.038941506296396255,
+              -0.045916542410850525,
+              0.9907951354980469
+            ]
+          }
+        },
+        {
+          "boneCount": 39,
+          "clipNames": [
+            "Fullbody_Review",
+            "Wave_Left",
+            "Wave_Right",
+            "Arms_Forward",
+            "Body_Combined",
+            "Tail_Circular_Sway",
+            "Mouth_Tongue",
+            "Tail_Orbit_Loop"
+          ],
+          "gaze": false,
+          "tail": false,
+          "shooting": false,
+          "reduced": true,
+          "restingPose": "hands-gathered",
+          "poseSettling": false,
+          "wrists": {
+            "Left": [
+              0.42137583557369485,
+              0.3588267181606879,
+              0.1584444828617789
+            ],
+            "Right": [
+              -0.42261898212528226,
+              0.354252294860059,
+              0.1621310126434038
+            ]
+          },
+          "look": {
+            "x": 0,
+            "y": 0
+          },
+          "head": [
+            0.05855692923069,
+            -0.014297296293079853,
+            -0.015389523468911648,
+            0.9980630874633789
+          ],
+          "leftEye": [
+            -1.0267442007716454e-8,
+            -0.7256510853767395,
+            -0.6876847743988037,
+            0.022806206718087196
+          ],
+          "rightEye": [
+            -7.70058239396576e-9,
+            -0.7256510257720947,
+            -0.6876848936080933,
+            0.022806208580732346
+          ],
+          "tongueRoot": [
+            -1.540116301157468e-8,
+            -0.7256510853767395,
+            -0.6876848340034485,
+            0.022806212306022644
+          ],
+          "tailRoot": [
+            -0.7907403111457825,
+            -0.038313765078783035,
+            -0.03991946578025818,
+            0.6096460223197937
+          ],
+          "jaw": [
+            -0.003960262984037399,
+            -0.5952116250991821,
+            -0.8032453060150146,
+            0.0224597305059433
+          ],
+          "mouthTime": 0,
+          "tailTime": 0,
+          "tailSpeed": 0,
+          "activeClip": "Mouth_Tongue",
+          "clipTime": 0.3,
+          "poses": {
+            "mixamorigLeftArm": [
+              -0.21891267597675323,
+              0.6704427599906921,
+              -0.14213134348392487,
+              0.6945375800132751
+            ],
+            "mixamorigRightArm": [
+              -0.21867848932743073,
+              -0.6704327464103699,
+              0.14236700534820557,
+              0.6945727467536926
+            ],
+            "mixamorigSpine": [
+              3.1675202905034894e-8,
+              -1.7453205103379332e-8,
+              2.7466742769099994e-10,
+              1
+            ],
+            "Tail03": [
+              0.08214948326349258,
+              -0.007572832517325878,
+              -0.053290411829948425,
+              0.9951654672622681
+            ],
+            "Tail04": [
+              0.12124459445476532,
+              -0.038941506296396255,
+              -0.045916542410850525,
+              0.9907951354980469
+            ]
+          }
+        },
+        {
+          "boneCount": 39,
+          "clipNames": [
+            "Fullbody_Review",
+            "Wave_Left",
+            "Wave_Right",
+            "Arms_Forward",
+            "Body_Combined",
+            "Tail_Circular_Sway",
+            "Mouth_Tongue",
+            "Tail_Orbit_Loop"
+          ],
+          "gaze": false,
+          "tail": false,
+          "shooting": false,
+          "reduced": true,
+          "restingPose": "hands-gathered",
+          "poseSettling": false,
+          "wrists": {
+            "Left": [
+              0.42137583557369485,
+              0.3588267181606879,
+              0.1584444828617789
+            ],
+            "Right": [
+              -0.42261898212528226,
+              0.354252294860059,
+              0.1621310126434038
+            ]
+          },
+          "look": {
+            "x": 0,
+            "y": 0
+          },
+          "head": [
+            0.05855692923069,
+            -0.014297296293079853,
+            -0.015389523468911648,
+            0.9980630874633789
+          ],
+          "leftEye": [
+            -1.0267442007716454e-8,
+            -0.7256510853767395,
+            -0.6876847743988037,
+            0.022806206718087196
+          ],
+          "rightEye": [
+            -7.70058239396576e-9,
+            -0.7256510257720947,
+            -0.6876848936080933,
+            0.022806208580732346
+          ],
+          "tongueRoot": [
+            -1.540116301157468e-8,
+            -0.7256510853767395,
+            -0.6876848340034485,
+            0.022806212306022644
+          ],
+          "tailRoot": [
+            -0.7907403111457825,
+            -0.038313765078783035,
+            -0.03991946578025818,
+            0.6096460223197937
+          ],
+          "jaw": [
+            -0.003960262984037399,
+            -0.5952116250991821,
+            -0.8032453060150146,
+            0.0224597305059433
+          ],
+          "mouthTime": 0,
+          "tailTime": 0,
+          "tailSpeed": 0,
+          "activeClip": "Mouth_Tongue",
+          "clipTime": 0.4666666667,
+          "poses": {
+            "mixamorigLeftArm": [
+              -0.21891267597675323,
+              0.6704427599906921,
+              -0.14213134348392487,
+              0.6945375800132751
+            ],
+            "mixamorigRightArm": [
+              -0.21867848932743073,
+              -0.6704327464103699,
+              0.14236700534820557,
+              0.6945727467536926
+            ],
+            "mixamorigSpine": [
+              3.1675202905034894e-8,
+              -1.7453205103379332e-8,
+              2.7466742769099994e-10,
+              1
+            ],
+            "Tail03": [
+              0.08214948326349258,
+              -0.007572832517325878,
+              -0.053290411829948425,
+              0.9951654672622681
+            ],
+            "Tail04": [
+              0.12124459445476532,
+              -0.038941506296396255,
+              -0.045916542410850525,
+              0.9907951354980469
+            ]
+          }
+        },
+        {
+          "boneCount": 39,
+          "clipNames": [
+            "Fullbody_Review",
+            "Wave_Left",
+            "Wave_Right",
+            "Arms_Forward",
+            "Body_Combined",
+            "Tail_Circular_Sway",
+            "Mouth_Tongue",
+            "Tail_Orbit_Loop"
+          ],
+          "gaze": false,
+          "tail": false,
+          "shooting": false,
+          "reduced": true,
+          "restingPose": "hands-gathered",
+          "poseSettling": false,
+          "wrists": {
+            "Left": [
+              0.42137583557369485,
+              0.3588267181606879,
+              0.1584444828617789
+            ],
+            "Right": [
+              -0.42261898212528226,
+              0.354252294860059,
+              0.1621310126434038
+            ]
+          },
+          "look": {
+            "x": 0,
+            "y": 0
+          },
+          "head": [
+            0.05855692923069,
+            -0.014297296293079853,
+            -0.015389523468911648,
+            0.9980630874633789
+          ],
+          "leftEye": [
+            -1.0267442007716454e-8,
+            -0.7256510853767395,
+            -0.6876847743988037,
+            0.022806206718087196
+          ],
+          "rightEye": [
+            -7.70058239396576e-9,
+            -0.7256510257720947,
+            -0.6876848936080933,
+            0.022806208580732346
+          ],
+          "tongueRoot": [
+            -1.540116301157468e-8,
+            -0.7256510853767395,
+            -0.6876848340034485,
+            0.022806212306022644
+          ],
+          "tailRoot": [
+            -0.7907403111457825,
+            -0.038313765078783035,
+            -0.03991946578025818,
+            0.6096460223197937
+          ],
+          "jaw": [
+            -7.70058239396576e-9,
+            -0.7256510257720947,
+            -0.6876848936080933,
+            0.022806210443377495
+          ],
+          "mouthTime": 0,
+          "tailTime": 0,
+          "tailSpeed": 0,
+          "activeClip": "Mouth_Tongue",
+          "clipTime": 0.9333333333,
+          "poses": {
+            "mixamorigLeftArm": [
+              -0.21891267597675323,
+              0.6704427599906921,
+              -0.14213134348392487,
+              0.6945375800132751
+            ],
+            "mixamorigRightArm": [
+              -0.21867848932743073,
+              -0.6704327464103699,
+              0.14236700534820557,
+              0.6945727467536926
+            ],
+            "mixamorigSpine": [
+              3.1675202905034894e-8,
+              -1.7453205103379332e-8,
+              2.7466742769099994e-10,
+              1
+            ],
+            "Tail03": [
+              0.08214948326349258,
+              -0.007572832517325878,
+              -0.053290411829948425,
+              0.9951654672622681
+            ],
+            "Tail04": [
+              0.12124459445476532,
+              -0.038941506296396255,
+              -0.045916542410850525,
+              0.9907951354980469
+            ]
+          }
+        },
+        {
+          "boneCount": 39,
+          "clipNames": [
+            "Fullbody_Review",
+            "Wave_Left",
+            "Wave_Right",
+            "Arms_Forward",
+            "Body_Combined",
+            "Tail_Circular_Sway",
+            "Mouth_Tongue",
+            "Tail_Orbit_Loop"
+          ],
+          "gaze": false,
+          "tail": false,
+          "shooting": false,
+          "reduced": true,
+          "restingPose": "hands-gathered",
+          "poseSettling": false,
+          "wrists": {
+            "Left": [
+              0.42137583557369485,
+              0.3588267181606879,
+              0.1584444828617789
+            ],
+            "Right": [
+              -0.42261898212528226,
+              0.354252294860059,
+              0.1621310126434038
+            ]
+          },
+          "look": {
+            "x": 0,
+            "y": 0
+          },
+          "head": [
+            0.05855692923069,
+            -0.014297296293079853,
+            -0.015389523468911648,
+            0.9980630874633789
+          ],
+          "leftEye": [
+            -1.0267442007716454e-8,
+            -0.7256510853767395,
+            -0.6876847743988037,
+            0.022806206718087196
+          ],
+          "rightEye": [
+            -7.70058239396576e-9,
+            -0.7256510257720947,
+            -0.6876848936080933,
+            0.022806208580732346
+          ],
+          "tongueRoot": [
+            -1.540116301157468e-8,
+            -0.7256510853767395,
+            -0.6876848340034485,
+            0.022806212306022644
+          ],
+          "tailRoot": [
+            -0.7907403111457825,
+            -0.038313765078783035,
+            -0.03991946578025818,
+            0.6096460223197937
+          ],
+          "jaw": [
+            -7.70058239396576e-9,
+            -0.7256510257720947,
+            -0.6876848936080933,
+            0.022806210443377495
+          ],
+          "mouthTime": 0,
+          "tailTime": 0,
+          "tailSpeed": 0,
+          "activeClip": "Mouth_Tongue",
+          "clipTime": 1.5666666667,
+          "poses": {
+            "mixamorigLeftArm": [
+              -0.21891267597675323,
+              0.6704427599906921,
+              -0.14213134348392487,
+              0.6945375800132751
+            ],
+            "mixamorigRightArm": [
+              -0.21867848932743073,
+              -0.6704327464103699,
+              0.14236700534820557,
+              0.6945727467536926
+            ],
+            "mixamorigSpine": [
+              3.1675202905034894e-8,
+              -1.7453205103379332e-8,
+              2.7466742769099994e-10,
+              1
+            ],
+            "Tail03": [
+              0.08214948326349258,
+              -0.007572832517325878,
+              -0.053290411829948425,
+              0.9951654672622681
+            ],
+            "Tail04": [
+              0.12124459445476532,
+              -0.038941506296396255,
+              -0.045916542410850525,
+              0.9907951354980469
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "kind": "touch",
+      "passed": true
+    },
+    {
+      "kind": "actual-load-failure-retry-and-context-loss",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "network": []
+}
