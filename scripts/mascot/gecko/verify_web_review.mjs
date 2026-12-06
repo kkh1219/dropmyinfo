@@ -47,7 +47,7 @@ try{
  await page.evaluate(()=>{window.reviewEvents=[];for(const type of ['click','keydown'])document.addEventListener(type,e=>window.reviewEvents.push({type,id:e.target.id,key:e.key,scrollY}),true)});
  await page.waitForTimeout(180);check((await inspect(page)).frames===initial.frames,'Idle rendering continues');
  await page.getByRole('button',{name:'시선 따라가기',exact:true}).click();
- const rect=await page.locator('#model-host').boundingBox();
+ let rect=await page.locator('#model-host').boundingBox();
  await page.mouse.move(rect.x+rect.width*.88,rect.y+rect.height*.2);await page.waitForTimeout(450);
  const right=await inspect(page);await page.mouse.move(rect.x+rect.width*.12,rect.y+rect.height*.8);await page.waitForTimeout(450);
  const left=await inspect(page);check(Math.abs(right.look.x-left.look.x)>.8,'Pointer gaze did not follow');
@@ -55,6 +55,7 @@ try{
  await page.screenshot({path:path.join(out,'gaze-left.png'),fullPage:true});
  await page.getByRole('button',{name:'꼬리 반복',exact:true}).click();
  await page.getByRole('button',{name:'혀 조준',exact:true}).click();
+ rect=await page.locator('#model-host').boundingBox();
  await page.mouse.click(rect.x+rect.width*.8,rect.y+rect.height*.45);
  await page.waitForTimeout(260);const shot=await inspect(page);
  check(shot.shooting&&shot.tail&&shot.mouthTime>.1,'Tail and aimed tongue did not play together');
@@ -62,6 +63,7 @@ try{
  const marker=await page.locator('#gecko-target').getAttribute('style');
  await page.locator('#model-host').focus();await page.keyboard.press('ArrowRight');
  check(await page.locator('#gecko-target').getAttribute('style')===marker,'Keyboard moved the flying target');
+ rect=await page.locator('#model-host').boundingBox();
  const time=shot.mouthTime;await page.mouse.click(rect.x+rect.width*.7,rect.y+rect.height*.5);await page.waitForTimeout(80);
  check((await inspect(page)).mouthTime>time,'Repeated shot restarted midway');
  check(await page.locator('#gecko-target').getAttribute('style')===marker,'A flying tongue target marker moved');

@@ -3955,6 +3955,90 @@
       "bytes": 510,
       "sha256": "856f479376ede53986f19763e82b5f03e647ff377564f4393154e1a08a44126c",
       "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-pose-fix/Arms_Forward.png",
+      "bytes": 139977,
+      "sha256": "08150ad6e5e4fc5df8f37bc621f5f04b73b3613acb8ef4ed22d8284f61e90fea",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-pose-fix/gecko-pose-speed-before.log",
+      "bytes": 2550,
+      "sha256": "53457e5882800584351bc45e381765b774508b37ab589b1b32893b5e9aff6c81",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-pose-fix/gecko-pose-frontend.log",
+      "bytes": 1249,
+      "sha256": "fdc3d2b77a94eca4b960769b9d8d0d2206d1b3e1329acc4a147dfa35c2a51f03",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-pose-fix/Fullbody_Review.png",
+      "bytes": 138645,
+      "sha256": "3e8b99dbd0aec06be0b4ebaad4ddf080c2857430c47f2ceff12e71af4b0a6a14",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-pose-fix/pose-validation.json",
+      "bytes": 42082,
+      "sha256": "42e7962655996a68a4d8602fd7b9e13014fa5a6c0dcf67b8a7cc418b5b42ffef",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-pose-fix/gecko-pose-rwd.log",
+      "bytes": 48,
+      "sha256": "6e68ddbf42b00336900f9c2b884b875b48a8650b39220ac61c83f702eb535296",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-pose-fix/rwd-validation.json",
+      "bytes": 48309,
+      "sha256": "9a7c79ffee10d4bb8586f3578b7e353cba23f617c9a7a1080eb7477ba89a93b5",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-pose-fix/gecko-pose-build.log",
+      "bytes": 622,
+      "sha256": "c5a0ab05ef8d515c2dc2be5cf24254e06853b4a2768a42999f80e9c78e41a957",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-pose-fix/gecko-pose-after.log",
+      "bytes": 495,
+      "sha256": "4f1f65271670bba0de32c7f54c7b7b7be3d988fd58a2e43bec5c9d07b8fd31d6",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-pose-fix/Wave_Right.png",
+      "bytes": 139350,
+      "sha256": "8029a6a213e67af34b40f4f8c536a4c8ae013fadda51cddc1e91d48fe39145b2",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-pose-fix/Body_Combined.png",
+      "bytes": 136719,
+      "sha256": "48b22eab792522453daf4c16accd6e9d574a5a658332f3c29d98c927a2231df8",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-pose-fix/verification.json",
+      "bytes": 1426,
+      "sha256": "ec6b0e445f6299c5670f3d9906dd1d5a9ca1831f7b2261759e5fdad80633de49",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-pose-fix/gecko-pose-before.log",
+      "bytes": 2393,
+      "sha256": "42653a11fe4bf99815425da31b5b48289eb6d3156a22547562a3e321e7135b44",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-pose-fix/gecko-pose-browser.log",
+      "bytes": 26,
+      "sha256": "4b8bd5a755d4d333c8aca5083583e41f140cbeceff7e658343ab7f1f64dd0806",
+      "archived": true
     }
   ]
 }

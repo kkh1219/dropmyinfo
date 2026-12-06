@@ -60,6 +60,12 @@ export class GeckoRig {
       .setEffectiveWeight(1)
       .setEffectiveTimeScale(1);
   }
+  private resetProcedural() {
+    for (const name of ['mixamorigHead', 'EyeL', 'EyeR', 'TongueRoot']) {
+      const b = this.bones.get(name);
+      if (b) b.quaternion.copy(this.rests.get(b)!);
+    }
+  }
   setTarget(target: Target) {
     this.target = { ...target };
   }
@@ -93,6 +99,7 @@ export class GeckoRig {
     this.tail?.stop();
     this.releaseTail = 0;
     this.tail = this.action('Tail_Orbit_Loop')
+      .setEffectiveTimeScale(1.5)
       .setLoop(THREE.LoopRepeat, Infinity)
       .play();
     if (this.reduced) {
@@ -106,9 +113,12 @@ export class GeckoRig {
     this.mouth?.stop();
     this.mouth = undefined;
     this.shooting = false;
-    if (name === 'Fullbody_Review' || name === 'Tail_Circular_Sway') {
+    if (
+      ['Fullbody_Review', 'Tail_Circular_Sway', 'Body_Combined'].includes(name)
+    ) {
       this.stop();
     }
+    this.resetProcedural();
     this.gesture = this.action(name).setLoop(THREE.LoopOnce, 1);
     this.gesture.clampWhenFinished = true;
     this.gesture.play();
@@ -154,12 +164,10 @@ export class GeckoRig {
     b.updateWorldMatrix(false, true);
   }
   update(delta: number) {
-    // The mixer owns clip channels. Reset only procedural controls before it
-    // samples so a gaze offset never accumulates across frames.
-    for (const name of ['mixamorigHead', 'EyeL', 'EyeR', 'TongueRoot']) {
-      const b = this.bones.get(name);
-      if (b) b.quaternion.copy(this.rests.get(b)!);
-    }
+    // Three's mixer skips writing unchanged cached values. While a clip owns
+    // these bones, clearing them here would erase held or paused keyframes.
+    // Only procedural gaze/aim needs its previous offset cleared each frame.
+    if (!this.gesture) this.resetProcedural();
     this.mixer.update(delta);
     if (this.releaseTail > 0) {
       this.releaseTail -= delta;
@@ -207,11 +215,17 @@ export class GeckoRig {
     return (
       !this.reduced &&
       (this.shooting ||
-        !!this.gesture ||
-        this.tailOn ||
+        (!!this.gesture && !this.gesture.paused) ||
+        (this.tailOn && !!this.tail && !this.tail.paused) ||
         this.releaseTail > 0 ||
         following)
     );
+  }
+  get activeClip() {
+    return this.gesture?.getClip().name ?? null;
+  }
+  get mouthActive() {
+    return !!this.mouth;
   }
   inspect() {
     const quaternion = (name: string) =>
@@ -231,6 +245,19 @@ export class GeckoRig {
       tailRoot: quaternion('Tail01'),
       jaw: quaternion('Jaw'),
       mouthTime: this.mouth?.time ?? 0,
+      tailTime: this.tail?.time ?? 0,
+      tailSpeed: this.tail?.getEffectiveTimeScale() ?? 0,
+      activeClip: this.activeClip,
+      clipTime: this.gesture?.time ?? 0,
+      poses: Object.fromEntries(
+        [
+          'mixamorigLeftArm',
+          'mixamorigRightArm',
+          'mixamorigSpine',
+          'Tail03',
+          'Tail04',
+        ].map((n) => [n, quaternion(n)]),
+      ),
     };
   }
   dispose() {

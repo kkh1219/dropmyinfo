@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-06",
+  "user_report": [
+    "tongue",
+    "both arm gestures",
+    "body combined",
+    "hover/tail",
+    "fullbody review"
+  ],
+  "fixed": [
+    "Do not overwrite mixer-owned held/paused head/eyes",
+    "Clear procedural offsets before a new clip owns bones",
+    "Restore motion setting after diagnostic samples",
+    "Paused poses do not request continuous playback",
+    "Expose all authored gesture clips",
+    "Show active clip and playback feedback"
+  ],
+  "tail_repeat_speed": 1.5,
+  "tail_cycle_seconds": 2,
+  "original_tail_clip_seconds": 3,
+  "hover_clip_speed_unchanged": true,
+  "mouth_timing_unchanged": true,
+  "source_glb_preserved": true,
+  "glb_sha256": "25a9a05fd4a3f2f8f31926b1cc36e2776b5a7ffabf502e5886a1aa93dc30e0bb",
+  "unit_before": {
+    "pose_cache_failed": 2,
+    "speed_and_paused_scheduler_failed": 2
+  },
+  "frontend_tests": {
+    "files": 17,
+    "passed": 97
+  },
+  "real_ui_pose_checks": 16,
+  "latest_rwd_combinations": 45,
+  "related_browser_checks": 48,
+  "review_types": "passed",
+  "production_build": "passed",
+  "related_prettier": "passed",
+  "live_in_app_browser": "Refreshed current tab; confirmed tongue and body buttons, visible tongue frame, active playback and advancing renderer; left neutral",
+  "api_requests": [],
+  "production_deployed": false,
+  "database_changed": false,
+  "ai_calls": false,
+  "physical_mobile_and_gpu_performance": "not measured"
+}

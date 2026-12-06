@@ -96,15 +96,49 @@ if (['empty', 'error', 'loading'].includes(scenario || '')) {
       aiming = false,
       view = 'front';
     let pointer: Target = { x: 0, y: 0 };
+    let announcedClip: string | null = null;
+    const clipLabels: Record<string, string> = Object.fromEntries(
+      [
+        ...document.querySelectorAll<HTMLButtonElement>('[data-gecko-clip]'),
+      ].map((b) => [b.dataset.geckoClip!, b.textContent!.trim()]),
+    );
     const draw = () => {
       renderer!.render(scene, camera);
       frames++;
+      host.dataset.renderCount = String(frames);
     };
     const sync = () => {
       button('gaze').setAttribute('aria-pressed', String(rig.gaze));
       button('tail').setAttribute('aria-pressed', String(rig.tailOn));
       button('aim').setAttribute('aria-pressed', String(aiming));
       button('tongue').textContent = rig.reduced ? '입·혀 자세' : '혀 내밀기';
+      const activeClip = rig.activeClip;
+      host.dataset.activeClip =
+        activeClip ??
+        (rig.shooting
+          ? 'Mouth_Tongue'
+          : rig.tailOn
+            ? 'Tail_Orbit_Loop'
+            : 'rest');
+      host.dataset.reducedMotion = String(rig.reduced);
+      document
+        .querySelectorAll<HTMLButtonElement>('[data-gecko-clip]')
+        .forEach((b) =>
+          b.setAttribute(
+            'aria-pressed',
+            String(b.dataset.geckoClip === activeClip),
+          ),
+        );
+      if (activeClip !== announcedClip) {
+        if (activeClip)
+          status.textContent = rig.reduced
+            ? `동작 줄이기: ${clipLabels[activeClip]}의 대표 자세를 보고 있어요.`
+            : `${clipLabels[activeClip]} 동작을 재생하고 있어요.`;
+        else if (announcedClip && !rig.mouthActive)
+          status.textContent =
+            '포즈 점검을 마쳤어요. 다른 동작을 선택해 보세요.';
+        announcedClip = activeClip;
+      }
       host.setAttribute(
         'aria-label',
         aiming
@@ -246,18 +280,29 @@ if (['empty', 'error', 'loading'].includes(scenario || '')) {
       if (view !== 'front') setView('front');
       wake();
       sync();
+      status.textContent = rig.gaze
+        ? '시선 따라가기를 켰어요. 캐릭터 위에서 마우스를 움직여 보세요.'
+        : '시선 따라가기를 껐어요.';
     };
     button('aim').onclick = () => {
       aiming = !aiming;
       if (view !== 'front') setView('front');
       mark();
       sync();
+      status.textContent = aiming
+        ? '혀 조준을 켰어요. 캐릭터 영역을 클릭하거나 탭해 주세요.'
+        : '혀 조준을 껐어요.';
     };
     button('tongue').onclick = shoot;
     button('tail').onclick = () => {
       rig.setTail(!rig.tailOn);
       wake();
       sync();
+      status.textContent = rig.tailOn
+        ? rig.reduced
+          ? '동작 줄이기: 꼬리의 대표 자세를 보고 있어요.'
+          : '꼬리를 반복해서 흔들고 있어요.'
+        : '꼬리 반복을 멈췄어요.';
     };
     button('stop').onclick = () => {
       rig.stop();
@@ -277,6 +322,7 @@ if (['empty', 'error', 'loading'].includes(scenario || '')) {
           targetMark.hidden = true;
           sync();
           setView(b.dataset.geckoView!);
+          status.textContent = `${b.textContent!.trim()}에서 캐릭터를 보고 있어요.`;
         }),
     );
     document.querySelectorAll<HTMLButtonElement>('[data-gecko-clip]').forEach(
@@ -351,6 +397,7 @@ if (['empty', 'error', 'loading'].includes(scenario || '')) {
         return renderer!.domElement.toDataURL('image/png');
       },
       sample: (clip: string, seconds: number) => {
+        const reducedSetting = rig.reduced;
         rig.stop();
         rig.reduced = true;
         rig.play(clip);
@@ -361,6 +408,7 @@ if (['empty', 'error', 'loading'].includes(scenario || '')) {
         }
         rig.update(0);
         draw();
+        rig.reduced = reducedSetting;
         return rig.inspect();
       },
     };

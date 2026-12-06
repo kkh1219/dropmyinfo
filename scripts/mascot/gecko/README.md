@@ -37,3 +37,7 @@
 ## 웹 검토 연결·시선·혀 조준 검증
 
 frontend에서 `npm run dev -- --port 8767 --strictPort`를 실행한 뒤 루트에서 `node scripts/mascot/gecko/verify_web_review.mjs`, `node scripts/mascot/gecko/verify_legacy_review.mjs`, `node scripts/mascot/gecko/verify_web_lifecycle.mjs`를 실행한다. 기존 Chrome/Playwright를 사용하며 필요하면 CHROME_BIN/PLAYWRIGHT_MODULE을 지정한다. 출력은 test-results/gecko-web-interaction이다. 새 화면·과거 모델의 크기/상태·터치/키보드·실제 로딩/컨텍스트 오류와 모의 visibility를 검사한다. 운영 데이터나 AI 호출은 없다.
+
+## 모든 웹 포즈 재생 검사
+
+검토 서버 실행 후 `node scripts/mascot/gecko/verify_web_poses.mjs`로 실제 8개 클립을 일반/동작 줄이기에서 검사한다. `--animated-only`는 일반 재생만 검사한다. 출력은 test-results/gecko-web-poses이며 원래 자산은 수정하지 않는다.

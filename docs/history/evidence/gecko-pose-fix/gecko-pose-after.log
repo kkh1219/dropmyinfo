@@ -1,0 +1,14 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run src/features/mascot/gecko-rig.test.ts src/features/mascot/gecko-motion.test.ts
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ✓ src/features/mascot/gecko-motion.test.ts (4 tests) 2ms
+ ✓ src/features/mascot/gecko-rig.test.ts (5 tests) 4ms
+
+ Test Files  2 passed (2)
+      Tests  9 passed (9)
+   Start at  16:16:47
+   Duration  176ms (transform 32ms, setup 0ms, collect 52ms, tests 6ms, environment 0ms, prepare 64ms)

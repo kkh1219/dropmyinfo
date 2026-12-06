@@ -1,0 +1,45 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run src/features/mascot/gecko-rig.test.ts
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/features/mascot/gecko-rig.test.ts (3 tests | 2 failed) 5ms
+   × 재생 중 유지 구간의 머리·눈 포즈를 매 프레임 초기화하지 않는다 4ms
+     → expected 0.2500000000000008 to be less than 0.0001
+   × 동작 줄이기의 정지 포즈는 다시 그려도 유지되고 정지하면 복귀한다 1ms
+     → expected 0.2500000000000008 to be less than 0.0001
+   ✓ 시선에서 포즈로 전환할 때 시선 회전을 원래 자세로 저장하지 않는다 1ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/mascot/gecko-rig.test.ts > 재생 중 유지 구간의 머리·눈 포즈를 매 프레임 초기화하지 않는다
+AssertionError: expected 0.2500000000000008 to be less than 0.0001
+ ❯ src/features/mascot/gecko-rig.test.ts:28:66
+     26|   expect(bones.get('mixamorigHead')!.quaternion.angleTo(target)).toBeL…
+     27|   rig.update(.1);
+     28|   expect(bones.get('mixamorigHead')!.quaternion.angleTo(target)).toBeL…
+       |                                                                  ^
+     29|   expect(bones.get('EyeL')!.quaternion.angleTo(target)).toBeLessThan(.…
+     30| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  src/features/mascot/gecko-rig.test.ts > 동작 줄이기의 정지 포즈는 다시 그려도 유지되고 정지하면 복귀한다
+AssertionError: expected 0.2500000000000008 to be less than 0.0001
+ ❯ src/features/mascot/gecko-rig.test.ts:35:66
+     33|   const {rig,bones,target} = fixture();rig.reduced=true;rig.play('Full…
+     34|   rig.update(0);rig.update(0);
+     35|   expect(bones.get('mixamorigHead')!.quaternion.angleTo(target)).toBeL…
+       |                                                                  ^
+     36|   expect(bones.get('EyeL')!.quaternion.angleTo(target)).toBeLessThan(.…
+     37|   rig.stop();expect(bones.get('mixamorigHead')!.quaternion.angleTo(new…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 1 passed (3)
+   Start at  16:07:43
+   Duration  236ms (transform 23ms, setup 0ms, collect 37ms, tests 5ms, environment 0ms, prepare 34ms)
