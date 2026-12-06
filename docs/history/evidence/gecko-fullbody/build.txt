@@ -1,0 +1,11 @@
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/jonas/blender-dev-deps/build_darwin/deps_arm64/build/usd/src/external_usd/pxr/base/arch/assumptions.cpp
+     Line: 140
+00:00.518  blend            | Read blend: "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/checkpoints/gecko-19-joint-polish.blend"
+00:02.835  image.write      | ERROR OpenImageIO write failed: Could not open file "/Users/kimkyunghan/.thumbnails/large/blender_90025_ed46f471254e63a5c571921ecc4598f4.png.png"
+REST_BONE_ROUNDTRIP_LOCAL 1.9073486328125e-06
+정보: 저장함: "gecko-manual-20-fullbody-review.blend"임
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

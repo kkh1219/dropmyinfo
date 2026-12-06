@@ -1,4 +1,8 @@
-# Meshy 캐릭터 입·혀 검토본 재생성
+# Meshy 캐릭터 검토본 재생성
+
+## 최신 19→20: 3단계 전신·꼬리
+
+`python3 scripts/mascot/gecko/rebuild_fullbody.py`는 승인한 19번에서 복합 자세·기울어진 꼬리 축의 실패를 재현한 뒤 수평 제어와 닫힌 별도 꼬리/본체 접속부를 준비한다. 바깥 정점·기존 UV와 연결부 밖 삼각형을 보존하고 176개 조건 및 0.5프레임 공중 동작 검사를 실행한다. 출력은 `test-results/gecko-fullbody/`의 .blend·JSON·렌더다. `--video`는 실제 속도 MP4를 만들고 `--no-render`는 정지 렌더를 생략한다. 웹 경량화와 드라이버 굽기·GLB 재로딩은 별도다. 상세: `docs/reviews/2026-12-06/gecko-fullbody.md`.
 
 ## 최신 18→19: 2단계 관절 주름과 눈 경계
 

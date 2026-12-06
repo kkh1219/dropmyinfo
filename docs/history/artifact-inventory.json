@@ -3379,6 +3379,180 @@
       "bytes": 2580,
       "sha256": "acf020a82dc8b0ac7c23eebd3daccbf38d551bcc44a8550f0a822741f4f32020",
       "archived": true
+    },
+    {
+      "path": "assets/mascot/checkpoints/gecko-20-fullbody.blend",
+      "bytes": 41733604,
+      "sha256": "cfc88b66b760bebd050562d581029b4d11d9e58c1d8cf1e6d04c4c00948917c2",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-fullbody/after-combined.png",
+      "bytes": 890697,
+      "sha256": "1d0e0109e3f7c3be08cb7451a8c56867d5b683a0d4d8e45da58bb06174d4861e",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-fullbody/after-neutral.png",
+      "bytes": 879572,
+      "sha256": "71f603a739f68c533e52758f5830cc3fb875cacdeca1366e34471c6dc944caa9",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-fullbody/after-spin-180.png",
+      "bytes": 775987,
+      "sha256": "cac624813ec3c154f3eb9aca4297c084473aae59afaa4583ce6f7be94c748046",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-fullbody/after-spin-270.png",
+      "bytes": 771859,
+      "sha256": "d0137dd07ffe663bc89355f3c7f73ad8c7f13b03a900b8d9b2f5d7d8db6aa5ae",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-fullbody/after-spin-90.png",
+      "bytes": 771126,
+      "sha256": "71fb0eac317e59e05e91769b4d1a4704be7c6011e448cb0bfcf3bde76c0a3604",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-fullbody/after-tail-curl.png",
+      "bytes": 804847,
+      "sha256": "4beaeba45ec62b5bc1fb8043a81c8a64ed0b95044e5590f8b5ada9b14611ce11",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-fullbody/after-tail-left.png",
+      "bytes": 814328,
+      "sha256": "4f5656264ee03cb5f43b5f272716c1787c3250aae6ed18e34bbb1a5af36f0248",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-fullbody/after-wave-left.png",
+      "bytes": 874973,
+      "sha256": "0998715bcd4a5f18d7571495210ec4e22d6d767beadfd66199439c1fc1d4d8d8",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-fullbody/after-wave-right.png",
+      "bytes": 885990,
+      "sha256": "e5c79f2ee01960dcfa36f0c8f225972184e714d874c0a4b49ba6ab2feb3b9b62",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-fullbody/animation.txt",
+      "bytes": 711,
+      "sha256": "36df0e65818df9bcff1d2f9c7686b06be7c3e1526d29d931fdc7629b8c565aba",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-fullbody/baseline-failure.txt",
+      "bytes": 8163,
+      "sha256": "8349fa8d3fb3a14d61c5d14130743f2cb7c4ae3a8cf5843c1cde4d0f8fe5d582",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-fullbody/before-combined.png",
+      "bytes": 889681,
+      "sha256": "a28b9916af3bf8c282ce887f05ba49fc7b14131cf2cc384da272a36ffc0f464e",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-fullbody/before-spin-180.png",
+      "bytes": 776841,
+      "sha256": "8fc31a59642dc16f9f232fc37548f7ae56100814956b8822c5d1481f4f3a13e4",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-fullbody/before-spin-90.png",
+      "bytes": 770862,
+      "sha256": "69534f6400e56486708ae7e09147549e49cb9c8c96b4312807d36ab94c3e37c7",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-fullbody/before-wave-left.png",
+      "bytes": 874835,
+      "sha256": "c6a960f80d58b04340602a5899a6a8a110aa506542bd90ff977057a776cffb43",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-fullbody/build.json",
+      "bytes": 1049,
+      "sha256": "2bfe7e6260a56d6aedc1d0e8ef197ee49970965430374665370cca88626b3575",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-fullbody/build.txt",
+      "bytes": 745,
+      "sha256": "18e23721fbb34a430434d55dd6f504a0a51001afdcee6250750dadccb0dbe47b",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-fullbody/flight-preview.mp4",
+      "bytes": 94262,
+      "sha256": "18d5006eba4dd9344fa05195788b0aa9442bf4dea1fc86a1cdd3b68351ee744e",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-fullbody/inspection-after.json",
+      "bytes": 11184,
+      "sha256": "761ba943c11230238f2e38d29a2b2af826456fa15267eec0abdd7515ed9cefe2",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-fullbody/inspection-before.json",
+      "bytes": 9707,
+      "sha256": "dc8f8c0986dc473fcebc552e21671376d9b789f2bc838597f304f6c919aa5c60",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-fullbody/renders.txt",
+      "bytes": 1736,
+      "sha256": "76c274bd41417b0ec2c2e718d7e4607cf3d97c31379d3a516e389c6c20f49bb0",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-fullbody/timeline.json",
+      "bytes": 563,
+      "sha256": "ac405972135be0c6c64da55ad154b4ade9d8f58e0abe2ceec47ed54076a60d67",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-fullbody/validation-after.json",
+      "bytes": 8599,
+      "sha256": "4e9a64d586cedc2f8db3c230253633a51881b12880f331b2b08147216832b223",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-fullbody/validation-before.json",
+      "bytes": 6928,
+      "sha256": "8de91ea7f1507b81363854d1b90eed670e31f8aa5d8da3d30aa1c4b388c20498",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-fullbody/validation.txt",
+      "bytes": 8463,
+      "sha256": "3f5d19c11c2dbe3f6a7f7899eba60d9be3bfd145604320f48d2fd024a5a8c6e3",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-fullbody/video.json",
+      "bytes": 249,
+      "sha256": "62f1b98555f9db177d24e7fa7c8b9a1e27deac2d217655a49a45d665efdaa7f6",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-fullbody/video.txt",
+      "bytes": 4962,
+      "sha256": "14f6b1b403ca2512f7e456af88df56bb3b3e18c5a4f600a28cea32452afa0223",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-fullbody/web-export-preflight.json",
+      "bytes": 2306,
+      "sha256": "dc8add87d9ba93f1ea1328a4bce7435dbe1f7c2e4ede8d16d02ecb576f1cccaf",
+      "archived": true
     }
   ]
 }

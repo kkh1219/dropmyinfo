@@ -1,0 +1,25 @@
+{
+  "source": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/checkpoints/gecko-19-joint-polish.blend",
+  "source_sha256": "dbc94de14065993048ae4c33183fa9bbada0b570da2c4f5fd05b88ba492f5d62",
+  "output": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-fullbody/gecko-manual-20-fullbody-review.blend",
+  "added_control": "Tail.Spin",
+  "closed_tail_socket": {
+    "split_triangles": 293,
+    "new_inner_cap_triangles": {
+      "body": 293,
+      "tail": 293
+    },
+    "body_vertices": 92302,
+    "tail_vertices": 14810,
+    "cut_world_y_m": 0.02,
+    "tail_object": "Tail.Surface",
+    "original_outer_surface_coordinates_retained": true,
+    "socket_is_intentionally_overlapping": true
+  },
+  "axis": "horizontal armature Y, at the existing Tail.01 pivot",
+  "old_rest_bones_roundtrip_error_local": 1.9073486328125e-06,
+  "old_rest_bones_preserved_within_1um": true,
+  "original_outer_surface_retained_except_split_triangles": true,
+  "weights_rebound_in_attachment": true,
+  "web_integration": false
+}

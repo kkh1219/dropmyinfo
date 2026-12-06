@@ -1,0 +1,12 @@
+{
+  "path": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-fullbody/flight-preview.mp4",
+  "frames": 86,
+  "size": [
+    640,
+    600
+  ],
+  "fps": 15,
+  "source_fps": 30,
+  "source_frame_step": 2,
+  "actual_speed": true
+}

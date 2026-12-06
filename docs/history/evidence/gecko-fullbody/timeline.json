@@ -1,0 +1,27 @@
+{
+  "review_action": "Review_Fullbody_And_Tail",
+  "flight_action": "Tail_Propeller_Flight",
+  "gesture_peaks": {
+    "wave-left": 16,
+    "wave-right": 46,
+    "arms-forward": 76,
+    "combined": 106,
+    "tail-left": 136,
+    "tail-right": 166,
+    "tail-curl": 196
+  },
+  "flight_offset": 210,
+  "flight_first": 211,
+  "flight_hover": 231,
+  "spin_start": 241,
+  "spin_end": 351,
+  "landing": 361,
+  "grounded": 381,
+  "mouth_start": 392,
+  "mouth_peak": 401,
+  "mouth_return": 406,
+  "mouth_closed": 420,
+  "last_frame": 439,
+  "fps": 30,
+  "revolutions": 3
+}

@@ -1,0 +1,17 @@
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/jonas/blender-dev-deps/build_darwin/deps_arm64/build/usd/src/external_usd/pxr/base/arch/assumptions.cpp
+     Line: 140
+00:00.215  blend            | Read blend: "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-fullbody/gecko-manual-20-fullbody-review.blend"
+00:03.211  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-fullbody/after-neutral.png'
+00:05.928  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-fullbody/after-wave-left.png'
+00:08.737  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-fullbody/after-wave-right.png'
+00:11.426  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-fullbody/after-combined.png'
+00:13.916  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-fullbody/after-tail-left.png'
+00:16.368  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-fullbody/after-tail-curl.png'
+00:18.681  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-fullbody/after-spin-90.png'
+00:20.816  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-fullbody/after-spin-180.png'
+00:22.928  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-fullbody/after-spin-270.png'
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

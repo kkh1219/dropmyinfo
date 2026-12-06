@@ -1,0 +1,107 @@
+{
+  "status": "Blender review only; user visual approval and web export pending",
+  "objects": [
+    {
+      "name": "char1",
+      "vertices": 92302,
+      "triangles": 167039,
+      "morph_targets": []
+    },
+    {
+      "name": "Eye.L",
+      "vertices": 8066,
+      "triangles": 16128,
+      "morph_targets": []
+    },
+    {
+      "name": "Eye.R",
+      "vertices": 8066,
+      "triangles": 16128,
+      "morph_targets": []
+    },
+    {
+      "name": "Mouth.Interior",
+      "vertices": 2772,
+      "triangles": 5234,
+      "morph_targets": []
+    },
+    {
+      "name": "Tail.Surface",
+      "vertices": 14810,
+      "triangles": 27500,
+      "morph_targets": []
+    },
+    {
+      "name": "Tongue",
+      "vertices": 7298,
+      "triangles": 14592,
+      "morph_targets": [
+        "Basis",
+        "Relaxed_Taper",
+        "Whole_Surface_Extend",
+        "Emergence_Lift"
+      ]
+    }
+  ],
+  "packed_images": [
+    {
+      "name": "Eye.L_Full_Round_Iris",
+      "size": [
+        2048,
+        2048
+      ],
+      "packed": true
+    },
+    {
+      "name": "Eye.R_Full_Round_Iris",
+      "size": [
+        2048,
+        2048
+      ],
+      "packed": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        4096,
+        4096
+      ],
+      "packed": true
+    },
+    {
+      "name": "texture_0",
+      "size": [
+        4096,
+        4096
+      ],
+      "packed": true
+    },
+    {
+      "name": "texture_0_metallic_roughness",
+      "size": [
+        4096,
+        4096
+      ],
+      "packed": true
+    }
+  ],
+  "max_skin_influences": 11,
+  "vertices_over_8_influences": 10531,
+  "required_before_web": [
+    "Reduce triangles and compare silhouette/eyes/mouth/tail",
+    "Choose and validate 4/8 influence pruning against saved poses",
+    "Bake tongue morph drivers into exported actions",
+    "Retain Tail.Spin or bake its inherited transform into Tail.01",
+    "Export Tail.Surface and the closed socket as separate skinned parts",
+    "Verify repeated 360 turns, morph timing and material appearance after GLB reload",
+    "Run RWD-001 when connected to an app view"
+  ],
+  "runtime_spin_contract": {
+    "control": "Tail.Spin",
+    "angle": "local Euler Y radians",
+    "tail_mesh": "Tail.Surface",
+    "hover_height_m": 0.3
+  },
+  "production_changed": false,
+  "ai_calls": false
+}
