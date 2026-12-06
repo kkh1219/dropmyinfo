@@ -1,0 +1,9 @@
+file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/scripts/mascot/gecko/verify_ambient_life.mjs:9
+const results=[],errors=[],requests=[];const check=(v,m)=>{if(!v)throw Error(m)};
+                                                                       ^
+
+Error: reduced motion not static {"before":{"gazeLookX":"-0.8032238305590237","gazeLookY":"-0.372797736224588","gazeHeadLookX":"-0.7165642855480661","ambientBreath":"0.4185771396346356","ambientBlink":"0","ambientLids":"4","expressionMood":"idle","expressionUpper":"0","expressionLower":"0","expressionSlant":"0","expressionRoll":"0","activeClip":"rest","renderCount":"115","walkRange":"240","walkX":"0","walkYaw":"0","walkPhase":"0","walkState":"waiting","walkWeight":"0","gazeHeadTargetX":"-0.8425594012836931","gazeOriginX":"1244.1057087918164","gazeOriginY":"639.0618176043417","gazeRadius":"145.21633458844636","gazeTargetX":"0","gazeTargetY":"0","walkLeftLift":"0","walkRightLift":"0","walkFootError":"0","capturePhase":"idle"},"after":{"gazeLookX":"-0.8032238305590237","gazeLookY":"-0.372797736224588","gazeHeadLookX":"-0.7165642855480661","ambientBreath":"0.4185771396346356","ambientBlink":"0","ambientLids":"4","expressionMood":"idle","expressionUpper":"0","expressionLower":"0","expressionSlant":"0","expressionRoll":"0","activeClip":"rest","renderCount":"115","walkRange":"240","walkX":"0","walkYaw":"0","walkPhase":"0","walkState":"waiting","walkWeight":"0","gazeHeadTargetX":"-0.8425594012836931","gazeOriginX":"1244.1057087918164","gazeOriginY":"639.0618176043417","gazeRadius":"145.21633458844636","gazeTargetX":"0","gazeTargetY":"0","walkLeftLift":"0","walkRightLift":"0","walkFootError":"0","capturePhase":"idle"}}
+    at check (file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/scripts/mascot/gecko/verify_ambient_life.mjs:9:72)
+    at file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/scripts/mascot/gecko/verify_ambient_life.mjs:23:141
+
+Node.js v26.8.2

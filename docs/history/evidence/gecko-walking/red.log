@@ -1,0 +1,54 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run --run src/features/mascot/gecko-walk.test.ts
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/features/mascot/gecko-walk.test.ts (6 tests | 4 failed) 32ms
+   × 잠시 쉰 뒤 짧은 거리를 걷고 양방향 모두 한계를 넘지 않는다 29ms
+     → expected 0 to be less than -40
+   × 입력 중에는 현재 위치에서 멈추고 쉬었다가 새 걸음을 시작한다 0ms
+     → expected 0 to be less than -1
+   ✓ 화면 축소는 새 이동 한계에 맞추고 공간이 없으면 걷지 않는다 0ms
+   × 양발을 번갈아 들고 디딘 발은 바닥 높이에 유지한다 2ms
+     → expected 0 to be greater than 0.02
+   × 일정한 속도로 걸을 때 디딘 발은 가상 바닥에서 미끄러지지 않는다 0ms
+     → expected 0.03520000000000001 to be less than 0.001
+   ✓ 보행 레이어를 해제하면 원래 관절 값으로 돌아가고 누적 변형이 없다 0ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 4 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/mascot/gecko-walk.test.ts > 잠시 쉰 뒤 짧은 거리를 걷고 양방향 모두 한계를 넘지 않는다
+AssertionError: expected 0 to be less than -40
+ ❯ src/features/mascot/gecko-walk.test.ts:5:455
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/4]⎯
+
+ FAIL  src/features/mascot/gecko-walk.test.ts > 입력 중에는 현재 위치에서 멈추고 쉬었다가 새 걸음을 시작한다
+AssertionError: expected 0 to be less than -1
+ ❯ src/features/mascot/gecko-walk.test.ts:6:129
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/4]⎯
+
+ FAIL  src/features/mascot/gecko-walk.test.ts > 양발을 번갈아 들고 디딘 발은 바닥 높이에 유지한다
+AssertionError: expected 0 to be greater than 0.02
+ ❯ src/features/mascot/gecko-walk.test.ts:9:590
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/4]⎯
+
+ FAIL  src/features/mascot/gecko-walk.test.ts > 일정한 속도로 걸을 때 디딘 발은 가상 바닥에서 미끄러지지 않는다
+AssertionError: expected 0.03520000000000001 to be less than 0.001
+ ❯ src/features/mascot/gecko-walk.test.ts:10:338
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/4]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  4 failed | 2 passed (6)
+   Start at  23:26:07
+   Duration  191ms (transform 16ms, setup 0ms, collect 27ms, tests 32ms, environment 0ms, prepare 30ms)

@@ -1,0 +1,9 @@
+file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/scripts/mascot/gecko/verify_walking.mjs:3
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../../..'),out=path.join(root,'test-results/gecko-walk');await mkdir(out,{recursive:true});const require=createRequire('/Users/kimkyunghan/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/package.json');const{chromium}=require('playwright');const browser=await chromium.launch({executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',headless:true,args:['--enable-unsafe-swiftshader']});const results=[],errors=[],requests=[];const check=(v,m)=>{if(!v)throw Error(m)};
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           ^
+
+Error: sole floor {"min":-0.005847476460365256,"gap":0.003138733269048106,"error":1.2470629238015023e-8}
+    at check (file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/scripts/mascot/gecko/verify_walking.mjs:3:588)
+    at file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/scripts/mascot/gecko/verify_walking.mjs:17:175
+
+Node.js v26.8.2

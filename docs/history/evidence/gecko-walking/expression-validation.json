@@ -1,0 +1,281 @@
+{
+  "results": [
+    {
+      "kind": "idle-neutral"
+    },
+    {
+      "kind": "processing-thoughtful",
+      "state": {
+        "gazeLookX": "0.5562579281705811",
+        "gazeLookY": "-0.6027225107693076",
+        "gazeHeadLookX": "0.08183206318325671",
+        "ambientBreath": "0.34573860663548095",
+        "ambientBlink": "0",
+        "ambientLids": "4",
+        "expressionMood": "processing",
+        "expressionUpper": "0.16219968762243897",
+        "expressionLower": "0.0486599062867317",
+        "expressionSlant": "0.02838494533392683",
+        "expressionRoll": "0.032439937524487795",
+        "activeClip": "Tail_Orbit_Loop",
+        "renderCount": "12",
+        "walkRange": "240",
+        "walkX": "0",
+        "walkYaw": "0",
+        "walkPhase": "0",
+        "walkState": "waiting",
+        "walkWeight": "0",
+        "gazeHeadTargetX": "0.1294869315728273",
+        "gazeOriginX": "1244.1059449986165",
+        "gazeOriginY": "639.0719999960079",
+        "gazeRadius": "145.15217582126962",
+        "gazeTargetX": "0.6856492653016812",
+        "gazeTargetY": "-0.7429893258789021",
+        "walkLeftLift": "0",
+        "walkRightLift": "0",
+        "walkFootError": "0"
+      }
+    },
+    {
+      "kind": "confirmed-job-happy"
+    },
+    {
+      "kind": "waiting-patient"
+    },
+    {
+      "kind": "error-concerned"
+    },
+    {
+      "kind": "success-once-and-neutral-return"
+    },
+    {
+      "kind": "capture-confirmed-pickup-happy"
+    },
+    {
+      "kind": "capture-failure-no-happy",
+      "draftPreserved": true
+    },
+    {
+      "kind": "hidden-capture-success-with-running-job-not-replayed"
+    },
+    {
+      "kind": "pause-resume-and-reduced-neutral"
+    },
+    {
+      "kind": "hidden-success-not-replayed"
+    },
+    {
+      "kind": "expression-RWD-001",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": false,
+      "font": 16,
+      "canvases": 1
+    },
+    {
+      "kind": "expression-RWD-001",
+      "size": [
+        320,
+        740
+      ],
+      "overflow": false,
+      "small": false,
+      "font": 16,
+      "canvases": 1
+    },
+    {
+      "kind": "expression-RWD-001",
+      "size": [
+        375,
+        812
+      ],
+      "overflow": false,
+      "small": false,
+      "font": 16,
+      "canvases": 1
+    },
+    {
+      "kind": "expression-RWD-001",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": false,
+      "font": 16,
+      "canvases": 1
+    },
+    {
+      "kind": "expression-RWD-001",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": false,
+      "font": 16,
+      "canvases": 1
+    },
+    {
+      "kind": "expression-RWD-001",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": false,
+      "font": 16,
+      "canvases": 1
+    },
+    {
+      "kind": "expression-RWD-001",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": false,
+      "font": 16,
+      "canvases": 1
+    },
+    {
+      "kind": "expression-RWD-001",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": false,
+      "font": 16,
+      "canvases": 1
+    },
+    {
+      "kind": "expression-RWD-001",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": false,
+      "font": 16,
+      "canvases": 1
+    },
+    {
+      "kind": "actual-expression-render",
+      "mood": "idle",
+      "face": {
+        "mood": "idle",
+        "upper": 0,
+        "lower": 0,
+        "curve": 0,
+        "slant": 0,
+        "headRoll": 0,
+        "headPitch": 0,
+        "blink": 0
+      }
+    },
+    {
+      "kind": "actual-expression-render",
+      "mood": "saving",
+      "face": {
+        "mood": "saving",
+        "upper": 0.06989475925649158,
+        "lower": 0.03993986243228089,
+        "curve": 0.019969931216140446,
+        "slant": 0,
+        "headRoll": 0,
+        "headPitch": 0.0179729380945264,
+        "blink": 0
+      }
+    },
+    {
+      "kind": "actual-expression-render",
+      "mood": "processing",
+      "face": {
+        "mood": "processing",
+        "upper": 0.19980439468185443,
+        "lower": 0.059969840802964164,
+        "curve": 0.029984920401482082,
+        "slant": 0.03494737962824579,
+        "headRoll": 0.03993986243228089,
+        "headPitch": 0.008014993706000449,
+        "blink": 0
+      }
+    },
+    {
+      "kind": "actual-expression-render",
+      "mood": "saved",
+      "face": {
+        "mood": "saved",
+        "upper": 0.3267354265037967,
+        "lower": 0.9630735076094732,
+        "curve": -0.22845944241760208,
+        "slant": 0.000052541260224970835,
+        "headRoll": 0.020462236701161752,
+        "headPitch": 0.020414239602287998,
+        "blink": 0
+      }
+    },
+    {
+      "kind": "actual-expression-render",
+      "mood": "waiting",
+      "face": {
+        "mood": "waiting",
+        "upper": 0.14028074535892318,
+        "lower": 0.11128254414583094,
+        "curve": -0.025305888899911987,
+        "slant": 0.06490235544504633,
+        "headRoll": -0.03491661589961327,
+        "headPitch": -0.011951267161771357,
+        "blink": 0
+      }
+    },
+    {
+      "kind": "actual-expression-render",
+      "mood": "error",
+      "face": {
+        "mood": "error",
+        "upper": 0.3596696654611208,
+        "lower": 0.035114686166608886,
+        "curve": 0.034909333763060525,
+        "slant": 0.2597066825547185,
+        "headRoll": -0.06495477146128607,
+        "headPitch": -0.0199878992195972,
+        "blink": 0
+      }
+    },
+    {
+      "kind": "full-blink-during-expression",
+      "mood": "saved",
+      "face": {
+        "mood": "saved",
+        "upper": 0.16402535158835768,
+        "lower": 0.4838747871854343,
+        "curve": -0.11481774611178867,
+        "slant": 5.591917247389586e-14,
+        "headRoll": 0.010251584474253532,
+        "headPitch": 0.010251584474263213,
+        "blink": 1
+      }
+    },
+    {
+      "kind": "full-blink-during-expression",
+      "mood": "error",
+      "face": {
+        "mood": "error",
+        "upper": 0.3471573623950245,
+        "lower": 0.03375141023295035,
+        "curve": 0.033751410232821445,
+        "slant": 0.25072476172971436,
+        "headRoll": -0.06268119043242638,
+        "headPitch": -0.01928652013305274,
+        "blink": 1
+      }
+    }
+  ],
+  "errors": [],
+  "requests": []
+}
