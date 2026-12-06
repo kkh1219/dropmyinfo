@@ -1,0 +1,35 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ✓ src/ResponsiveControls.test.tsx (3 tests) 80ms
+ ✓ src/screens/AnalysisPanel.test.tsx (4 tests) 99ms
+ ✓ src/screens/Calendar.test.tsx (2 tests) 151ms
+ ✓ src/screens/AISettings.test.tsx (5 tests) 171ms
+ ✓ src/features/experiments/Experiments.test.tsx (4 tests) 181ms
+ ✓ src/screens/ReviewRegressions.test.tsx (7 tests) 252ms
+ ✓ src/features/mascot/gecko-ambient.test.ts (4 tests) 8ms
+ ✓ src/screens/ReaderPreview.test.tsx (7 tests) 343ms
+ ✓ src/features/mascot/gecko-rig.test.ts (5 tests) 23ms
+ ✓ src/features/mascot/gecko-idle-pose.test.ts (4 tests) 6ms
+ ✓ src/features/mascot/gecko-screen-gaze.test.ts (5 tests) 4ms
+ ✓ src/features/workspace/Navigation.test.tsx (7 tests) 254ms
+ ✓ src/features/mascot/gecko-expression.test.ts (6 tests) 4ms
+ ✓ src/features/home/QuietCanvas.test.tsx (10 tests) 347ms
+ ✓ src/features/mascot/motion.test.ts (2 tests) 1ms
+ ✓ src/api.test.ts (9 tests) 2ms
+ ✓ src/features/home/Sketch.test.tsx (7 tests) 364ms
+ ✓ src/features/mascot/capture-motion.test.ts (5 tests) 4ms
+ ✓ src/features/mascot/home-feedback.test.ts (3 tests) 1ms
+ ✓ src/screens/Home.test.tsx (19 tests) 442ms
+ ✓ src/features/mascot/gecko-motion.test.ts (4 tests) 3ms
+ ✓ src/features/mascot/MascotPlacement.test.tsx (3 tests) 82ms
+ ✓ src/screenRegistry.test.ts (3 tests) 1ms
+
+ Test Files  23 passed (23)
+      Tests  128 passed (128)
+   Start at  23:05:18
+   Duration  1.58s (transform 787ms, setup 0ms, collect 4.11s, tests 2.82s, environment 4.19s, prepare 1.10s)

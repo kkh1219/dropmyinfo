@@ -154,6 +154,9 @@ export function createHomeCapture(
     get active() {
       return flight.active || !!activeId;
     },
+    get expression() {
+      return currentFrame;
+    },
     get waiting() {
       const f = flight.snapshot();
       return (

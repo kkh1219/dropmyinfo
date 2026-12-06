@@ -3,6 +3,8 @@ import type { GLTF } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { aimBlend, gazePose, smoothTowards, type Target } from './gecko-motion';
 import { GeckoIdleArms } from './gecko-idle-pose';
 import { AmbientClock, GeckoAmbientLife } from './gecko-ambient';
+import { ExpressionMotion } from './gecko-expression';
+import type { HomeMood } from './home-feedback';
 
 const Y = new THREE.Vector3(0, 1, 0),
   X = new THREE.Vector3(1, 0, 0);
@@ -15,6 +17,7 @@ export class GeckoRig {
   private ambient?: GeckoAmbientLife;
   private ambientClock = new AmbientClock();
   private ambientEnabled = false;
+  private expression = new ExpressionMotion();
   private tail?: THREE.AnimationAction;
   private gesture?: THREE.AnimationAction;
   private mouth?: THREE.AnimationAction;
@@ -97,6 +100,10 @@ export class GeckoRig {
       this.ambientClock.update(0, false);
       this.ambient?.update(0, 0);
     }
+  }
+  setExpressionMood(mood: HomeMood, suppress = false) {
+    this.expression.setMood(mood);
+    if (suppress) this.expression.update(0, false);
   }
   stop(immediate = false) {
     this.ambient?.restore();
@@ -210,14 +217,20 @@ export class GeckoRig {
     this.mouth = undefined;
     this.shooting = false;
   }
-  private rotateWorld(name: string, yaw: number, pitch: number) {
+  private rotateWorld(name: string, yaw: number, pitch: number, roll = 0) {
     const b = this.bones.get(name);
     if (!b || !b.parent) return;
     b.parent.updateWorldMatrix(true, false);
     const parent = b.parent.getWorldQuaternion(new THREE.Quaternion());
     const delta = new THREE.Quaternion()
       .setFromAxisAngle(Y, yaw)
-      .multiply(new THREE.Quaternion().setFromAxisAngle(X, -pitch));
+      .multiply(new THREE.Quaternion().setFromAxisAngle(X, -pitch))
+      .multiply(
+        new THREE.Quaternion().setFromAxisAngle(
+          new THREE.Vector3(0, 0, 1),
+          roll,
+        ),
+      );
     b.quaternion.premultiply(
       parent.clone().invert().multiply(delta).multiply(parent),
     );
@@ -263,9 +276,20 @@ export class GeckoRig {
         ? value
         : smoothTowards(this.headLook[key], value, delta, 6);
     }
+    this.expression.update(
+      delta,
+      this.ambientEnabled && !this.reduced,
+      !!(this.gesture || this.mouth),
+    );
+    const face = this.expression.face;
     if (!this.gesture) {
       const pose = gazePose(this.look, this.headLook);
-      this.rotateWorld('mixamorigHead', pose.headYaw, pose.headPitch);
+      this.rotateWorld(
+        'mixamorigHead',
+        pose.headYaw,
+        pose.headPitch + face.headPitch,
+        face.headRoll,
+      );
       for (const name of ['EyeL', 'EyeR'])
         this.rotateWorld(name, pose.eyeYaw, pose.eyePitch);
       if (this.mouth) {
@@ -288,11 +312,18 @@ export class GeckoRig {
       this.ambientEnabled && !this.reduced,
       !!(this.gesture || this.mouth),
     );
-    this.ambient?.update(this.ambientClock.breath, this.ambientClock.blink);
+    this.ambient?.update(
+      this.ambientClock.breath,
+      this.ambientClock.blink,
+      face,
+    );
     this.root.updateMatrixWorld(true);
   }
   get ambientActive() {
     return this.ambientEnabled && !this.reduced;
+  }
+  get expressionState() {
+    return { mood: this.expression.mood, ...this.expression.face };
   }
   get ambientState() {
     return {
@@ -346,6 +377,7 @@ export class GeckoRig {
       reduced: this.reduced,
       restingPose: 'hands-gathered',
       ambient: this.ambientState,
+      expression: this.expressionState,
       poseSettling: this.idle.running,
       wrists: Object.fromEntries(
         ['Left', 'Right'].map((side) => [

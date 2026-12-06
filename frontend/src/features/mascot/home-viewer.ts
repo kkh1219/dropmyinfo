@@ -5,6 +5,7 @@ import { GeckoScreenGaze } from './gecko-screen-gaze';
 import type { HomeMood } from './home-feedback';
 import type { CaptureSignal } from './capture-motion';
 import { createHomeCapture } from './home-capture';
+import { resolveExpressionMood } from './gecko-expression';
 
 export function createHomeViewer(
   host: HTMLElement,
@@ -89,6 +90,7 @@ export function createHomeViewer(
     last = now;
     syncGaze();
     capture?.before(delta);
+    rig?.setExpressionMood(resolveExpressionMood(mood, capture?.expression));
     rig?.update(delta);
     const look = rig?.currentLook;
     host.dataset.gazeLookX = String(look?.x ?? 0);
@@ -97,6 +99,11 @@ export function createHomeViewer(
     host.dataset.ambientBreath = String(rig?.ambientState.breath ?? 0);
     host.dataset.ambientBlink = String(rig?.ambientState.blink ?? 0);
     host.dataset.ambientLids = String(rig?.ambientState.lids ?? 0);
+    host.dataset.expressionMood = rig?.expressionState.mood ?? 'idle';
+    host.dataset.expressionUpper = String(rig?.expressionState.upper ?? 0);
+    host.dataset.expressionLower = String(rig?.expressionState.lower ?? 0);
+    host.dataset.expressionSlant = String(rig?.expressionState.slant ?? 0);
+    host.dataset.expressionRoll = String(rig?.expressionState.headRoll ?? 0);
     renderer.render(scene, camera);
     capture?.after();
     host.dataset.activeClip =
@@ -131,6 +138,10 @@ export function createHomeViewer(
   const apply = (celebrate = false) => {
     if (!rig) return;
     rig.setAmbient(!paused && !reduced.matches);
+    rig.setExpressionMood(
+      resolveExpressionMood(mood, capture?.expression),
+      paused || reduced.matches || document.hidden,
+    );
     if (paused || reduced.matches) capture?.cancel();
     if (capture?.active) {
       wake();
@@ -178,6 +189,11 @@ export function createHomeViewer(
     raf = 0;
     last = 0;
     if (document.hidden) screenGaze?.clear();
+    if (document.hidden)
+      rig?.setExpressionMood(
+        resolveExpressionMood(mood, capture?.expression),
+        true,
+      );
     if (document.hidden) capture?.hide();
     wake();
   };

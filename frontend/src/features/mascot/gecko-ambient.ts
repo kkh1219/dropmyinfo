@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import { lidExpression, NEUTRAL_FACE, type FacePose } from './gecko-expression';
 
 const ease = (v: number) => {
   const t = THREE.MathUtils.clamp(v, 0, 1);
@@ -52,6 +53,8 @@ type Lid = {
   edge: { value: number };
   upper: boolean;
   curve: { value: number };
+  slope: { value: number };
+  side: 'L' | 'R';
 };
 /** Additive body offsets and head-attached eyelid shells; eyeballs stay intact. */
 export class GeckoAmbientLife {
@@ -66,7 +69,7 @@ export class GeckoAmbientLife {
     const head = bones.get('mixamorigHead');
     if (!head) return;
     root.updateMatrixWorld(true);
-    for (const side of ['L', 'R']) {
+    for (const side of ['L', 'R'] as const) {
       const eye = bones.get('Eye' + side);
       const globe = root.getObjectByName('Eye' + side + '_1') as
         | THREE.Mesh
@@ -98,9 +101,11 @@ export class GeckoAmbientLife {
         });
         const edge = { value: upper ? 1.01 : -1.01 };
         const curve = { value: 0 };
+        const slope = { value: 0 };
         material.onBeforeCompile = (shader) => {
           shader.uniforms.lidEdge = edge;
           shader.uniforms.lidCurve = curve;
+          shader.uniforms.lidSlope = slope;
           shader.vertexShader =
             'varying float lidY;\nvarying float lidX;\n' +
             shader.vertexShader.replace(
@@ -108,18 +113,18 @@ export class GeckoAmbientLife {
               '#include <begin_vertex>\nlidY = position.y; lidX = position.x;',
             );
           shader.fragmentShader =
-            'varying float lidY;\nvarying float lidX;\nuniform float lidEdge;\nuniform float lidCurve;\n' +
+            'varying float lidY;\nvarying float lidX;\nuniform float lidEdge;\nuniform float lidCurve;\nuniform float lidSlope;\n' +
             shader.fragmentShader.replace(
               '#include <clipping_planes_fragment>',
               '#include <clipping_planes_fragment>\nif (' +
                 (upper
-                  ? 'lidY < lidEdge + lidCurve * lidX * lidX'
-                  : 'lidY > lidEdge + lidCurve * lidX * lidX') +
+                  ? 'lidY < lidEdge + lidCurve * lidX * lidX + lidSlope * lidX'
+                  : 'lidY > lidEdge + lidCurve * lidX * lidX + lidSlope * lidX') +
                 ') discard;',
             );
           shader.fragmentShader = shader.fragmentShader.replace(
             '#include <map_fragment>',
-            '#include <map_fragment>\ndiffuseColor.rgb *= mix(0.72, 1.0, smoothstep(0.0, 0.015, abs(lidY - lidEdge - lidCurve * lidX * lidX)));',
+            '#include <map_fragment>\ndiffuseColor.rgb *= mix(0.72, 1.0, smoothstep(0.0, 0.015, abs(lidY - lidEdge - lidCurve * lidX * lidX - lidSlope * lidX)));',
           );
         };
         material.customProgramCacheKey = () =>
@@ -128,7 +133,7 @@ export class GeckoAmbientLife {
         mesh.name = 'Eyelid' + side + (upper ? 'Upper' : 'Lower');
         mesh.visible = false;
         group.add(mesh);
-        this.lids.push({ mesh, edge, upper, curve });
+        this.lids.push({ mesh, edge, upper, curve, slope, side });
       }
     }
   }
@@ -139,7 +144,7 @@ export class GeckoAmbientLife {
     }
     this.applied = false;
   }
-  update(breath: number, blink: number) {
+  update(breath: number, blink: number, face: FacePose = NEUTRAL_FACE) {
     if (this.spine) {
       this.authoredScale.copy(this.spine.scale);
       this.authoredRotation.copy(this.spine.quaternion);
@@ -159,9 +164,13 @@ export class GeckoAmbientLife {
       this.applied = true;
     }
     for (const lid of this.lids) {
-      lid.mesh.visible = blink > 0.001;
-      lid.edge.value = lid.upper ? 1.01 - blink * 1.13 : -1.01 + blink * 0.89;
-      lid.curve.value = blink * 0.1;
+      const pose = lidExpression(blink, face, lid.side);
+      lid.mesh.visible = Math.max(pose.upper, pose.lower) > 0.001;
+      lid.edge.value = lid.upper
+        ? 1.01 - pose.upper * 1.13
+        : -1.01 + pose.lower * 0.89;
+      lid.curve.value = pose.curve;
+      lid.slope.value = pose.slant;
     }
   }
   get lidCount() {
