@@ -1,0 +1,94 @@
+{
+  "recorded_at": "2026-12-07",
+  "scope": "MASCOT-012; authenticated production home",
+  "frontend": {
+    "files": 28,
+    "passed": 147
+  },
+  "isolated_backend_tests": 68,
+  "browser": {
+    "production": 59,
+    "performance_conditions": 2,
+    "home_states": 97,
+    "capture": 31,
+    "gaze": 61,
+    "ambient": 21,
+    "expressions": 28,
+    "walking": 19,
+    "home_compatibility": 12,
+    "idle_native_preservation": 11,
+    "poses": 16,
+    "lifecycle": 6,
+    "model_rwd": 48,
+    "legacy_models": 37
+  },
+  "browser_total": 448,
+  "RWD-001": {
+    "sizes": [
+      [
+        320,
+        568
+      ],
+      [
+        320,
+        740
+      ],
+      [
+        375,
+        812
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        768,
+        1024
+      ],
+      [
+        1024,
+        768
+      ],
+      [
+        1440,
+        900
+      ],
+      [
+        1920,
+        1080
+      ],
+      [
+        844,
+        390
+      ]
+    ],
+    "states": [
+      "normal",
+      "empty",
+      "loading",
+      "error",
+      "long",
+      "long input",
+      "search",
+      "dark"
+    ],
+    "major_touch_px": 44,
+    "mobile_input_px": 16,
+    "page_overflow": false,
+    "compact_landscape_hides_decoration": true
+  },
+  "types_format_frontend_docker_build": "passed",
+  "deployment_approved_by_user": true,
+  "production_deployed": true,
+  "default_server_flag": false,
+  "this_mac_enabled": true,
+  "originals_annotations_unchanged": true,
+  "source_glb_and_eight_clips_unchanged": true,
+  "database_schema_changed": false,
+  "ai_requests_today_before_after": [
+    0,
+    0
+  ],
+  "cost_policy": "UNVERIFIED; still blocked",
+  "physical_mobile_gpu_unmeasured": true
+}

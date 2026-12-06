@@ -1,0 +1,28 @@
+{
+  "rows": [
+    {
+      "size": [
+        390,
+        844
+      ],
+      "cpuThrottle": 4,
+      "softwareChrome": true,
+      "modelReadyMs": 959,
+      "idleFps": 20.695364238410598,
+      "inputMs": 22,
+      "reducedMotionStatic": true
+    },
+    {
+      "size": [
+        768,
+        1024
+      ],
+      "cpuThrottle": 4,
+      "softwareChrome": true,
+      "modelReadyMs": 911,
+      "idleFps": 20.30869212022746,
+      "inputMs": 21,
+      "reducedMotionStatic": true
+    }
+  ]
+}

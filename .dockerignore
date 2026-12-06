@@ -10,9 +10,13 @@ __pycache__
 *.zip
 prototype/index.html
 
-# Local mascot source and isolated design previews are not production assets.
+# Keep local mascot sources/previews out; include only the approved web GLB.
 assets/mascot/source
 frontend/review
 assets/mascot/work
-assets/mascot/export
+assets/mascot/export/*
+!assets/mascot/export/gecko-22-web.glb
 scripts/mascot
+
+assets/mascot/checkpoints
+assets/mascot/reference

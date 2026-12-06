@@ -42,3 +42,12 @@ it('숨김/비활성/입력 종료는 입력 시간을 초기화하고 바쁜 �
   });
   expect(s.update(14, input).roll).toBe(0);
 });
+
+it('실제 처리 완료 인사가 진입/복귀 인사도 대신하면 연달아 두 번 흔들지 않는다', () => {
+  const s = new HomeSocialMotion();
+  s.update(1, { enabled: true, editing: false, busy: true });
+  s.acknowledgeGreeting();
+  expect(s.update(1, { enabled: true, editing: false, busy: false }).wave).toBe(
+    false,
+  );
+});

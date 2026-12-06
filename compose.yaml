@@ -41,6 +41,7 @@ services:
       DMI_DB_HOST: db
       DMI_DB_NAME: dropmyinfo
       DMI_APP_ORIGIN: ${APP_ORIGIN:-https://127.0.0.1:8443}
+      DMI_HOME_MASCOT: ${HOME_MASCOT_ENABLED:-0}
       DMI_DATA_DIR: /data
       DMI_CREDENTIALS_DIR: /data/credentials
       DMI_MODEL_DIR: /models/e5

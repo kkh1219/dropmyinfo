@@ -7,6 +7,9 @@ export class HomeSocialMotion {
   get inputSeconds() {
     return this.editingTime;
   }
+  acknowledgeGreeting() {
+    this.greeting = false;
+  }
   requestGreeting() {
     this.greeting = true;
   }

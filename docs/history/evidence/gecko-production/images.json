@@ -1,0 +1,10 @@
+{
+  "api": {
+    "image": "sha256:7e090587bc5d01adaa84a1aa395814ba017424d1baf457ead5bf5efe5987b8e4",
+    "tag": "dropmyinfo-api:before-gecko-live-20261207"
+  },
+  "web": {
+    "image": "sha256:c8ee6194d12942c4764b2d636b0a7961b2e2077cbf2394a536d93d04d143d5af",
+    "tag": "dropmyinfo-web:before-gecko-live-20261207"
+  }
+}

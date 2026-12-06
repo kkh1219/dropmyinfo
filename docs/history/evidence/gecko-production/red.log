@@ -1,0 +1,49 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run --reporter=dot src/features/mascot/job-feedback.test.ts src/features/mascot/home-feedback.test.ts
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+···x
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/mascot/job-feedback.test.ts [ src/features/mascot/job-feedback.test.ts ]
+Error: Cannot find module './job-feedback' imported from '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend/src/features/mascot/job-feedback.test.ts'
+ ❯ src/features/mascot/job-feedback.test.ts:2:1
+      1| import { expect, it } from 'vitest';
+      2| import { JobFeedbackBridge } from './job-feedback';
+       | ^
+      3| const event=(id:number,state:string)=>({id,kind:'job.changed',data:{jo…
+      4| it('스냅샷 이전 완료는 재생하지 않고 새 완료와 재접속 중 중복을 구분한다', async()=>{
+
+Caused by: Error: Failed to load url ./job-feedback (resolved id: ./job-feedback) in /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend/src/features/mascot/job-feedback.test.ts. Does the file exist?
+ ❯ loadAndTransform ../../class%20dropmyinfo/frontend/node_modules/vite/dist/node/chunks/config.js:22907:33
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/mascot/home-feedback.test.ts > 진행 상태 초기화는 완료 반응을 만들지 않고 같은 완료를 반복하지 않는다
+AssertionError: expected 'idle' to be 'processing' // Object.is equality
+
+Expected: "processing"
+Received: "idle"
+
+ ❯ src/features/mascot/home-feedback.test.ts:60:17
+     58| it('진행 상태 초기화는 완료 반응을 만들지 않고 같은 완료를 반복하지 않는다',()=>{
+     59|  const s=reduce(start,{kind:'sync',jobs:{a:'RUNNING'}});
+     60|  expect(s.mood).toBe('processing');
+       |                 ^
+     61|  const done=reduce(s,{kind:'job',id:'a',state:'READY'});
+     62|  expect(reduce(done,{kind:'job',id:'a',state:'READY'})).toBe(done);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  2 failed (2)
+      Tests  1 failed | 3 passed (4)
+   Start at  02:47:25
+   Duration  157ms (transform 26ms, setup 0ms, collect 20ms, tests 4ms, environment 0ms, prepare 58ms)

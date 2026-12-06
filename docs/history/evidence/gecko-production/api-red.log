@@ -1,0 +1,16 @@
+
+==================================== ERRORS ====================================
+________________ ERROR collecting tests/test_mascot_feedback.py ________________
+ImportError while importing test module '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/tests/test_mascot_feedback.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+../../../.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_mascot_feedback.py:1: in <module>
+    from dropmyinfo.application.mascot_feedback import MascotFeedback
+E   ModuleNotFoundError: No module named 'dropmyinfo.application.mascot_feedback'
+=========================== short test summary info ============================
+ERROR tests/test_mascot_feedback.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.12s

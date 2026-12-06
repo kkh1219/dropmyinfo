@@ -1,0 +1,875 @@
+{
+  "results": [
+    {
+      "kind": "native-home-breath-and-full-blink",
+      "frames": [
+        {
+          "breath": 0.39169123950216356,
+          "blink": 0,
+          "frames": 60
+        },
+        {
+          "breath": 0.4850016037327609,
+          "blink": 0,
+          "frames": 61
+        },
+        {
+          "breath": 0.5646179365400468,
+          "blink": 0,
+          "frames": 62
+        },
+        {
+          "breath": 0.631572863382666,
+          "blink": 0,
+          "frames": 63
+        },
+        {
+          "breath": 0.6883891047200287,
+          "blink": 0,
+          "frames": 64
+        },
+        {
+          "breath": 0.7361056183075744,
+          "blink": 0,
+          "frames": 65
+        },
+        {
+          "breath": 0.7759863872521574,
+          "blink": 0,
+          "frames": 66
+        },
+        {
+          "breath": 0.8089321070406215,
+          "blink": 0,
+          "frames": 67
+        },
+        {
+          "breath": 0.8362592616246655,
+          "blink": 0,
+          "frames": 68
+        },
+        {
+          "breath": 0.8584201472744242,
+          "blink": 0,
+          "frames": 69
+        },
+        {
+          "breath": 0.8763530213357829,
+          "blink": 0,
+          "frames": 70
+        },
+        {
+          "breath": 0.8904860148678104,
+          "blink": 0,
+          "frames": 71
+        },
+        {
+          "breath": 0.9013105396373128,
+          "blink": 0,
+          "frames": 72
+        },
+        {
+          "breath": 0.9092060505896227,
+          "blink": 0,
+          "frames": 73
+        },
+        {
+          "breath": 0.9146234218841862,
+          "blink": 0,
+          "frames": 74
+        },
+        {
+          "breath": 0.9146234218841862,
+          "blink": 0,
+          "frames": 74
+        },
+        {
+          "breath": 0.9178117941919612,
+          "blink": 0,
+          "frames": 75
+        },
+        {
+          "breath": 0.9190311827987926,
+          "blink": 0,
+          "frames": 76
+        },
+        {
+          "breath": 0.9185112752318046,
+          "blink": 0,
+          "frames": 77
+        },
+        {
+          "breath": 0.9164508125976192,
+          "blink": 0,
+          "frames": 78
+        },
+        {
+          "breath": 0.9129838815869707,
+          "blink": 0,
+          "frames": 79
+        },
+        {
+          "breath": 0.9082883022354072,
+          "blink": 0,
+          "frames": 80
+        },
+        {
+          "breath": 0.9082883022354072,
+          "blink": 0,
+          "frames": 80
+        },
+        {
+          "breath": 0.9082883022354072,
+          "blink": 0,
+          "frames": 80
+        },
+        {
+          "breath": 0.8877091156747684,
+          "blink": 0,
+          "frames": 81
+        },
+        {
+          "breath": 0.8877091156747684,
+          "blink": 0,
+          "frames": 81
+        },
+        {
+          "breath": 0.8877091156747684,
+          "blink": 0,
+          "frames": 81
+        },
+        {
+          "breath": 0.8591699093145603,
+          "blink": 0,
+          "frames": 82
+        },
+        {
+          "breath": 0.8591699093145603,
+          "blink": 0,
+          "frames": 82
+        },
+        {
+          "breath": 0.8591699093145603,
+          "blink": 0,
+          "frames": 82
+        },
+        {
+          "breath": 0.8241987793331568,
+          "blink": 0,
+          "frames": 83
+        },
+        {
+          "breath": 0.8241987793331568,
+          "blink": 0,
+          "frames": 83
+        },
+        {
+          "breath": 0.8241987793331568,
+          "blink": 0,
+          "frames": 83
+        },
+        {
+          "breath": 0.7838068970829842,
+          "blink": 0,
+          "frames": 84
+        },
+        {
+          "breath": 0.7838068970829842,
+          "blink": 0,
+          "frames": 84
+        },
+        {
+          "breath": 0.7838068970829842,
+          "blink": 0,
+          "frames": 84
+        },
+        {
+          "breath": 0.7838068970829842,
+          "blink": 0,
+          "frames": 84
+        },
+        {
+          "breath": 0.7386993005475258,
+          "blink": 0,
+          "frames": 85
+        },
+        {
+          "breath": 0.7386993005475258,
+          "blink": 0,
+          "frames": 85
+        },
+        {
+          "breath": 0.7386993005475258,
+          "blink": 0,
+          "frames": 85
+        },
+        {
+          "breath": 0.7386993005475258,
+          "blink": 0,
+          "frames": 85
+        },
+        {
+          "breath": 0.6894034461188978,
+          "blink": 0,
+          "frames": 86
+        },
+        {
+          "breath": 0.6894034461188978,
+          "blink": 0,
+          "frames": 86
+        },
+        {
+          "breath": 0.6894034461188978,
+          "blink": 0,
+          "frames": 86
+        },
+        {
+          "breath": 0.6363469703305284,
+          "blink": 0,
+          "frames": 87
+        },
+        {
+          "breath": 0.6363469703305284,
+          "blink": 0,
+          "frames": 87
+        },
+        {
+          "breath": 0.6363469703305284,
+          "blink": 0,
+          "frames": 87
+        },
+        {
+          "breath": 0.5800202698836426,
+          "blink": 0,
+          "frames": 88
+        },
+        {
+          "breath": 0.5800202698836426,
+          "blink": 0,
+          "frames": 88
+        },
+        {
+          "breath": 0.5800202698836426,
+          "blink": 0,
+          "frames": 88
+        },
+        {
+          "breath": 0.5205455707175808,
+          "blink": 0,
+          "frames": 89
+        },
+        {
+          "breath": 0.5205455707175808,
+          "blink": 0,
+          "frames": 89
+        },
+        {
+          "breath": 0.5205455707175808,
+          "blink": 0,
+          "frames": 89
+        },
+        {
+          "breath": 0.4583710586046515,
+          "blink": 0,
+          "frames": 90
+        },
+        {
+          "breath": 0.4583710586046515,
+          "blink": 0,
+          "frames": 90
+        },
+        {
+          "breath": 0.4583710586046515,
+          "blink": 0,
+          "frames": 90
+        },
+        {
+          "breath": 0.39383408044112467,
+          "blink": 0,
+          "frames": 91
+        },
+        {
+          "breath": 0.39383408044112467,
+          "blink": 0,
+          "frames": 91
+        },
+        {
+          "breath": 0.39383408044112467,
+          "blink": 0,
+          "frames": 91
+        },
+        {
+          "breath": 0.39383408044112467,
+          "blink": 0,
+          "frames": 91
+        },
+        {
+          "breath": 0.3272752687934265,
+          "blink": 0,
+          "frames": 92
+        },
+        {
+          "breath": 0.3272752687934265,
+          "blink": 0,
+          "frames": 92
+        },
+        {
+          "breath": 0.3272752687934265,
+          "blink": 0,
+          "frames": 92
+        },
+        {
+          "breath": 0.3272752687934265,
+          "blink": 0,
+          "frames": 92
+        },
+        {
+          "breath": 0.3272752687934265,
+          "blink": 0,
+          "frames": 92
+        },
+        {
+          "breath": 0.25904048090959597,
+          "blink": 0,
+          "frames": 93
+        },
+        {
+          "breath": 0.25904048090959597,
+          "blink": 0,
+          "frames": 93
+        },
+        {
+          "breath": 0.25904048090959597,
+          "blink": 0,
+          "frames": 93
+        },
+        {
+          "breath": 0.18948119007216555,
+          "blink": 0,
+          "frames": 94
+        },
+        {
+          "breath": 0.18948119007216555,
+          "blink": 0,
+          "frames": 94
+        },
+        {
+          "breath": 0.18948119007216555,
+          "blink": 0,
+          "frames": 94
+        },
+        {
+          "breath": 0.11895394867746026,
+          "blink": 0,
+          "frames": 95
+        },
+        {
+          "breath": 0.11895394867746026,
+          "blink": 0,
+          "frames": 95
+        },
+        {
+          "breath": 0.11895394867746026,
+          "blink": 0,
+          "frames": 95
+        },
+        {
+          "breath": 0.04781929643356739,
+          "blink": 0,
+          "frames": 96
+        },
+        {
+          "breath": 0.04781929643356739,
+          "blink": 0,
+          "frames": 96
+        },
+        {
+          "breath": 0.04781929643356739,
+          "blink": 0,
+          "frames": 96
+        },
+        {
+          "breath": -0.02355966086895837,
+          "blink": 0,
+          "frames": 97
+        },
+        {
+          "breath": -0.02355966086895837,
+          "blink": 0,
+          "frames": 97
+        },
+        {
+          "breath": -0.02355966086895837,
+          "blink": 0,
+          "frames": 97
+        },
+        {
+          "breath": -0.0948188650671862,
+          "blink": 0,
+          "frames": 98
+        },
+        {
+          "breath": -0.0948188650671862,
+          "blink": 0,
+          "frames": 98
+        },
+        {
+          "breath": -0.0948188650671862,
+          "blink": 0,
+          "frames": 98
+        },
+        {
+          "breath": -0.165595027548492,
+          "blink": 0,
+          "frames": 99
+        },
+        {
+          "breath": -0.165595027548492,
+          "blink": 0,
+          "frames": 99
+        },
+        {
+          "breath": -0.165595027548492,
+          "blink": 0,
+          "frames": 99
+        },
+        {
+          "breath": -0.23552740631451655,
+          "blink": 0,
+          "frames": 100
+        },
+        {
+          "breath": -0.23552740631451655,
+          "blink": 0,
+          "frames": 100
+        },
+        {
+          "breath": -0.23552740631451655,
+          "blink": 0,
+          "frames": 100
+        },
+        {
+          "breath": -0.23552740631451655,
+          "blink": 0,
+          "frames": 100
+        },
+        {
+          "breath": -0.3042596035084554,
+          "blink": 0,
+          "frames": 101
+        },
+        {
+          "breath": -0.3042596035084554,
+          "blink": 0,
+          "frames": 101
+        },
+        {
+          "breath": -0.3042596035084554,
+          "blink": 0,
+          "frames": 101
+        },
+        {
+          "breath": -0.3713087724076861,
+          "blink": 0,
+          "frames": 102
+        },
+        {
+          "breath": -0.3713087724076861,
+          "blink": 0,
+          "frames": 102
+        },
+        {
+          "breath": -0.3713087724076861,
+          "blink": 0,
+          "frames": 102
+        },
+        {
+          "breath": -0.43660186027440007,
+          "blink": 0,
+          "frames": 103
+        },
+        {
+          "breath": -0.43660186027440007,
+          "blink": 0,
+          "frames": 103
+        },
+        {
+          "breath": -0.43660186027440007,
+          "blink": 0,
+          "frames": 103
+        },
+        {
+          "breath": -0.49967011540313855,
+          "blink": 0,
+          "frames": 104
+        },
+        {
+          "breath": -0.49967011540313855,
+          "blink": 0,
+          "frames": 104
+        },
+        {
+          "breath": -0.49967011540313855,
+          "blink": 0,
+          "frames": 104
+        },
+        {
+          "breath": -0.5600738621215178,
+          "blink": 0,
+          "frames": 105
+        },
+        {
+          "breath": -0.5600738621215178,
+          "blink": 0,
+          "frames": 105
+        },
+        {
+          "breath": -0.5600738621215178,
+          "blink": 0,
+          "frames": 105
+        },
+        {
+          "breath": -0.6177472947218139,
+          "blink": 0,
+          "frames": 106
+        },
+        {
+          "breath": -0.6177472947218139,
+          "blink": 0,
+          "frames": 106
+        },
+        {
+          "breath": -0.6177472947218139,
+          "blink": 0,
+          "frames": 106
+        },
+        {
+          "breath": -0.6722728238548582,
+          "blink": 0,
+          "frames": 107
+        },
+        {
+          "breath": -0.6722728238548582,
+          "blink": 0,
+          "frames": 107
+        },
+        {
+          "breath": -0.6722728238548582,
+          "blink": 0,
+          "frames": 107
+        },
+        {
+          "breath": -0.6722728238548582,
+          "blink": 0,
+          "frames": 107
+        },
+        {
+          "breath": -0.7233726013166928,
+          "blink": 0,
+          "frames": 108
+        },
+        {
+          "breath": -0.7233726013166928,
+          "blink": 0,
+          "frames": 108
+        },
+        {
+          "breath": -0.7233726013166928,
+          "blink": 0,
+          "frames": 108
+        },
+        {
+          "breath": -0.7233726013166928,
+          "blink": 0,
+          "frames": 108
+        },
+        {
+          "breath": -0.7707862354136586,
+          "blink": 0,
+          "frames": 109
+        },
+        {
+          "breath": -0.7707862354136586,
+          "blink": 0,
+          "frames": 109
+        },
+        {
+          "breath": -0.7707862354136586,
+          "blink": 0,
+          "frames": 109
+        },
+        {
+          "breath": -0.8142721179032636,
+          "blink": 0.5829903978052127,
+          "frames": 110
+        },
+        {
+          "breath": -0.8142721179032636,
+          "blink": 0.5829903978052127,
+          "frames": 110
+        },
+        {
+          "breath": -0.8142721179032636,
+          "blink": 0.5829903978052127,
+          "frames": 110
+        },
+        {
+          "breath": -0.8142721179032636,
+          "blink": 0.5829903978052127,
+          "frames": 110
+        },
+        {
+          "breath": -0.853608655236643,
+          "blink": 1,
+          "frames": 111
+        },
+        {
+          "breath": -0.853608655236643,
+          "blink": 1,
+          "frames": 111
+        },
+        {
+          "breath": -0.853608655236643,
+          "blink": 1,
+          "frames": 111
+        },
+        {
+          "breath": -0.8885953978074252,
+          "blink": 1,
+          "frames": 112
+        },
+        {
+          "breath": -0.8885953978074252,
+          "blink": 1,
+          "frames": 112
+        },
+        {
+          "breath": -0.8885953978074252,
+          "blink": 1,
+          "frames": 112
+        },
+        {
+          "breath": -0.9190540614453963,
+          "blink": 0.7913698351312843,
+          "frames": 113
+        },
+        {
+          "breath": -0.9190540614453963,
+          "blink": 0.7913698351312843,
+          "frames": 113
+        },
+        {
+          "breath": -0.9190540614453963,
+          "blink": 0.7913698351312843,
+          "frames": 113
+        },
+        {
+          "breath": -0.9448294359486651,
+          "blink": 0.36902096478729896,
+          "frames": 114
+        },
+        {
+          "breath": -0.9448294359486651,
+          "blink": 0.36902096478729896,
+          "frames": 114
+        },
+        {
+          "breath": -0.9448294359486651,
+          "blink": 0.36902096478729896,
+          "frames": 114
+        },
+        {
+          "breath": -0.9657901760261134,
+          "blink": 0.03826582536128653,
+          "frames": 115
+        },
+        {
+          "breath": -0.9657901760261134,
+          "blink": 0.03826582536128653,
+          "frames": 115
+        },
+        {
+          "breath": -0.9657901760261134,
+          "blink": 0.03826582536128653,
+          "frames": 115
+        },
+        {
+          "breath": -0.9657901760261134,
+          "blink": 0.03826582536128653,
+          "frames": 115
+        },
+        {
+          "breath": -0.9818294706217908,
+          "blink": 0,
+          "frames": 116
+        },
+        {
+          "breath": -0.9818294706217908,
+          "blink": 0,
+          "frames": 116
+        }
+      ]
+    },
+    {
+      "kind": "gaze-coexists"
+    },
+    {
+      "kind": "manual-pause-restores-open-eye-and-neutral-breath"
+    },
+    {
+      "kind": "resume-without-blink-catchup"
+    },
+    {
+      "kind": "reduced-motion-open-eye-static"
+    },
+    {
+      "kind": "hidden-time-pauses-and-resumes"
+    },
+    {
+      "kind": "ambient-RWD-001",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "controls": [],
+      "font": 16,
+      "foot": 494,
+      "floor": 494
+    },
+    {
+      "kind": "ambient-RWD-001",
+      "size": [
+        320,
+        740
+      ],
+      "overflow": false,
+      "controls": [],
+      "font": 16,
+      "foot": 666,
+      "floor": 666
+    },
+    {
+      "kind": "ambient-RWD-001",
+      "size": [
+        375,
+        812
+      ],
+      "overflow": false,
+      "controls": [],
+      "font": 16,
+      "foot": 738,
+      "floor": 738
+    },
+    {
+      "kind": "ambient-RWD-001",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "controls": [],
+      "font": 16,
+      "foot": 770,
+      "floor": 770
+    },
+    {
+      "kind": "ambient-RWD-001",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "controls": [],
+      "font": 16,
+      "foot": 926,
+      "floor": 926
+    },
+    {
+      "kind": "ambient-RWD-001",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "controls": [],
+      "font": 16,
+      "foot": 670,
+      "floor": 670
+    },
+    {
+      "kind": "ambient-RWD-001",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "controls": [],
+      "font": 16,
+      "foot": 802,
+      "floor": 802
+    },
+    {
+      "kind": "ambient-RWD-001",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "controls": [],
+      "font": 16,
+      "foot": 982,
+      "floor": 982
+    },
+    {
+      "kind": "ambient-RWD-001",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "controls": [],
+      "font": 16,
+      "foot": 292,
+      "floor": 292
+    },
+    {
+      "kind": "actual-asset-fixed-feet-and-breath",
+      "footDelta": 0,
+      "breathScale": 1.009,
+      "lids": 4
+    },
+    {
+      "kind": "eyelid-render",
+      "name": "open",
+      "closure": 0,
+      "angle": 0
+    },
+    {
+      "kind": "eyelid-render",
+      "name": "half",
+      "closure": 0.5,
+      "angle": 0
+    },
+    {
+      "kind": "eyelid-render",
+      "name": "closed",
+      "closure": 1,
+      "angle": 0
+    },
+    {
+      "kind": "eyelid-render",
+      "name": "closed-angle",
+      "closure": 1,
+      "angle": 0.5
+    },
+    {
+      "kind": "eyelid-render",
+      "name": "reopened",
+      "closure": 0,
+      "angle": 0
+    }
+  ],
+  "errors": [],
+  "requests": []
+}

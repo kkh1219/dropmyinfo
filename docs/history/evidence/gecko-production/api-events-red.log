@@ -1,0 +1,20 @@
+...F.....                                                                [100%]
+=================================== FAILURES ===================================
+_______________ test_retry_and_cancel_emit_real_persisted_state ________________
+
+owner = <starlette.testclient.TestClient object at 0x10cd02cc0>
+
+    def test_retry_and_cancel_emit_real_persisted_state(owner):
+        c=owner.app_container
+        j=c.repo.insert('jobs',{'id':'mascot-answer','stage':'ANSWER','state':'PENDING','effect_key':'mascot-answer-test'})
+        c.repo.kv_set('answer-result:'+j['id'],{'state':'PENDING'})
+        assert owner.post('/api/v1/answers/'+j['id']+'/cancel',json={}).json()['state']=='CANCELLED'
+        events=[e['data'] for e in c.repo.events() if e['kind']=='job.changed']
+>       assert events[-1]['stage']=='ANSWER' and events[-1]['state']=='CANCELED'
+               ^^^^^^^^^^
+E       IndexError: list index out of range
+
+tests/test_mascot_feedback.py:36: IndexError
+=========================== short test summary info ============================
+FAILED tests/test_mascot_feedback.py::test_retry_and_cancel_emit_real_persisted_state
+1 failed, 8 passed in 1.56s

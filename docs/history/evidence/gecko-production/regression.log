@@ -1,0 +1,21 @@
+capture_tongue PASS 31 capture tongue checks passed
+
+face_gaze PASS 61 face-relative gaze checks passed
+
+ambient_life PASS 21 ambient checks passed
+
+expressions PASS 28 expression checks passed
+
+walking PASS 19 walking checks passed
+
+home_compatibility PASS 12 compatibility checks passed
+
+idle_pose PASS 11 idle pose and animation preservation checks passed
+
+web_poses PASS {"checks":16,"errors":[]}
+
+web_lifecycle PASS {"checks":6}
+
+web_review PASS {"checks":48,"rwd":45,"errors":[],"network":[]}
+
+legacy_review PASS {"checks":37,"errors":[]}

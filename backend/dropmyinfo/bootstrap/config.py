@@ -24,6 +24,7 @@ class Config:
     model_dir:Path=Path('/models/e5')
     embeddings_enabled:bool=True
     testing:bool=False
+    home_mascot_enabled:bool=False
 
     def __post_init__(self):
         # Never inherit a billable API key or arbitrary inference endpoint.
@@ -49,4 +50,4 @@ class Config:
         if not url:
             password=secret('db_password')
             url=f"postgresql+psycopg://dropmyinfo:{quote(password,safe='')}@{os.environ.get('DMI_DB_HOST','db')}:5432/{os.environ.get('DMI_DB_NAME','dropmyinfo')}"
-        return cls(database_url=url,data_dir=Path(os.environ.get('DMI_DATA_DIR','/data')),secrets_dir=Path(os.environ.get('DMI_CREDENTIALS_DIR','/data/credentials')),app_origin=os.environ.get('DMI_APP_ORIGIN','https://127.0.0.1:8443'),dev=dev,bootstrap_secret=secret('bootstrap',os.environ.get('DMI_BOOTSTRAP','')),local_secret=secret('local_gateway',os.environ.get('DMI_LOCAL_SECRET','')),internal_secret=secret('internal_key',os.environ.get('DMI_INTERNAL_SECRET','')),encryption_key=secret('encryption_key'),model_dir=Path(os.environ.get('DMI_MODEL_DIR','/models/e5')),embeddings_enabled=os.environ.get('DMI_EMBEDDINGS','1')=='1')
+        return cls(database_url=url,data_dir=Path(os.environ.get('DMI_DATA_DIR','/data')),secrets_dir=Path(os.environ.get('DMI_CREDENTIALS_DIR','/data/credentials')),app_origin=os.environ.get('DMI_APP_ORIGIN','https://127.0.0.1:8443'),dev=dev,bootstrap_secret=secret('bootstrap',os.environ.get('DMI_BOOTSTRAP','')),local_secret=secret('local_gateway',os.environ.get('DMI_LOCAL_SECRET','')),internal_secret=secret('internal_key',os.environ.get('DMI_INTERNAL_SECRET','')),encryption_key=secret('encryption_key'),model_dir=Path(os.environ.get('DMI_MODEL_DIR','/models/e5')),embeddings_enabled=os.environ.get('DMI_EMBEDDINGS','1')=='1',home_mascot_enabled=os.environ.get('DMI_HOME_MASCOT','0')=='1')

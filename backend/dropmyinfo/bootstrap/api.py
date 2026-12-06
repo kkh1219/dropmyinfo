@@ -1,4 +1,5 @@
 """HTTP driving adapter. Domain services receive all dependencies explicitly."""
+from dropmyinfo.application.mascot_feedback import MascotFeedback
 from contextlib import asynccontextmanager
 from dataclasses import dataclass
 from datetime import datetime,timezone,timedelta
@@ -99,9 +100,11 @@ def create_app(cfg=None,testing=False):
     def state(request:Request):
         result={'owner_configured':bool(repo.get('owners','owner')),'authenticated':False}
         try:
-            row=auth.authenticate(request.cookies.get('dmi_session',''));result.update(authenticated=True,csrf_token=auth.csrf(request.cookies['dmi_session']),session_id=row['id'],document_count=library.topics()['total'],event_cursor=repo.latest_event_id())
+            row=auth.authenticate(request.cookies.get('dmi_session',''));result.update(authenticated=True,csrf_token=auth.csrf(request.cookies['dmi_session']),session_id=row['id'],document_count=library.topics()['total'],event_cursor=repo.latest_event_id(),features={'home_mascot':cfg.home_mascot_enabled})
         except AppError:pass
         return result
+    @app.get('/api/v1/mascot-state')
+    def mascot_state():return MascotFeedback(repo).snapshot(cfg.home_mascot_enabled)
     @app.post('/api/v1/owner/setup')
     def setup(body:dict):return session_response(auth.setup(body.get('password',''),body.get('confirmation',''),body.get('bootstrap','')),201)
     @app.post('/api/v1/session/login')
@@ -244,7 +247,7 @@ def create_app(cfg=None,testing=False):
         with repo.transaction() as tx:
             current=tx.get('jobs',id,lock=True)
             if current['state'] not in {'PENDING','RUNNING'}:return result
-            tx.update('jobs',id,{'state':'CANCELLED'});result['state']='CANCELLED';tx.kv_set('answer-result:'+id,result)
+            tx.update('jobs',id,{'state':'CANCELLED'});result['state']='CANCELLED';tx.kv_set('answer-result:'+id,result);tx.emit('job.changed',current.get('document_id'),job_id=id,stage=current['stage'],state='CANCELED')
         return result
     @app.post('/api/v1/edit-proposals',status_code=202)
     def propose_edit(body:dict):return library.edit_proposal(body)
@@ -257,7 +260,9 @@ def create_app(cfg=None,testing=False):
         j=repo.get('jobs',id)
         if not j:raise AppError('NOT_FOUND',status=404)
         if j['state'] in {'RUNNING','READY'}:raise AppError('JOB_NOT_RETRYABLE',status=409)
-        with repo.transaction() as tx:return tx.update('jobs',id,{'state':'PENDING','available_at':datetime.now(timezone.utc),'error_code':'','lease_token':None},body.get('expected_version',-1))
+        with repo.transaction() as tx:
+            result=tx.update('jobs',id,{'state':'PENDING','available_at':datetime.now(timezone.utc),'error_code':'','lease_token':None},body.get('expected_version',-1))
+            tx.emit('job.changed',j.get('document_id'),job_id=id,stage=j['stage'],state='PENDING');return result
     @app.get('/api/v1/settings')
     def settings():return library.settings()
     @app.patch('/api/v1/settings')

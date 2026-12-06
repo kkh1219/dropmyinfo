@@ -339,6 +339,14 @@ export function createHomeViewer(
   reduced.addEventListener('change', motionChanged);
   renderer.domElement.addEventListener('webglcontextlost', lost);
   void new GLTFLoader()
+    .register((parser) => {
+      // Embedded GLB images use img-src blob:, already allowed by our CSP.
+      // ImageBitmapLoader fetches blob: through connect-src instead.
+      parser.textureLoader = new THREE.TextureLoader(
+        parser.options.manager,
+      ).setCrossOrigin('anonymous');
+      return { name: 'Gecko_Embedded_Image_Loader' };
+    })
     .loadAsync(url)
     .then((gltf) => {
       if (disposed) {
@@ -386,10 +394,17 @@ export function createHomeViewer(
         );
       }
     },
-    setMood(next: HomeMood, origin: 'save' | 'job') {
+    setMood(next: HomeMood, origin: 'save' | 'job', celebrate = true) {
+      if (next === mood && next !== 'saved') {
+        source = origin;
+        return;
+      }
       mood = next;
       source = origin;
-      apply(true);
+      if (celebrate && next === 'saved' && origin === 'job')
+        social.acknowledgeGreeting();
+      apply(celebrate);
+      if (next === 'saved' && !celebrate) rig?.setExpressionMood('saved', true);
     },
     setPaused(value: boolean) {
       paused = value;

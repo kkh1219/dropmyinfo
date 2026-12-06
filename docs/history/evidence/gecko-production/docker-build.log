@@ -1,0 +1,198 @@
+ Image dropmyinfo-backend:0.1.0 Building
+ Image dropmyinfo-web Building
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.03kB done
+#1 DONE 0.0s
+
+#2 [api internal] load build definition from Dockerfile
+#2 transferring dockerfile: 1.06kB done
+#2 DONE 0.0s
+
+#3 [web internal] load build definition from Dockerfile.web
+#3 transferring dockerfile: 810B done
+#3 DONE 0.0s
+
+#4 [web internal] load metadata for docker.io/library/node:24-alpine@sha256:116b800c3754b440ee0aa3ed2f20f5bf3d99a554bfd9adeea09ea8017f6e85f5
+#4 ...
+
+#5 [auth] library/caddy:pull token for registry-1.docker.io
+#5 DONE 0.0s
+
+#6 [auth] library/node:pull token for registry-1.docker.io
+#6 DONE 0.0s
+
+#7 [auth] library/python:pull token for registry-1.docker.io
+#7 DONE 0.0s
+
+#8 [api internal] load metadata for docker.io/library/python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64
+#8 ...
+
+#9 [web internal] load metadata for docker.io/library/caddy:2-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+#9 DONE 1.4s
+
+#4 [web internal] load metadata for docker.io/library/node:24-alpine@sha256:116b800c3754b440ee0aa3ed2f20f5bf3d99a554bfd9adeea09ea8017f6e85f5
+#4 DONE 1.4s
+
+#10 [web internal] load .dockerignore
+#10 transferring context: 431B done
+#10 DONE 0.0s
+
+#11 [web build 1/8] FROM docker.io/library/node:24-alpine@sha256:116b800c3754b440ee0aa3ed2f20f5bf3d99a554bfd9adeea09ea8017f6e85f5
+#11 resolve docker.io/library/node:24-alpine@sha256:116b800c3754b440ee0aa3ed2f20f5bf3d99a554bfd9adeea09ea8017f6e85f5 0.0s done
+#11 DONE 0.0s
+
+#12 [web stage-1 1/5] FROM docker.io/library/caddy:2-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+#12 resolve docker.io/library/caddy:2-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0 0.0s done
+#12 DONE 0.0s
+
+#13 [web internal] load build context
+#13 transferring context: 13.99MB 0.1s done
+#13 DONE 0.1s
+
+#10 [api internal] load .dockerignore
+#10 transferring context: 431B done
+#10 DONE 0.0s
+
+#14 [web build 2/8] WORKDIR /app/frontend
+#14 CACHED
+
+#15 [web build 3/8] COPY frontend/package.json frontend/package-lock.json ./
+#15 CACHED
+
+#16 [web build 4/8] RUN npm ci --no-audit --no-fund
+#16 CACHED
+
+#17 [web build 5/8] COPY frontend ./
+#17 DONE 0.0s
+
+#18 [web build 6/8] COPY assets/mascot/export/gecko-22-web.glb /app/assets/mascot/export/gecko-22-web.glb
+#18 DONE 0.0s
+
+#19 [web build 7/8] COPY prototype/style.css prototype/experience.css /app/prototype/
+#19 DONE 0.0s
+
+#8 [api internal] load metadata for docker.io/library/python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64
+#8 DONE 1.6s
+
+#20 [api internal] load build context
+#20 DONE 0.0s
+
+#21 [api stage-0 1/8] FROM docker.io/library/python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64
+#21 resolve docker.io/library/python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64 done
+#21 DONE 0.0s
+
+#20 [api internal] load build context
+#20 transferring context: 107.91kB done
+#20 DONE 0.0s
+
+#22 [api stage-0 2/8] RUN apt-get update && apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-kor poppler-utils libreoffice-writer libreoffice-calc libreoffice-impress fonts-noto-cjk && rm -rf /var/lib/apt/lists/*
+#22 CACHED
+
+#23 [api stage-0 3/8] WORKDIR /app
+#23 CACHED
+
+#24 [api stage-0 4/8] COPY requirements.lock pyproject.toml ./
+#24 CACHED
+
+#25 [api stage-0 5/8] RUN --mount=type=cache,target=/root/.cache/pip PIP_NO_CACHE_DIR=0 pip install --no-deps --index-url https://download.pytorch.org/whl/cpu torch==2.15.0+cpu && PIP_NO_CACHE_DIR=0 pip install -r requirements.lock
+#25 CACHED
+
+#26 [api stage-0 6/8] COPY backend ./backend
+#26 DONE 0.0s
+
+#27 [api stage-0 7/8] COPY scripts ./scripts
+#27 DONE 0.0s
+
+#28 [web build 8/8] RUN npm run build
+#28 0.167
+#28 0.167 > dropmyinfo-web@0.1.0 build
+#28 0.167 > tsc -b && vite build
+#28 0.167
+#28 2.609 vite v7.3.8 building client environment for production...
+#28 2.644 transforming...
+#28 ...
+
+#29 [api stage-0 8/8] RUN pip install --no-deps . && useradd --uid 1000 --create-home app && mkdir -p /data/originals/tmp /data/artifacts /data/backups /data/credentials /models /tmp/work && chown -R app:app /data /models /tmp/work
+#29 0.758 Processing /app
+#29 0.760   Installing build dependencies: started
+#29 2.429   Installing build dependencies: finished with status 'done'
+#29 2.430   Getting requirements to build wheel: started
+#29 2.734   Getting requirements to build wheel: finished with status 'done'
+#29 2.735   Preparing metadata (pyproject.toml): started
+#29 3.040   Preparing metadata (pyproject.toml): finished with status 'done'
+#29 3.043 Building wheels for collected packages: dropmyinfo
+#29 3.044   Building wheel for dropmyinfo (pyproject.toml): started
+#29 3.357   Building wheel for dropmyinfo (pyproject.toml): finished with status 'done'
+#29 3.357   Created wheel for dropmyinfo: filename=dropmyinfo-0.1.0-py3-none-any.whl size=66371 sha256=c1c6a46efd6eb6972549d217e067374b218ef065e57a12b1535433eb03333d3f
+#29 3.357   Stored in directory: /tmp/pip-ephem-wheel-cache-y7ahinm8/wheels/54/1b/b7/aa63e25c8f14f4f2ae7b04e6097bdecb770e455c5c1ee0a600
+#29 3.359 Successfully built dropmyinfo
+#29 3.359 Installing collected packages: dropmyinfo
+#29 3.398 Successfully installed dropmyinfo-0.1.0
+#29 3.398 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#29 3.494
+#29 3.494 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#29 3.494 [notice] To update, run: pip install --upgrade pip
+#29 DONE 3.6s
+
+#30 [api] exporting to image
+#30 exporting layers 0.1s done
+#30 exporting manifest sha256:f303bd5dd1a3ab819b891d9c7a802e9c2753d55a120a7cf49917a7d52e34c0f7 done
+#30 exporting config sha256:2967e57253eaf12db03e88259c4e44afb73c071411e52f536000915f75655bfc done
+#30 exporting attestation manifest sha256:c2521151da28ef29b6bc44a43d4d5e7b27af61c1c50b8e1346cea7483d5a29d5 done
+#30 exporting manifest list sha256:06ce39891756e21c790bfd00a78a0125fe6be318525a723571c14d5ca314a4bc done
+#30 naming to docker.io/library/dropmyinfo-backend:0.1.0 done
+#30 unpacking to docker.io/library/dropmyinfo-backend:0.1.0 0.0s done
+#30 DONE 0.1s
+
+#31 [api] resolving provenance for metadata file
+#31 DONE 0.0s
+
+#28 [web build 8/8] RUN npm run build
+#28 4.153 ✓ 1640 modules transformed.
+#28 4.233 rendering chunks...
+#28 4.410 computing gzip size...
+#28 4.420 dist/index.html                                 0.42 kB │ gzip:   0.31 kB
+#28 4.420 dist/assets/gecko-22-web-LY_SRZAi.glb      13,796.54 kB
+#28 4.420 dist/assets/ProductionMascot-DW2VoJIp.css       3.14 kB │ gzip:   0.98 kB
+#28 4.420 dist/assets/index-DRveryxq.css                 73.00 kB │ gzip:  14.83 kB
+#28 4.420 dist/assets/MapPage-D8tmvWFI.js                 3.06 kB │ gzip:   1.59 kB
+#28 4.420 dist/assets/ProductionMascot-BNtGnKM6.js        4.48 kB │ gzip:   2.11 kB
+#28 4.420 dist/assets/Experiments-DURd67kZ.js             7.71 kB │ gzip:   3.55 kB
+#28 4.420 dist/assets/Space-3p4CEle3.js                  23.75 kB │ gzip:   6.71 kB
+#28 4.420 dist/assets/home-viewer-SqYxyOOc.js            83.15 kB │ gzip:  25.90 kB
+#28 4.421
+#28 4.421 (!) Some chunks are larger than 500 kB after minification. Consider:
+#28 4.421 - Using dynamic import() to code-split the application
+#28 4.421 - Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+#28 4.421 - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+#28 4.421 dist/assets/index-DirXEXOV.js                 314.40 kB │ gzip:  98.12 kB
+#28 4.421 dist/assets/three.module-BesWRWzv.js          535.50 kB │ gzip: 136.20 kB
+#28 4.421 ✓ built in 1.80s
+#28 DONE 4.5s
+
+#32 [web stage-1 2/5] RUN mkdir -p /srv /config/caddy /data/caddy && chown -R 1000:1000 /srv /config /data
+#32 CACHED
+
+#33 [web stage-1 3/5] COPY --from=build /app/frontend/dist /srv
+#33 DONE 0.0s
+
+#34 [web stage-1 4/5] COPY infra/Caddyfile /etc/caddy/Caddyfile
+#34 DONE 0.0s
+
+#35 [web stage-1 5/5] COPY infra/web-entrypoint.sh /usr/local/bin/start-web
+#35 DONE 0.0s
+
+#36 [web] exporting to image
+#36 exporting layers 0.2s done
+#36 exporting manifest sha256:dfd063e424e10abfe0a2f885d1835a8b0cfdf229790f09b3c4f87cfe19800679 done
+#36 exporting config sha256:e2c0a9c9e89a459843649f396039baa7975ec5cdb75d1f661bc9399f77d94f1d done
+#36 exporting attestation manifest sha256:187e976c172fe23a2c946940926e6a4efddf1edc01ca0ab86f99eb0b48114c4a done
+#36 exporting manifest list sha256:0e5ab1249186e8ad87b6579efdcd3b9ad1c82d65138030f9be5b18bc80e28e13 done
+#36 naming to docker.io/library/dropmyinfo-web:latest done
+#36 unpacking to docker.io/library/dropmyinfo-web:latest 0.1s done
+#36 DONE 0.3s
+
+#37 [web] resolving provenance for metadata file
+#37 DONE 0.0s
+ Image dropmyinfo-backend:0.1.0 Built
+ Image dropmyinfo-web Built

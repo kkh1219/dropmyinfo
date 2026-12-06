@@ -9,7 +9,7 @@ const browser=await chromium.launch({executablePath:'/Applications/Google Chrome
 const results=[],errors=[],requests=[];const check=(v,m)=>{if(!v)throw Error(m)};
 async function open(size=[1440,900],motion='no-preference',extra=''){
  const p=await browser.newPage({viewport:{width:size[0],height:size[1]},reducedMotion:motion});p.on('pageerror',e=>errors.push(e.message));p.on('console',m=>{if(m.type()==='error'&&/shader|WebGLProgram/i.test(m.text()))errors.push(m.text())});await p.route('**/api/**',r=>{requests.push(r.request().url());return r.abort()});
- await p.goto('http://127.0.0.1:8767/review/home.html?mascot=live'+extra+'#/capture');await p.waitForFunction(()=>document.querySelector('.mascot-live')?.dataset.mascotState==='ready');if(motion==='no-preference')await p.waitForFunction(()=>document.querySelector('.mascot-live-host')?.dataset.socialGreeting==='false'&&document.querySelector('.mascot-live-host')?.dataset.activeClip==='rest');return p;
+ await p.goto('http://127.0.0.1:8767/review/home.html?mascot=live'+extra+'#/capture');await p.waitForFunction(()=>document.querySelector('.mascot-live')?.dataset.mascotState==='ready');if(motion==='no-preference')await p.waitForFunction(()=>Number(document.querySelector('.mascot-live-host')?.dataset.greetingCount)>0&&document.querySelector('.mascot-live-host')?.dataset.socialGreeting==='false'&&document.querySelector('.mascot-live-host')?.dataset.activeClip==='rest');return p;
 }
 const data=p=>p.locator('.mascot-live-host').evaluate(e=>({...e.dataset}));
 try{

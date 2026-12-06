@@ -1,4 +1,15 @@
-import { useCallback, useContext, useEffect, useRef, useState } from 'react';
+import {
+  lazy,
+  Suspense,
+  useCallback,
+  useContext,
+  useEffect,
+  useRef,
+  useState,
+} from 'react';
+import { HomeFeedbackManagedContext } from './features/mascot/HomeFeedbackProvider';
+import MascotBoundary from './features/mascot/MascotBoundary';
+import { JobFeedbackBridge } from './features/mascot/job-feedback';
 import { HomeFeedbackContext } from './features/mascot/home-feedback';
 import { ShieldCheck } from 'lucide-react';
 import { api, setCSRF, Row } from './api';
@@ -9,8 +20,12 @@ import WorkspaceHeader from './features/workspace/WorkspaceHeader';
 import NotificationToast, {
   aiProcessingNotice,
 } from './features/workspace/NotificationToast';
+const ProductionMascot = lazy(
+  () => import('./features/mascot/ProductionMascot'),
+);
 export default function App() {
   const feedback = useContext(HomeFeedbackContext);
+  const managedFeedback = useContext(HomeFeedbackManagedContext);
   const [state, setState] = useState<Row | null>(null),
     [route, setRoute] = useState(location.hash.slice(1) || '/capture'),
     [toast, setToast] = useState<{ id: number; message: string } | null>(null),
@@ -51,10 +66,26 @@ export default function App() {
     };
   }, []);
   useEffect(() => {
+    if (managedFeedback) feedback({ kind: 'reset' });
+  }, [state?.authenticated, state?.session_id, feedback, managedFeedback]);
+  useEffect(() => {
     if (!state?.authenticated) return;
+    const bridge =
+      state.features?.home_mascot === true
+        ? new JobFeedbackBridge(feedback, () => api('/mascot-state'))
+        : undefined;
     const s = new EventSource(
       '/api/v1/events?after=' + (state.event_cursor || 0),
     );
+    if (bridge) {
+      s.onopen = () => {
+        void bridge.synchronize();
+      };
+      s.onerror = () => {
+        bridge.disconnected();
+        refresh();
+      };
+    }
     let timer: number | undefined;
     let cursor = Number(state.event_cursor) || 0;
     s.onmessage = (message) => {
@@ -70,11 +101,13 @@ export default function App() {
           ['SUMMARY', 'ANSWER', 'EDIT'].includes(event.data?.stage) &&
           typeof event.data?.job_id === 'string'
         )
-          feedback({
-            kind: 'job',
-            id: event.data.job_id,
-            state: event.data.state,
-          });
+          if (bridge) bridge.receive(event);
+          else
+            feedback({
+              kind: 'job',
+              id: event.data.job_id,
+              state: event.data.state,
+            });
       } catch {
         return;
       }
@@ -83,9 +116,15 @@ export default function App() {
     };
     return () => {
       s.close();
+      bridge?.dispose();
       clearTimeout(timer);
     };
-  }, [state?.authenticated, feedback]);
+  }, [
+    state?.authenticated,
+    state?.session_id,
+    state?.features?.home_mascot,
+    feedback,
+  ]);
   const [path, query = ''] = route.split('?'),
     q = new URLSearchParams(query),
     screen = path.split('/')[1] || 'capture',
@@ -137,6 +176,15 @@ export default function App() {
             renderScreen(screen, { id, query: q })
           )}
         </main>
+        {state?.authenticated &&
+          state.features?.home_mascot === true &&
+          screen === 'capture' && (
+            <MascotBoundary key={state.session_id || 'owner'}>
+              <Suspense fallback={null}>
+                <ProductionMascot />
+              </Suspense>
+            </MascotBoundary>
+          )}
         {!state?.authenticated && (
           <footer className="app-footer">
             <ShieldCheck size={13} />

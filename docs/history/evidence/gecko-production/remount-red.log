@@ -1,0 +1,38 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run --reporter=dot src/features/mascot/LiveHomeMascot.test.tsx
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+x
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/mascot/LiveHomeMascot.test.tsx > 홈에 다시 올 때 이전 완료는 재생하지 않고 이후 완료만 반응한다
+AssertionError: expected last "spy" call to have been called with [ 'saved', 'job', false ]
+
+- Expected
++ Received
+
+  [
+    "saved",
+    "job",
+-   false,
+  ]
+
+ ❯ src/features/mascot/LiveHomeMascot.test.tsx:13:20
+     11|  const r=render(<LiveHomeMascot url='/model.glb' feedback={feedback} p…
+     12|  await waitFor(()=>expect(mock.ready).toBeTypeOf('function'));mock.rea…
+     13|  expect(mock.mood).toHaveBeenLastCalledWith('saved','job',false);
+       |                    ^
+     14|  r.rerender(<LiveHomeMascot url='/model.glb' feedback={{...feedback,re…
+     15|  await waitFor(()=>expect(mock.mood).toHaveBeenLastCalledWith('saved',…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed (1)
+   Start at  02:52:52
+   Duration  495ms (transform 24ms, setup 0ms, collect 74ms, tests 67ms, environment 211ms, prepare 31ms)

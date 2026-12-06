@@ -50,7 +50,7 @@ export function createHomeWalk(
       layer = placement.closest('.mascot-review-layer');
     const area = layer?.getBoundingClientRect(),
       note = layer
-        ?.querySelector('.mascot-review-note')
+        ?.querySelector('.mascot-review-note,.mascot-home-controls')
         ?.getBoundingClientRect();
     if (!area || rect.width <= 0) return;
     // Reserve room for the tail in the widest sideways orientation, plus controls.

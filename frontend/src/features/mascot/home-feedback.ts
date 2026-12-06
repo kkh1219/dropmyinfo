@@ -9,7 +9,9 @@ export type HomeFeedback =
       target?: CaptureTarget;
       startedAt?: number;
     }
-  | { kind: 'job'; id: string; state: string };
+  | { kind: 'job'; id: string; state: string }
+  | { kind: 'sync'; jobs: Record<string, string> }
+  | { kind: 'reset' };
 export type HomeMood =
   | 'idle'
   | 'saving'
@@ -32,7 +34,7 @@ export const initialFeedback: FeedbackState = {
   revision: 0,
   source: 'save',
 };
-/** Default is inert: only an explicitly mounted review provider consumes events. */
+/** The default remains inert; authenticated, server-enabled hosts opt in. */
 export const HomeFeedbackContext = createContext<(event: HomeFeedback) => void>(
   () => {},
 );
@@ -40,7 +42,23 @@ export function feedbackReducer(
   state: FeedbackState,
   event: HomeFeedback,
 ): FeedbackState {
+  if (event.kind === 'reset') return initialFeedback;
+  if (event.kind === 'sync') {
+    const next = {
+      ...state,
+      jobs: {},
+      mood: (Object.keys(state.saves).length ? 'saving' : 'idle') as HomeMood,
+      source: 'job' as const,
+    };
+    let result: FeedbackState = next;
+    for (const [id, value] of Object.entries(event.jobs))
+      if (!['READY', 'CANCELED', 'CANCELLED'].includes(value))
+        result = feedbackReducer(result, { kind: 'job', id, state: value });
+    return { ...result, revision: state.revision + 1 };
+  }
   if (!event.id) return state;
+  if (event.kind === 'job' && state.jobs[event.id] === event.state)
+    return state;
   const saves = { ...state.saves },
     jobs = { ...state.jobs };
   let mood: HomeMood;
@@ -74,9 +92,7 @@ export function feedbackReducer(
       ].includes(event.state)
     )
       return state;
-    if (event.state === 'READY' || event.state === 'CANCELED')
-      delete jobs[event.id];
-    else jobs[event.id] = event.state;
+    jobs[event.id] = event.state;
     mood =
       event.state === 'READY'
         ? 'saved'

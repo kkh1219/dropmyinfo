@@ -7,10 +7,12 @@ export default function LiveHomeMascot({
   url,
   feedback,
   scenario = 'normal',
+  production = false,
 }: {
   url: string;
   feedback: FeedbackState;
   scenario?: string;
+  production?: boolean;
 }) {
   const host = useRef<HTMLDivElement>(null);
   const overlay = useRef<HTMLDivElement>(null);
@@ -47,6 +49,7 @@ export default function LiveHomeMascot({
               viewer.current?.setMood(
                 latest.current.mood,
                 latest.current.source,
+                false,
               );
             },
             () => {
@@ -121,24 +124,38 @@ export default function LiveHomeMascot({
           </div>
         )}
       </div>
-      <aside className="mascot-review-note" aria-label="캐릭터 검토 안내">
-        <span>홈 캐릭터 연결 · 검토본</span>
-        <small>
-          저장·처리 응답은 검증용입니다. 실제 저장·AI 호출은 없습니다.
-        </small>
-        <span role="status" aria-live="polite" data-feedback-status>
+      <aside
+        className={production ? 'mascot-home-controls' : 'mascot-review-note'}
+        aria-label={production ? '캐릭터 동작' : '캐릭터 검토 안내'}
+      >
+        {!production && (
+          <>
+            <span>홈 캐릭터 연결 · 검토본</span>
+            <small>
+              저장·처리 응답은 검증용입니다. 실제 저장·AI 호출은 없습니다.
+            </small>
+          </>
+        )}
+        <span
+          className={production ? 'home-sr-only' : undefined}
+          role="status"
+          aria-live="polite"
+          data-feedback-status
+        >
           {messages[feedback.mood]}
         </span>
         <button aria-pressed={paused} onClick={() => setPaused(!paused)}>
           {paused ? '캐릭터 동작 켜기' : '캐릭터 동작 멈추기'}
         </button>
-        <a
-          href="/review/mascot-model.html?asset=gecko"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          전체 동작 확인 ↗
-        </a>
+        {!production && (
+          <a
+            href="/review/mascot-model.html?asset=gecko"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            전체 동작 확인 ↗
+          </a>
+        )}
       </aside>
     </>
   );

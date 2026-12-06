@@ -54,3 +54,12 @@ it('처리 알림이 끼어도 드롭 목표를 유지하고 원본 저장 결�
   const canceled = reduce(saving, { kind: 'save', id: 'a', state: 'canceled' });
   expect(canceled.capture?.state).toBe('canceled');
 });
+
+it('진행 상태 초기화는 완료 반응을 만들지 않고 같은 완료를 반복하지 않는다', () => {
+  const s = reduce(start, { kind: 'sync', jobs: { a: 'RUNNING' } });
+  expect(s.mood).toBe('processing');
+  const done = reduce(s, { kind: 'job', id: 'a', state: 'READY' });
+  expect(reduce(done, { kind: 'job', id: 'a', state: 'READY' })).toBe(done);
+  expect(reduce(done, { kind: 'sync', jobs: {} }).mood).toBe('idle');
+  expect(reduce(done, { kind: 'reset' })).toEqual(start);
+});

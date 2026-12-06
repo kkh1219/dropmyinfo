@@ -1,0 +1,9 @@
+file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/scripts/mascot/gecko/verify_production_home.mjs:6
+const results=[],errors=[],unhandled=[];const check=(v,m)=>{if(!v)throw Error(m)};
+                                                                        ^
+
+Error: late empty snapshot canceled welcome
+    at check (file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/scripts/mascot/gecko/verify_production_home.mjs:6:73)
+    at file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/scripts/mascot/gecko/verify_production_home.mjs:37:242
+
+Node.js v26.8.2
