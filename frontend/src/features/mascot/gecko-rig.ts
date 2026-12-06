@@ -16,7 +16,10 @@ export class GeckoRig {
   private mouth?: THREE.AnimationAction;
   private target: Target = { x: 0, y: 0 };
   private look: Target = { x: 0, y: 0 };
+  private headTarget: Target = { x: 0, y: 0 };
+  private headLook: Target = { x: 0, y: 0 };
   private shotTarget: Target = { x: 0, y: 0 };
+  private shotHeadTarget: Target = { x: 0, y: 0 };
   private releaseTail = 0;
   gaze = false;
   reduced = false;
@@ -72,8 +75,9 @@ export class GeckoRig {
       if (b) b.quaternion.copy(this.rests.get(b)!);
     }
   }
-  setTarget(target: Target) {
+  setTarget(target: Target, head: Target = target) {
     this.target = { ...target };
+    this.headTarget = { ...head };
   }
   setReduced(value: boolean) {
     this.stop(value);
@@ -86,6 +90,7 @@ export class GeckoRig {
     this.releaseTail = 0;
     this.tailOn = this.shooting = this.gaze = false;
     this.look = this.target = { x: 0, y: 0 };
+    this.headLook = this.headTarget = { x: 0, y: 0 };
     for (const [b, q] of this.rests) b.quaternion.copy(q);
     this.idle.capture();
     this.idle.update(0, false, this.reduced || immediate);
@@ -120,16 +125,19 @@ export class GeckoRig {
     this.idle.update(0, true, this.reduced);
   }
   play(name: string) {
+    this.idle.restore();
     this.gesture?.stop();
     this.mouth?.stop();
     this.mouth = undefined;
     this.shooting = false;
+    this.idle.capture();
     if (
       ['Fullbody_Review', 'Tail_Circular_Sway', 'Body_Combined'].includes(name)
     ) {
       this.stop();
     }
     this.resetProcedural();
+    this.idle.begin();
     this.gesture = this.action(name).setLoop(THREE.LoopOnce, 1);
     this.gesture.clampWhenFinished = true;
     this.gesture.play();
@@ -146,12 +154,16 @@ export class GeckoRig {
     this.idle.capture();
     this.idle.update(0, true, this.reduced);
   }
-  shoot(target = this.target) {
+  shoot(target = this.target, headTarget = target) {
     if (this.shooting) return false;
+    this.idle.restore();
     this.gesture?.stop();
     this.gesture = undefined;
     this.shotTarget = { ...target };
+    this.shotHeadTarget = { ...headTarget };
     this.mouth?.stop();
+    this.idle.capture();
+    this.idle.begin();
     this.mouth = this.action('Mouth_Tongue').setLoop(THREE.LoopOnce, 1);
     this.mouth.clampWhenFinished = true;
     this.mouth.play();
@@ -162,6 +174,25 @@ export class GeckoRig {
     }
     this.update(0);
     return true;
+  }
+  holdCaptureMouth(time: number, target: Target, head: Target) {
+    if (!this.mouth) this.shoot(target, head);
+    this.shotTarget = { ...target };
+    this.shotHeadTarget = { ...head };
+    if (this.mouth) {
+      this.mouth.paused = true;
+      this.mouth.time = THREE.MathUtils.clamp(
+        time,
+        0,
+        this.mouth.getClip().duration,
+      );
+      this.shooting = true;
+    }
+  }
+  finishCaptureMouth() {
+    this.mouth?.stop();
+    this.mouth = undefined;
+    this.shooting = false;
   }
   private rotateWorld(name: string, yaw: number, pitch: number) {
     const b = this.bones.get(name);
@@ -205,8 +236,18 @@ export class GeckoRig {
       this.look[key] = this.reduced
         ? target[key]
         : smoothTowards(this.look[key], target[key], delta);
+    for (const key of ['x', 'y'] as const) {
+      const value = this.shooting
+        ? this.shotHeadTarget[key]
+        : this.gaze
+          ? this.headTarget[key]
+          : 0;
+      this.headLook[key] = this.reduced
+        ? value
+        : smoothTowards(this.headLook[key], value, delta, 6);
+    }
     if (!this.gesture) {
-      const pose = gazePose(this.look);
+      const pose = gazePose(this.look, this.headLook);
       this.rotateWorld('mixamorigHead', pose.headYaw, pose.headPitch);
       for (const name of ['EyeL', 'EyeR'])
         this.rotateWorld(name, pose.eyeYaw, pose.eyePitch);
@@ -232,6 +273,10 @@ export class GeckoRig {
       Math.abs(this.look.x - (this.gaze ? this.target.x : 0)) +
         Math.abs(this.look.y - (this.gaze ? this.target.y : 0)) >
       0.0005;
+    const headFollowing =
+      Math.abs(this.headLook.x - (this.gaze ? this.headTarget.x : 0)) +
+        Math.abs(this.headLook.y - (this.gaze ? this.headTarget.y : 0)) >
+      0.0005;
     return (
       !this.reduced &&
       (this.shooting ||
@@ -239,7 +284,8 @@ export class GeckoRig {
         (!!this.gesture && !this.gesture.paused) ||
         (this.tailOn && !!this.tail && !this.tail.paused) ||
         this.releaseTail > 0 ||
-        following)
+        following ||
+        headFollowing)
     );
   }
   get activeClip() {
@@ -247,6 +293,9 @@ export class GeckoRig {
   }
   get currentLook() {
     return { ...this.look };
+  }
+  get currentHeadLook() {
+    return { ...this.headLook };
   }
   get mouthActive() {
     return !!this.mouth;
@@ -273,6 +322,7 @@ export class GeckoRig {
         ]),
       ),
       look: { ...this.look },
+      headLook: { ...this.headLook },
       head: quaternion('mixamorigHead'),
       leftEye: quaternion('EyeL'),
       rightEye: quaternion('EyeR'),

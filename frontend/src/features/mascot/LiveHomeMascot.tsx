@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import type { FeedbackState } from './home-feedback';
 import type { createHomeViewer } from './home-viewer';
 
@@ -12,6 +13,8 @@ export default function LiveHomeMascot({
   scenario?: string;
 }) {
   const host = useRef<HTMLDivElement>(null);
+  const overlay = useRef<HTMLDivElement>(null);
+  const mountedAt = useRef(Date.now());
   const viewer = useRef<ReturnType<typeof createHomeViewer>>(undefined);
   const latest = useRef(feedback);
   latest.current = feedback;
@@ -35,6 +38,12 @@ export default function LiveHomeMascot({
               if (canceled) return;
               setState('ready');
               viewer.current?.setPaused(pauseRef.current);
+              if (
+                latest.current.capture &&
+                (latest.current.capture.startedAt >= mountedAt.current ||
+                  latest.current.capture.state === 'saving')
+              )
+                viewer.current?.setCapture(latest.current.capture);
               viewer.current?.setMood(
                 latest.current.mood,
                 latest.current.source,
@@ -43,6 +52,7 @@ export default function LiveHomeMascot({
             () => {
               if (!canceled) setState('error');
             },
+            overlay.current ?? undefined,
           );
         } catch {
           if (!canceled) setState('error');
@@ -58,6 +68,12 @@ export default function LiveHomeMascot({
     };
   }, [url, attempt, scenario]);
   useEffect(() => {
+    if (
+      feedback.capture &&
+      (feedback.capture.startedAt >= mountedAt.current ||
+        feedback.capture.state === 'saving')
+    )
+      viewer.current?.setCapture(feedback.capture);
     viewer.current?.setMood(feedback.mood, feedback.source);
   }, [feedback.revision]);
   useEffect(() => {
@@ -77,6 +93,15 @@ export default function LiveHomeMascot({
   };
   return (
     <>
+      {createPortal(
+        <div
+          ref={overlay}
+          className="mascot-tongue-overlay"
+          aria-hidden="true"
+          data-capture-phase="idle"
+        />,
+        document.body,
+      )}
       <div
         className="mascot-placement mascot-live"
         data-mascot-state={state}

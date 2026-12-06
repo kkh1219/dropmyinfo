@@ -1,0 +1,59 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run src/features/mascot/capture-motion.test.ts
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/features/mascot/capture-motion.test.ts (4 tests | 3 failed) 3ms
+   ✓ 드롭한 좌표와 수량을 정규화하며 잘못된 표시 크기에서는 동작을 만들지 않는다 1ms
+   × 저장 확정 전에는 목표 지점에서 기다리고 자료를 가져오지 않는다 1ms
+     → Cannot read properties of undefined (reading 'phase')
+   × 빠른 저장 응답도 먼저 목표까지 뻗고 실패·취소는 자료를 가져오지 않는다 0ms
+     → Cannot read properties of undefined (reading 'phase')
+   × 중복 응답은 재시작하지 않고 다음 자료는 별도의 좌표를 유지한다 0ms
+     → Cannot read properties of undefined (reading 'extension')
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 3 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/mascot/capture-motion.test.ts > 저장 확정 전에는 목표 지점에서 기다리고 자료를 가져오지 않는다
+TypeError: Cannot read properties of undefined (reading 'phase')
+ ❯ src/features/mascot/capture-motion.test.ts:10:14
+      8| it('저장 확정 전에는 목표 지점에서 기다리고 자료를 가져오지 않는다',()=>{
+      9|  const f=new CaptureFlight();f.receive(signal());f.advance(2);const wa…
+     10|  expect(wait.phase).toBe('waiting');expect(wait.extension).toBe(1);exp…
+       |              ^
+     11|  f.receive(signal('a','saved'));f.advance(.2);expect(f.snapshot()!.car…
+     12|  f.advance(2);expect(f.active).toBe(false);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/3]⎯
+
+ FAIL  src/features/mascot/capture-motion.test.ts > 빠른 저장 응답도 먼저 목표까지 뻗고 실패·취소는 자료를 가져오지 않는다
+TypeError: Cannot read properties of undefined (reading 'phase')
+ ❯ src/features/mascot/capture-motion.test.ts:15:93
+     13| });
+     14| it('빠른 저장 응답도 먼저 목표까지 뻗고 실패·취소는 자료를 가져오지 않는다',()=>{
+     15|  const f=new CaptureFlight();f.receive(signal('a','saved'));f.advance(…
+       |                                                                                             ^
+     16|  f.receive(signal('a','error'));f.advance(.1);expect(f.snapshot()!.car…
+     17|  f.cancel();expect(f.active).toBe(false);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/3]⎯
+
+ FAIL  src/features/mascot/capture-motion.test.ts > 중복 응답은 재시작하지 않고 다음 자료는 별도의 좌표를 유지한다
+TypeError: Cannot read properties of undefined (reading 'extension')
+ ❯ src/features/mascot/capture-motion.test.ts:20:99
+     18| });
+     19| it('중복 응답은 재시작하지 않고 다음 자료는 별도의 좌표를 유지한다',()=>{
+     20|  const f=new CaptureFlight();f.receive(signal('a','saved'));f.advance(…
+       |                                                                                                   ^
+     21|  f.receive(signal('a','saved'));expect(f.snapshot()!.extension).toBe(a…
+     22|  f.receive({...signal('b','saved'),target:captureTarget('text',500,100…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/3]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  3 failed | 1 passed (4)
+   Start at  18:18:52
+   Duration  157ms (transform 14ms, setup 0ms, collect 13ms, tests 3ms, environment 0ms, prepare 30ms)

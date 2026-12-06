@@ -105,6 +105,9 @@ export class GeckoIdleArms {
   restore() {
     for (const [bone, q] of this.authored) bone.quaternion.copy(q);
   }
+  begin() {
+    this.active = false;
+  }
   capture() {
     for (const [bone, q] of this.authored) q.copy(bone.quaternion);
   }

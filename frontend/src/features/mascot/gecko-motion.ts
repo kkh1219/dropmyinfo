@@ -17,12 +17,12 @@ export function pointerTarget(
     y: clamp(1 - (2 * (y - rect.top)) / rect.height),
   };
 }
-export function gazePose(target: Target) {
+export function gazePose(target: Target, head: Target = target) {
   const x = Number.isFinite(target.x) ? clamp(target.x) : 0;
   const y = Number.isFinite(target.y) ? clamp(target.y) : 0;
   return {
-    headYaw: x * 0.18,
-    headPitch: y * 0.11,
+    headYaw: (Number.isFinite(head.x) ? clamp(head.x) : 0) * 0.52,
+    headPitch: (Number.isFinite(head.y) ? clamp(head.y) : 0) * 0.16,
     eyeYaw: x * 0.3,
     eyePitch: y * 0.22,
   };
@@ -36,8 +36,8 @@ export function facePointerTarget(
   if (![x, y, origin.x, origin.y, radius].every(Number.isFinite) || radius <= 0)
     return { x: 0, y: 0 };
   return {
-    x: clamp((x - origin.x) / radius),
-    y: clamp((origin.y - y) / radius),
+    x: Math.tanh((x - origin.x) / radius),
+    y: Math.tanh((origin.y - y) / radius),
   };
 }
 export function smoothTowards(

@@ -21,7 +21,11 @@ export default function CanvasEntry({
     return () => window.removeEventListener('resize', resize);
   }, [w.text]);
   return (
-    <section className="canvas-entry" aria-label="텍스트와 링크 넣기">
+    <section
+      ref={w.entry}
+      className="canvas-entry"
+      aria-label="텍스트와 링크 넣기"
+    >
       <textarea
         ref={field}
         aria-label="링크 또는 메모"

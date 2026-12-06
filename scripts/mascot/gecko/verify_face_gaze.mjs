@@ -14,7 +14,7 @@ async function open(size){const p=await browser.newPage({viewport:{width:size[0]
 async function move(p,x,y,expected){await p.mouse.move(x,y);await p.waitForFunction(t=>{
  const d=document.querySelector('.mascot-live-host').dataset;
  return Math.abs(Number(d.gazeLookX)-t.x)<.015&&Math.abs(Number(d.gazeLookY)-t.y)<.015&&Math.abs(Number(d.gazeTargetX)-t.x)<.005&&Math.abs(Number(d.gazeTargetY)-t.y)<.005;
-},expected,{timeout:5000});}
+},{x:Math.tanh(expected.x),y:Math.tanh(expected.y)},{timeout:5000});}
 try{
  for(const size of [[320,568],[320,740],[375,812],[390,844],[768,1024],[1024,768],[1440,900],[1920,1080],[844,390]]){
   const page=await open(size);

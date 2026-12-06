@@ -1,0 +1,28 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run src/features/mascot/gecko-idle-pose.test.ts
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/features/mascot/gecko-idle-pose.test.ts (4 tests | 1 failed) 4ms
+   ✓ 대기 손목은 몸통 앞에 모이고 상완·전완의 길이는 유지된다 2ms
+   ✓ 동작 원본을 복원하고 정지 후에는 튀지 않고 새 대기 자세로 돌아온다 0ms
+   ✓ 동작 줄이기에서는 보간 없이 자세를 적용하고 반복 렌더를 요구하지 않는다 0ms
+   × 인사 도중 다른 동작을 시작해도 마지막 보이는 팔에서 부드럽게 연결한다 2ms
+     → idle.begin is not a function
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/mascot/gecko-idle-pose.test.ts > 인사 도중 다른 동작을 시작해도 마지막 보이는 팔에서 부드럽게 연결한다
+TypeError: idle.begin is not a function
+ ❯ src/features/mascot/gecko-idle-pose.test.ts:84:99
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 3 passed (4)
+   Start at  21:31:50
+   Duration  173ms (transform 19ms, setup 0ms, collect 31ms, tests 4ms, environment 0ms, prepare 30ms)

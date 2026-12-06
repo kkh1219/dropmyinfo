@@ -1,0 +1,34 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run src/features/mascot/gecko-screen-gaze.test.ts
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/features/mascot/gecko-screen-gaze.test.ts (5 tests | 1 failed) 4ms
+   ✓ 화면 중앙이 아니라 실제 눈 사이의 화면 위치가 정면 기준이다 1ms
+   ✓ 기준점 양쪽·위아래를 대칭으로 추적하고 먼 포인터는 안전 범위로 제한한다 0ms
+   ✓ 고개 자체의 시선 회전은 기준점을 흔들지 않고 몸 이동·레이아웃 변화는 반영한다 0ms
+   ✓ 리사이즈 후 새 얼굴 위치를 사용하고 포인터 해제·잘못된 크기는 중립이다 0ms
+   × 페이지 중앙부터 먼 왼쪽까지 고개가 같은 각도로 고정되지 않는다 2ms
+     → expected -0.18 to be less than -0.28
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/mascot/gecko-screen-gaze.test.ts > 페이지 중앙부터 먼 왼쪽까지 고개가 같은 각도로 고정되지 않는다
+AssertionError: expected -0.18 to be less than -0.28
+ ❯ src/features/mascot/gecko-screen-gaze.test.ts:88:20
+     86|  gaze.setPointer(110,origin.y);const far=gaze.sample(rect);
+     87|  const a=gazePose(center.target,center.headTarget),b=gazePose(far.targ…
+     88|  expect(b.headYaw).toBeLessThan(a.headYaw-.1);
+       |                    ^
+     89|  expect(Math.abs(b.headYaw)).toBeLessThan(.53);
+     90| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 4 passed (5)
+   Start at  18:15:34
+   Duration  190ms (transform 20ms, setup 0ms, collect 32ms, tests 4ms, environment 0ms, prepare 31ms)

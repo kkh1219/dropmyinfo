@@ -315,3 +315,44 @@ it('반복된 같은 알림도 시간을 다시 세며 자동 숨김과 닫기�
   fireEvent.click(screen.getByRole('button', { name: '알림 닫기' }));
   expect(document.querySelector('.workspace-notification')).toBeNull();
 });
+it('텍스트는 입력창 하단 좌표만 시각 이벤트로 보내며 저장 요청에 좌표·원문 복사본을 추가하지 않는다', async () => {
+  const feedback = vi.fn();
+  render(
+    <HomeFeedbackContext.Provider value={feedback}>
+      <Capture />
+    </HomeFeedbackContext.Provider>,
+  );
+  const entry = screen.getByRole('region', { name: '텍스트와 링크 넣기' });
+  vi.spyOn(entry, 'getBoundingClientRect').mockReturnValue(
+    new DOMRect(100, 80, 600, 140),
+  );
+  fireEvent.change(screen.getByRole('textbox', { name: '링크 또는 메모' }), {
+    target: { value: '시각 이벤트에 넣지 않을 원문' },
+  });
+  fireEvent.click(screen.getByRole('button', { name: '자료 저장' }));
+  await waitFor(() =>
+    expect(feedback).toHaveBeenCalledWith(
+      expect.objectContaining({ state: 'saved' }),
+    ),
+  );
+  const first = feedback.mock.calls[0][0];
+  expect(first.target).toEqual({
+    kind: 'text',
+    anchor: 'entry',
+    x: 400 / innerWidth,
+    y: 214 / innerHeight,
+    count: 1,
+  });
+  expect(JSON.stringify(feedback.mock.calls)).not.toContain(
+    '시각 이벤트에 넣지 않을 원문',
+  );
+  const request = vi
+    .mocked(api)
+    .mock.calls.find(([path]) => path === '/captures')!;
+  expect(request[2]).toEqual({
+    kind: 'text',
+    content: '시각 이벤트에 넣지 않을 원문',
+    ai_allowed: true,
+    idempotency_key: expect.any(String),
+  });
+});

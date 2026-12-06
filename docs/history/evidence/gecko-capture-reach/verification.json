@@ -1,0 +1,82 @@
+{
+  "recorded_at": "2026-12-06",
+  "scope": "MASCOT-007, local isolated review only",
+  "unit": {
+    "files": 21,
+    "passed": 118
+  },
+  "browser": {
+    "capture": 31,
+    "gaze": 61,
+    "idle_and_native_preservation": 11,
+    "native_ui_poses": 16,
+    "model_rwd": 48,
+    "model_lifecycle": 6,
+    "home_feedback": 97,
+    "home_compatibility": 12,
+    "legacy_home_rwd": 176
+  },
+  "browser_total": 458,
+  "focused_far_gaze_points": 4,
+  "sizes": [
+    [
+      320,
+      568
+    ],
+    [
+      320,
+      740
+    ],
+    [
+      375,
+      812
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      1440,
+      900
+    ],
+    [
+      1920,
+      1080
+    ],
+    [
+      844,
+      390
+    ]
+  ],
+  "checks_passed": [
+    "review TypeScript",
+    "source and changed review formatting",
+    "production frontend build",
+    "no page overflow",
+    "44px controls and 16px mobile inputs",
+    "storage confirmation before pickup",
+    "text input in front of tongue",
+    "failure and partial failure preserve truthful status",
+    "original eight clips and connected tail preserved"
+  ],
+  "asset_sha256_unchanged": "25a9a05fd4a3f2f8f31926b1cc36e2776b5a7ffabf502e5886a1aa93dc30e0bb",
+  "service_requests_in_review_tests": 0,
+  "page_errors_recorded": 0,
+  "production_deployed": false,
+  "database_changed": false,
+  "ai_called": false,
+  "limitations": [
+    "Software Chrome; physical mobile/GPU performance not measured",
+    "Review fixture does not persist real files",
+    "Visual approval pending user review",
+    "Breathing, blinking, expressions, walking remain later stages"
+  ]
+}

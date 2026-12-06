@@ -2,13 +2,18 @@ import { Upload, FileText, Check } from 'lucide-react';
 import { go } from '../../api';
 import { Notice } from '../../ui';
 import type { HomeWorkspace } from './useHomeWorkspace';
+import { captureTarget } from '../mascot/capture-motion';
 export default function CapturePanel({
   workspace: w,
 }: {
   workspace: HomeWorkspace;
 }) {
   return (
-    <section className="capture-card home-capture-panel" aria-label="자료 넣기">
+    <section
+      ref={w.entry}
+      className="capture-card home-capture-panel"
+      aria-label="자료 넣기"
+    >
       <div className="home-panel-heading">
         <span className="home-symbol">
           <Upload aria-hidden="true" />
@@ -35,7 +40,17 @@ export default function CapturePanel({
         onDrop={(e) => {
           e.preventDefault();
           w.setDrag(false);
-          w.upload(e.dataTransfer.files);
+          w.upload(
+            e.dataTransfer.files,
+            captureTarget(
+              'file',
+              e.clientX,
+              e.clientY,
+              innerWidth,
+              innerHeight,
+              e.dataTransfer.files.length,
+            ),
+          );
         }}
       >
         <span className="home-file-stack" aria-hidden="true">

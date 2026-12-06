@@ -111,8 +111,12 @@ if (['empty', 'error', 'loading'].includes(scenario || '')) {
       host.dataset.renderCount = String(frames);
     };
     const syncGaze = () => {
-      const sample = screenGaze.sample(host.getBoundingClientRect());
-      if (pointerGaze && rig.gaze) rig.setTarget(sample.target);
+      const sample = screenGaze.sample(host.getBoundingClientRect(), {
+        width: innerWidth,
+        height: innerHeight,
+      });
+      if (pointerGaze && rig.gaze)
+        rig.setTarget(sample.target, sample.headTarget);
       host.dataset.gazeOriginX = String(sample.origin.x);
       host.dataset.gazeOriginY = String(sample.origin.y);
       host.dataset.gazeRadius = String(sample.radius);

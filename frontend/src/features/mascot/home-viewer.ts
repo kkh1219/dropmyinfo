@@ -3,12 +3,15 @@ import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { GeckoRig } from './gecko-rig';
 import { GeckoScreenGaze } from './gecko-screen-gaze';
 import type { HomeMood } from './home-feedback';
+import type { CaptureSignal } from './capture-motion';
+import { createHomeCapture } from './home-capture';
 
 export function createHomeViewer(
   host: HTMLElement,
   url: string,
   onReady: () => void,
   onError: () => void,
+  overlayHost?: HTMLElement,
 ) {
   const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
   renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5));
@@ -44,6 +47,7 @@ export function createHomeViewer(
     rig: GeckoRig | undefined,
     screenGaze: GeckoScreenGaze | undefined,
     root: THREE.Group | undefined,
+    capture: ReturnType<typeof createHomeCapture> | undefined,
     mood: HomeMood = 'idle',
     source: 'save' | 'job' = 'save';
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -64,9 +68,13 @@ export function createHomeViewer(
     });
   const syncGaze = () => {
     if (!rig || !screenGaze) return;
-    const sample = screenGaze.sample(host.getBoundingClientRect());
+    const sample = screenGaze.sample(host.getBoundingClientRect(), {
+      width: innerWidth,
+      height: innerHeight,
+    });
     const target = paused || reduced.matches ? { x: 0, y: 0 } : sample.target;
-    if (rig.gaze) rig.setTarget(target);
+    if (rig.gaze) rig.setTarget(target, sample.headTarget);
+    host.dataset.gazeHeadTargetX = String(sample.headTarget.x);
     host.dataset.gazeOriginX = String(sample.origin.x);
     host.dataset.gazeOriginY = String(sample.origin.y);
     host.dataset.gazeRadius = String(sample.radius);
@@ -79,11 +87,14 @@ export function createHomeViewer(
     const delta = last ? Math.min((now - last) / 1000, 0.05) : 0;
     last = now;
     syncGaze();
+    capture?.before(delta);
     rig?.update(delta);
     const look = rig?.currentLook;
     host.dataset.gazeLookX = String(look?.x ?? 0);
     host.dataset.gazeLookY = String(look?.y ?? 0);
+    host.dataset.gazeHeadLookX = String(rig?.currentHeadLook.x ?? 0);
     renderer.render(scene, camera);
+    capture?.after();
     host.dataset.activeClip =
       rig?.activeClip ||
       (rig?.mouthActive
@@ -94,7 +105,11 @@ export function createHomeViewer(
     host.dataset.renderCount = String(
       Number(host.dataset.renderCount || 0) + 1,
     );
-    if (rig?.running && !paused && !reduced.matches)
+    if (
+      (capture?.active ? !capture.waiting : rig?.running) &&
+      !paused &&
+      !reduced.matches
+    )
       raf = requestAnimationFrame(frame);
   };
   const wake = () => {
@@ -105,6 +120,11 @@ export function createHomeViewer(
   };
   const apply = (celebrate = false) => {
     if (!rig) return;
+    if (paused || reduced.matches) capture?.cancel();
+    if (capture?.active) {
+      wake();
+      return;
+    }
     rig.stop(paused || reduced.matches);
     rig.reduced = reduced.matches;
     rig.gaze = !paused && !reduced.matches;
@@ -130,6 +150,7 @@ export function createHomeViewer(
   const visibility = new IntersectionObserver((entries) => {
     visible = entries[0]?.isIntersecting ?? false;
     if (!visible) {
+      capture?.cancel();
       screenGaze?.clear();
       cancelAnimationFrame(raf);
       raf = 0;
@@ -142,6 +163,7 @@ export function createHomeViewer(
     raf = 0;
     last = 0;
     if (document.hidden) screenGaze?.clear();
+    if (document.hidden) capture?.hide();
     wake();
   };
   const move = (event: PointerEvent) => {
@@ -170,7 +192,7 @@ export function createHomeViewer(
   document.documentElement.addEventListener('pointerleave', center);
   window.addEventListener('blur', center);
   const reproject = () => {
-    if (screenGaze?.hasPointer) wake();
+    if (screenGaze?.hasPointer || capture?.active) wake();
   };
   window.addEventListener('resize', reproject);
   window.addEventListener('scroll', reproject, {
@@ -194,6 +216,25 @@ export function createHomeViewer(
       scene.add(root);
       rig = new GeckoRig(root, gltf);
       screenGaze = new GeckoScreenGaze(root, rig.bones, camera);
+      if (overlayHost)
+        capture = createHomeCapture(
+          root,
+          rig,
+          camera,
+          host,
+          overlayHost,
+          wake,
+          () => {
+            if (!rig) return;
+            rig.gaze = !paused && !reduced.matches;
+            if (
+              !paused &&
+              !reduced.matches &&
+              ['saving', 'processing'].includes(mood)
+            )
+              rig.setTail(true);
+          },
+        );
       apply();
       onReady();
     })
@@ -201,6 +242,13 @@ export function createHomeViewer(
       if (!disposed) onError();
     });
   return {
+    setCapture(signal?: CaptureSignal) {
+      if (signal)
+        capture?.receive(
+          signal,
+          !paused && !reduced.matches && visible && !document.hidden,
+        );
+    },
     setMood(next: HomeMood, origin: 'save' | 'job') {
       mood = next;
       source = origin;
@@ -223,6 +271,7 @@ export function createHomeViewer(
       window.removeEventListener('scroll', reproject, true);
       reduced.removeEventListener('change', motionChanged);
       renderer.domElement.removeEventListener('webglcontextlost', lost);
+      capture?.dispose();
       rig?.dispose();
       if (root) release(root);
       renderer.dispose();

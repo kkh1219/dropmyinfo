@@ -2,6 +2,7 @@ import { useContext, useEffect, useRef, useState } from 'react';
 import { api, Row, key, go } from '../../api';
 import { useData, useAction, Ctx } from '../../ui';
 import { HomeFeedbackContext } from '../mascot/home-feedback';
+import { captureTarget, type CaptureTarget } from '../mascot/capture-motion';
 
 export function useHomeWorkspace() {
   const [text, setText] = useState(''),
@@ -13,6 +14,7 @@ export function useHomeWorkspace() {
     [searchError, setSearchError] = useState('');
   const input = useRef<HTMLInputElement>(null);
   const dropTarget = useRef<HTMLButtonElement>(null);
+  const entry = useRef<HTMLElement>(null);
   const searchInput = useRef<HTMLInputElement>(null);
   const request = useRef<AbortController | null>(null);
   const a = useAction(),
@@ -78,12 +80,37 @@ export function useHomeWorkspace() {
       false,
     );
   };
-  const upload = async (files: FileList | null) => {
+  const targetFor = (
+    kind: CaptureTarget['kind'],
+    element: HTMLElement | null,
+    count = 1,
+  ) => {
+    const rect = element?.getBoundingClientRect();
+    if (!rect || rect.width <= 0 || rect.height <= 0) return;
+    const target = captureTarget(
+      kind,
+      rect.left + rect.width / 2,
+      kind === 'text' ? rect.bottom - 6 : rect.top + rect.height / 2,
+      innerWidth,
+      innerHeight,
+      count,
+    );
+    return target && kind === 'text'
+      ? { ...target, anchor: 'entry' as const }
+      : target;
+  };
+  const upload = async (files: FileList | null, target?: CaptureTarget) => {
     if (!files?.length || writeBusy.current) return;
     writeBusy.current = true;
     const operation = key();
     operationId.current = operation;
-    feedback({ kind: 'save', id: operation, state: 'saving' });
+    feedback({
+      kind: 'save',
+      id: operation,
+      state: 'saving',
+      target: target ?? targetFor('file', dropTarget.current, files.length),
+      startedAt: Date.now(),
+    });
     try {
       await a.run(async () => {
         let stored = 0;
@@ -122,13 +149,23 @@ export function useHomeWorkspace() {
       if (input.current) input.current.value = '';
     }
   };
-  const saveContent = async (content: string, clearDraft = false) => {
+  const saveContent = async (
+    content: string,
+    clearDraft = false,
+    target?: CaptureTarget,
+  ) => {
     const value = content.trim();
     if (!value || writeBusy.current) return;
     writeBusy.current = true;
     const operation = key();
     operationId.current = operation;
-    feedback({ kind: 'save', id: operation, state: 'saving' });
+    feedback({
+      kind: 'save',
+      id: operation,
+      state: 'saving',
+      target: target ?? targetFor('text', entry.current),
+      startedAt: Date.now(),
+    });
     try {
       return await a.run(async () => {
         try {
@@ -171,6 +208,7 @@ export function useHomeWorkspace() {
     searchError,
     input,
     dropTarget,
+    entry,
     searchInput,
     a,
     question,

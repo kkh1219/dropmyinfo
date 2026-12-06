@@ -23,8 +23,8 @@ describe('승인한 눈알을 사용하는 웹 시선과 혀 조준', () => {
     const left = gazePose({ x: -1, y: -1 });
     expect(right.eyeYaw).toBeGreaterThan(0.2);
     expect(right.headYaw).toBeGreaterThan(0);
-    expect(right.headYaw).toBeLessThan(0.22);
-    expect(right.headPitch).toBeLessThan(0.15);
+    expect(right.headYaw).toBeLessThan(0.53);
+    expect(right.headPitch).toBeLessThan(0.18);
     expect(left.eyeYaw).toBeCloseTo(-right.eyeYaw);
     expect(gazePose({ x: 100, y: -100 })).toEqual(gazePose({ x: 1, y: -1 }));
     expect(gazePose({ x: NaN, y: Infinity })).toEqual(gazePose({ x: 0, y: 0 }));

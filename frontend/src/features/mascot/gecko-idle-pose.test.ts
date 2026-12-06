@@ -78,3 +78,24 @@ it('동작 줄이기에서는 보간 없이 자세를 적용하고 반복 렌더
   idle.update(0, true, true);
   expect(idle.running).toBe(false);
 });
+it('인사 도중 다른 동작을 시작해도 마지막 보이는 팔에서 부드럽게 연결한다', () => {
+  const { bones, idle } = fixture();
+  const arm = bones.get('mixamorigLeftArm')!;
+  idle.restore();
+  arm.quaternion.setFromAxisAngle(new THREE.Vector3(0, 0, 1), 0.4);
+  idle.capture();
+  idle.update(0.3, true, false);
+  const before = arm.quaternion.clone();
+  idle.restore();
+  arm.quaternion.setFromAxisAngle(new THREE.Vector3(0, 0, 1), -0.3);
+  idle.capture();
+  idle.begin();
+  idle.update(0, true, false);
+  expect(arm.quaternion.angleTo(before)).toBeLessThan(1e-6);
+  idle.update(0.3, true, false);
+  expect(
+    arm.quaternion.angleTo(
+      new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 0, 1), -0.3),
+    ),
+  ).toBeLessThan(1e-6);
+});

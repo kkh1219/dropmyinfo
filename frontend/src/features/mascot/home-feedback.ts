@@ -1,10 +1,13 @@
 import { createContext } from 'react';
+import type { CaptureTarget, CaptureSignal } from './capture-motion';
 
 export type HomeFeedback =
   | {
       kind: 'save';
       id: string;
       state: 'saving' | 'saved' | 'error' | 'canceled';
+      target?: CaptureTarget;
+      startedAt?: number;
     }
   | { kind: 'job'; id: string; state: string };
 export type HomeMood =
@@ -20,6 +23,7 @@ export type FeedbackState = {
   mood: HomeMood;
   revision: number;
   source: 'save' | 'job';
+  capture?: CaptureSignal;
 };
 export const initialFeedback: FeedbackState = {
   saves: {},
@@ -40,11 +44,21 @@ export function feedbackReducer(
   const saves = { ...state.saves },
     jobs = { ...state.jobs };
   let mood: HomeMood;
+  let capture = state.capture;
   if (event.kind === 'save') {
     if (event.state !== 'saving' && !saves[event.id]) return state;
     if (event.state === 'saving') saves[event.id] = 'saving';
     else delete saves[event.id];
     mood = event.state === 'canceled' ? 'idle' : event.state;
+    if (event.state === 'saving' && event.target)
+      capture = {
+        id: event.id,
+        target: event.target,
+        state: 'saving',
+        startedAt: event.startedAt ?? 0,
+      };
+    else if (capture?.id === event.id)
+      capture = { ...capture, state: event.state };
   } else {
     if (
       ![
@@ -88,5 +102,6 @@ export function feedbackReducer(
     mood,
     revision: state.revision + 1,
     source: event.kind,
+    capture,
   };
 }

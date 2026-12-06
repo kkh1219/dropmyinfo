@@ -48,11 +48,11 @@ try {
   if(state==='normal'&&[390,1440].includes(size[0]))await page.screenshot({path:path.join(out,`home-${size[0]}.png`),fullPage:true});
   results.push({kind:'RWD-001',size,state,...metrics});await page.close();
  }
- let page=await open('&save=loading',[390,844],'no-preference');await ready(page);await save(page);await mood(page,'saving');await clip(page,'Tail_Orbit_Loop');
+ let page=await open('&save=loading',[390,844],'no-preference');await ready(page);await save(page);await mood(page,'saving');await clip(page,'Mouth_Tongue');
  check(await page.getByRole('textbox',{name:'링크 또는 메모'}).inputValue()==='보존할 검증용 메모','pending draft lost');
  check(await page.getByRole('button',{name:'자료 저장',exact:true}).isDisabled(),'pending save must disable duplicate');
  check((await page.locator('[data-feedback-status]').textContent()).includes('기다리고'),'pending must not announce success');
- await page.screenshot({path:path.join(out,'saving.png'),fullPage:true});results.push({kind:'pending-save',mood:'saving',clip:'Tail_Orbit_Loop'});await page.close();
+ await page.screenshot({path:path.join(out,'saving.png'),fullPage:true});results.push({kind:'pending-save',mood:'saving',clip:'Mouth_Tongue'});await page.close();
  page=await open('&save=error',[390,844],'no-preference');await ready(page);await save(page);await mood(page,'error');await clip(page,'rest');
  check(await page.getByRole('textbox',{name:'링크 또는 메모'}).inputValue()==='보존할 검증용 메모','failed draft lost');
  results.push({kind:'failed-save',draftPreserved:true});await page.close();
@@ -86,7 +86,7 @@ try {
   check(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'search/long input overflow '+size+' '+state);
   results.push({kind:'RWD-001-home-content',size,state,modelHidden:true});await page.close();
  }
- page=await open('&save=loading',[1024,768],'no-preference');await ready(page);await save(page);await clip(page,'Tail_Orbit_Loop');
+ page=await open('&save=loading',[1024,768],'no-preference');await ready(page);await save(page);await clip(page,'Mouth_Tongue');
  await page.evaluate(()=>{Object.defineProperty(document,'hidden',{configurable:true,value:true});document.dispatchEvent(new Event('visibilitychange'));});
  const before=await page.locator('.mascot-live-host').getAttribute('data-render-count');await page.waitForTimeout(200);
  check(before===await page.locator('.mascot-live-host').getAttribute('data-render-count'),'hidden tab keeps rendering');

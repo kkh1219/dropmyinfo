@@ -4,6 +4,7 @@ import { ArrowUp } from 'lucide-react';
 import { HomeSearchResults } from '../features/home/HomeLibrary';
 import { useHomeWorkspace } from '../features/home/useHomeWorkspace';
 import CanvasEntry from '../features/home/CanvasEntry';
+import { captureTarget } from '../features/mascot/capture-motion';
 export default function Capture() {
   const w = useHomeWorkspace();
   const [host, setHost] = useState<HTMLElement | null>(null);
@@ -46,7 +47,17 @@ export default function Capture() {
           e.preventDefault();
           w.setDrag(false);
           if (e.dataTransfer.files?.length) {
-            w.upload(e.dataTransfer.files);
+            w.upload(
+              e.dataTransfer.files,
+              captureTarget(
+                'file',
+                e.clientX,
+                e.clientY,
+                innerWidth,
+                innerHeight,
+                e.dataTransfer.files.length,
+              ),
+            );
             return;
           }
           const text =
@@ -56,7 +67,18 @@ export default function Capture() {
               .find((x) => x && !x.startsWith('#')) ||
             e.dataTransfer.getData?.('text/plain') ||
             '';
-          if (text.trim()) w.saveContent(text);
+          if (text.trim())
+            w.saveContent(
+              text,
+              false,
+              captureTarget(
+                'text',
+                e.clientX,
+                e.clientY,
+                innerWidth,
+                innerHeight,
+              ),
+            );
         }}
       >
         {w.searchError && (

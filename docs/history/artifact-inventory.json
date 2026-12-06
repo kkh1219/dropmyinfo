@@ -4387,6 +4387,234 @@
       "bytes": 945,
       "sha256": "9b88f8d992f3c13dec636b7c93f5c7b893191b15f4ac48005e604968659010dc",
       "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/browser.log",
+      "bytes": 32,
+      "sha256": "9b7aa567d096d66d2b639bda8b1489d6a778272a6a7dfc561b931cb9ea9a69b5",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/build.log",
+      "bytes": 622,
+      "sha256": "2a79a64905b0952d0b13cbc3a3bdb047b003bb5c94966eeda619baf04d160e63",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/capture-red.log",
+      "bytes": 3532,
+      "sha256": "36d88470a1bf981e801b202c8c3580289eb75c7d00ebc2ab76974fcd49c007ae",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/capture-validation.json",
+      "bytes": 6976,
+      "sha256": "194d3068e7d1ef759ed31dccd308db441c05d2274bf18547cf5f4967ecfde527",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/compatibility.log",
+      "bytes": 31,
+      "sha256": "d28c988a83eef667fb46dc51924dfaf82c2284dbf1a5539bf08dc6c353db1219",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/confirmed-return.png",
+      "bytes": 94783,
+      "sha256": "380b7bcf18ba60a6c8075bcb1270a4c6baf0a5f8ad38c5a6bfc037a1cf659224",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/existing-poses.log",
+      "bytes": 26,
+      "sha256": "4b8bd5a755d4d333c8aca5083583e41f140cbeceff7e658343ab7f1f64dd0806",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/far-gaze.json",
+      "bytes": 437,
+      "sha256": "5a5ec80603d7148d841dcecfbb87931ff58e6b5d9fc65b430ab8db95fec896d9",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/far-gaze.mjs",
+      "bytes": 1352,
+      "sha256": "8bcfebc4f73fe344140e98b9ceb34270f51c59f2a2c48cc8693271bb2acfcc56",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/far-gaze.png",
+      "bytes": 74893,
+      "sha256": "259228f113a7c55da5570e9ed91f87050ae7c8eb210ad012716ca3c701bea367",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/far.log",
+      "bytes": 414,
+      "sha256": "592d9e008b1bd7c8f9ad31adc3393ab6cfc06ecf59d2d77404cacc16230c70f4",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/format.log",
+      "bytes": 256,
+      "sha256": "a2040c5401162258b606d2e801b823fcaaca235b81bac901d63e68a30b1d5645",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/gaze-browser.log",
+      "bytes": 36,
+      "sha256": "6609fbcf0a27795d7dff4bae7dac4d090c9f8a84a9a2629456461d06b37a0d21",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/gaze-red.log",
+      "bytes": 1732,
+      "sha256": "75f6c1ee756e1a4032b1c023719ef28e5ece90878a454554f7f7c038733d8e3a",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/gaze-validation.json",
+      "bytes": 22689,
+      "sha256": "7e3018d296ba29b92aa22fd270d311bed5052800c0bd878a62632d041ed2289e",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/home-compatibility.json",
+      "bytes": 1185,
+      "sha256": "2c3305e1a6c0154052574ada7c29b4e0ae042c7cdcc2b662e439656e11c1014a",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/home-validation.json",
+      "bytes": 20032,
+      "sha256": "cf56d379b37340269873b11737f5e782ae72ed5fdefa43d150aa1b1e7daa02af",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/idle-validation.json",
+      "bytes": 1761,
+      "sha256": "706529bda093259520853a19f4c9ebc89ba55b2c7293e8ab86c5532a174af69b",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/idle.log",
+      "bytes": 54,
+      "sha256": "abedd33e138712fc502285f40885782af51027eb87a20298b07fbe025abc8b66",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/legacy-home-rwd.json",
+      "bytes": 130602,
+      "sha256": "654680cb121c5fdf1740410ce78162dab9be354d08c454676c0d8f031be53ed7",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/legacy.log",
+      "bytes": 93,
+      "sha256": "da67e2e3b5fda52a443e080131800f1e74c8e5178d6cd7baa93f0bcadc4c4ecc",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/lifecycle.log",
+      "bytes": 13,
+      "sha256": "39fcfd99a62178c18f894c47433dd515c1d6da9e0ad246ffb93994c447458eab",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/long-green.log",
+      "bytes": 43,
+      "sha256": "382f4bdea3fd9e4b7d5f83536d9f2dd358a030bb21a64d41c4176c2a2778cab6",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/long-red.log",
+      "bytes": 2050,
+      "sha256": "cfb8585e0524817317ad5df440769b3405a26395dd53130726edc24ab472f6a3",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/long-text-return.png",
+      "bytes": 91371,
+      "sha256": "ceed28e16627e8d49e7e4c654c212ceda2a27d86ee19475748ba4392ae7ea498",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/model-lifecycle.json",
+      "bytes": 12446,
+      "sha256": "468830886bb5820c3e4bf3a8aaa82ccfa5beb11164794c43784960654f4b3c8f",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/model-rwd.json",
+      "bytes": 52512,
+      "sha256": "73b5037cbb5153a38020d5c68fa6fd96a2d99a631221c43306265e35c82a6f6e",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/native-poses.json",
+      "bytes": 48938,
+      "sha256": "9dcc0fbf0f937b5e89ce75e62a4a15aa0ddaf86e1397ab639ea6c9fd712fae65",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/reach-file-1440.png",
+      "bytes": 88120,
+      "sha256": "d608e55ccedddefcde4e039056151be664b3e9c0e4f16c200b39de5471fddc4e",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/reach-file-390.png",
+      "bytes": 50435,
+      "sha256": "ebc884fad7f19e81443fb3d093a623c1795fc02ad617f296f2752beb1ed77987",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/reach-text-1440.png",
+      "bytes": 87950,
+      "sha256": "ee725f7383aecdbcb7b8e7e78e675a44fa8b77e2774da73cd6c32bcc7f120f16",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/reach-text-390.png",
+      "bytes": 47497,
+      "sha256": "6a25c9eb54cf714037fd46a768c49eed28a8e890defc91ce7454e077f4a4e733",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/rwd-home.log",
+      "bytes": 52,
+      "sha256": "9480174d65145dda2b78c9f4cca9da1bcf4d2a223989f41b723eb12fcc10eeb0",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/rwd-model.log",
+      "bytes": 48,
+      "sha256": "6e68ddbf42b00336900f9c2b884b875b48a8650b39220ac61c83f702eb535296",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/transition-red.log",
+      "bytes": 1282,
+      "sha256": "b93df05abf5d55f87e15edf465da7c88a57b96c154a7fd42fd5e66d7ebc0a8c7",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/types.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/unit.log",
+      "bytes": 1503,
+      "sha256": "fb8030ccd84bf78503740555e2cf19f89f075bdb1447890a7ec8c47c45559031",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-capture-reach/verification.json",
+      "bytes": 1668,
+      "sha256": "68132d9137cbfcb4eb5216802f39242ce35327b35d5455439bad16f22a4cb46a",
+      "archived": true
     }
   ]
 }

@@ -32,3 +32,25 @@ it('tracks concurrent jobs and blocks unknown, waiting and failed states from su
   );
   expect(reduce(start, { kind: 'job', id: '', state: 'READY' })).toBe(start);
 });
+it('처리 알림이 끼어도 드롭 목표를 유지하고 원본 저장 결과만 수거 상태에 연결한다', () => {
+  const target = { kind: 'file' as const, x: 0.3, y: 0.4, count: 2 };
+  const saving = reduce(start, {
+    kind: 'save',
+    id: 'a',
+    state: 'saving',
+    target,
+    startedAt: 100,
+  });
+  const job = reduce(saving, { kind: 'job', id: 'job-a', state: 'RUNNING' });
+  expect(job.capture).toBe(saving.capture);
+  const done = reduce(job, { kind: 'save', id: 'a', state: 'saved' });
+  expect(done.mood).toBe('processing');
+  expect(done.capture).toEqual({
+    id: 'a',
+    state: 'saved',
+    startedAt: 100,
+    target,
+  });
+  const canceled = reduce(saving, { kind: 'save', id: 'a', state: 'canceled' });
+  expect(canceled.capture?.state).toBe('canceled');
+});

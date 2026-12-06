@@ -1,6 +1,7 @@
 import { expect, it } from 'vitest';
 import * as THREE from 'three';
 import { GeckoScreenGaze } from './gecko-screen-gaze';
+import { gazePose } from './gecko-motion';
 function fixture() {
   const root = new THREE.Group(),
     head = new THREE.Bone(),
@@ -47,8 +48,10 @@ it('기준점 양쪽·위아래를 대칭으로 추적하고 먼 포인터는 �
   const a = gaze.sample(rect).target;
   gaze.setPointer(origin.x - radius * 0.4, origin.y + radius * 0.25);
   const b = gaze.sample(rect).target;
-  expect(a.x).toBeCloseTo(0.4);
-  expect(a.y).toBeCloseTo(0.25);
+  expect(a.x).toBeGreaterThan(0.35);
+  expect(a.x).toBeLessThan(0.4);
+  expect(a.y).toBeGreaterThan(0.23);
+  expect(a.y).toBeLessThan(0.25);
   expect(b.x).toBeCloseTo(-a.x);
   expect(b.y).toBeCloseTo(-a.y);
   gaze.setPointer(origin.x + 1e6, origin.y + 1e6);
@@ -72,10 +75,23 @@ it('리사이즈 후 새 얼굴 위치를 사용하고 포인터 해제·잘못�
   const resized = { ...rect, width: 400, height: 300 };
   const { origin, radius } = gaze.sample(resized);
   gaze.setPointer(origin.x + radius * 0.5, origin.y);
-  expect(gaze.sample(resized).target.x).toBeCloseTo(0.5);
+  expect(gaze.sample(resized).target.x).toBeGreaterThan(0.45);
+  expect(gaze.sample(resized).target.x).toBeLessThan(0.5);
   gaze.clear();
   expect(gaze.sample(resized).target).toEqual({ x: 0, y: 0 });
   gaze.setPointer(NaN, 1);
   expect(gaze.hasPointer).toBe(false);
   expect(gaze.sample({ ...rect, width: 0 }).target).toEqual({ x: 0, y: 0 });
+});
+it('페이지 중앙부터 먼 왼쪽까지 고개가 같은 각도로 고정되지 않는다', () => {
+  const { gaze, rect } = fixture();
+  const { origin } = gaze.sample(rect);
+  gaze.setPointer(600, origin.y);
+  const center = gaze.sample(rect);
+  gaze.setPointer(110, origin.y);
+  const far = gaze.sample(rect);
+  const a = gazePose(center.target, center.headTarget),
+    b = gazePose(far.target, far.headTarget);
+  expect(b.headYaw).toBeLessThan(a.headYaw - 0.1);
+  expect(Math.abs(b.headYaw)).toBeLessThan(0.53);
 });

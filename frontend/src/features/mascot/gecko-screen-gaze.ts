@@ -30,14 +30,19 @@ export class GeckoScreenGaze {
   get hasPointer() {
     return this.pointer !== null;
   }
-  sample(rect: Rect) {
+  sample(rect: Rect, viewport = { width: rect.width, height: rect.height }) {
     if (
       !this.parent ||
       ![rect.left, rect.top, rect.width, rect.height].every(Number.isFinite) ||
       rect.width <= 0 ||
       rect.height <= 0
     )
-      return { origin: { x: 0, y: 0 }, radius: 48, target: { x: 0, y: 0 } };
+      return {
+        origin: { x: 0, y: 0 },
+        radius: 48,
+        target: { x: 0, y: 0 },
+        headTarget: { x: 0, y: 0 },
+      };
     this.parent.updateWorldMatrix(true, false);
     this.camera.updateMatrixWorld();
     const points = this.eyes.map((eye) => {
@@ -56,10 +61,27 @@ export class GeckoScreenGaze {
       Math.hypot(points[0].x - points[1].x, points[0].y - points[1].y) * 2.5,
     );
     if (![origin.x, origin.y, radius].every(Number.isFinite))
-      return { origin: { x: 0, y: 0 }, radius: 48, target: { x: 0, y: 0 } };
+      return {
+        origin: { x: 0, y: 0 },
+        radius: 48,
+        target: { x: 0, y: 0 },
+        headTarget: { x: 0, y: 0 },
+      };
     const target = this.pointer
       ? facePointerTarget(this.pointer.x, this.pointer.y, origin, radius)
       : { x: 0, y: 0 };
-    return { origin, radius, target };
+    const headTarget = this.pointer
+      ? {
+          x: Math.tanh(
+            (this.pointer.x - origin.x) /
+              Math.max(radius * 2, viewport.width * 0.65),
+          ),
+          y: Math.tanh(
+            (origin.y - this.pointer.y) /
+              Math.max(radius * 2, viewport.height * 0.65),
+          ),
+        }
+      : { x: 0, y: 0 };
+    return { origin, radius, target, headTarget };
   }
 }
