@@ -33,3 +33,7 @@
 ## 17→18: 입과 혀의 연속 동작
 
 `python3 scripts/mascot/gecko/rebuild_smooth_tongue.py`는 17번의 형태를 보존하면서 입 벌림·혀 펼치기·발사를 겹치고 발사 최고 속도를 약 17% 낮춘다. 결과는 `test-results/gecko-tongue-smooth/`다. `tongue_timing.py`에 궤적과 기울기를 두며, 실제 프레임 사이의 연속성도 유지한다. 미리보기 영상은 같은 동작을 실제 속도 60fps로 출력하고 검토 파일은 30fps로 유지한다. Blender에서 반개방 연동을 준비한 것이며 실제 웹 연결은 별도다.
+
+## 웹 검토 연결·시선·혀 조준 검증
+
+frontend에서 `npm run dev -- --port 8767 --strictPort`를 실행한 뒤 루트에서 `node scripts/mascot/gecko/verify_web_review.mjs`, `node scripts/mascot/gecko/verify_legacy_review.mjs`, `node scripts/mascot/gecko/verify_web_lifecycle.mjs`를 실행한다. 기존 Chrome/Playwright를 사용하며 필요하면 CHROME_BIN/PLAYWRIGHT_MODULE을 지정한다. 출력은 test-results/gecko-web-interaction이다. 새 화면·과거 모델의 크기/상태·터치/키보드·실제 로딩/컨텍스트 오류와 모의 visibility를 검사한다. 운영 데이터나 AI 호출은 없다.

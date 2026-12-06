@@ -1,0 +1,29 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run src/features/mascot/gecko-motion.test.ts
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/mascot/gecko-motion.test.ts [ src/features/mascot/gecko-motion.test.ts ]
+Error: Cannot find module './gecko-motion' imported from '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend/src/features/mascot/gecko-motion.test.ts'
+ ❯ src/features/mascot/gecko-motion.test.ts:2:1
+      1| import { describe, expect, it } from 'vitest';
+      2| import { aimBlend, gazePose, pointerTarget, smoothTowards } from './ge…
+       | ^
+      3|
+      4| describe('승인한 눈알을 사용하는 웹 시선과 혀 조준', () => {
+
+Caused by: Error: Failed to load url ./gecko-motion (resolved id: ./gecko-motion) in /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend/src/features/mascot/gecko-motion.test.ts. Does the file exist?
+ ❯ loadAndTransform ../../class%20dropmyinfo/frontend/node_modules/vite/dist/node/chunks/config.js:22907:33
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  no tests
+   Start at  11:07:51
+   Duration  166ms (transform 17ms, setup 0ms, collect 0ms, tests 0ms, environment 0ms, prepare 35ms)

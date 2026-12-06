@@ -15,3 +15,7 @@
 `/review/home.html?state=normal&mascot=1#/capture`에서 실제 사용자 GLB를 렌더한 정지 이미지를 확인한다. `mascotState=loading/error/empty`, `theme=dark`, `motion=reduce`로 상태를 검증한다. 기본 운영 화면에는 추가하지 않는다. 검색 결과를 읽거나 화면 높이가 부족하면 캐릭터가 숨겨진다. 원본 3D 회전 확인은 `/review/mascot-model.html`이며 이 페이지는 35MB 고해상도 모델을 읽는다.
 
 실제 저장/AI 호출 없이 기존 검토용 응답을 사용한다. 다운로드 원본은 assets/mascot/source에 보존한다. 정지 배치와 리깅/애니메이션 완료를 구분한다.
+
+## 최신 캐릭터 웹 검토
+
+`/review/mascot-model.html?asset=gecko`에서 승인한 22번 GLB를 확인한다. 시선 따라가기·클릭/탭/방향키·Enter의 혀 조준, 꼬리 반복·동시 재생과 정지 자세/동작 줄이기를 지원한다. 기존 모델 선택은 유지한다. 운영/실제 저장·AI와 연결하지 않는다. 기능 정의는 docs/features/gecko-web-interaction.md, 80개 반응형 조합과 11개 동작 검증은 docs/reviews/2026-12-06/gecko-web-interaction.md다.

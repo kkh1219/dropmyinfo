@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <link rel="icon" href="data:," />
     <title>dropmyinfo · 캐릭터 관절 확인</title>
+    <link rel="stylesheet" href="./mascot/gecko.css" />
     <style>
       :root {
         font: 16px system-ui;
@@ -101,15 +102,56 @@
     <header>
       <strong>캐릭터 관절 확인 · 시안</strong>
       <nav style="display: flex; flex-wrap: wrap; gap: 8px">
-        <a href="/review/mascot-model.html?asset=articulated">새 동작 작업본</a
-        ><a href="/review/mascot-model.html?asset=rig">관절 모델</a> ·
-        <a href="/review/mascot-model.html">원본</a> ·
+        <a href="/review/mascot-model.html?asset=gecko">최신 모델</a>
+        <a href="/review/mascot-model.html?asset=articulated">이전 작업본</a
+        ><a href="/review/mascot-model.html?asset=rig">관절 모델</a>
+        <a href="/review/mascot-model.html">원본</a>
         <a href="/review/home.html?mascot=1#/capture">화면 배치</a>
       </nav>
     </header>
-    <main id="model-host" aria-label="캐릭터 모델 확인"></main>
+    <main id="model-host" aria-label="캐릭터 모델 확인">
+      <div id="gecko-placeholder" hidden><p>캐릭터를 준비하고 있어요.</p></div>
+      <span id="gecko-target" aria-hidden="true" hidden></span>
+    </main>
     <footer>
-      <div role="toolbar" aria-label="캐릭터 동작 시험">
+      <section id="gecko-controls" hidden aria-label="최신 캐릭터 동작 확인">
+        <div class="gecko-actions" role="group" aria-label="시선과 혀">
+          <button id="gecko-gaze" aria-pressed="false" disabled>
+            시선 따라가기
+          </button>
+          <button id="gecko-aim" aria-pressed="false" disabled>혀 조준</button>
+          <button id="gecko-tongue" disabled>혀 내밀기</button>
+          <button id="gecko-tail" aria-pressed="false" disabled>
+            꼬리 반복
+          </button>
+          <button id="gecko-stop" disabled>모두 정지</button>
+        </div>
+        <div class="gecko-actions" role="group" aria-label="보기와 점검">
+          <button data-gecko-view="front" aria-pressed="true" disabled>
+            앞쪽
+          </button>
+          <button data-gecko-view="side" aria-pressed="false" disabled>
+            옆쪽
+          </button>
+          <button data-gecko-view="back" aria-pressed="false" disabled>
+            뒤쪽
+          </button>
+          <button data-gecko-clip="Wave_Left" disabled>팔 인사</button>
+          <button data-gecko-clip="Tail_Circular_Sway" disabled>
+            떠오르기·꼬리
+          </button>
+          <button data-gecko-clip="Fullbody_Review" disabled>전체 동작</button>
+        </div>
+        <p id="gecko-help">
+          시선 따라가기를 켜고 캐릭터 위에서 마우스를 움직여 보세요. 혀 조준을
+          켜면 클릭·탭한 방향으로 혀를 내밉니다.
+        </p>
+        <p class="gecko-keyboard">
+          키보드: 캐릭터 영역에 Tab으로 이동한 뒤 방향키로 목표를 옮기고 Enter로
+          혀를 내밀 수 있어요.
+        </p>
+      </section>
+      <div id="legacy-controls" role="toolbar" aria-label="캐릭터 동작 시험">
         <button data-motion="rest" aria-pressed="true">정지</button
         ><button data-motion="idle" aria-pressed="false" disabled>호흡</button
         ><button data-motion="head" aria-pressed="false" disabled>머리</button
@@ -161,8 +203,9 @@
       <p id="model-status" role="status">
         실제 모델을 불러오고 있습니다. 자료 저장·AI 사용은 없습니다.
       </p>
+      <button id="gecko-retry" hidden>다시 불러오기</button>
       <small
-        >동작용 표면을 보완하는 작업본입니다. 시험 버튼은 실제 파일 저장이나 AI
+        >캐릭터 동작을 확인하는 시안입니다. 시험 버튼은 실제 파일 저장이나 AI
         분석을 실행하지 않습니다. 동작 줄이기 설정에서는 정지 자세로
         확인합니다.</small
       >

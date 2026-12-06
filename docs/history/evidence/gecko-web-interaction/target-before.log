@@ -1,0 +1,9 @@
+file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/scripts/mascot/gecko/verify_web_review.mjs:14
+const check=(v,message)=>{if(!v)throw Error(message)};
+                                      ^
+
+Error: A flying tongue target marker moved
+    at check (file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/scripts/mascot/gecko/verify_web_review.mjs:14:39)
+    at file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/scripts/mascot/gecko/verify_web_review.mjs:64:2
+
+Node.js v26.8.2

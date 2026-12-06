@@ -1,0 +1,136 @@
+[hidden] {
+  display: none !important;
+}
+html[data-asset='gecko'] {
+  --gecko-bg: #f4f7f7;
+  --gecko-surface: #fff;
+  --gecko-text: #222b35;
+  --gecko-muted: #637080;
+  --gecko-accent: #167e6c;
+  --gecko-border: color-mix(in srgb, var(--gecko-text) 15%, transparent);
+  color: var(--gecko-text);
+  background: var(--gecko-bg);
+}
+html[data-asset='gecko'] body {
+  height: auto;
+  min-height: 100dvh;
+  padding: 0 12px 20px;
+}
+html[data-asset='gecko'] header {
+  width: min(100%, 1100px);
+  margin: 0 auto;
+  padding: 12px 0;
+}
+html[data-asset='gecko'] header strong {
+  font-size: 16px;
+}
+html[data-asset='gecko'] nav {
+  min-width: 0;
+}
+html[data-asset='gecko'] nav a {
+  font-size: 14px;
+  padding: 0 8px;
+}
+html[data-asset='gecko'] main {
+  position: relative;
+  flex: none;
+  width: min(100%, 1100px);
+  height: clamp(300px, 56dvh, 620px);
+  margin: 0 auto;
+  background: var(--gecko-surface);
+  border: 1px solid var(--gecko-border);
+  border-radius: 20px;
+  overflow: hidden;
+}
+html[data-asset='gecko'] main:focus-visible {
+  outline: 3px solid var(--gecko-accent);
+  outline-offset: 3px;
+}
+html[data-asset='gecko'] canvas {
+  width: 100%;
+  height: 100%;
+  touch-action: pan-y;
+}
+html[data-asset='gecko'] footer {
+  width: min(100%, 1100px);
+  padding: 16px 0 0;
+}
+.gecko-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+html[data-asset='gecko'] button {
+  min-height: 44px;
+  min-width: 44px;
+  font-size: 16px;
+  background: var(--gecko-surface);
+  border-color: var(--gecko-border);
+}
+html[data-asset='gecko'] button[aria-pressed='true'] {
+  color: var(--gecko-accent);
+  border-color: var(--gecko-accent);
+  background: color-mix(in srgb, var(--gecko-accent) 8%, var(--gecko-surface));
+}
+html[data-asset='gecko'] button:hover:not(:disabled) {
+  border-color: var(--gecko-accent);
+}
+html[data-asset='gecko'] button:active:not(:disabled) {
+  background: var(--gecko-bg);
+}
+html[data-asset='gecko'] p {
+  font-size: 16px;
+  line-height: 1.65;
+  max-width: 80ch;
+}
+html[data-asset='gecko'] small,
+.gecko-keyboard {
+  color: var(--gecko-muted);
+  line-height: 1.65;
+}
+#gecko-placeholder {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  padding: 24px;
+  text-align: center;
+}
+#gecko-placeholder img {
+  width: 100%;
+  max-height: 100%;
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  object-fit: contain;
+  opacity: 0.55;
+}
+#gecko-placeholder p {
+  z-index: 1;
+  background: var(--gecko-surface);
+  padding: 8px 16px;
+  border-radius: 10px;
+}
+#gecko-target {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  border: 2px solid var(--gecko-accent);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+@media (max-width: 767px) {
+  html[data-asset='gecko'] nav a {
+    padding: 0 6px;
+  }
+  .gecko-keyboard {
+    font-size: 14px !important;
+  }
+}
+@media (max-height: 480px) and (orientation: landscape) {
+  html[data-asset='gecko'] main {
+    height: 330px;
+  }
+}

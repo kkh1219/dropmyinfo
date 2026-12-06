@@ -3835,6 +3835,126 @@
       "bytes": 175,
       "sha256": "52f4d4f5c151a123f850fbe7a98c7d68d371d196156c56e61798dee9e0f6f147",
       "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-web-interaction/aim-bottom-left.png",
+      "bytes": 122099,
+      "sha256": "bd864ebd58a7f0ccc4073f96b6091fc51ab3d25c6a562acfd7b332f15028e9c7",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-web-interaction/aim-bottom-right.png",
+      "bytes": 122050,
+      "sha256": "9599bee50b80d07db808bdcb759d4e846a37377bfd754c1b2ee64c024d4b92e4",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-web-interaction/aim-top-left.png",
+      "bytes": 121329,
+      "sha256": "3b1ba4601af77d9690ec8fae7e2bd81e2c64a9df77078dba877c0cb5d3328ec3",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-web-interaction/aim-top-right.png",
+      "bytes": 120356,
+      "sha256": "5432c63e1ec5ff8a626d7b0dffea6682f0129e09af97e3baba3c77f514dec91f",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-web-interaction/aimed-tongue.png",
+      "bytes": 122510,
+      "sha256": "616ffb13991d35c7d8f37a589b6276e80410dae6b2c7e6c4fd7f1d664322c0e3",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-web-interaction/browser-validation.json",
+      "bytes": 38931,
+      "sha256": "dd848bb6d2520dad6bf369a546d0b9d2c85171d57157743e99a9df7e5d973d3e",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-web-interaction/browser.log",
+      "bytes": 48,
+      "sha256": "6e68ddbf42b00336900f9c2b884b875b48a8650b39220ac61c83f702eb535296",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-web-interaction/gaze-left.png",
+      "bytes": 119521,
+      "sha256": "7b6b43e6d8ef616a8965bff3a20025bcbaf4e94917582244254e63a431057505",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-web-interaction/legacy-validation.json",
+      "bytes": 4421,
+      "sha256": "0161387bc7eb7da75e65cfdb68698a7df5c16b235a3d021387a95929ea6013a5",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-web-interaction/legacy.log",
+      "bytes": 26,
+      "sha256": "88a2d15a9d11609dc55e50c3e0ed638c8cbb39382251b744433ef92f95461699",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-web-interaction/lifecycle-validation.json",
+      "bytes": 6547,
+      "sha256": "31de97509df21c547fc29cf0180fb95c90d98e46e43da060c51081dc2ac9afca",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-web-interaction/lifecycle.log",
+      "bytes": 13,
+      "sha256": "39fcfd99a62178c18f894c47433dd515c1d6da9e0ad246ffb93994c447458eab",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-web-interaction/unit-before.log",
+      "bytes": 1351,
+      "sha256": "d3edd069247d5ef18b846e0e6a67b28577dd4490c1726c75427c26c4298f90d0",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-web-interaction/verification.json",
+      "bytes": 1603,
+      "sha256": "c6b8ae02f1389addb1732288d00abafa17acdefbfe643684525a6e47dfec08d5",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-web-interaction/viewer-1440.png",
+      "bytes": 138695,
+      "sha256": "d6eada2947faa846e4e41783a9b30e48de99d0580fe914e3d76ce62df069020f",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-web-interaction/viewer-390.png",
+      "bytes": 120161,
+      "sha256": "f9faf3067ffc19c7da39913c5a097bcc6843af3e54f0e5c0492e3ed976c01cb4",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-web-interaction/behavior.log",
+      "bytes": 46,
+      "sha256": "a65c97f92e30a57635827e23750ce8cd912ca796ee3fb0fc05e710017e4fc916",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-web-interaction/behavior-validation.json",
+      "bytes": 14169,
+      "sha256": "f809ddf8159fdde965158f326f429accf437d5b3079d15863326d8de4a866bf8",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-web-interaction/behavior-repeat.log",
+      "bytes": 46,
+      "sha256": "a65c97f92e30a57635827e23750ce8cd912ca796ee3fb0fc05e710017e4fc916",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-web-interaction/target-before.log",
+      "bytes": 510,
+      "sha256": "856f479376ede53986f19763e82b5f03e647ff377564f4393154e1a08a44126c",
+      "archived": true
     }
   ]
 }

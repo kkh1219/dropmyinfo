@@ -50,3 +50,7 @@
 work/mascot-articulated.blend와 export/mascot-articulated.glb는 22개 관절을 가진 별도 작업본이다. 입·혀·눈·팔·꼬리 회전의 시험 액션/브라우저 제어를 추가했다. 얼굴·발·꼬리는 기존 형상을 사용하고, 붙었던 팔과 가슴 접촉 면은 새로 만들었다. 이 면을 원본과 완전히 같은 표면이라고 설명하지 않는다. 접합선의 시각적 다듬기와 운영의 저장/분석 이벤트 연결은 남아 있다.
 
 /review/mascot-model.html?asset=articulated에서 확인한다. 실제 저장·AI 분석이 없는 격리된 작업본이며, 기본 작업본은 위의 mascot-rig 파일로 계속 보존한다. 상세 범위: docs/features/mascot-articulation.md.
+
+## 최신 모델의 웹 조작 확인
+
+로컬 review 서버의 `/review/mascot-model.html?asset=gecko`가 22번 GLB를 읽는다. 처음 정지 상태에서 시선 따라가기·혀 조준·꼬리 반복을 선택한다. 마우스/터치/방향키·Enter와 동작 줄이기를 지원하며 기존 모델/운영 홈과 분리한다. 자세한 검증은 [웹 조작 기록](../../docs/reviews/2026-12-06/gecko-web-interaction.md)이다.

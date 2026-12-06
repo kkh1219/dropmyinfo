@@ -1,5 +1,11 @@
 # dropmyinfo 개발 인계 — 2026-12-05
 
+## 최신 캐릭터 — 웹 검토 연결과 마우스 시선·혀 조준
+
+2026-12-06 사용자가 다음 작업과 그 다음 작업까지 연속 진행을 지시했다. 기존 /review/mascot-model.html?asset=gecko에 22번 GLB를 연결하고 마우스 시선·목표 방향의 단발 혀·꼬리 동시 재생을 구현했다. 터치/방향키/Enter/Escape, 정지·보기·팔·전체 점검, 로딩/빈/오류/재시도·동작 줄이기를 지원한다. 이전 코드는 내용 그대로 legacy-model.ts에 보존했다. 처음에는 정지다. 최신 45+이전 35=80개 반응형 조합, 기타 동작 11건, 프런트엔드 92개 시험·운영 빌드·review 타입·형식을 통과했다. 실기기/GPU 성능은 별도다.
+
+근거: docs/features/gecko-web-interaction.md, docs/reviews/2026-12-06/gecko-web-interaction.md, docs/history/evidence/gecko-web-interaction/. 로컬 확인 서버는 127.0.0.1:8767이며 꺼져 있으면 frontend에서 npm run dev -- --port 8767 --strictPort를 실행한다. 운영 홈/메뉴·screenRegistry·서버/DB·AI·외부 호스팅·배포는 바꾸지 않았다. 다음은 웹 미관 확인 후 실제 홈과 저장/처리 상태 연결이다. 아래 22번 웹 연결 대기는 이전 상태다.
+
 ## 최신 캐릭터 — 22번 웹 경량화·내보내기
 
 2026-12-06 사용자가 21번 꼬리를 현재 기준으로 승인하고 다음 단계를 지시했다. `assets/mascot/checkpoints/gecko-22-web-ready.blend`, `assets/mascot/export/gecko-22-web.glb`를 저장했다. 삼각형은 245,449→121,135개, 웹 파일 약 13.8MB, 뼈 39개, 최대 4개 연결, 텍스처 2048px 이하, 8개 동작 클립이다. 혀의 상대 모프를 Basis 기준으로 정리하고 드라이버/뼈를 60Hz로 담았다. 꼬리 원형 반복은 전역 떠오르기와 분리했으며 축 비틀기·별도 표면은 없다. 원본 표면 비교와 Three.js 170의 실제 로더/믹서 비교, 고정 뿌리·반복 연결·입/혀 동시 재생 등 총 31개 조건을 통과했다. 원본/GLB를 같은 카메라로 비교했고 재수입 GLB 영상도 보관한다.
