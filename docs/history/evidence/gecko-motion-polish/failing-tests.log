@@ -1,0 +1,65 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run --run src/features/mascot/gecko-rig.test.ts
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/features/mascot/gecko-rig.test.ts (9 tests | 3 failed) 10ms
+   ✓ 재생 중 유지 구간의 머리·눈 포즈를 매 프레임 초기화하지 않는다 3ms
+   ✓ 동작 줄이기의 정지 포즈는 다시 그려도 유지되고 정지하면 복귀한다 1ms
+   ✓ 시선에서 포즈로 전환할 때 시선 회전을 원래 자세로 저장하지 않는다 1ms
+   ✓ 꼬리 반복은 1초 동안 원래 클립의 1.5초 구간을 진행한다 0ms
+   ✓ 멈춘 대표 포즈가 일반 모드로 돌아와도 불필요한 연속 재생을 요구하지 않는다 0ms
+   ✓ 갸웃은 시선에 더해지고 혀·감소 모션에서는 사라지며 누적되지 않는다 1ms
+   × 마우스를 보다가 인사해도 머리와 눈이 첫 프레임에 튀지 않는다 2ms
+     → expected 0.5272807085777649 to be less than 0.0001
+   × 상태 변경의 정지·꼬리 재시작 사이에도 시선이 이어지고 즉시 정지는 바로 복귀한다 1ms
+     → expected 0.5225371451537337 to be less than 0.0001
+   × 인사 종료에서 마우스 시선으로 복귀할 때도 첫 프레임이 연속이다 1ms
+     → expected 0.5226127359524513 to be less than 0.02
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 3 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/mascot/gecko-rig.test.ts > 마우스를 보다가 인사해도 머리와 눈이 첫 프레임에 튀지 않는다
+AssertionError: expected 0.5272807085777649 to be less than 0.0001
+ ❯ src/features/mascot/gecko-rig.test.ts:154:60
+    152|   rig.play('Wave_Left');
+    153|   ['mixamorigHead', 'EyeL', 'EyeR'].forEach((name, i) => {
+    154|     expect(bones.get(name)!.quaternion.angleTo(before[i])).toBeLessTha…
+       |                                                            ^
+    155|   });
+    156|   rig.update(1 / 60);
+ ❯ src/features/mascot/gecko-rig.test.ts:153:37
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/3]⎯
+
+ FAIL  src/features/mascot/gecko-rig.test.ts > 상태 변경의 정지·꼬리 재시작 사이에도 시선이 이어지고 즉시 정지는 바로 복귀한다
+AssertionError: expected 0.5225371451537337 to be less than 0.0001
+ ❯ src/features/mascot/gecko-rig.test.ts:173:66
+    171|   rig.setTarget({ x: -1, y: 0.4 });
+    172|   rig.update(0);
+    173|   expect(bones.get('mixamorigHead')!.quaternion.angleTo(before)).toBeL…
+       |                                                                  ^
+    174|   rig.update(1 / 60);
+    175|   expect(bones.get('mixamorigHead')!.quaternion.angleTo(before)).toBeL…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/3]⎯
+
+ FAIL  src/features/mascot/gecko-rig.test.ts > 인사 종료에서 마우스 시선으로 복귀할 때도 첫 프레임이 연속이다
+AssertionError: expected 0.5226127359524513 to be less than 0.02
+ ❯ src/features/mascot/gecko-rig.test.ts:189:66
+    187|   rig.update(0.02);
+    188|   expect(rig.activeClip).toBeNull();
+    189|   expect(bones.get('mixamorigHead')!.quaternion.angleTo(before)).toBeL…
+       |                                                                  ^
+    190|   rig.update(0.3);
+    191|   expect(bones.get('mixamorigHead')!.quaternion.angleTo(before)).toBeG…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/3]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  3 failed | 6 passed (9)
+   Start at  03:33:30
+   Duration  223ms (transform 37ms, setup 0ms, collect 53ms, tests 10ms, environment 0ms, prepare 41ms)

@@ -1,0 +1,40 @@
+{
+  "rows": [
+    {
+      "kind": "gaze-to-clip",
+      "clip": "Wave_Left",
+      "entryJumpRad": 2.9802322387695312e-8,
+      "maxStepRad": 0.055662872389940325
+    },
+    {
+      "kind": "gaze-to-clip",
+      "clip": "Wave_Right",
+      "entryJumpRad": 2.9802322387695312e-8,
+      "maxStepRad": 0.0355403485472143
+    },
+    {
+      "kind": "gaze-to-clip",
+      "clip": "Body_Combined",
+      "entryJumpRad": 2.9802322387695312e-8,
+      "maxStepRad": 0.03712985356570241
+    },
+    {
+      "kind": "mood-stop-tail-restart",
+      "firstFrameAngleRad": 7.300048299977715e-8
+    },
+    {
+      "kind": "clip-to-gaze",
+      "firstFrameAngleRad": 0.007708960759247859
+    },
+    {
+      "kind": "interrupted-handoff-and-cached-redraw",
+      "redrawAngleRad": 2.9802322387695312e-8
+    },
+    {
+      "kind": "reduced-motion-immediate",
+      "running": false
+    }
+  ],
+  "errors": [],
+  "requests": []
+}

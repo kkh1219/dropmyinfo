@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import type { GLTF } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { aimBlend, gazePose, smoothTowards, type Target } from './gecko-motion';
 import { GeckoIdleArms } from './gecko-idle-pose';
+import { GeckoFaceHandoff } from './gecko-face-handoff';
 import { AmbientClock, GeckoAmbientLife } from './gecko-ambient';
 import { ExpressionMotion } from './gecko-expression';
 import type { HomeMood } from './home-feedback';
@@ -14,6 +15,7 @@ export class GeckoRig {
   readonly clips: Map<string, THREE.AnimationClip>;
   private rests = new Map<THREE.Bone, THREE.Quaternion>();
   private idle: GeckoIdleArms;
+  private faceHandoff: GeckoFaceHandoff;
   private ambient?: GeckoAmbientLife;
   private ambientClock = new AmbientClock();
   private ambientEnabled = false;
@@ -58,6 +60,7 @@ export class GeckoRig {
     )
       throw new Error('승인한 최신 모델의 관절과 동작이 없습니다.');
     this.idle = new GeckoIdleArms(root, this.bones);
+    this.faceHandoff = new GeckoFaceHandoff(this.bones);
     this.idle.update(0, false, false);
     root.updateMatrixWorld(true);
     this.mixer.addEventListener('finished', (event) => {
@@ -67,12 +70,14 @@ export class GeckoRig {
         this.mouth = undefined;
       }
       if (event.action === this.gesture) {
+        this.faceHandoff.begin();
         this.gesture.stop();
         this.gesture = undefined;
       }
     });
   }
   private action(name: string) {
+    this.faceHandoff.restore();
     this.ambient?.restore();
     this.idle.restore();
     const clip = this.clips.get(name);
@@ -112,6 +117,8 @@ export class GeckoRig {
     if (suppress) this.expression.update(0, false);
   }
   stop(immediate = false) {
+    this.faceHandoff.begin();
+    this.faceHandoff.restore();
     this.curiousRoll = 0;
     this.ambient?.restore();
     this.idle.restore();
@@ -119,11 +126,16 @@ export class GeckoRig {
     this.tail = this.gesture = this.mouth = undefined;
     this.releaseTail = 0;
     this.tailOn = this.shooting = this.gaze = false;
-    this.look = this.target = { x: 0, y: 0 };
-    this.headLook = this.headTarget = { x: 0, y: 0 };
+    this.target = { x: 0, y: 0 };
+    this.headTarget = { x: 0, y: 0 };
+    if (immediate || this.reduced) {
+      this.look = { x: 0, y: 0 };
+      this.headLook = { x: 0, y: 0 };
+    }
     for (const [b, q] of this.rests) b.quaternion.copy(q);
     this.idle.capture();
     this.idle.update(0, false, this.reduced || immediate);
+    this.faceHandoff.update(0, this.reduced || immediate);
     this.root.updateMatrixWorld(true);
   }
   setTail(enabled: boolean) {
@@ -153,8 +165,11 @@ export class GeckoRig {
     this.mixer.update(0);
     this.idle.capture();
     this.idle.update(0, true, this.reduced);
+    this.faceHandoff.update(0, this.reduced);
   }
   play(name: string) {
+    this.faceHandoff.begin();
+    this.faceHandoff.restore();
     this.idle.restore();
     this.gesture?.stop();
     this.mouth?.stop();
@@ -183,9 +198,12 @@ export class GeckoRig {
     this.mixer.update(0);
     this.idle.capture();
     this.idle.update(0, true, this.reduced);
+    this.faceHandoff.update(0, this.reduced);
   }
   shoot(target = this.target, headTarget = target) {
     if (this.shooting) return false;
+    if (this.gesture) this.faceHandoff.begin();
+    this.faceHandoff.restore();
     this.idle.restore();
     this.gesture?.stop();
     this.gesture = undefined;
@@ -244,6 +262,7 @@ export class GeckoRig {
     b.updateWorldMatrix(false, true);
   }
   update(delta: number) {
+    this.faceHandoff.restore();
     this.ambient?.restore();
     this.idle.restore();
     // Three's mixer skips writing unchanged cached values. While a clip owns
@@ -324,6 +343,7 @@ export class GeckoRig {
       this.ambientClock.blink,
       face,
     );
+    this.faceHandoff.update(delta, this.reduced);
     this.root.updateMatrixWorld(true);
   }
   get ambientActive() {
@@ -352,6 +372,7 @@ export class GeckoRig {
     return (
       !this.reduced &&
       (this.shooting ||
+        this.faceHandoff.running ||
         this.idle.running ||
         (!!this.gesture && !this.gesture.paused) ||
         (this.tailOn && !!this.tail && !this.tail.paused) ||
@@ -421,7 +442,7 @@ export class GeckoRig {
   }
   dispose() {
     this.setAmbient(false);
-    this.stop();
+    this.stop(true);
     this.ambient?.dispose();
     this.mixer.uncacheRoot(this.root);
   }

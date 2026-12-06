@@ -1,5 +1,9 @@
 # dropmyinfo 개발 인계 — 2026-12-05
 
+## 최신 작업 — 시선과 인사 전환 마무리
+
+2026-12-07. 실제 홈 다음 동작 점검에서 머리·눈이 약30도씩 정면으로 튀는 진입/상태 변경/종료를 실패3개로 재현하고0.28초 표시용 보간으로 수정했다. 믹서 계산값을 따로 복원해 원본 유지 포즈/감소 모션을 보존한다. 프런트150개·브라우저259건·320~1920/가로 정상·빈·로딩·오류·긴 내용·원본8클립·인사/걷기/혀 전환·빌드/타입/형식/Docker 검증 통과. 로컬 자료 백업과 현재 웹11파일이 일치하는 복구 이미지 검증 후 운영 웹만 교체했다. 자료3/원본3/메모 지문·AI 차단/요청0·GLB는 동일하고 API/DB/worker는 유지했다. 복구는 .runtime/gecko-motion-polish-20261207/ 및 dropmyinfo-web:before-motion-polish-20261207. 근거는 docs/features/gecko-motion-polish.md, docs/reviews/2026-12-07/gecko-motion-polish.md, docs/history/evidence/gecko-motion-polish/. 실제 휴대폰 GPU/미관 확인과 사계절 테마는 후속이다.
+
 ## 최신 작업 — 실제 운영 홈에 캐릭터 연결
 
 2026-12-07. 사용자가 로컬 백업 후 운영 반영을 승인했다. 인증+서버 HOME_MASCOT_ENABLED 허용 때만 캐릭터를 지연 로딩하고 실제 저장 응답/처리 상태에 연결했다. 초기/재접속 스냅샷·커서/동일 상태 중복 제거·취소/재시도 이벤트·세션/홈 재진입 정리와 늦은 빈 상태의 환영 인사 중단을 수정했다. CSP는 유지하며 텍스처 로더를 바꿨고 선택 코드 오류도 입력/검색을 무너뜨리지 않는다. 28파일147개 프런트 시험·격리 DB68개·브라우저448건·타입/형식/프런트/Docker 빌드 통과. 자료3개 전체 백업 검증 후 API/web만 교체해 https://192.168.10.90:8443/ 에 활성화했다. 원본3파일/메모 지문·AI 비용 미검증 차단·당일 요청0이 유지되고 원본 모델/8클립/DB 스키마는 보존됐다. 기본 설치 플래그는0, 이 맥북의 로컬 .env만1이다. 백업/이전 이미지/환경은 .runtime/gecko-live-rollback/에 있으며 Git에는 내용 없는 검증 메타데이터만 보관한다. 근거: docs/features/gecko-production-home.md, docs/reviews/2026-12-07/gecko-production-home.md, docs/history/evidence/gecko-production/. 실제 휴대폰/GPU와 사용자 미관 확인, 계절 테마는 후속이다. 아래 운영 연결 대기는 과거 기록이다.

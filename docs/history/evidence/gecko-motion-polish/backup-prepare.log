@@ -1,0 +1,50 @@
+ dropmyinfo-web-1 Copying dropmyinfo-web-1:/srv to .runtime/gecko-motion-polish-20261207/srv
+ dropmyinfo-web-1 Copied dropmyinfo-web-1:/srv to .runtime/gecko-motion-polish-20261207/srv
+ dropmyinfo-web-1 Copying dropmyinfo-web-1:/etc/caddy/Caddyfile to .runtime/gecko-motion-polish-20261207/Caddyfile
+ dropmyinfo-web-1 Copied dropmyinfo-web-1:/etc/caddy/Caddyfile to .runtime/gecko-motion-polish-20261207/Caddyfile
+ dropmyinfo-web-1 Copying dropmyinfo-web-1:/usr/local/bin/start-web to .runtime/gecko-motion-polish-20261207/start-web
+ dropmyinfo-web-1 Copied dropmyinfo-web-1:/usr/local/bin/start-web to .runtime/gecko-motion-polish-20261207/start-web
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.rollback
+#1 transferring dockerfile: 368B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/caddy:2-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/5] FROM docker.io/library/caddy:2-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+#4 resolve docker.io/library/caddy:2-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0 done
+#4 DONE 0.0s
+
+#5 [2/5] RUN mkdir -p /srv /config/caddy /data/caddy && chown -R 1000:1000 /srv /config /data
+#5 CACHED
+
+#6 [internal] load build context
+#6 transferring context: 14.85MB 0.1s done
+#6 DONE 0.1s
+
+#7 [3/5] COPY srv /srv
+#7 DONE 0.0s
+
+#8 [4/5] COPY Caddyfile /etc/caddy/Caddyfile
+#8 DONE 0.0s
+
+#9 [5/5] COPY start-web /usr/local/bin/start-web
+#9 DONE 0.0s
+
+#10 exporting to image
+#10 exporting layers
+#10 exporting layers 0.3s done
+#10 exporting manifest sha256:21764e1e261268642505a69a152b6618eac813866ce62d4fd788617adf494665 done
+#10 exporting config sha256:8c392a4e3fc6e6f512fca140eda0779a83abf51270d0f3e67119a46ff4088a8e done
+#10 exporting attestation manifest sha256:7d07d25c0f168a35a3fd40011be1fd2e4cd4b4618298837dca2bca6428e863db done
+#10 exporting manifest list sha256:13b9690513ce15aff1b0462023bdeb2a0752bbf0d67e272ffeba6a5e460c87dc done
+#10 naming to docker.io/library/dropmyinfo-web:before-motion-polish-20261207 done
+#10 unpacking to docker.io/library/dropmyinfo-web:before-motion-polish-20261207 0.0s done
+#10 DONE 0.3s
+Current web image preserved; local backup requested: a0a69032-ba27-491d-8328-cb581d01c19c

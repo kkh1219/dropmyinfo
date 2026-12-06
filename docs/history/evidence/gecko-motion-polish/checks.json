@@ -1,0 +1,17 @@
+{
+  "browser_total": 259,
+  "browser_groups": {
+    "production-validation.json": 59,
+    "idle-validation.json": 11,
+    "pose-validation.json": 16,
+    "lifecycle-validation.json": 6,
+    "gaze-validation.json": 61,
+    "capture-validation.json": 31,
+    "expression-validation.json": 28,
+    "walking-validation.json": 19,
+    "social-validation.json": 17,
+    "social-transitions.json": 4,
+    "face-handoff.json": 7
+  },
+  "frontend_tests": 150
+}

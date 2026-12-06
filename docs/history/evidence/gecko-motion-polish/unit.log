@@ -1,0 +1,13 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run --reporter=dot
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+······················································································································································
+
+ Test Files  28 passed (28)
+      Tests  150 passed (150)
+   Start at  03:35:09
+   Duration  1.79s (transform 934ms, setup 0ms, collect 4.61s, tests 3.36s, environment 4.73s, prepare 1.14s)

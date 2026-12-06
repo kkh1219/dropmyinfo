@@ -142,3 +142,67 @@ it('갸웃은 시선에 더해지고 혀·감소 모션에서는 사라지며 �
     bones.get('mixamorigHead')!.quaternion.angleTo(new THREE.Quaternion()),
   ).toBeLessThan(0.001);
 });
+
+it('마우스를 보다가 인사해도 머리와 눈이 첫 프레임에 튀지 않는다', () => {
+  const { rig, bones } = fixture();
+  rig.gaze = true;
+  rig.setTarget({ x: 1, y: 0.6 });
+  rig.update(1);
+  const before = ['mixamorigHead', 'EyeL', 'EyeR'].map((name) =>
+    bones.get(name)!.quaternion.clone(),
+  );
+  rig.play('Wave_Left');
+  ['mixamorigHead', 'EyeL', 'EyeR'].forEach((name, i) => {
+    expect(bones.get(name)!.quaternion.angleTo(before[i])).toBeLessThan(0.0001);
+  });
+  rig.update(1 / 60);
+  expect(
+    bones.get('mixamorigHead')!.quaternion.angleTo(before[0]),
+  ).toBeLessThan(0.015);
+  rig.update(0.3);
+  expect(
+    bones.get('mixamorigHead')!.quaternion.angleTo(new THREE.Quaternion()),
+  ).toBeLessThan(0.0001);
+});
+
+it('상태 변경의 정지·꼬리 재시작 사이에도 시선이 이어지고 즉시 정지는 바로 복귀한다', () => {
+  const { rig, bones } = fixture();
+  rig.gaze = true;
+  rig.setTarget({ x: -1, y: 0.4 });
+  rig.update(1);
+  const before = bones.get('mixamorigHead')!.quaternion.clone();
+  rig.stop();
+  rig.setTail(true);
+  rig.gaze = true;
+  rig.setTarget({ x: -1, y: 0.4 });
+  rig.update(0);
+  expect(bones.get('mixamorigHead')!.quaternion.angleTo(before)).toBeLessThan(
+    0.0001,
+  );
+  rig.update(1 / 60);
+  expect(bones.get('mixamorigHead')!.quaternion.angleTo(before)).toBeLessThan(
+    0.015,
+  );
+  rig.stop(true);
+  expect(
+    bones.get('mixamorigHead')!.quaternion.angleTo(new THREE.Quaternion()),
+  ).toBeLessThan(0.0001);
+});
+
+it('인사 종료에서 마우스 시선으로 복귀할 때도 첫 프레임이 연속이다', () => {
+  const { rig, bones } = fixture();
+  rig.gaze = true;
+  rig.setTarget({ x: 1, y: -0.4 });
+  rig.play('Wave_Left');
+  rig.update(0.99);
+  const before = bones.get('mixamorigHead')!.quaternion.clone();
+  rig.update(0.02);
+  expect(rig.activeClip).toBeNull();
+  expect(bones.get('mixamorigHead')!.quaternion.angleTo(before)).toBeLessThan(
+    0.02,
+  );
+  rig.update(0.3);
+  expect(
+    bones.get('mixamorigHead')!.quaternion.angleTo(before),
+  ).toBeGreaterThan(0.1);
+});

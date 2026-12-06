@@ -1,0 +1,19 @@
+production_home PASS 59 production home checks passed
+
+idle_pose PASS 11 idle pose and animation preservation checks passed
+
+web_poses PASS {"checks":16,"errors":[]}
+
+web_lifecycle PASS {"checks":6}
+
+face_gaze PASS 61 face-relative gaze checks passed
+
+capture_tongue PASS 31 capture tongue checks passed
+
+expressions PASS 28 expression checks passed
+
+walking PASS 19 walking checks passed
+
+social PASS 17 social checks passed
+
+social_transitions PASS 4 combined transition checks passed

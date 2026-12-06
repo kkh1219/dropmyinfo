@@ -1,0 +1,14 @@
+{
+  "frontend_build": "passed",
+  "typescript_production": "passed",
+  "typescript_review": "passed",
+  "prettier": "passed",
+  "production_docker_web_build": "passed",
+  "frontend_tests": 150,
+  "failing_before_fix": 3,
+  "backend_code_changed": false,
+  "backend_tests_rerun": false,
+  "ui_layout_changed": false,
+  "responsive_test": "production_home: 9 sizes × 5 states, plus dark 390/1440, walking and social regressions",
+  "platform": "macOS headless Chrome SwiftShader; physical mobile GPU unmeasured"
+}
