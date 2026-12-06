@@ -43,6 +43,7 @@ export function createHomeViewer(
     visible = false,
     paused = false,
     raf = 0,
+    idleTimer = 0,
     last = 0,
     rig: GeckoRig | undefined,
     screenGaze: GeckoScreenGaze | undefined,
@@ -93,6 +94,9 @@ export function createHomeViewer(
     host.dataset.gazeLookX = String(look?.x ?? 0);
     host.dataset.gazeLookY = String(look?.y ?? 0);
     host.dataset.gazeHeadLookX = String(rig?.currentHeadLook.x ?? 0);
+    host.dataset.ambientBreath = String(rig?.ambientState.breath ?? 0);
+    host.dataset.ambientBlink = String(rig?.ambientState.blink ?? 0);
+    host.dataset.ambientLids = String(rig?.ambientState.lids ?? 0);
     renderer.render(scene, camera);
     capture?.after();
     host.dataset.activeClip =
@@ -111,15 +115,22 @@ export function createHomeViewer(
       !reduced.matches
     )
       raf = requestAnimationFrame(frame);
+    else if (rig?.ambientActive && !paused && !reduced.matches)
+      idleTimer = window.setTimeout(() => {
+        idleTimer = 0;
+        raf = requestAnimationFrame(frame);
+      }, 1000 / 24);
   };
   const wake = () => {
+    clearTimeout(idleTimer);
+    idleTimer = 0;
     if (!raf && !disposed && !broken && visible && !document.hidden) {
-      last = 0;
       raf = requestAnimationFrame(frame);
     }
   };
   const apply = (celebrate = false) => {
     if (!rig) return;
+    rig.setAmbient(!paused && !reduced.matches);
     if (paused || reduced.matches) capture?.cancel();
     if (capture?.active) {
       wake();
@@ -153,6 +164,8 @@ export function createHomeViewer(
       capture?.cancel();
       screenGaze?.clear();
       cancelAnimationFrame(raf);
+      clearTimeout(idleTimer);
+      idleTimer = 0;
       raf = 0;
       last = 0;
     } else wake();
@@ -160,6 +173,8 @@ export function createHomeViewer(
   visibility.observe(host);
   const pageVisibility = () => {
     cancelAnimationFrame(raf);
+    clearTimeout(idleTimer);
+    idleTimer = 0;
     raf = 0;
     last = 0;
     if (document.hidden) screenGaze?.clear();
@@ -184,6 +199,8 @@ export function createHomeViewer(
     event.preventDefault();
     broken = true;
     cancelAnimationFrame(raf);
+    clearTimeout(idleTimer);
+    idleTimer = 0;
     raf = 0;
     onError();
   };
@@ -261,6 +278,8 @@ export function createHomeViewer(
     dispose() {
       disposed = true;
       cancelAnimationFrame(raf);
+      clearTimeout(idleTimer);
+      idleTimer = 0;
       resize.disconnect();
       visibility.disconnect();
       document.removeEventListener('visibilitychange', pageVisibility);

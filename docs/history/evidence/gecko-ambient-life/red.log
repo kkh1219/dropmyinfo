@@ -1,0 +1,58 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run --run src/features/mascot/gecko-ambient.test.ts
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/features/mascot/gecko-ambient.test.ts (3 tests | 3 failed) 3ms
+   × 호흡은 천천히 변하고 동작 중 잦아들며 비활성에서는 원래 값이다 2ms
+     → expected 0 to be greater than 0.3
+   × 몇 초 간격으로 눈이 완전히 닫혔다 열리며 비활성 시간은 밀리지 않는다 0ms
+     → expected 0 to be greater than 0.99
+   × 호흡을 반복해도 원본 관절·발·루트에 누적 변형이 없다 0ms
+     → expected 2 to be greater than 2
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 3 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/mascot/gecko-ambient.test.ts > 호흡은 천천히 변하고 동작 중 잦아들며 비활성에서는 원래 값이다
+AssertionError: expected 0 to be greater than 0.3
+ ❯ src/features/mascot/gecko-ambient.test.ts:8:24
+      6|   const clock = new AmbientClock();
+      7|   for (let i=0;i<60;i++) clock.update(1/60,true);
+      8|   expect(clock.breath).toBeGreaterThan(0.3);
+       |                        ^
+      9|   expect(clock.breath).toBeLessThanOrEqual(1);
+     10|   for(let i=0;i<60;i++)clock.update(1/60,true,true);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/3]⎯
+
+ FAIL  src/features/mascot/gecko-ambient.test.ts > 몇 초 간격으로 눈이 완전히 닫혔다 열리며 비활성 시간은 밀리지 않는다
+AssertionError: expected 0 to be greater than 0.99
+ ❯ src/features/mascot/gecko-ambient.test.ts:19:15
+     17|   const clock = new AmbientClock();let max=0,closed=0,previous=0;
+     18|   for(let i=0;i<720;i++){clock.update(1/60,true);max=Math.max(max,cloc…
+     19|   expect(max).toBeGreaterThan(.99);expect(closed).toBeGreaterThanOrEqu…
+       |               ^
+     20|   clock.update(100,false);clock.update(0,true);expect(clock.blink).toB…
+     21| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/3]⎯
+
+ FAIL  src/features/mascot/gecko-ambient.test.ts > 호흡을 반복해도 원본 관절·발·루트에 누적 변형이 없다
+AssertionError: expected 2 to be greater than 2
+ ❯ src/features/mascot/gecko-ambient.test.ts:27:25
+     25|   const layer=new GeckoAmbientLife(root,new Map([[spine.name,spine]]));
+     26|   for(let i=0;i<100;i++){layer.restore();layer.update(1,0);}
+     27|   expect(spine.scale.z).toBeGreaterThan(rest.z);expect(spine.scale.z).…
+       |                         ^
+     28|   expect(foot.position.length()).toBe(0);expect(root.position.length()…
+     29|   layer.restore();expect(spine.scale.toArray()).toEqual(rest.toArray()…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/3]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  3 failed (3)
+   Start at  21:55:51
+   Duration  163ms (transform 15ms, setup 0ms, collect 25ms, tests 3ms, environment 0ms, prepare 29ms)

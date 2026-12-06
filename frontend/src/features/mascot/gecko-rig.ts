@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import type { GLTF } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { aimBlend, gazePose, smoothTowards, type Target } from './gecko-motion';
 import { GeckoIdleArms } from './gecko-idle-pose';
+import { AmbientClock, GeckoAmbientLife } from './gecko-ambient';
 
 const Y = new THREE.Vector3(0, 1, 0),
   X = new THREE.Vector3(1, 0, 0);
@@ -11,6 +12,9 @@ export class GeckoRig {
   readonly clips: Map<string, THREE.AnimationClip>;
   private rests = new Map<THREE.Bone, THREE.Quaternion>();
   private idle: GeckoIdleArms;
+  private ambient?: GeckoAmbientLife;
+  private ambientClock = new AmbientClock();
+  private ambientEnabled = false;
   private tail?: THREE.AnimationAction;
   private gesture?: THREE.AnimationAction;
   private mouth?: THREE.AnimationAction;
@@ -60,6 +64,7 @@ export class GeckoRig {
     });
   }
   private action(name: string) {
+    this.ambient?.restore();
     this.idle.restore();
     const clip = this.clips.get(name);
     if (!clip) throw new Error('동작을 찾지 못했습니다: ' + name);
@@ -83,7 +88,18 @@ export class GeckoRig {
     this.stop(value);
     this.reduced = value;
   }
+  setAmbient(enabled: boolean) {
+    this.ambientEnabled = enabled;
+    if (enabled && !this.ambient)
+      this.ambient = new GeckoAmbientLife(this.root, this.bones);
+    if (!enabled) {
+      this.ambient?.restore();
+      this.ambientClock.update(0, false);
+      this.ambient?.update(0, 0);
+    }
+  }
   stop(immediate = false) {
+    this.ambient?.restore();
     this.idle.restore();
     this.mixer.stopAllAction();
     this.tail = this.gesture = this.mouth = undefined;
@@ -208,6 +224,7 @@ export class GeckoRig {
     b.updateWorldMatrix(false, true);
   }
   update(delta: number) {
+    this.ambient?.restore();
     this.idle.restore();
     // Three's mixer skips writing unchanged cached values. While a clip owns
     // these bones, clearing them here would erase held or paused keyframes.
@@ -266,7 +283,24 @@ export class GeckoRig {
         );
       }
     }
+    this.ambientClock.update(
+      delta,
+      this.ambientEnabled && !this.reduced,
+      !!(this.gesture || this.mouth),
+    );
+    this.ambient?.update(this.ambientClock.breath, this.ambientClock.blink);
     this.root.updateMatrixWorld(true);
+  }
+  get ambientActive() {
+    return this.ambientEnabled && !this.reduced;
+  }
+  get ambientState() {
+    return {
+      enabled: this.ambientActive,
+      breath: this.ambientClock.breath,
+      blink: this.ambientClock.blink,
+      lids: this.ambient?.lidCount ?? 0,
+    };
   }
   get running() {
     const following =
@@ -311,6 +345,7 @@ export class GeckoRig {
       shooting: this.shooting,
       reduced: this.reduced,
       restingPose: 'hands-gathered',
+      ambient: this.ambientState,
       poseSettling: this.idle.running,
       wrists: Object.fromEntries(
         ['Left', 'Right'].map((side) => [
@@ -346,7 +381,9 @@ export class GeckoRig {
     };
   }
   dispose() {
+    this.setAmbient(false);
     this.stop();
+    this.ambient?.dispose();
     this.mixer.uncacheRoot(this.root);
   }
 }

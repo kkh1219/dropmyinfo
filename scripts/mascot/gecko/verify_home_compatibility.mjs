@@ -21,7 +21,7 @@ try{
  }
  await page.setViewportSize({width:1024,height:768});await page.emulateMedia({reducedMotion:'no-preference'});
  await page.waitForTimeout(300);const frames=await page.locator('.mascot-live-host').getAttribute('data-render-count');await page.waitForTimeout(300);
- check(frames===await page.locator('.mascot-live-host').getAttribute('data-render-count'),'idle renders continuously');results.push({kind:'idle-no-continuous-render'});await page.close();
+ const added=Number(await page.locator('.mascot-live-host').getAttribute('data-render-count'))-Number(frames);check(added>0&&added<=9,'ambient idle frame budget '+added);results.push({kind:'idle-low-frequency-ambient',framesIn300ms:added});await page.close();
  for(const query of ['', '?mascot=1']){
   const p=await browser.newPage();let loads=0;p.on('request',r=>{if(r.url().includes('.glb')&&r.resourceType()==='fetch')loads++});
   await p.goto('http://127.0.0.1:8767/review/home.html'+query+'#/capture');await p.getByRole('textbox',{name:'링크 또는 메모'}).waitFor();
