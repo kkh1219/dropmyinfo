@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-06",
+  "status": "web asset export validated; UI integration and deployment not performed",
+  "source_visual_approval": "21 accepted for next stage; later tail refinements deferred by user",
+  "surface_checks": 6,
+  "three_runtime_checks": 25,
+  "passed": 31,
+  "python_compile_files": 9,
+  "node_syntax_check": true,
+  "source_21_sha256": "4209d42c1ba98f9d366d0f9b97b7981ce9ca1d3e00fccf5a4a0245222b227e91",
+  "glb_sha256": "25a9a05fd4a3f2f8f31926b1cc36e2776b5a7ffabf502e5886a1aa93dc30e0bb",
+  "glb_bytes": 13796536,
+  "triangles": 121135,
+  "RWD_001": {
+    "impact": "No screen, UI content, menu, registration, CSS or existing review page changed",
+    "size_regression": "Not applicable to an unconnected standalone 3D asset",
+    "required_before_UI_completion": "320-1920px, landscape, normal/empty/loading/error/long content, keyboard/touch, reduced motion"
+  },
+  "ai_calls": false,
+  "paid_tools": false,
+  "database_changed": false,
+  "production_deployed": false,
+  "browser_gpu_or_mobile_performance_measured": false,
+  "reimport_videos": {
+    "web-mouth-tongue.mp4": {
+      "frames": 48,
+      "bytes": 53918,
+      "fps": 30
+    },
+    "web-tail-orbit-loop.mp4": {
+      "frames": 91,
+      "bytes": 79128,
+      "fps": 30
+    }
+  }
+}

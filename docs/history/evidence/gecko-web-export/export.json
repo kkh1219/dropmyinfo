@@ -1,0 +1,38 @@
+{
+  "clips": [
+    {
+      "name": "Fullbody_Review",
+      "channels": 119
+    },
+    {
+      "name": "Wave_Left",
+      "channels": 14
+    },
+    {
+      "name": "Wave_Right",
+      "channels": 14
+    },
+    {
+      "name": "Arms_Forward",
+      "channels": 10
+    },
+    {
+      "name": "Body_Combined",
+      "channels": 46
+    },
+    {
+      "name": "Tail_Circular_Sway",
+      "channels": 10
+    },
+    {
+      "name": "Mouth_Tongue",
+      "channels": 5
+    },
+    {
+      "name": "Tail_Orbit_Loop",
+      "channels": 9
+    }
+  ],
+  "bytes": 13796536,
+  "raw_bytes": 13651160
+}

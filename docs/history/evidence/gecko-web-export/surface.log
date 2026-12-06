@@ -1,0 +1,43 @@
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/jonas/blender-dev-deps/build_darwin/deps_arm64/build/usd/src/external_usd/pxr/base/arch/assumptions.cpp
+     Line: 140
+00:00.605  blend            | Read blend: "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/checkpoints/gecko-21-connected-tail-orbit.blend"
+00:00.892  blend            | Read blend: "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/checkpoints/gecko-22-web-ready.blend"
+Surface checked 1
+Surface checked 8.5
+Surface checked 16
+Surface checked 34
+Surface checked 46
+Surface checked 69
+Surface checked 76
+Surface checked 99
+Surface checked 106
+Surface checked 136
+Surface checked 166
+Surface checked 196
+Surface checked 231
+Surface checked 241
+Surface checked 260
+Surface checked 280
+Surface checked 310
+Surface checked 341
+Surface checked 361
+Surface checked 381
+Surface checked 392
+Surface checked 396.4
+Surface checked 398.5
+Surface checked 401
+Surface checked 403
+Surface checked 406
+Surface checked 420
+Surface checked 439
+Surface checked 451
+Surface checked 473.5
+Surface checked 496
+Surface checked 518.5
+Surface checked 541
+{"checks": {"body_surface_under_2mm": true, "eye_surfaces_under_point35mm": true, "interior_surface_under_2mm": true, "tongue_surface_exact": true, "source_preserved": true, "no_detached_tail": true}, "deviation": {"char1": 0.00163322186563164, "Eye.L": 8.751490531722084e-05, "Eye.R": 9.08320871531032e-05, "Mouth.Interior": 0.0001993751066038385, "Tongue": 6.086862924803427e-08}}
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

@@ -1,5 +1,11 @@
 # dropmyinfo 개발 인계 — 2026-12-05
 
+## 최신 캐릭터 — 22번 웹 경량화·내보내기
+
+2026-12-06 사용자가 21번 꼬리를 현재 기준으로 승인하고 다음 단계를 지시했다. `assets/mascot/checkpoints/gecko-22-web-ready.blend`, `assets/mascot/export/gecko-22-web.glb`를 저장했다. 삼각형은 245,449→121,135개, 웹 파일 약 13.8MB, 뼈 39개, 최대 4개 연결, 텍스처 2048px 이하, 8개 동작 클립이다. 혀의 상대 모프를 Basis 기준으로 정리하고 드라이버/뼈를 60Hz로 담았다. 꼬리 원형 반복은 전역 떠오르기와 분리했으며 축 비틀기·별도 표면은 없다. 원본 표면 비교와 Three.js 170의 실제 로더/믹서 비교, 고정 뿌리·반복 연결·입/혀 동시 재생 등 총 31개 조건을 통과했다. 원본/GLB를 같은 카메라로 비교했고 재수입 GLB 영상도 보관한다.
+
+근거: `docs/reviews/2026-12-06/gecko-web-export.md`, `docs/history/evidence/gecko-web-export/`. 재현: `python3 scripts/mascot/gecko/rebuild_web_export.py --video` (Blender, Node/기존 frontend 의존성, `.venv` NumPy/SciPy/Pillow). 원본 21번은 보존한다. 다음 단계는 실제 웹 검토 화면 연결과 마우스 시선/조준·로딩/오류·동작 줄이기 등 RWD-001 검증이다. 브라우저 GPU/휴대폰 실기기 성능은 미측정이며 운영 앱·AI·DB·배포는 변경하지 않았다. 아래 21번 사용자 검토 대기는 과거 상태다.
+
 ## 최신 캐릭터 — 21번, 이어진 꼬리의 원형 흔들기
 
 2026-12-06 사용자가 20번의 갈라진 꼬리 연결과 실제 360도 축 회전을 거절했다. 의도는 헤드뱅잉처럼 뿌리를 고정하고 뒤쪽/끝이 원을 그리는 동작이다. `assets/mascot/checkpoints/gecko-21-connected-tail-orbit.blend`는 승인한 19번의 이어진 표면·UV·가중치·39개 뼈를 그대로 복원해 사용한다. Tail.01/02는 고정, Tail.03/04/05만 최대 약 8.52도 굽히며 끝이 반지름 7.5cm의 원을 그린다. 끝 방향 변화는 최대 약 15.05도이며 Tail.Spin/Tail.Surface를 사용하지 않는다. 29개 조건을 통과했고 팔·눈·입·혀는 보존한다. 기본 스페이스바 재생은 꼬리만 즉시 보는 약 5.7초다.

@@ -1,0 +1,163 @@
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/jonas/blender-dev-deps/build_darwin/deps_arm64/build/usd/src/external_usd/pxr/base/arch/assumptions.cpp
+     Line: 140
+00:00.212  blend            | Read blend: "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/checkpoints/gecko-21-connected-tail-orbit.blend"
+00:01.691  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-web-export/source-neutral.png'
+00:03.034  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-web-export/source-tongue.png'
+00:04.311  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-web-export/source-tail.png'
+00:05.421  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-web-export/source-wave.png'
+Extensions: writing cache failed ([Errno 1] Operation not permitted: '/Users/kimkyunghan/Library/Application Support/Blender/5.3/extensions').
+10:42:39 | INFO: Data are loaded, start creating Blender stuff
+10:42:39 | INFO: Blender create Mesh node Gecko_Surface_Curved_Mouth
+10:42:39 | INFO: Blender create Mesh node Eye.L_SphericalGlobe
+10:42:39 | INFO: Blender create Mesh node Eye.R_SphericalGlobe
+10:42:40 | INFO: Blender create Mesh node Mouth.Interior
+10:42:40 | INFO: Blender create Mesh node Tongue_Whole_Tapered_Surface
+10:42:40 | INFO: glTF import finished in 0.26s
+00:06.790  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-web-export/web-neutral.png'
+00:07.887  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-web-export/web-tongue.png'
+00:08.941  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-web-export/web-tail.png'
+00:09.929  render           | Saved: '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-web-export/web-wave.png'
+00:10.436  render           | Video append frame 1
+00:10.933  render           | Video append frame 2
+00:11.434  render           | Video append frame 3
+00:11.901  render           | Video append frame 4
+00:12.382  render           | Video append frame 5
+00:12.890  render           | Video append frame 6
+00:13.368  render           | Video append frame 7
+00:13.860  render           | Video append frame 8
+00:14.350  render           | Video append frame 9
+00:14.887  render           | Video append frame 10
+00:15.368  render           | Video append frame 11
+00:15.856  render           | Video append frame 12
+00:16.343  render           | Video append frame 13
+00:16.822  render           | Video append frame 14
+00:17.305  render           | Video append frame 15
+00:17.787  render           | Video append frame 16
+00:18.264  render           | Video append frame 17
+00:18.746  render           | Video append frame 18
+00:19.254  render           | Video append frame 19
+00:19.764  render           | Video append frame 20
+00:20.254  render           | Video append frame 21
+00:20.729  render           | Video append frame 22
+00:21.206  render           | Video append frame 23
+00:21.693  render           | Video append frame 24
+00:22.161  render           | Video append frame 25
+00:22.635  render           | Video append frame 26
+00:23.107  render           | Video append frame 27
+00:23.573  render           | Video append frame 28
+00:24.049  render           | Video append frame 29
+00:24.517  render           | Video append frame 30
+00:24.980  render           | Video append frame 31
+00:25.445  render           | Video append frame 32
+00:25.920  render           | Video append frame 33
+00:26.397  render           | Video append frame 34
+00:26.858  render           | Video append frame 35
+00:27.323  render           | Video append frame 36
+00:27.790  render           | Video append frame 37
+00:28.253  render           | Video append frame 38
+00:28.720  render           | Video append frame 39
+00:29.190  render           | Video append frame 40
+00:29.656  render           | Video append frame 41
+00:30.119  render           | Video append frame 42
+00:30.580  render           | Video append frame 43
+00:31.046  render           | Video append frame 44
+00:31.519  render           | Video append frame 45
+00:31.986  render           | Video append frame 46
+00:32.464  render           | Video append frame 47
+00:32.936  render           | Video append frame 48
+00:33.424  render           | Video append frame 1
+00:33.919  render           | Video append frame 2
+00:34.423  render           | Video append frame 3
+00:34.935  render           | Video append frame 4
+00:35.413  render           | Video append frame 5
+00:35.896  render           | Video append frame 6
+00:36.396  render           | Video append frame 7
+00:36.868  render           | Video append frame 8
+00:37.383  render           | Video append frame 9
+00:37.877  render           | Video append frame 10
+00:38.350  render           | Video append frame 11
+00:38.849  render           | Video append frame 12
+00:39.324  render           | Video append frame 13
+00:39.800  render           | Video append frame 14
+00:40.279  render           | Video append frame 15
+00:40.757  render           | Video append frame 16
+00:41.236  render           | Video append frame 17
+00:41.712  render           | Video append frame 18
+00:42.185  render           | Video append frame 19
+00:42.671  render           | Video append frame 20
+00:43.156  render           | Video append frame 21
+00:43.631  render           | Video append frame 22
+00:44.135  render           | Video append frame 23
+00:44.611  render           | Video append frame 24
+00:45.093  render           | Video append frame 25
+00:45.589  render           | Video append frame 26
+00:46.088  render           | Video append frame 27
+00:46.586  render           | Video append frame 28
+00:47.073  render           | Video append frame 29
+00:47.556  render           | Video append frame 30
+00:48.044  render           | Video append frame 31
+00:48.520  render           | Video append frame 32
+00:48.992  render           | Video append frame 33
+00:49.472  render           | Video append frame 34
+00:49.950  render           | Video append frame 35
+00:50.449  render           | Video append frame 36
+00:50.931  render           | Video append frame 37
+00:51.410  render           | Video append frame 38
+00:51.888  render           | Video append frame 39
+00:52.395  render           | Video append frame 40
+00:52.871  render           | Video append frame 41
+00:53.355  render           | Video append frame 42
+00:53.843  render           | Video append frame 43
+00:54.324  render           | Video append frame 44
+00:54.813  render           | Video append frame 45
+00:55.283  render           | Video append frame 46
+00:55.754  render           | Video append frame 47
+00:56.239  render           | Video append frame 48
+00:56.780  render           | Video append frame 49
+00:57.258  render           | Video append frame 50
+00:57.772  render           | Video append frame 51
+00:58.246  render           | Video append frame 52
+00:58.724  render           | Video append frame 53
+00:59.196  render           | Video append frame 54
+00:59.675  render           | Video append frame 55
+01:00.160  render           | Video append frame 56
+01:00.630  render           | Video append frame 57
+01:01.105  render           | Video append frame 58
+01:01.575  render           | Video append frame 59
+01:02.049  render           | Video append frame 60
+01:02.528  render           | Video append frame 61
+01:03.018  render           | Video append frame 62
+01:03.494  render           | Video append frame 63
+01:03.970  render           | Video append frame 64
+01:04.459  render           | Video append frame 65
+01:04.929  render           | Video append frame 66
+01:05.401  render           | Video append frame 67
+01:05.881  render           | Video append frame 68
+01:06.359  render           | Video append frame 69
+01:06.833  render           | Video append frame 70
+01:07.303  render           | Video append frame 71
+01:07.785  render           | Video append frame 72
+01:08.276  render           | Video append frame 73
+01:08.767  render           | Video append frame 74
+01:09.251  render           | Video append frame 75
+01:09.742  render           | Video append frame 76
+01:10.216  render           | Video append frame 77
+01:10.687  render           | Video append frame 78
+01:11.161  render           | Video append frame 79
+01:11.647  render           | Video append frame 80
+01:12.132  render           | Video append frame 81
+01:12.616  render           | Video append frame 82
+01:13.093  render           | Video append frame 83
+01:13.566  render           | Video append frame 84
+01:14.050  render           | Video append frame 85
+01:14.531  render           | Video append frame 86
+01:15.013  render           | Video append frame 87
+01:15.495  render           | Video append frame 88
+01:15.978  render           | Video append frame 89
+01:16.460  render           | Video append frame 90
+01:16.966  render           | Video append frame 91
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

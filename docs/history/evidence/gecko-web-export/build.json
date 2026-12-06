@@ -1,0 +1,120 @@
+{
+  "source": "assets/mascot/checkpoints/gecko-21-connected-tail-orbit.blend",
+  "source_sha256": "4209d42c1ba98f9d366d0f9b97b7981ce9ca1d3e00fccf5a4a0245222b227e91",
+  "checkpoint": "assets/mascot/checkpoints/gecko-22-web-ready.blend",
+  "before": {
+    "char1": {
+      "vertices": 106677,
+      "triangles": 193367,
+      "max_influences": 11
+    },
+    "Eye.L": {
+      "vertices": 8066,
+      "triangles": 16128,
+      "max_influences": 1
+    },
+    "Eye.R": {
+      "vertices": 8066,
+      "triangles": 16128,
+      "max_influences": 1
+    },
+    "Mouth.Interior": {
+      "vertices": 2772,
+      "triangles": 5234,
+      "max_influences": 5
+    },
+    "Tongue": {
+      "vertices": 7298,
+      "triangles": 14592,
+      "max_influences": 1
+    }
+  },
+  "after": {
+    "char1": {
+      "vertices": 52511,
+      "triangles": 87014,
+      "max_influences": 4
+    },
+    "Eye.L": {
+      "vertices": 4034,
+      "triangles": 8064,
+      "max_influences": 1
+    },
+    "Eye.R": {
+      "vertices": 4034,
+      "triangles": 8064,
+      "max_influences": 1
+    },
+    "Mouth.Interior": {
+      "vertices": 1848,
+      "triangles": 3401,
+      "max_influences": 4
+    },
+    "Tongue": {
+      "vertices": 7298,
+      "triangles": 14592,
+      "max_influences": 1
+    }
+  },
+  "fitted_skin_deviation_from_source_triangle_targets_m": {
+    "char1": 0.0007218084445336679,
+    "Eye.L": 0.0,
+    "Eye.R": 0.0,
+    "Mouth.Interior": 0.0010964487173546994,
+    "Tongue": 0.0
+  },
+  "rest_surface_deviation": {
+    "char1": {
+      "forward_m": 0.00011576576071092859,
+      "reverse_m": 0.00014731621195096523
+    },
+    "Eye.L": {
+      "forward_m": 8.103172876872122e-05,
+      "reverse_m": 9.083717304747552e-05
+    },
+    "Eye.R": {
+      "forward_m": 7.670874038012698e-05,
+      "reverse_m": 9.1409710876178e-05
+    },
+    "Mouth.Interior": {
+      "forward_m": 6.984942592680454e-05,
+      "reverse_m": 9.512869291938841e-05
+    }
+  },
+  "textures": [
+    {
+      "source": "normal",
+      "output": "normal_Web2048",
+      "size": [
+        2048,
+        2048
+      ],
+      "format": "PNG"
+    },
+    {
+      "source": "texture_0",
+      "output": "texture_0_Web2048",
+      "size": [
+        2048,
+        2048
+      ],
+      "format": "JPEG"
+    },
+    {
+      "source": "texture_0_metallic_roughness",
+      "output": "texture_0_metallic_roughness_Web2048",
+      "size": [
+        2048,
+        2048
+      ],
+      "format": "PNG"
+    }
+  ],
+  "tongue_topology_preserved": true,
+  "master_frames": [
+    1,
+    541
+  ],
+  "fps": 30,
+  "source_preserved": true
+}

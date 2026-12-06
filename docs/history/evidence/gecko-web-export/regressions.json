@@ -1,0 +1,21 @@
+{
+  "source": "Earlier tool outputs in this stage; observations, not current results",
+  "observations": [
+    {
+      "test": "Naive top-four influence pruning",
+      "body_max_m": 0.005649011346641174,
+      "interior_max_m": 0.009876875137535076,
+      "resolution": "Fit after geometry reduction using original surfaces and bone bindings"
+    },
+    {
+      "test": "Unnormalized chained tongue shape-key export",
+      "tongue_web_max_m": 0.2211649864912033,
+      "resolution": "Express all additive shape deltas against Basis"
+    },
+    {
+      "test": "Appending a loop after the review without a hold key",
+      "body_surface_max_m": 0.07548287510871887,
+      "resolution": "Explicit neutral tail keys before isolated loop; original review preserved"
+    }
+  ]
+}

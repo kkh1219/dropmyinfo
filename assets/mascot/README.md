@@ -1,5 +1,9 @@
 # 캐릭터 작업 파일
 
+## 22번 — 승인한 21번의 웹 자산 준비
+
+`checkpoints/gecko-22-web-ready.blend`와 `export/gecko-22-web.glb`에 웹 경량화 결과를 저장했다. 삼각형 245,449→121,135개, 최대 4개 뼈 연결, 2048px 이하 텍스처, 뼈 39개와 8개 동작 클립이다. 웹 GLB는 약 13.8MB다. 원형 눈·기존 입/혀·이어진 꼬리를 보존했고 표면/Three.js 재로딩 검사 31개를 통과했다. 꼬리 반복과 입/혀는 동시에 사용할 수 있다. [상세 검증과 클립](../../docs/reviews/2026-12-06/gecko-web-export.md), [입·혀 미리보기](../../docs/history/evidence/gecko-web-export/web-mouth-tongue.mp4), [꼬리 반복](../../docs/history/evidence/gecko-web-export/web-tail-orbit-loop.mp4). 실제 앱 연결·GPU/모바일 성능·반응형 확인은 다음 단계다. 기존 운영/시안 화면은 교체하지 않았다.
+
 ## 21번 — 뿌리 고정, 이어진 꼬리의 원형 흔들기
 
 사용자가 20번의 분리 꼬리와 실제 축 회전을 거절했다. `checkpoints/gecko-21-connected-tail-orbit.blend`는 19번의 이어진 피부를 사용하며 뿌리 두 관절은 고정하고 뒤쪽 세 관절만 조금씩 굽혀 끝이 원을 그리게 한다. 원형 경로 지름은 약 15cm, 끝 방향 변화는 최대 약 15도다. 열고 스페이스바를 누르면 수정한 꼬리를 약 5.7초 동안 바로 본다. 29개 조건을 통과했고 기존 팔·눈·입·혀를 보존한다. 미관 검토와 웹 연결은 별도다. [검토 기록](../../docs/reviews/2026-12-06/gecko-connected-tail-orbit.md), [30fps 미리보기](../../docs/history/evidence/gecko-tail-orbit/connected-tail-orbit.mp4). 아래 20번의 실제 축 회전/별도 꼬리 구조는 후속 기준이 아니다.

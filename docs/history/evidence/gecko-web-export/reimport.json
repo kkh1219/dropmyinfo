@@ -1,0 +1,14 @@
+{
+  "source": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/checkpoints/gecko-21-connected-tail-orbit.blend",
+  "glb": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/export/gecko-22-web.glb",
+  "renderer": "Cycles 16 samples",
+  "matched_still_views": [
+    "neutral",
+    "tongue",
+    "tail",
+    "wave"
+  ],
+  "web_clips_reimported": 8,
+  "video": true,
+  "ui_changed": false
+}

@@ -1,5 +1,9 @@
 # Meshy 캐릭터 검토본 재생성
 
+## 최신 21→22: 웹용 자산 준비
+
+`python3 scripts/mascot/gecko/rebuild_web_export.py --video`는 승인한 21번에서 실패 기준 확인 → 표면/2048px 텍스처 경량화와 4개 뼈 연결 맞춤 → 원본 표면 비교 → 혀 모프/뼈 60Hz GLB → 실제 Three.js 170 로더/믹서 검증 → Blender 재수입 렌더/영상 순으로 진행한다. `--no-render`는 렌더를 생략한다. Blender는 `BLENDER_BIN`, Python은 `WEB_VALIDATION_PYTHON`으로 바꿀 수 있다. Node와 기존 `frontend/node_modules/three`, Python NumPy/SciPy/Pillow가 필요하며 새 패키지를 설치하거나 외부로 모델을 보내지 않는다. 출력은 checkpoints의 22번·export의 새 GLB 및 `test-results/gecko-web-export/`다. 기존 21번과 운영/review UI는 덮어쓰지 않는다. 6개 원본 표면 조건과 25개 웹 런타임 조건을 검사한다. 단순 상위 가중치 제거와 Blender 상대 모프의 직접 내보내기 문제를 구분해 처리한다. 자세한 사용·한계는 `docs/reviews/2026-12-06/gecko-web-export.md`를 따른다.
+
 ## 최신 19→21: 고정 뿌리의 원형 흔들기
 
 `python3 scripts/mascot/gecko/rebuild_tail_orbit.py --video`는 거절된 20번의 실패를 먼저 재현하고, 승인한 19번의 이어진 표면에서 21번을 제작한다. 첫 두 꼬리 뼈는 고정하며 Tail.03/04/05의 제한된 두 방향 굽힘으로 끝의 원형 위치 궤적을 맞춘다. 표면·UV·가중치·39개 휴식 뼈는 바꾸지 않고 29개 조건을 검사한다. 출력은 `test-results/gecko-tail-orbit/`이며 기본 재생은 꼬리만 즉시 확인한다. `--no-render`는 정지 렌더를 생략한다. 기존 20번 제작 도구는 역사 보존용으로 두며 그 분리/축 회전 구조를 후속 웹 내보내기에 사용하지 않는다.

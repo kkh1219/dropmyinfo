@@ -1,0 +1,35 @@
+{
+  "checks": {
+    "triangles_under_150k": false,
+    "four_influences": false,
+    "textures_at_most_2048": false,
+    "standalone_constant_orbit_loop": false
+  },
+  "stats": {
+    "char1": {
+      "vertices": 106677,
+      "triangles": 193367,
+      "max_influences": 11
+    },
+    "Eye.L": {
+      "vertices": 8066,
+      "triangles": 16128,
+      "max_influences": 1
+    },
+    "Eye.R": {
+      "vertices": 8066,
+      "triangles": 16128,
+      "max_influences": 1
+    },
+    "Mouth.Interior": {
+      "vertices": 2772,
+      "triangles": 5234,
+      "max_influences": 5
+    },
+    "Tongue": {
+      "vertices": 7298,
+      "triangles": 14592,
+      "max_influences": 1
+    }
+  }
+}

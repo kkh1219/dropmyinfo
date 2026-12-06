@@ -1,0 +1,2201 @@
+{
+  "checks": {
+    "three_170_loader_and_mixer": true,
+    "eight_named_clips": true,
+    "five_skinned_meshes": true,
+    "triangles_under_150k": true,
+    "at_most_four_skin_weights": true,
+    "normalized_skin_weights": true,
+    "all_embedded_textures_2048_or_smaller": true,
+    "driven_tongue_morphs_in_mouth_and_review": true,
+    "tail_clips_do_not_reset_gaze_or_mouth": true,
+    "body_runtime_error_under_point3mm": true,
+    "eyes_runtime_error_under_point1mm": true,
+    "interior_runtime_error_under_point3mm": true,
+    "tongue_runtime_error_under_1mm": true,
+    "no_detached_tail_or_spin": true,
+    "Tail_Circular_Sway_attachment_fixed": true,
+    "Tail_Circular_Sway_first_two_bones_fixed": true,
+    "Tail_Circular_Sway_no_full_axial_turn": true,
+    "Tail_Orbit_Loop_attachment_fixed": true,
+    "Tail_Orbit_Loop_first_two_bones_fixed": true,
+    "Tail_Orbit_Loop_no_full_axial_turn": true,
+    "constant_loop_round_tip_path": true,
+    "constant_loop_position_continuous": true,
+    "constant_loop_velocity_continuous": true,
+    "constant_loop_no_hover_translation": true,
+    "simultaneous_mouth_and_tail_do_not_interfere": true
+  },
+  "glb": "assets/mascot/export/gecko-22-web.glb",
+  "sha256": "25a9a05fd4a3f2f8f31926b1cc36e2776b5a7ffabf502e5886a1aa93dc30e0bb",
+  "bytes": 13796536,
+  "triangles": 121135,
+  "max_influences": 4,
+  "max_weight_sum_error": 1.7881393432617188e-07,
+  "runtime_max_deviation_m": {
+    "char1": 1.7238353393622674e-05,
+    "Eye.L": 6.138482717688021e-07,
+    "Eye.R": 4.807789650840277e-07,
+    "Mouth.Interior": 1.6994878023979254e-05,
+    "Tongue": 0.000979763688519597
+  },
+  "images": [
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "mime": "image/png",
+      "bytes": 3753013
+    },
+    {
+      "name": "texture_0",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "mime": "image/jpeg",
+      "bytes": 679490
+    },
+    {
+      "name": "texture_0_metallic_roughness",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "mime": "image/png",
+      "bytes": 1477771
+    },
+    {
+      "name": "eye-l-full-round-iris",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGBA",
+      "mime": "image/png",
+      "bytes": 602750
+    },
+    {
+      "name": "eye-r-full-round-iris",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGBA",
+      "mime": "image/png",
+      "bytes": 570990
+    }
+  ],
+  "clips": [
+    {
+      "name": "Fullbody_Review",
+      "duration": 14.600000381469727,
+      "tracks": 119
+    },
+    {
+      "name": "Wave_Left",
+      "duration": 1,
+      "tracks": 14
+    },
+    {
+      "name": "Wave_Right",
+      "duration": 1,
+      "tracks": 14
+    },
+    {
+      "name": "Arms_Forward",
+      "duration": 1,
+      "tracks": 10
+    },
+    {
+      "name": "Body_Combined",
+      "duration": 1,
+      "tracks": 46
+    },
+    {
+      "name": "Tail_Circular_Sway",
+      "duration": 5.666666507720947,
+      "tracks": 10
+    },
+    {
+      "name": "Mouth_Tongue",
+      "duration": 1.566666603088379,
+      "tracks": 5
+    },
+    {
+      "name": "Tail_Orbit_Loop",
+      "duration": 3,
+      "tracks": 9
+    }
+  ],
+  "morph_channels": [
+    {
+      "clip": "Fullbody_Review",
+      "node": "Tongue"
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "node": "Tongue"
+    }
+  ],
+  "pose_samples": [
+    {
+      "clip": "Fullbody_Review",
+      "frame": 1,
+      "mesh": "char1",
+      "max_m": 3.291773964519962e-07,
+      "rms_m": 7.20561814659959e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 1,
+      "mesh": "Eye.L",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 4.312123635941134e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 1,
+      "mesh": "Eye.R",
+      "max_m": 2.4620757699267415e-07,
+      "rms_m": 1.3902251794206677e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 1,
+      "mesh": "Mouth.Interior",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 4.926039665065218e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 1,
+      "mesh": "Tongue",
+      "max_m": 1.8863363493437646e-07,
+      "rms_m": 1.6070289632352797e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 8.5,
+      "mesh": "char1",
+      "max_m": 7.722284863120876e-06,
+      "rms_m": 2.9957288916193647e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 8.5,
+      "mesh": "Eye.L",
+      "max_m": 1.5557269250621175e-07,
+      "rms_m": 6.54533920396716e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 8.5,
+      "mesh": "Eye.R",
+      "max_m": 2.682209014892578e-07,
+      "rms_m": 1.5303969291835529e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 8.5,
+      "mesh": "Mouth.Interior",
+      "max_m": 7.147479664126877e-06,
+      "rms_m": 3.5060114100815554e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 8.5,
+      "mesh": "Tongue",
+      "max_m": 1.5022972377209953e-07,
+      "rms_m": 1.0421415197470196e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 16,
+      "mesh": "char1",
+      "max_m": 1.4996715435700025e-05,
+      "rms_m": 5.755150596087333e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 16,
+      "mesh": "Eye.L",
+      "max_m": 1.49197759924391e-07,
+      "rms_m": 6.120384909991117e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 16,
+      "mesh": "Eye.R",
+      "max_m": 2.4211522031691857e-07,
+      "rms_m": 1.2052275621954323e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 16,
+      "mesh": "Mouth.Interior",
+      "max_m": 1.3836303878633771e-05,
+      "rms_m": 6.636892635469849e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 16,
+      "mesh": "Tongue",
+      "max_m": 1.68628545793581e-07,
+      "rms_m": 7.920832700847313e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 34,
+      "mesh": "char1",
+      "max_m": 2.864600446628174e-06,
+      "rms_m": 1.1735364324749753e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 34,
+      "mesh": "Eye.L",
+      "max_m": 1.281846380152274e-07,
+      "rms_m": 4.8573305377885845e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 34,
+      "mesh": "Eye.R",
+      "max_m": 1.8566751691651007e-07,
+      "rms_m": 8.595575451408877e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 34,
+      "mesh": "Mouth.Interior",
+      "max_m": 1.4364750313689e-06,
+      "rms_m": 1.2199323862205347e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 34,
+      "mesh": "Tongue",
+      "max_m": 2.0005883527574042e-07,
+      "rms_m": 1.5733607483525702e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 46,
+      "mesh": "char1",
+      "max_m": 1.7238353393622674e-05,
+      "rms_m": 6.164931392049766e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 46,
+      "mesh": "Eye.L",
+      "max_m": 1.4057727071303816e-07,
+      "rms_m": 6.714661537898792e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 46,
+      "mesh": "Eye.R",
+      "max_m": 2.4038948254201387e-07,
+      "rms_m": 1.180874846795632e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 46,
+      "mesh": "Mouth.Interior",
+      "max_m": 1.393695220031077e-05,
+      "rms_m": 5.555596658268769e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 46,
+      "mesh": "Tongue",
+      "max_m": 1.687519528559278e-07,
+      "rms_m": 1.0547699247354103e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 69,
+      "mesh": "char1",
+      "max_m": 6.242921699595172e-06,
+      "rms_m": 2.858036793895735e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 69,
+      "mesh": "Eye.L",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 4.312123635941134e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 69,
+      "mesh": "Eye.R",
+      "max_m": 2.4620757699267415e-07,
+      "rms_m": 1.3902251794206677e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 69,
+      "mesh": "Mouth.Interior",
+      "max_m": 7.175493010436185e-06,
+      "rms_m": 3.8338069430210453e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 69,
+      "mesh": "Tongue",
+      "max_m": 1.8863363493437646e-07,
+      "rms_m": 1.6070289632352797e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 76,
+      "mesh": "char1",
+      "max_m": 1.1119781447632704e-05,
+      "rms_m": 5.03331307299959e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 76,
+      "mesh": "Eye.L",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 4.312123635941134e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 76,
+      "mesh": "Eye.R",
+      "max_m": 2.4620757699267415e-07,
+      "rms_m": 1.3902251794206677e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 76,
+      "mesh": "Mouth.Interior",
+      "max_m": 1.2908259122923482e-05,
+      "rms_m": 6.87163776547095e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 76,
+      "mesh": "Tongue",
+      "max_m": 1.8863363493437646e-07,
+      "rms_m": 1.6070289632352797e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 99,
+      "mesh": "char1",
+      "max_m": 8.804029675957281e-06,
+      "rms_m": 3.9036638099787524e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 99,
+      "mesh": "Eye.L",
+      "max_m": 1.8907454091277032e-07,
+      "rms_m": 7.87488829701033e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 99,
+      "mesh": "Eye.R",
+      "max_m": 2.1696418173178245e-07,
+      "rms_m": 1.0148775686502631e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 99,
+      "mesh": "Mouth.Interior",
+      "max_m": 6.141972335171886e-06,
+      "rms_m": 3.5695958899850666e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 99,
+      "mesh": "Tongue",
+      "max_m": 2.329498158815113e-07,
+      "rms_m": 1.0671526240457752e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 106,
+      "mesh": "char1",
+      "max_m": 1.5923953469609842e-05,
+      "rms_m": 6.928797233740625e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 106,
+      "mesh": "Eye.L",
+      "max_m": 2.1696418173178245e-07,
+      "rms_m": 1.1305209568490682e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 106,
+      "mesh": "Eye.R",
+      "max_m": 3.115019922006468e-07,
+      "rms_m": 1.7013485376082826e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 106,
+      "mesh": "Mouth.Interior",
+      "max_m": 1.0716131328081246e-05,
+      "rms_m": 6.186677978803345e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 106,
+      "mesh": "Tongue",
+      "max_m": 2.8154914843980805e-07,
+      "rms_m": 1.5215270821045124e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 136,
+      "mesh": "char1",
+      "max_m": 4.704261300503276e-06,
+      "rms_m": 8.829336906046592e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 136,
+      "mesh": "Eye.L",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 4.312123635941134e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 136,
+      "mesh": "Eye.R",
+      "max_m": 2.4620757699267415e-07,
+      "rms_m": 1.3902251794206677e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 136,
+      "mesh": "Mouth.Interior",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 4.926039665065218e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 136,
+      "mesh": "Tongue",
+      "max_m": 1.8863363493437646e-07,
+      "rms_m": 1.6070289632352797e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 166,
+      "mesh": "char1",
+      "max_m": 4.732491106551606e-06,
+      "rms_m": 9.008142143329678e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 166,
+      "mesh": "Eye.L",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 4.312123635941134e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 166,
+      "mesh": "Eye.R",
+      "max_m": 2.4620757699267415e-07,
+      "rms_m": 1.3902251794206677e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 166,
+      "mesh": "Mouth.Interior",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 4.926039665065218e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 166,
+      "mesh": "Tongue",
+      "max_m": 1.8863363493437646e-07,
+      "rms_m": 1.6070289632352797e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 196,
+      "mesh": "char1",
+      "max_m": 1.1831184565380681e-06,
+      "rms_m": 6.302070687524974e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 196,
+      "mesh": "Eye.L",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 4.312123635941134e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 196,
+      "mesh": "Eye.R",
+      "max_m": 2.4620757699267415e-07,
+      "rms_m": 1.3902251794206677e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 196,
+      "mesh": "Mouth.Interior",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 4.926039665065218e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 196,
+      "mesh": "Tongue",
+      "max_m": 1.8863363493437646e-07,
+      "rms_m": 1.6070289632352797e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 231,
+      "mesh": "char1",
+      "max_m": 3.551356542175199e-07,
+      "rms_m": 8.674774676364905e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 231,
+      "mesh": "Eye.L",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 7.67737944329383e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 231,
+      "mesh": "Eye.R",
+      "max_m": 2.682209014892578e-07,
+      "rms_m": 2.0303760095430334e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 231,
+      "mesh": "Mouth.Interior",
+      "max_m": 2.4575624024691933e-07,
+      "rms_m": 7.230225662624434e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 231,
+      "mesh": "Tongue",
+      "max_m": 2.4586915969848633e-07,
+      "rms_m": 1.4867832476284093e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 241,
+      "mesh": "char1",
+      "max_m": 2.7699556994775776e-06,
+      "rms_m": 9.144780932501817e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 241,
+      "mesh": "Eye.L",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 7.67737944329383e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 241,
+      "mesh": "Eye.R",
+      "max_m": 2.682209014892578e-07,
+      "rms_m": 2.0303760095430334e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 241,
+      "mesh": "Mouth.Interior",
+      "max_m": 2.4575624024691933e-07,
+      "rms_m": 7.230225662624434e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 241,
+      "mesh": "Tongue",
+      "max_m": 2.4586915969848633e-07,
+      "rms_m": 1.4867832476284093e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 260,
+      "mesh": "char1",
+      "max_m": 2.962355438285158e-06,
+      "rms_m": 9.039378312536428e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 260,
+      "mesh": "Eye.L",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 7.67737944329383e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 260,
+      "mesh": "Eye.R",
+      "max_m": 2.682209014892578e-07,
+      "rms_m": 2.0303760095430334e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 260,
+      "mesh": "Mouth.Interior",
+      "max_m": 2.4575624024691933e-07,
+      "rms_m": 7.230225662624434e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 260,
+      "mesh": "Tongue",
+      "max_m": 2.4586915969848633e-07,
+      "rms_m": 1.4867832476284093e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 280,
+      "mesh": "char1",
+      "max_m": 3.156147613481153e-06,
+      "rms_m": 9.458871375045419e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 280,
+      "mesh": "Eye.L",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 7.67737944329383e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 280,
+      "mesh": "Eye.R",
+      "max_m": 2.682209014892578e-07,
+      "rms_m": 2.0303760095430334e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 280,
+      "mesh": "Mouth.Interior",
+      "max_m": 2.4575624024691933e-07,
+      "rms_m": 7.230225662624434e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 280,
+      "mesh": "Tongue",
+      "max_m": 2.4586915969848633e-07,
+      "rms_m": 1.4867832476284093e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 310,
+      "mesh": "char1",
+      "max_m": 3.169510591760627e-06,
+      "rms_m": 8.904920179020337e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 310,
+      "mesh": "Eye.L",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 7.67737944329383e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 310,
+      "mesh": "Eye.R",
+      "max_m": 2.682209014892578e-07,
+      "rms_m": 2.0303760095430334e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 310,
+      "mesh": "Mouth.Interior",
+      "max_m": 2.4575624024691933e-07,
+      "rms_m": 7.230225662624434e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 310,
+      "mesh": "Tongue",
+      "max_m": 2.4586915969848633e-07,
+      "rms_m": 1.4867832476284093e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 341,
+      "mesh": "char1",
+      "max_m": 2.748173756117467e-06,
+      "rms_m": 7.821437719712776e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 341,
+      "mesh": "Eye.L",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 7.67737944329383e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 341,
+      "mesh": "Eye.R",
+      "max_m": 2.682209014892578e-07,
+      "rms_m": 2.0303760095430334e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 341,
+      "mesh": "Mouth.Interior",
+      "max_m": 2.4575624024691933e-07,
+      "rms_m": 7.230225662624434e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 341,
+      "mesh": "Tongue",
+      "max_m": 2.4586915969848633e-07,
+      "rms_m": 1.4867832476284093e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 361,
+      "mesh": "char1",
+      "max_m": 3.500980199078185e-07,
+      "rms_m": 8.576082421996034e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 361,
+      "mesh": "Eye.L",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 7.67737944329383e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 361,
+      "mesh": "Eye.R",
+      "max_m": 2.682209014892578e-07,
+      "rms_m": 2.0303760095430334e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 361,
+      "mesh": "Mouth.Interior",
+      "max_m": 2.4575624024691933e-07,
+      "rms_m": 7.230225662624434e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 361,
+      "mesh": "Tongue",
+      "max_m": 2.4586915969848633e-07,
+      "rms_m": 1.4867832476284093e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 381,
+      "mesh": "char1",
+      "max_m": 3.291773964519962e-07,
+      "rms_m": 7.218189068680658e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 381,
+      "mesh": "Eye.L",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 4.312123635941134e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 381,
+      "mesh": "Eye.R",
+      "max_m": 2.4620757699267415e-07,
+      "rms_m": 1.3986351632411242e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 381,
+      "mesh": "Mouth.Interior",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 4.988091362179148e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 381,
+      "mesh": "Tongue",
+      "max_m": 1.8863363493437646e-07,
+      "rms_m": 1.6070289632352797e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 392,
+      "mesh": "char1",
+      "max_m": 3.291773964519962e-07,
+      "rms_m": 7.20561814659959e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 392,
+      "mesh": "Eye.L",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 4.312123635941134e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 392,
+      "mesh": "Eye.R",
+      "max_m": 2.4620757699267415e-07,
+      "rms_m": 1.3902251794206677e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 392,
+      "mesh": "Mouth.Interior",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 4.926039665065218e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 392,
+      "mesh": "Tongue",
+      "max_m": 1.8863363493437646e-07,
+      "rms_m": 1.6070289632352797e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 396.4,
+      "mesh": "char1",
+      "max_m": 1.6473568393848836e-05,
+      "rms_m": 1.7218472976310295e-06
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 396.4,
+      "mesh": "Eye.L",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 4.312123635941134e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 396.4,
+      "mesh": "Eye.R",
+      "max_m": 2.4620757699267415e-07,
+      "rms_m": 1.3902251794206677e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 396.4,
+      "mesh": "Mouth.Interior",
+      "max_m": 1.6282980141113512e-05,
+      "rms_m": 4.95247331855353e-06
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 396.4,
+      "mesh": "Tongue",
+      "max_m": 0.0009786664741113782,
+      "rms_m": 0.0005808795685879886
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 398.5,
+      "mesh": "char1",
+      "max_m": 8.642471584607847e-06,
+      "rms_m": 1.4328115582884493e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 398.5,
+      "mesh": "Eye.L",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 4.312123635941134e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 398.5,
+      "mesh": "Eye.R",
+      "max_m": 2.4620757699267415e-07,
+      "rms_m": 1.3902251794206677e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 398.5,
+      "mesh": "Mouth.Interior",
+      "max_m": 2.793957719404716e-06,
+      "rms_m": 1.4454566610311304e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 398.5,
+      "mesh": "Tongue",
+      "max_m": 2.666186276201188e-07,
+      "rms_m": 1.5347872306392674e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 401,
+      "mesh": "char1",
+      "max_m": 9.943262739398051e-06,
+      "rms_m": 1.5864331714965374e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 401,
+      "mesh": "Eye.L",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 4.312123635941134e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 401,
+      "mesh": "Eye.R",
+      "max_m": 2.4620757699267415e-07,
+      "rms_m": 1.3902251794206677e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 401,
+      "mesh": "Mouth.Interior",
+      "max_m": 3.2413365715910913e-06,
+      "rms_m": 1.7191983658904064e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 401,
+      "mesh": "Tongue",
+      "max_m": 2.154235829721074e-07,
+      "rms_m": 1.5999077618289448e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 403,
+      "mesh": "char1",
+      "max_m": 9.943262739398051e-06,
+      "rms_m": 1.5864331714965374e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 403,
+      "mesh": "Eye.L",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 4.312123635941134e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 403,
+      "mesh": "Eye.R",
+      "max_m": 2.4620757699267415e-07,
+      "rms_m": 1.3902251794206677e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 403,
+      "mesh": "Mouth.Interior",
+      "max_m": 3.2413365715910913e-06,
+      "rms_m": 1.7191983658904064e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 403,
+      "mesh": "Tongue",
+      "max_m": 2.159069254048518e-06,
+      "rms_m": 1.1044994607800618e-06
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 406,
+      "mesh": "char1",
+      "max_m": 9.943262739398051e-06,
+      "rms_m": 1.5864331714965374e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 406,
+      "mesh": "Eye.L",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 4.312123635941134e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 406,
+      "mesh": "Eye.R",
+      "max_m": 2.4620757699267415e-07,
+      "rms_m": 1.3902251794206677e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 406,
+      "mesh": "Mouth.Interior",
+      "max_m": 3.2413365715910913e-06,
+      "rms_m": 1.7191983658904064e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 406,
+      "mesh": "Tongue",
+      "max_m": 1.8907454091277032e-07,
+      "rms_m": 1.4538866821567353e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 420,
+      "mesh": "char1",
+      "max_m": 3.291773964519962e-07,
+      "rms_m": 7.20561814659959e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 420,
+      "mesh": "Eye.L",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 4.312123635941134e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 420,
+      "mesh": "Eye.R",
+      "max_m": 2.4620757699267415e-07,
+      "rms_m": 1.3902251794206677e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 420,
+      "mesh": "Mouth.Interior",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 4.926039665065218e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 420,
+      "mesh": "Tongue",
+      "max_m": 1.8863363493437646e-07,
+      "rms_m": 1.6070289632352797e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 439,
+      "mesh": "char1",
+      "max_m": 3.291773964519962e-07,
+      "rms_m": 7.20561814659959e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 439,
+      "mesh": "Eye.L",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 4.312123635941134e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 439,
+      "mesh": "Eye.R",
+      "max_m": 2.4620757699267415e-07,
+      "rms_m": 1.3902251794206677e-07
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 439,
+      "mesh": "Mouth.Interior",
+      "max_m": 1.3328003944934608e-07,
+      "rms_m": 4.926039665065218e-08
+    },
+    {
+      "clip": "Fullbody_Review",
+      "frame": 439,
+      "mesh": "Tongue",
+      "max_m": 1.8863363493437646e-07,
+      "rms_m": 1.6070289632352797e-07
+    },
+    {
+      "clip": "Wave_Left",
+      "frame": 1,
+      "mesh": "char1",
+      "max_m": 6.051348577784665e-07,
+      "rms_m": 3.0033024245312845e-07
+    },
+    {
+      "clip": "Wave_Left",
+      "frame": 1,
+      "mesh": "Eye.L",
+      "max_m": 4.962332695868099e-07,
+      "rms_m": 3.8592233408962784e-07
+    },
+    {
+      "clip": "Wave_Left",
+      "frame": 1,
+      "mesh": "Eye.R",
+      "max_m": 4.206774804060842e-07,
+      "rms_m": 2.857461538496864e-07
+    },
+    {
+      "clip": "Wave_Left",
+      "frame": 1,
+      "mesh": "Mouth.Interior",
+      "max_m": 3.7133503383302013e-07,
+      "rms_m": 3.1440339398614014e-07
+    },
+    {
+      "clip": "Wave_Left",
+      "frame": 1,
+      "mesh": "Tongue",
+      "max_m": 2.403028815933794e-07,
+      "rms_m": 2.0902220398966165e-07
+    },
+    {
+      "clip": "Wave_Left",
+      "frame": 8.5,
+      "mesh": "char1",
+      "max_m": 7.7276317824726e-06,
+      "rms_m": 4.193120730633382e-07
+    },
+    {
+      "clip": "Wave_Left",
+      "frame": 8.5,
+      "mesh": "Eye.L",
+      "max_m": 5.0046611477228e-07,
+      "rms_m": 3.878482743857603e-07
+    },
+    {
+      "clip": "Wave_Left",
+      "frame": 8.5,
+      "mesh": "Eye.R",
+      "max_m": 4.1856085886138317e-07,
+      "rms_m": 2.817784263697831e-07
+    },
+    {
+      "clip": "Wave_Left",
+      "frame": 8.5,
+      "mesh": "Mouth.Interior",
+      "max_m": 7.132318842195673e-06,
+      "rms_m": 5.086511123408854e-07
+    },
+    {
+      "clip": "Wave_Left",
+      "frame": 8.5,
+      "mesh": "Tongue",
+      "max_m": 3.1194718985716463e-07,
+      "rms_m": 2.697514389637945e-07
+    },
+    {
+      "clip": "Wave_Left",
+      "frame": 16,
+      "mesh": "char1",
+      "max_m": 1.5008822629170027e-05,
+      "rms_m": 6.31739510481566e-07
+    },
+    {
+      "clip": "Wave_Left",
+      "frame": 16,
+      "mesh": "Eye.L",
+      "max_m": 4.860611966250872e-07,
+      "rms_m": 3.529243599587062e-07
+    },
+    {
+      "clip": "Wave_Left",
+      "frame": 16,
+      "mesh": "Eye.R",
+      "max_m": 4.789280296790821e-07,
+      "rms_m": 2.849810414318199e-07
+    },
+    {
+      "clip": "Wave_Left",
+      "frame": 16,
+      "mesh": "Mouth.Interior",
+      "max_m": 1.3722384210268501e-05,
+      "rms_m": 7.485920150429592e-07
+    },
+    {
+      "clip": "Wave_Left",
+      "frame": 16,
+      "mesh": "Tongue",
+      "max_m": 3.115019922006468e-07,
+      "rms_m": 2.6878527137341734e-07
+    },
+    {
+      "clip": "Wave_Right",
+      "frame": 34,
+      "mesh": "char1",
+      "max_m": 2.9217012524895836e-06,
+      "rms_m": 3.174029359342967e-07
+    },
+    {
+      "clip": "Wave_Right",
+      "frame": 34,
+      "mesh": "Eye.L",
+      "max_m": 4.917383193969727e-07,
+      "rms_m": 3.8038814409446786e-07
+    },
+    {
+      "clip": "Wave_Right",
+      "frame": 34,
+      "mesh": "Eye.R",
+      "max_m": 4.807789650840277e-07,
+      "rms_m": 3.59942276872971e-07
+    },
+    {
+      "clip": "Wave_Right",
+      "frame": 34,
+      "mesh": "Mouth.Interior",
+      "max_m": 1.5722666830697563e-06,
+      "rms_m": 3.8713105254828406e-07
+    },
+    {
+      "clip": "Wave_Right",
+      "frame": 34,
+      "mesh": "Tongue",
+      "max_m": 2.6697625798988156e-07,
+      "rms_m": 2.1709992381602206e-07
+    },
+    {
+      "clip": "Wave_Right",
+      "frame": 46,
+      "mesh": "char1",
+      "max_m": 1.699938002275303e-05,
+      "rms_m": 6.772653478037682e-07
+    },
+    {
+      "clip": "Wave_Right",
+      "frame": 46,
+      "mesh": "Eye.L",
+      "max_m": 6.138482717688021e-07,
+      "rms_m": 4.597366682901338e-07
+    },
+    {
+      "clip": "Wave_Right",
+      "frame": 46,
+      "mesh": "Eye.R",
+      "max_m": 4.2252085563632136e-07,
+      "rms_m": 2.8711207278320217e-07
+    },
+    {
+      "clip": "Wave_Right",
+      "frame": 46,
+      "mesh": "Mouth.Interior",
+      "max_m": 1.3857831618224736e-05,
+      "rms_m": 6.618071211050847e-07
+    },
+    {
+      "clip": "Wave_Right",
+      "frame": 46,
+      "mesh": "Tongue",
+      "max_m": 3.212455510492873e-07,
+      "rms_m": 2.719669112138945e-07
+    },
+    {
+      "clip": "Arms_Forward",
+      "frame": 69,
+      "mesh": "char1",
+      "max_m": 6.42666873318376e-06,
+      "rms_m": 4.118569449929055e-07
+    },
+    {
+      "clip": "Arms_Forward",
+      "frame": 69,
+      "mesh": "Eye.L",
+      "max_m": 5.01574049849296e-07,
+      "rms_m": 3.7402000430120097e-07
+    },
+    {
+      "clip": "Arms_Forward",
+      "frame": 69,
+      "mesh": "Eye.R",
+      "max_m": 4.805480102731963e-07,
+      "rms_m": 3.045165044568421e-07
+    },
+    {
+      "clip": "Arms_Forward",
+      "frame": 69,
+      "mesh": "Mouth.Interior",
+      "max_m": 7.4384111030667555e-06,
+      "rms_m": 5.262945705908351e-07
+    },
+    {
+      "clip": "Arms_Forward",
+      "frame": 69,
+      "mesh": "Tongue",
+      "max_m": 2.4586915969848633e-07,
+      "rms_m": 2.1371657510371733e-07
+    },
+    {
+      "clip": "Arms_Forward",
+      "frame": 76,
+      "mesh": "char1",
+      "max_m": 1.132903798861662e-05,
+      "rms_m": 5.845781743119005e-07
+    },
+    {
+      "clip": "Arms_Forward",
+      "frame": 76,
+      "mesh": "Eye.L",
+      "max_m": 5.01574049849296e-07,
+      "rms_m": 3.7402000430120097e-07
+    },
+    {
+      "clip": "Arms_Forward",
+      "frame": 76,
+      "mesh": "Eye.R",
+      "max_m": 4.805480102731963e-07,
+      "rms_m": 3.045165044568421e-07
+    },
+    {
+      "clip": "Arms_Forward",
+      "frame": 76,
+      "mesh": "Mouth.Interior",
+      "max_m": 1.3118744391249493e-05,
+      "rms_m": 7.79547008278314e-07
+    },
+    {
+      "clip": "Arms_Forward",
+      "frame": 76,
+      "mesh": "Tongue",
+      "max_m": 2.4586915969848633e-07,
+      "rms_m": 2.1371657510371733e-07
+    },
+    {
+      "clip": "Body_Combined",
+      "frame": 99,
+      "mesh": "char1",
+      "max_m": 8.79648268892197e-06,
+      "rms_m": 4.137390021696774e-07
+    },
+    {
+      "clip": "Body_Combined",
+      "frame": 99,
+      "mesh": "Eye.L",
+      "max_m": 3.637836982761655e-07,
+      "rms_m": 1.7069598357011273e-07
+    },
+    {
+      "clip": "Body_Combined",
+      "frame": 99,
+      "mesh": "Eye.R",
+      "max_m": 3.772672698687529e-07,
+      "rms_m": 1.944564473888022e-07
+    },
+    {
+      "clip": "Body_Combined",
+      "frame": 99,
+      "mesh": "Mouth.Interior",
+      "max_m": 6.166740604385268e-06,
+      "rms_m": 3.899195917256293e-07
+    },
+    {
+      "clip": "Body_Combined",
+      "frame": 99,
+      "mesh": "Tongue",
+      "max_m": 1.9992873490082275e-07,
+      "rms_m": 7.456919348669544e-08
+    },
+    {
+      "clip": "Body_Combined",
+      "frame": 106,
+      "mesh": "char1",
+      "max_m": 1.596781839907635e-05,
+      "rms_m": 6.927724029992532e-07
+    },
+    {
+      "clip": "Body_Combined",
+      "frame": 106,
+      "mesh": "Eye.L",
+      "max_m": 3.6164107086733566e-07,
+      "rms_m": 1.6641682520912582e-07
+    },
+    {
+      "clip": "Body_Combined",
+      "frame": 106,
+      "mesh": "Eye.R",
+      "max_m": 2.4027400513659813e-07,
+      "rms_m": 7.346812225250687e-08
+    },
+    {
+      "clip": "Body_Combined",
+      "frame": 106,
+      "mesh": "Mouth.Interior",
+      "max_m": 1.0715510143199936e-05,
+      "rms_m": 6.189872578943323e-07
+    },
+    {
+      "clip": "Body_Combined",
+      "frame": 106,
+      "mesh": "Tongue",
+      "max_m": 1.8506858623368316e-07,
+      "rms_m": 6.934438800954013e-08
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 231,
+      "mesh": "char1",
+      "max_m": 6.080787784412678e-07,
+      "rms_m": 3.0491816005451255e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 231,
+      "mesh": "Eye.L",
+      "max_m": 5.01574049849296e-07,
+      "rms_m": 3.647013784302544e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 231,
+      "mesh": "Eye.R",
+      "max_m": 3.6893541732752055e-07,
+      "rms_m": 2.548917450440058e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 231,
+      "mesh": "Mouth.Interior",
+      "max_m": 4.860611966250872e-07,
+      "rms_m": 3.457363959569193e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 231,
+      "mesh": "Tongue",
+      "max_m": 3.6263745073483733e-07,
+      "rms_m": 2.3456030362467573e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 241,
+      "mesh": "char1",
+      "max_m": 2.784175421766122e-06,
+      "rms_m": 3.0471102263618377e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 241,
+      "mesh": "Eye.L",
+      "max_m": 5.01574049849296e-07,
+      "rms_m": 3.647013784302544e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 241,
+      "mesh": "Eye.R",
+      "max_m": 3.6893541732752055e-07,
+      "rms_m": 2.548917450440058e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 241,
+      "mesh": "Mouth.Interior",
+      "max_m": 4.860611966250872e-07,
+      "rms_m": 3.457363959569193e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 241,
+      "mesh": "Tongue",
+      "max_m": 3.6263745073483733e-07,
+      "rms_m": 2.3456030362467573e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 260,
+      "mesh": "char1",
+      "max_m": 3.0108112696325406e-06,
+      "rms_m": 3.070310299335688e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 260,
+      "mesh": "Eye.L",
+      "max_m": 5.01574049849296e-07,
+      "rms_m": 3.647013784302544e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 260,
+      "mesh": "Eye.R",
+      "max_m": 3.6893541732752055e-07,
+      "rms_m": 2.548917450440058e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 260,
+      "mesh": "Mouth.Interior",
+      "max_m": 4.860611966250872e-07,
+      "rms_m": 3.457363959569193e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 260,
+      "mesh": "Tongue",
+      "max_m": 3.6263745073483733e-07,
+      "rms_m": 2.3456030362467573e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 280,
+      "mesh": "char1",
+      "max_m": 3.0692865493620047e-06,
+      "rms_m": 3.056618140817591e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 280,
+      "mesh": "Eye.L",
+      "max_m": 5.01574049849296e-07,
+      "rms_m": 3.647013784302544e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 280,
+      "mesh": "Eye.R",
+      "max_m": 3.6893541732752055e-07,
+      "rms_m": 2.548917450440058e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 280,
+      "mesh": "Mouth.Interior",
+      "max_m": 4.860611966250872e-07,
+      "rms_m": 3.457363959569193e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 280,
+      "mesh": "Tongue",
+      "max_m": 3.6263745073483733e-07,
+      "rms_m": 2.3456030362467573e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 310,
+      "mesh": "char1",
+      "max_m": 3.2678101433702977e-06,
+      "rms_m": 3.1074551998244715e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 310,
+      "mesh": "Eye.L",
+      "max_m": 5.01574049849296e-07,
+      "rms_m": 3.647013784302544e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 310,
+      "mesh": "Eye.R",
+      "max_m": 3.6893541732752055e-07,
+      "rms_m": 2.548917450440058e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 310,
+      "mesh": "Mouth.Interior",
+      "max_m": 4.860611966250872e-07,
+      "rms_m": 3.457363959569193e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 310,
+      "mesh": "Tongue",
+      "max_m": 3.6263745073483733e-07,
+      "rms_m": 2.3456030362467573e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 341,
+      "mesh": "char1",
+      "max_m": 2.748618044279283e-06,
+      "rms_m": 3.123594183307432e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 341,
+      "mesh": "Eye.L",
+      "max_m": 5.01574049849296e-07,
+      "rms_m": 3.647013784302544e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 341,
+      "mesh": "Eye.R",
+      "max_m": 3.6893541732752055e-07,
+      "rms_m": 2.548917450440058e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 341,
+      "mesh": "Mouth.Interior",
+      "max_m": 4.860611966250872e-07,
+      "rms_m": 3.457363959569193e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 341,
+      "mesh": "Tongue",
+      "max_m": 3.6263745073483733e-07,
+      "rms_m": 2.3456030362467573e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 361,
+      "mesh": "char1",
+      "max_m": 6.080787784412678e-07,
+      "rms_m": 3.0505668746627634e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 361,
+      "mesh": "Eye.L",
+      "max_m": 5.01574049849296e-07,
+      "rms_m": 3.647013784302544e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 361,
+      "mesh": "Eye.R",
+      "max_m": 3.6893541732752055e-07,
+      "rms_m": 2.548917450440058e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 361,
+      "mesh": "Mouth.Interior",
+      "max_m": 4.860611966250872e-07,
+      "rms_m": 3.457363959569193e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 361,
+      "mesh": "Tongue",
+      "max_m": 3.6263745073483733e-07,
+      "rms_m": 2.3456030362467573e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 381,
+      "mesh": "char1",
+      "max_m": 6.051303671483765e-07,
+      "rms_m": 3.034302551441215e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 381,
+      "mesh": "Eye.L",
+      "max_m": 5.01574049849296e-07,
+      "rms_m": 3.7402000430120097e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 381,
+      "mesh": "Eye.R",
+      "max_m": 4.805480102731963e-07,
+      "rms_m": 3.045165044568421e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 381,
+      "mesh": "Mouth.Interior",
+      "max_m": 4.27743799491509e-07,
+      "rms_m": 3.467081342023448e-07
+    },
+    {
+      "clip": "Tail_Circular_Sway",
+      "frame": 381,
+      "mesh": "Tongue",
+      "max_m": 2.4586915969848633e-07,
+      "rms_m": 2.1371657510371733e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 392,
+      "mesh": "char1",
+      "max_m": 6.051303671483765e-07,
+      "rms_m": 3.043437573069241e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 392,
+      "mesh": "Eye.L",
+      "max_m": 5.01574049849296e-07,
+      "rms_m": 3.7402000430120097e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 392,
+      "mesh": "Eye.R",
+      "max_m": 4.805480102731963e-07,
+      "rms_m": 3.045165044568421e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 392,
+      "mesh": "Mouth.Interior",
+      "max_m": 4.27743799491509e-07,
+      "rms_m": 3.466901716819848e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 392,
+      "mesh": "Tongue",
+      "max_m": 2.4586915969848633e-07,
+      "rms_m": 2.1371657510371733e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 396.4,
+      "mesh": "char1",
+      "max_m": 1.7125448721344583e-05,
+      "rms_m": 1.8286045815329999e-06
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 396.4,
+      "mesh": "Eye.L",
+      "max_m": 5.01574049849296e-07,
+      "rms_m": 3.7402000430120097e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 396.4,
+      "mesh": "Eye.R",
+      "max_m": 4.805480102731963e-07,
+      "rms_m": 3.045165044568421e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 396.4,
+      "mesh": "Mouth.Interior",
+      "max_m": 1.6994878023979254e-05,
+      "rms_m": 5.248290108283982e-06
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 396.4,
+      "mesh": "Tongue",
+      "max_m": 0.000979763688519597,
+      "rms_m": 0.0005815459880977869
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 398.5,
+      "mesh": "char1",
+      "max_m": 9.012185728352051e-06,
+      "rms_m": 3.3564219847903587e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 398.5,
+      "mesh": "Eye.L",
+      "max_m": 5.01574049849296e-07,
+      "rms_m": 3.7402000430120097e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 398.5,
+      "mesh": "Eye.R",
+      "max_m": 4.805480102731963e-07,
+      "rms_m": 3.045165044568421e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 398.5,
+      "mesh": "Mouth.Interior",
+      "max_m": 2.719370058912318e-06,
+      "rms_m": 4.1093369418376824e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 398.5,
+      "mesh": "Tongue",
+      "max_m": 2.724288606259506e-06,
+      "rms_m": 1.4244883459468838e-06
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 401,
+      "mesh": "char1",
+      "max_m": 1.0228461178485304e-05,
+      "rms_m": 3.358595677127596e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 401,
+      "mesh": "Eye.L",
+      "max_m": 5.01574049849296e-07,
+      "rms_m": 3.7402000430120097e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 401,
+      "mesh": "Eye.R",
+      "max_m": 4.805480102731963e-07,
+      "rms_m": 3.045165044568421e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 401,
+      "mesh": "Mouth.Interior",
+      "max_m": 2.9598973014799412e-06,
+      "rms_m": 3.5482543125908705e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 401,
+      "mesh": "Tongue",
+      "max_m": 3.7713849110332376e-07,
+      "rms_m": 2.829184779784555e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 403,
+      "mesh": "char1",
+      "max_m": 1.0228461178485304e-05,
+      "rms_m": 3.358595677127596e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 403,
+      "mesh": "Eye.L",
+      "max_m": 5.01574049849296e-07,
+      "rms_m": 3.7402000430120097e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 403,
+      "mesh": "Eye.R",
+      "max_m": 4.805480102731963e-07,
+      "rms_m": 3.045165044568421e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 403,
+      "mesh": "Mouth.Interior",
+      "max_m": 2.9598973014799412e-06,
+      "rms_m": 3.5482543125908705e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 403,
+      "mesh": "Tongue",
+      "max_m": 4.539503606793005e-06,
+      "rms_m": 2.3867776235420024e-06
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 406,
+      "mesh": "char1",
+      "max_m": 1.0228461178485304e-05,
+      "rms_m": 3.358595677127596e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 406,
+      "mesh": "Eye.L",
+      "max_m": 5.01574049849296e-07,
+      "rms_m": 3.7402000430120097e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 406,
+      "mesh": "Eye.R",
+      "max_m": 4.805480102731963e-07,
+      "rms_m": 3.045165044568421e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 406,
+      "mesh": "Mouth.Interior",
+      "max_m": 2.9598973014799412e-06,
+      "rms_m": 3.5482543125908705e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 406,
+      "mesh": "Tongue",
+      "max_m": 3.57658194616306e-07,
+      "rms_m": 2.4969062906166073e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 420,
+      "mesh": "char1",
+      "max_m": 6.051303671483765e-07,
+      "rms_m": 3.043437573069241e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 420,
+      "mesh": "Eye.L",
+      "max_m": 5.01574049849296e-07,
+      "rms_m": 3.7402000430120097e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 420,
+      "mesh": "Eye.R",
+      "max_m": 4.805480102731963e-07,
+      "rms_m": 3.045165044568421e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 420,
+      "mesh": "Mouth.Interior",
+      "max_m": 4.27743799491509e-07,
+      "rms_m": 3.466901716819848e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 420,
+      "mesh": "Tongue",
+      "max_m": 2.4586915969848633e-07,
+      "rms_m": 2.1371657510371733e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 439,
+      "mesh": "char1",
+      "max_m": 6.051303671483765e-07,
+      "rms_m": 3.043437573069241e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 439,
+      "mesh": "Eye.L",
+      "max_m": 5.01574049849296e-07,
+      "rms_m": 3.7402000430120097e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 439,
+      "mesh": "Eye.R",
+      "max_m": 4.805480102731963e-07,
+      "rms_m": 3.045165044568421e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 439,
+      "mesh": "Mouth.Interior",
+      "max_m": 4.27743799491509e-07,
+      "rms_m": 3.466901716819848e-07
+    },
+    {
+      "clip": "Mouth_Tongue",
+      "frame": 439,
+      "mesh": "Tongue",
+      "max_m": 2.4586915969848633e-07,
+      "rms_m": 2.1371657510371733e-07
+    },
+    {
+      "clip": "Tail_Orbit_Loop",
+      "frame": 451,
+      "mesh": "char1",
+      "max_m": 2.710834223762504e-06,
+      "rms_m": 3.0323943178700574e-07
+    },
+    {
+      "clip": "Tail_Orbit_Loop",
+      "frame": 451,
+      "mesh": "Eye.L",
+      "max_m": 5.01574049849296e-07,
+      "rms_m": 3.7402000430120097e-07
+    },
+    {
+      "clip": "Tail_Orbit_Loop",
+      "frame": 451,
+      "mesh": "Eye.R",
+      "max_m": 4.805480102731963e-07,
+      "rms_m": 3.045165044568421e-07
+    },
+    {
+      "clip": "Tail_Orbit_Loop",
+      "frame": 451,
+      "mesh": "Mouth.Interior",
+      "max_m": 4.27743799491509e-07,
+      "rms_m": 3.467081342023448e-07
+    },
+    {
+      "clip": "Tail_Orbit_Loop",
+      "frame": 451,
+      "mesh": "Tongue",
+      "max_m": 2.4586915969848633e-07,
+      "rms_m": 2.1371657510371733e-07
+    },
+    {
+      "clip": "Tail_Orbit_Loop",
+      "frame": 473.5,
+      "mesh": "char1",
+      "max_m": 3.3503763461339986e-06,
+      "rms_m": 3.041334366571391e-07
+    },
+    {
+      "clip": "Tail_Orbit_Loop",
+      "frame": 473.5,
+      "mesh": "Eye.L",
+      "max_m": 5.01574049849296e-07,
+      "rms_m": 3.7402000430120097e-07
+    },
+    {
+      "clip": "Tail_Orbit_Loop",
+      "frame": 473.5,
+      "mesh": "Eye.R",
+      "max_m": 4.805480102731963e-07,
+      "rms_m": 3.045165044568421e-07
+    },
+    {
+      "clip": "Tail_Orbit_Loop",
+      "frame": 473.5,
+      "mesh": "Mouth.Interior",
+      "max_m": 4.27743799491509e-07,
+      "rms_m": 3.467081342023448e-07
+    },
+    {
+      "clip": "Tail_Orbit_Loop",
+      "frame": 473.5,
+      "mesh": "Tongue",
+      "max_m": 2.4586915969848633e-07,
+      "rms_m": 2.1371657510371733e-07
+    },
+    {
+      "clip": "Tail_Orbit_Loop",
+      "frame": 496,
+      "mesh": "char1",
+      "max_m": 2.59571470451192e-06,
+      "rms_m": 3.034428743831086e-07
+    },
+    {
+      "clip": "Tail_Orbit_Loop",
+      "frame": 496,
+      "mesh": "Eye.L",
+      "max_m": 5.01574049849296e-07,
+      "rms_m": 3.7402000430120097e-07
+    },
+    {
+      "clip": "Tail_Orbit_Loop",
+      "frame": 496,
+      "mesh": "Eye.R",
+      "max_m": 4.805480102731963e-07,
+      "rms_m": 3.045165044568421e-07
+    },
+    {
+      "clip": "Tail_Orbit_Loop",
+      "frame": 496,
+      "mesh": "Mouth.Interior",
+      "max_m": 4.27743799491509e-07,
+      "rms_m": 3.467081342023448e-07
+    },
+    {
+      "clip": "Tail_Orbit_Loop",
+      "frame": 496,
+      "mesh": "Tongue",
+      "max_m": 2.4586915969848633e-07,
+      "rms_m": 2.1371657510371733e-07
+    },
+    {
+      "clip": "Tail_Orbit_Loop",
+      "frame": 518.5,
+      "mesh": "char1",
+      "max_m": 3.1696615678811213e-06,
+      "rms_m": 3.098603826856561e-07
+    },
+    {
+      "clip": "Tail_Orbit_Loop",
+      "frame": 518.5,
+      "mesh": "Eye.L",
+      "max_m": 5.01574049849296e-07,
+      "rms_m": 3.7402000430120097e-07
+    },
+    {
+      "clip": "Tail_Orbit_Loop",
+      "frame": 518.5,
+      "mesh": "Eye.R",
+      "max_m": 4.805480102731963e-07,
+      "rms_m": 3.045165044568421e-07
+    },
+    {
+      "clip": "Tail_Orbit_Loop",
+      "frame": 518.5,
+      "mesh": "Mouth.Interior",
+      "max_m": 4.27743799491509e-07,
+      "rms_m": 3.467081342023448e-07
+    },
+    {
+      "clip": "Tail_Orbit_Loop",
+      "frame": 518.5,
+      "mesh": "Tongue",
+      "max_m": 2.4586915969848633e-07,
+      "rms_m": 2.1371657510371733e-07
+    },
+    {
+      "clip": "Tail_Orbit_Loop",
+      "frame": 541,
+      "mesh": "char1",
+      "max_m": 2.710834223762504e-06,
+      "rms_m": 3.0323943178700574e-07
+    },
+    {
+      "clip": "Tail_Orbit_Loop",
+      "frame": 541,
+      "mesh": "Eye.L",
+      "max_m": 5.01574049849296e-07,
+      "rms_m": 3.7402000430120097e-07
+    },
+    {
+      "clip": "Tail_Orbit_Loop",
+      "frame": 541,
+      "mesh": "Eye.R",
+      "max_m": 4.805480102731963e-07,
+      "rms_m": 3.045165044568421e-07
+    },
+    {
+      "clip": "Tail_Orbit_Loop",
+      "frame": 541,
+      "mesh": "Mouth.Interior",
+      "max_m": 4.27743799491509e-07,
+      "rms_m": 3.467081342023448e-07
+    },
+    {
+      "clip": "Tail_Orbit_Loop",
+      "frame": 541,
+      "mesh": "Tongue",
+      "max_m": 2.4586915969848633e-07,
+      "rms_m": 2.1371657510371733e-07
+    }
+  ],
+  "scope": "Actual Three.js 170 loader/mixer/CPU skinning; no GPU/browser UI performance claim",
+  "tail": [
+    {
+      "clip": "Tail_Circular_Sway",
+      "samples": 341,
+      "attachment_vertices": 1438,
+      "max_attachment_motion_m": 6.349131785816794e-06,
+      "first_two_bones_error_m": 5.551115123125783e-17,
+      "max_tip_direction_change_degrees": 15.044840470888518
+    },
+    {
+      "clip": "Tail_Orbit_Loop",
+      "samples": 181,
+      "attachment_vertices": 1438,
+      "max_attachment_motion_m": 1.0292857300485365e-05,
+      "first_two_bones_error_m": 0.0,
+      "max_tip_direction_change_degrees": 26.04495289764334,
+      "tip_end_radius_m": 0.07497761986491852,
+      "relative_radius_range": 0.0007114475425510181,
+      "endpoint_velocity_delta_m_per_sample": 0.00019895062493657301
+    }
+  ],
+  "simultaneous_mouth_tail_deviation_m": 0
+}

@@ -1,0 +1,115 @@
+{
+  "frames": [
+    1,
+    8.5,
+    16,
+    34,
+    46,
+    69,
+    76,
+    99,
+    106,
+    136,
+    166,
+    196,
+    231,
+    241,
+    260,
+    280,
+    310,
+    341,
+    361,
+    381,
+    392,
+    396.4,
+    398.5,
+    401,
+    403,
+    406,
+    420,
+    439,
+    451,
+    473.5,
+    496,
+    518.5,
+    541
+  ],
+  "meshes": [
+    "char1",
+    "Eye.L",
+    "Eye.R",
+    "Mouth.Interior",
+    "Tongue"
+  ],
+  "bones": [
+    "mixamorig:Hips",
+    "mixamorig:Spine",
+    "mixamorig:Spine1",
+    "mixamorig:Spine2",
+    "mixamorig:Neck",
+    "mixamorig:Head",
+    "mixamorig:HeadTop_End",
+    "headfront",
+    "Eye.L",
+    "Eye.R",
+    "Jaw",
+    "Tongue.Root",
+    "Tongue.Stretch",
+    "Tongue.Tip",
+    "mixamorig:LeftShoulder",
+    "mixamorig:LeftArm",
+    "mixamorig:LeftForeArm",
+    "mixamorig:LeftHand",
+    "mixamorig:RightShoulder",
+    "mixamorig:RightArm",
+    "mixamorig:RightForeArm",
+    "mixamorig:RightHand",
+    "mixamorig:LeftUpLeg",
+    "mixamorig:LeftLeg",
+    "mixamorig:LeftFoot",
+    "mixamorig:LeftToeBase",
+    "mixamorig:RightUpLeg",
+    "mixamorig:RightLeg",
+    "mixamorig:RightFoot",
+    "mixamorig:RightToeBase",
+    "Tail.01",
+    "Tail.02",
+    "Tail.03",
+    "Tail.04",
+    "Tail.05",
+    "Tail.06",
+    "Tail.07",
+    "Tail.08",
+    "Tail.09"
+  ],
+  "fps": 30,
+  "tail_calibration": {
+    "origin": [
+      0.2449999898672104,
+      0.4249999523162842,
+      0.48499998450279236
+    ],
+    "plane": [
+      [
+        -0.36302095651626587,
+        -0.6638917326927185,
+        0.6538069248199463
+      ],
+      [
+        0.82430499792099,
+        -0.5559701323509216,
+        -0.10685720294713974
+      ]
+    ],
+    "jacobian": [
+      [
+        0.5898861885070801,
+        -0.08806240558624268
+      ],
+      [
+        -0.07502482086420059,
+        -0.5025539398193359
+      ]
+    ]
+  }
+}
