@@ -28,6 +28,12 @@ export class GeckoRig {
   private shotTarget: Target = { x: 0, y: 0 };
   private shotHeadTarget: Target = { x: 0, y: 0 };
   private releaseTail = 0;
+  private curiousRoll = 0;
+  setCuriousRoll(value: number) {
+    this.curiousRoll = Number.isFinite(value)
+      ? THREE.MathUtils.clamp(value, -0.14, 0.14)
+      : 0;
+  }
   gaze = false;
   reduced = false;
   shooting = false;
@@ -106,6 +112,7 @@ export class GeckoRig {
     if (suppress) this.expression.update(0, false);
   }
   stop(immediate = false) {
+    this.curiousRoll = 0;
     this.ambient?.restore();
     this.idle.restore();
     this.mixer.stopAllAction();
@@ -288,7 +295,7 @@ export class GeckoRig {
         'mixamorigHead',
         pose.headYaw,
         pose.headPitch + face.headPitch,
-        face.headRoll,
+        face.headRoll + (this.mouth || this.reduced ? 0 : this.curiousRoll),
       );
       for (const name of ['EyeL', 'EyeR'])
         this.rotateWorld(name, pose.eyeYaw, pose.eyePitch);

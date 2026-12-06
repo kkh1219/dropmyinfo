@@ -54,9 +54,11 @@ export function createHomeWalk(
         ?.getBoundingClientRect();
     if (!area || rect.width <= 0) return;
     // Reserve room for the tail in the widest sideways orientation, plus controls.
-    const left = (note && note.width > 0 ? note.right : area.left) + 12;
-    const room = rect.left - cycle.pose.x + rect.width * 0.1 - left;
-    const range = Math.max(0, Math.min(240, area.width * 0.22, room));
+    const left = Math.max(
+      area.left + area.width / 2 - rect.width / 2,
+      (note && note.width > 0 ? note.right : area.left) + 12 - rect.width * 0.1,
+    );
+    const range = Math.max(0, rect.left - cycle.pose.x - left);
     cycle.configure(range, Math.min(34, rect.width * 0.12));
     host.dataset.walkRange = String(range);
     apply();

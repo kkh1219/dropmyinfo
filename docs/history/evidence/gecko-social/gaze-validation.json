@@ -1,0 +1,842 @@
+{
+  "results": [
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        320,
+        568
+      ],
+      "name": "face-center",
+      "gazeOriginX": 248.04228800619956,
+      "gazeOriginY": 428.8249204150329,
+      "gazeRadius": 58.08531454104232,
+      "gazeTargetX": 0.0000025253574748726334,
+      "gazeTargetY": -0.0001045571903446759,
+      "gazeLookX": 3.8840096114794876e-7,
+      "gazeLookY": -0.00001608093651250278
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        320,
+        568
+      ],
+      "name": "left",
+      "gazeOriginX": 248.0416416777274,
+      "gazeOriginY": 428.79724408259506,
+      "gazeRadius": 58.26070560856671,
+      "gazeTargetX": -0.4606636367520983,
+      "gazeTargetY": -0.0005792852252822733,
+      "gazeLookX": -0.4488851703579275,
+      "gazeLookY": -0.0005630018911530381
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        320,
+        568
+      ],
+      "name": "right",
+      "gazeOriginX": 248.04212254083856,
+      "gazeOriginY": 428.81780384823077,
+      "gazeRadius": 58.130243891727474,
+      "gazeTargetX": 0.461558690832953,
+      "gazeTargetY": -0.0002269008867603486,
+      "gazeLookX": 0.44723086906660386,
+      "gazeLookY": -0.0003198762922874073
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        320,
+        568
+      ],
+      "name": "up",
+      "gazeOriginX": 248.04272739038413,
+      "gazeOriginY": 428.8439224931889,
+      "gazeRadius": 57.96591394032981,
+      "gazeTargetX": -0.000005049484799221225,
+      "gazeTargetY": 0.4628431306227249,
+      "gazeLookX": 0.0135027376158255,
+      "gazeLookY": 0.4485141150874606
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        320,
+        568
+      ],
+      "name": "down",
+      "gazeOriginX": 248.0434531793037,
+      "gazeOriginY": 428.8756438636773,
+      "gazeRadius": 57.768386530042186,
+      "gazeTargetX": -0.000017630523924171848,
+      "gazeTargetY": -0.463405626592922,
+      "gazeLookX": 0.0001943254350490465,
+      "gazeLookY": -0.4490975386299499
+    },
+    {
+      "kind": "page-center-is-not-face-center",
+      "size": [
+        320,
+        568
+      ],
+      "gazeOriginX": 248.04393666801474,
+      "gazeOriginY": 428.8970062839306,
+      "gazeRadius": 57.636595641964576,
+      "gazeTargetX": -0.910007840705983,
+      "gazeTargetY": 0.9869808672456104,
+      "gazeLookX": -0.3580645831854318,
+      "gazeLookY": 0.3807260314056235
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        320,
+        740
+      ],
+      "name": "face-center",
+      "gazeOriginX": 248.04228623821837,
+      "gazeOriginY": 600.8248442615886,
+      "gazeRadius": 58.085794708092855,
+      "gazeTargetX": 0.000002555774009662627,
+      "gazeTargetY": -0.00010481660115311776,
+      "gazeLookX": 3.909152593387594e-7,
+      "gazeLookY": -0.000016032093865837197
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        320,
+        740
+      ],
+      "name": "left",
+      "gazeOriginX": 248.04165441288347,
+      "gazeOriginY": 600.7977862515243,
+      "gazeRadius": 58.25725254618362,
+      "gazeTargetX": -0.46068892658388216,
+      "gazeTargetY": -0.0005689654186872788,
+      "gazeLookX": -0.44891529805909053,
+      "gazeLookY": -0.0005554507888088641
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        320,
+        740
+      ],
+      "name": "right",
+      "gazeOriginX": 248.0421484849412,
+      "gazeOriginY": 600.8189182679059,
+      "gazeRadius": 58.12320047159438,
+      "gazeTargetX": 0.4616076057064001,
+      "gazeTargetY": -0.00020670487882598612,
+      "gazeLookX": 0.4472603980395497,
+      "gazeLookY": -0.00030155338307695577
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        320,
+        740
+      ],
+      "name": "up",
+      "gazeOriginX": 248.04275768161716,
+      "gazeOriginY": 600.8452380971853,
+      "gazeRadius": 57.95767744181244,
+      "gazeTargetX": -0.000005572846404504329,
+      "gazeTargetY": 0.46291938369708585,
+      "gazeLookX": 0.013503133690986428,
+      "gazeLookY": 0.44858690128096823
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        320,
+        740
+      ],
+      "name": "down",
+      "gazeOriginX": 248.04347867170415,
+      "gazeOriginY": 600.8767655973406,
+      "gazeRadius": 57.761441869401835,
+      "gazeTargetX": -0.00001807398304884216,
+      "gazeTargetY": -0.4634385663988793,
+      "gazeLookX": 0.00019386891319290563,
+      "gazeLookY": -0.44913075790804546
+    },
+    {
+      "kind": "page-center-is-not-face-center",
+      "size": [
+        320,
+        740
+      ],
+      "gazeOriginX": 248.0439494735652,
+      "gazeOriginY": 600.897574600358,
+      "gazeRadius": 57.6331028083107,
+      "gazeTargetX": -0.9100237903596651,
+      "gazeTargetY": 0.9993377424332264,
+      "gazeLookX": -0.3580713707593074,
+      "gazeLookY": 0.38560582028129675
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        375,
+        812
+      ],
+      "name": "face-center",
+      "gazeOriginX": 292.0495553509845,
+      "gazeOriginY": 661.6229145741783,
+      "gazeRadius": 68.0689741153803,
+      "gazeTargetX": 0.0000023179985177652605,
+      "gazeTargetY": -0.00010506025479484417,
+      "gazeLookX": 3.5650907295211504e-7,
+      "gazeLookY": -0.000016158308020460903
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        375,
+        812
+      ],
+      "name": "left",
+      "gazeOriginX": 292.04879881989024,
+      "gazeOriginY": 661.5905195070031,
+      "gazeRadius": 68.27427013227182,
+      "gazeTargetX": -0.46066353469711024,
+      "gazeTargetY": -0.0005792285507602627,
+      "gazeLookX": -0.4488849829746512,
+      "gazeLookY": -0.0005629838417126597
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        375,
+        812
+      ],
+      "name": "right",
+      "gazeOriginX": 292.04936235235743,
+      "gazeOriginY": 661.6146138765837,
+      "gazeRadius": 68.12137961158014,
+      "gazeTargetX": 0.46155883376477824,
+      "gazeTargetY": -0.00022683100677278983,
+      "gazeLookX": 0.4472166755686957,
+      "gazeLookY": -0.0003199011173660738
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        375,
+        812
+      ],
+      "name": "up",
+      "gazeOriginX": 292.05007116060585,
+      "gazeOriginY": 661.6452216716832,
+      "gazeRadius": 67.92880539896511,
+      "gazeTargetX": -0.000005270604099717866,
+      "gazeTargetY": 0.46284294308162116,
+      "gazeLookX": 0.013502097522608858,
+      "gazeLookY": 0.4485135367689884
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        375,
+        812
+      ],
+      "name": "down",
+      "gazeOriginX": 292.05092169449654,
+      "gazeOriginY": 661.6823951527507,
+      "gazeRadius": 67.6973279648692,
+      "gazeTargetX": -0.000017852399306087244,
+      "gazeTargetY": -0.46340532791501615,
+      "gazeLookX": 0.00019388802238897536,
+      "gazeLookY": -0.44911136300483445
+    },
+    {
+      "kind": "page-center-is-not-face-center",
+      "size": [
+        375,
+        812
+      ],
+      "gazeOriginX": 292.0514882828297,
+      "gazeOriginY": 661.7074292389813,
+      "gazeRadius": 67.54288551792646,
+      "gazeTargetX": -0.9134428833878184,
+      "gazeTargetY": 0.9989709027395456,
+      "gazeLookX": -0.35941644761712155,
+      "gazeLookY": 0.3854449325098852
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        390,
+        844
+      ],
+      "name": "face-center",
+      "gazeOriginX": 304.05170988453756,
+      "gazeOriginY": 690.5752631776147,
+      "gazeRadius": 70.74492416979957,
+      "gazeTargetX": 0.000002834349678355082,
+      "gazeTargetY": -0.0001232766512007724,
+      "gazeLookX": 4.3592408213732266e-7,
+      "gazeLookY": -0.00001895999686772848
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        390,
+        844
+      ],
+      "name": "left",
+      "gazeOriginX": 304.0507399164606,
+      "gazeOriginY": 690.5336782014484,
+      "gazeRadius": 71.00818445697671,
+      "gazeTargetX": -0.4603416934581204,
+      "gazeTargetY": -0.0007084558705436116,
+      "gazeLookX": -0.4486054539692114,
+      "gazeLookY": -0.0006801529814225877
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        390,
+        844
+      ],
+      "name": "right",
+      "gazeOriginX": 304.0513366563649,
+      "gazeOriginY": 690.55919026848,
+      "gazeRadius": 70.84628639993569,
+      "gazeTargetX": 0.46125701167468514,
+      "gazeTargetY": -0.0003499704327158058,
+      "gazeLookX": 0.4490933883183015,
+      "gazeLookY": -0.0004427311855652754
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        390,
+        844
+      ],
+      "name": "up",
+      "gazeOriginX": 304.0520740070301,
+      "gazeOriginY": 690.5910305385505,
+      "gazeRadius": 70.64595761492372,
+      "gazeTargetX": -0.0000023158669655373226,
+      "gazeTargetY": 0.46244239208367127,
+      "gazeLookX": 0.013575200891124314,
+      "gazeLookY": 0.44810753328939446
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        390,
+        844
+      ],
+      "name": "down",
+      "gazeOriginX": 304.05295837258626,
+      "gazeOriginY": 690.6296826139098,
+      "gazeRadius": 70.40527275729724,
+      "gazeTargetX": -0.000014884853854213344,
+      "gazeTargetY": -0.46319728783760955,
+      "gazeLookX": 0.00019814988170646083,
+      "gazeLookY": -0.4488988206520371
+    },
+    {
+      "kind": "page-center-is-not-face-center",
+      "size": [
+        390,
+        844
+      ],
+      "gazeOriginX": 304.05359268424553,
+      "gazeOriginY": 690.6577181922023,
+      "gazeRadius": 70.23236181546937,
+      "gazeTargetX": -0.9142387754423065,
+      "gazeTargetY": 0.9990488774910358,
+      "gazeLookX": -0.3597307215268749,
+      "gazeLookY": 0.3886781956978282
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        768,
+        1024
+      ],
+      "name": "face-center",
+      "gazeOriginX": 656.7171397053253,
+      "gazeOriginY": 832.1515945934692,
+      "gazeRadius": 83.64014091512004,
+      "gazeTargetX": 0.0000024687438197737256,
+      "gazeTargetY": -0.00010455221466625981,
+      "gazeLookX": 3.7969375899011434e-7,
+      "gazeLookY": -0.00001608017125122852
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        768,
+        1024
+      ],
+      "name": "left",
+      "gazeOriginX": 656.7162299138639,
+      "gazeOriginY": 832.1126326444066,
+      "gazeRadius": 83.88703015561299,
+      "gazeTargetX": -0.46069068163074944,
+      "gazeTargetY": -0.0005687018104049228,
+      "gazeLookX": -0.44891698906308747,
+      "gazeLookY": -0.0005552029396473004
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        768,
+        1024
+      ],
+      "name": "right",
+      "gazeOriginX": 656.7169415764422,
+      "gazeOriginY": 832.1430712956707,
+      "gazeRadius": 83.69394118620428,
+      "gazeTargetX": 0.4616099273835148,
+      "gazeTargetY": -0.00020632389045504218,
+      "gazeLookX": 0.4472626275316068,
+      "gazeLookY": -0.00030118669307646113
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        768,
+        1024
+      ],
+      "name": "up",
+      "gazeOriginX": 656.7178188190416,
+      "gazeOriginY": 832.1809719408066,
+      "gazeRadius": 83.45558808525503,
+      "gazeTargetX": -0.0000056632233519954144,
+      "gazeTargetY": 0.46292193435748047,
+      "gazeLookX": 0.01348961147972081,
+      "gazeLookY": 0.44860369957628715
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        768,
+        1024
+      ],
+      "name": "down",
+      "gazeOriginX": 656.718856960478,
+      "gazeOriginY": 832.2263679928201,
+      "gazeRadius": 83.17303167927889,
+      "gazeTargetX": -0.000018164169816342944,
+      "gazeTargetY": -0.4634398776765581,
+      "gazeLookX": 0.00019377973135749398,
+      "gazeLookY": -0.44911766959858845
+    },
+    {
+      "kind": "page-center-is-not-face-center",
+      "size": [
+        768,
+        1024
+      ],
+      "gazeOriginX": 656.7195347757051,
+      "gazeOriginY": 832.2563268549326,
+      "gazeRadius": 82.98826139059335,
+      "gazeTargetX": -0.9972072674573603,
+      "gazeTargetY": 0.9991109960768347,
+      "gazeLookX": -0.3923807672915509,
+      "gazeLookY": 0.38551701068384103
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        1024,
+        768
+      ],
+      "name": "face-center",
+      "gazeOriginX": 875.6124381833629,
+      "gazeOriginY": 544.8688750440286,
+      "gazeRadius": 111.51966925903147,
+      "gazeTargetX": 0.0000026340665536218298,
+      "gazeTargetY": -0.00010472731155867076,
+      "gazeLookX": 4.028903987722066e-7,
+      "gazeLookY": -0.00001601843668611863
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        1024,
+        768
+      ],
+      "name": "left",
+      "gazeOriginX": 875.6111986242196,
+      "gazeOriginY": 544.8157964843258,
+      "gazeRadius": 111.8560421301362,
+      "gazeTargetX": -0.46066338543034857,
+      "gazeTargetY": -0.0005789379493928252,
+      "gazeLookX": -0.4488967377028273,
+      "gazeLookY": -0.0005626623105496551
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        1024,
+        768
+      ],
+      "name": "right",
+      "gazeOriginX": 875.6121216878312,
+      "gazeOriginY": 544.855262874865,
+      "gazeRadius": 111.60560822297549,
+      "gazeTargetX": 0.46155864937789237,
+      "gazeTargetY": -0.0002266133783370397,
+      "gazeLookX": 0.4472165744898773,
+      "gazeLookY": -0.00031957561406452135
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        1024,
+        768
+      ],
+      "name": "up",
+      "gazeOriginX": 875.6132829012706,
+      "gazeOriginY": 544.9054063003059,
+      "gazeRadius": 111.29012139478391,
+      "gazeTargetX": -0.000004950733002738754,
+      "gazeTargetY": 0.46284274962786986,
+      "gazeLookX": 0.01350240153998458,
+      "gazeLookY": 0.44851377229695494
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        1024,
+        768
+      ],
+      "name": "down",
+      "gazeOriginX": 875.6146764106606,
+      "gazeOriginY": 544.9663109126175,
+      "gazeRadius": 110.9108703852935,
+      "gazeTargetX": -0.00001753188898388014,
+      "gazeTargetY": -0.4634055056706539,
+      "gazeLookX": 0.00019441737899346303,
+      "gazeLookY": -0.44909741678217496
+    },
+    {
+      "kind": "page-center-is-not-face-center",
+      "size": [
+        1024,
+        768
+      ],
+      "gazeOriginX": 875.6156048172897,
+      "gazeOriginY": 545.0073314583567,
+      "gazeRadius": 110.6578024358252,
+      "gazeTargetX": -0.9972056164154502,
+      "gazeTargetY": 0.8966775344641652,
+      "gazeLookX": -0.39298431189890776,
+      "gazeLookY": 0.34574016436634003
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        1440,
+        900
+      ],
+      "name": "face-center",
+      "gazeOriginX": 1244.1057180992157,
+      "gazeOriginY": 639.0622184954657,
+      "gazeRadius": 145.21380679779853,
+      "gazeTargetX": 0.000002486005668437429,
+      "gazeTargetY": -0.00010449476491731729,
+      "gazeLookX": 3.8234863802363054e-7,
+      "gazeLookY": -0.00001607133545751258
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        1440,
+        900
+      ],
+      "name": "left",
+      "gazeOriginX": 1244.1041039619,
+      "gazeOriginY": 638.9931003129784,
+      "gazeRadius": 145.6518270393595,
+      "gazeTargetX": -0.46066515757367715,
+      "gazeTargetY": -0.0005787243280742878,
+      "gazeLookX": -0.44889837383418146,
+      "gazeLookY": -0.0005624916846492014
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        1440,
+        900
+      ],
+      "name": "right",
+      "gazeOriginX": 1244.1053059613735,
+      "gazeOriginY": 639.0444928412182,
+      "gazeRadius": 145.32571580092053,
+      "gazeTargetX": 0.461560223994119,
+      "gazeTargetY": -0.0002263861985017186,
+      "gazeLookX": 0.4472324275538009,
+      "gazeLookY": -0.00031925903529668806
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        1440,
+        900
+      ],
+      "name": "up",
+      "gazeOriginX": 1244.1068184759579,
+      "gazeOriginY": 639.1098062328763,
+      "gazeRadius": 144.9147848514262,
+      "gazeTargetX": -0.000005102132236758881,
+      "gazeTargetY": 0.4628452818120113,
+      "gazeLookX": 0.013516248408924746,
+      "gazeLookY": 0.4485018603712091
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        1440,
+        900
+      ],
+      "name": "down",
+      "gazeOriginX": 1244.1086325591514,
+      "gazeOriginY": 639.1890925413616,
+      "gazeRadius": 144.42107232260952,
+      "gazeTargetX": -0.00001768064415769005,
+      "gazeTargetY": -0.4634065920779513,
+      "gazeLookX": 0.00019469791975744699,
+      "gazeLookY": -0.4490843544875249
+    },
+    {
+      "kind": "page-center-is-not-face-center",
+      "size": [
+        1440,
+        900
+      ],
+      "gazeOriginX": 1244.1099609548294,
+      "gazeOriginY": 639.2478112766553,
+      "gazeRadius": 144.05895158162969,
+      "gazeTargetX": -0.9986175119796017,
+      "gazeTargetY": 0.8652043810745652,
+      "gazeLookX": -0.39293824163127966,
+      "gazeLookY": 0.33685587129080474
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        1920,
+        1080
+      ],
+      "name": "face-center",
+      "gazeOriginX": 1712.105715595546,
+      "gazeOriginY": 819.0621106539716,
+      "gazeRadius": 145.21448677023199,
+      "gazeTargetX": 0.0000025032352120475336,
+      "gazeTargetY": -0.00010439629077679367,
+      "gazeLookX": 3.8287925239236513e-7,
+      "gazeLookY": -0.000015967805810968958
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        1920,
+        1080
+      ],
+      "name": "left",
+      "gazeOriginX": 1712.1041358800694,
+      "gazeOriginY": 818.9944591510886,
+      "gazeRadius": 145.6431726177976,
+      "gazeTargetX": -0.4606906303231993,
+      "gazeTargetY": -0.000568590661074637,
+      "gazeLookX": -0.4489170664091735,
+      "gazeLookY": -0.0005550412438295586
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        1920,
+        1080
+      ],
+      "name": "right",
+      "gazeOriginX": 1712.105371212353,
+      "gazeOriginY": 819.0472956697648,
+      "gazeRadius": 145.30800117898593,
+      "gazeTargetX": 0.4616090931221546,
+      "gazeTargetY": -0.00020628483895789745,
+      "gazeLookX": 0.44726183990147766,
+      "gazeLookY": -0.00030113155060022324
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        1920,
+        1080
+      ],
+      "name": "up",
+      "gazeOriginX": 1712.1068942040429,
+      "gazeOriginY": 819.1130952429634,
+      "gazeRadius": 144.89419360453098,
+      "gazeTargetX": -0.000005625501340584192,
+      "gazeTargetY": 0.4629213695162335,
+      "gazeLookX": 0.01348962415761497,
+      "gazeLookY": 0.4486031709666295
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        1920,
+        1080
+      ],
+      "name": "down",
+      "gazeOriginX": 1712.1086966792604,
+      "gazeOriginY": 819.1919139933517,
+      "gazeRadius": 144.4036046735048,
+      "gazeTargetX": -0.000018126816872603352,
+      "gazeTargetY": -0.4634398939633671,
+      "gazeLookX": 0.0001938167812902129,
+      "gazeLookY": -0.4491176861600128
+    },
+    {
+      "kind": "page-center-is-not-face-center",
+      "size": [
+        1920,
+        1080
+      ],
+      "gazeOriginX": 1712.109873683913,
+      "gazeOriginY": 819.243936500895,
+      "gazeRadius": 144.082757020777,
+      "gazeTargetX": -0.9999415215741013,
+      "gazeTargetY": 0.9593814943611254,
+      "gazeLookX": -0.3934569755516032,
+      "gazeLookY": 0.3698812389059286
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        844,
+        390
+      ],
+      "name": "face-center",
+      "gazeOriginX": 759.9480147706865,
+      "gazeOriginY": 227.84921193374456,
+      "gazeRadius": 57.140377016938146,
+      "gazeTargetX": 0.000002911805379920181,
+      "gazeTargetY": -0.00012311809668320067,
+      "gazeLookX": 4.4783679914218555e-7,
+      "gazeLookY": -0.000018935611121301707
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        844,
+        390
+      ],
+      "name": "left",
+      "gazeOriginX": 759.9472441697355,
+      "gazeOriginY": 227.81617094728344,
+      "gazeRadius": 57.34952982761936,
+      "gazeTargetX": -0.46036546493564073,
+      "gazeTargetY": -0.0006988024933393135,
+      "gazeLookX": -0.4486222929031519,
+      "gazeLookY": -0.0006732480054978689
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        844,
+        390
+      ],
+      "name": "right",
+      "gazeOriginX": 759.9477400705688,
+      "gazeOriginY": 227.83737935980741,
+      "gazeRadius": 57.21498319138267,
+      "gazeTargetX": 0.461306408984997,
+      "gazeTargetY": -0.0003297665523685759,
+      "gazeLookX": 0.44913750581217166,
+      "gazeLookY": -0.00042452243338551604
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        844,
+        390
+      ],
+      "name": "up",
+      "gazeOriginX": 759.9483395928419,
+      "gazeOriginY": 227.86328125191682,
+      "gazeRadius": 57.05208873178406,
+      "gazeTargetX": -0.0000027771200257069703,
+      "gazeTargetY": 0.46251758006627236,
+      "gazeLookX": 0.013562523992667282,
+      "gazeLookY": 0.4481940289627364
+    },
+    {
+      "kind": "face-relative-gaze",
+      "size": [
+        844,
+        390
+      ],
+      "name": "down",
+      "gazeOriginX": 759.949049468404,
+      "gazeOriginY": 227.89432277840808,
+      "gazeRadius": 56.85887821818472,
+      "gazeTargetX": -0.00001527142440080984,
+      "gazeTargetY": -0.4632307750038309,
+      "gazeLookX": 0.00019754661772034845,
+      "gazeLookY": -0.44893237389551555
+    },
+    {
+      "kind": "page-center-is-not-face-center",
+      "size": [
+        844,
+        390
+      ],
+      "gazeOriginX": 759.9495128375116,
+      "gazeOriginY": 227.91480330265992,
+      "gazeRadius": 56.732565263966194,
+      "gazeTargetX": -0.9999866050750391,
+      "gazeTargetY": 0.5227924483934467,
+      "gazeLookX": -0.39347297314632074,
+      "gazeLookY": 0.19801890764326494
+    },
+    {
+      "kind": "resize-reprojects-without-pointer-move",
+      "gazeOriginX": 1244.1051630561635,
+      "gazeOriginY": 639.0383590759179,
+      "gazeRadius": 145.36450817196203,
+      "gazeTargetX": -0.9875124260783553,
+      "gazeTargetY": -0.2546889922529125,
+      "gazeLookX": -0.3891653256795363,
+      "gazeLookY": -0.10039500138852395
+    },
+    {
+      "kind": "scroll-reprojects-without-pointer-move",
+      "gazeOriginX": 1244.1042560361302,
+      "gazeOriginY": 538.9995773622782,
+      "gazeRadius": 145.61059047118755,
+      "gazeTargetX": 0.000005813470912670798,
+      "gazeTargetY": -0.5960702274198069,
+      "gazeLookX": -0.006031194959947996,
+      "gazeLookY": -0.33860136817261055
+    },
+    {
+      "kind": "pointer-leave-neutral"
+    },
+    {
+      "kind": "touch-signal-does-not-follow"
+    },
+    {
+      "kind": "reduced-motion-neutral"
+    },
+    {
+      "kind": "model-review-face-center"
+    },
+    {
+      "kind": "keyboard-manual-target-preserved"
+    }
+  ],
+  "errors": [],
+  "requests": []
+}

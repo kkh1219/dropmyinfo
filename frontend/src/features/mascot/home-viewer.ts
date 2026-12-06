@@ -7,6 +7,7 @@ import type { CaptureSignal } from './capture-motion';
 import { createHomeCapture } from './home-capture';
 import { resolveExpressionMood } from './gecko-expression';
 import { createHomeWalk } from './home-walk';
+import { HomeSocialMotion } from './home-social';
 
 export function createHomeViewer(
   host: HTMLElement,
@@ -54,6 +55,9 @@ export function createHomeViewer(
     walk: ReturnType<typeof createHomeWalk> | undefined,
     mood: HomeMood = 'idle',
     source: 'save' | 'job' = 'save';
+  const social = new HomeSocialMotion();
+  let away = false,
+    greetingPlaying = false;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const release = (object: THREE.Object3D) =>
     object.traverse((o) => {
@@ -88,7 +92,8 @@ export function createHomeViewer(
   const frame = (now: number) => {
     raf = 0;
     if (disposed || broken || !visible || document.hidden) return;
-    const delta = last ? Math.min((now - last) / 1000, 0.05) : 0;
+    const elapsed = last ? Math.max(0, (now - last) / 1000) : 0;
+    const delta = Math.min(elapsed, 0.05);
     last = now;
     if (rig && rig.reduced !== reduced.matches) apply(false, false);
     const activeInput = document.activeElement as HTMLInputElement | null;
@@ -97,11 +102,41 @@ export function createHomeViewer(
         'input:not([type=checkbox]),textarea,[contenteditable="true"]',
       ) &&
       (!!activeInput.value?.trim() || activeInput.isContentEditable);
+    const editing =
+      !!activeInput?.matches('.canvas-entry textarea') &&
+      !!activeInput.value?.trim();
+    if (greetingPlaying && !rig?.activeClip) greetingPlaying = false;
+    const reaction = rig
+      ? social.update(elapsed, {
+          enabled: !away && !paused && !reduced.matches,
+          editing,
+          busy:
+            !!(
+              capture?.active ||
+              rig?.activeClip ||
+              rig?.mouthActive ||
+              walk?.moving
+            ) || !['idle', 'saved'].includes(mood),
+        })
+      : { wave: false, roll: 0 };
+    rig?.setCuriousRoll(reaction.roll);
+    if (reaction.wave && rig) {
+      walk?.interrupt(true);
+      rig.play('Wave_Left'); // Character left is screen right in the front view.
+      greetingPlaying = true;
+      host.dataset.greetingCount = String(
+        Number(host.dataset.greetingCount || 0) + 1,
+      );
+    }
+    host.dataset.socialRoll = String(reaction.roll);
+    host.dataset.socialInputSeconds = String(social.inputSeconds);
+    host.dataset.socialGreeting = String(greetingPlaying);
     walk?.before(
       delta,
       !paused &&
         !reduced.matches &&
         !typing &&
+        !away &&
         !capture?.active &&
         !rig?.activeClip &&
         !rig?.mouthActive &&
@@ -168,6 +203,7 @@ export function createHomeViewer(
       if (redraw) wake();
       return;
     }
+    greetingPlaying = false;
     rig.stop(paused || reduced.matches);
     rig.reduced = reduced.matches;
     rig.gaze = !paused && !reduced.matches;
@@ -194,6 +230,7 @@ export function createHomeViewer(
   const visibility = new IntersectionObserver((entries) => {
     visible = entries[0]?.isIntersecting ?? false;
     if (!visible) {
+      suspendSocial();
       walk?.interrupt(true);
       capture?.cancel();
       screenGaze?.clear();
@@ -211,6 +248,10 @@ export function createHomeViewer(
     idleTimer = 0;
     raf = 0;
     last = 0;
+    if (document.hidden) {
+      away = true;
+      suspendSocial();
+    } else returnHome();
     if (document.hidden) screenGaze?.clear();
     if (document.hidden) walk?.interrupt(true);
     if (document.hidden)
@@ -249,7 +290,31 @@ export function createHomeViewer(
   document.addEventListener('visibilitychange', pageVisibility);
   window.addEventListener('pointermove', move, { passive: true });
   document.documentElement.addEventListener('pointerleave', center);
-  window.addEventListener('blur', center);
+  const suspendSocial = () => {
+    social.suspend();
+    rig?.setCuriousRoll(0);
+    if (greetingPlaying && rig?.activeClip === 'Wave_Left') {
+      rig.stop();
+      rig.gaze = !paused && !reduced.matches;
+    }
+    greetingPlaying = false;
+  };
+  const leaveHome = () => {
+    away = true;
+    suspendSocial();
+    walk?.interrupt(true);
+    center();
+  };
+  const returnHome = () => {
+    if (!away || document.hidden) return;
+    away = false;
+    social.requestGreeting();
+    walk?.interrupt();
+    last = 0;
+    wake();
+  };
+  window.addEventListener('blur', leaveHome);
+  window.addEventListener('focus', returnHome);
   const reproject = () => {
     walk?.measure();
     if (screenGaze?.hasPointer || capture?.active) wake();
@@ -313,6 +378,7 @@ export function createHomeViewer(
   return {
     setCapture(signal?: CaptureSignal) {
       if (signal) {
+        rig?.setCuriousRoll(0);
         walk?.interrupt();
         capture?.receive(
           signal,
@@ -343,7 +409,8 @@ export function createHomeViewer(
       window.removeEventListener('dragover', interact);
       window.removeEventListener('pointermove', move);
       document.documentElement.removeEventListener('pointerleave', center);
-      window.removeEventListener('blur', center);
+      window.removeEventListener('blur', leaveHome);
+      window.removeEventListener('focus', returnHome);
       window.removeEventListener('resize', reproject);
       window.removeEventListener('scroll', reproject, true);
       reduced.removeEventListener('change', motionChanged);

@@ -1,0 +1,79 @@
+{
+  "results": [
+    {
+      "kind": "gathered-rest",
+      "wrists": {
+        "Left": [
+          0.050767969647208255,
+          0.38935099945193224,
+          0.3533683472864767
+        ],
+        "Right": [
+          -0.05076810700121864,
+          0.389350970274047,
+          0.3533683356279286
+        ]
+      },
+      "unrelatedBonesUnchanged": true
+    },
+    {
+      "kind": "authored-clip-preserved",
+      "clip": "Fullbody_Review",
+      "time": 0.5,
+      "maxAngleError": 5.960464477539063e-8
+    },
+    {
+      "kind": "authored-clip-preserved",
+      "clip": "Wave_Left",
+      "time": 0.5,
+      "maxAngleError": 5.16191365590357e-8
+    },
+    {
+      "kind": "authored-clip-preserved",
+      "clip": "Wave_Right",
+      "time": 0.5,
+      "maxAngleError": 5.960464477539063e-8
+    },
+    {
+      "kind": "authored-clip-preserved",
+      "clip": "Arms_Forward",
+      "time": 0.5,
+      "maxAngleError": 5.16191365590357e-8
+    },
+    {
+      "kind": "authored-clip-preserved",
+      "clip": "Body_Combined",
+      "time": 0.5,
+      "maxAngleError": 5.960464477539063e-8
+    },
+    {
+      "kind": "authored-clip-preserved",
+      "clip": "Tail_Circular_Sway",
+      "time": 2,
+      "maxAngleError": 5.16191365590357e-8
+    },
+    {
+      "kind": "authored-clip-preserved",
+      "clip": "Mouth_Tongue",
+      "time": 0.3,
+      "maxAngleError": 5.16191365590357e-8
+    },
+    {
+      "kind": "authored-clip-preserved",
+      "clip": "Tail_Orbit_Loop",
+      "time": 0.5,
+      "maxAngleError": 5.16191365590357e-8
+    },
+    {
+      "kind": "smooth-return",
+      "seconds": 0.38,
+      "maxStepRad": 0.14156837196925176
+    },
+    {
+      "kind": "reduced-motion",
+      "instantReturn": true
+    }
+  ],
+  "errors": [],
+  "requests": []
+}

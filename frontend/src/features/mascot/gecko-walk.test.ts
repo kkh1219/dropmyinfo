@@ -5,7 +5,7 @@ const advance = (w: WalkCycle, t: number, allow = true) => {
   for (let i = 0; i < t * 60; i++) w.update(1 / 60, allow);
 };
 it('잠시 쉰 뒤 짧은 거리를 걷고 양방향 모두 한계를 넘지 않는다', () => {
-  const w = new WalkCycle();
+  const w = new WalkCycle(() => 0.2);
   w.configure(100, 28);
   advance(w, 3);
   expect(w.pose.x).toBe(0);
@@ -25,7 +25,7 @@ it('잠시 쉰 뒤 짧은 거리를 걷고 양방향 모두 한계를 넘지 않
   expect(maxStep).toBeLessThan(0.6);
 });
 it('입력 중에는 현재 위치에서 멈추고 쉬었다가 새 걸음을 시작한다', () => {
-  const w = new WalkCycle();
+  const w = new WalkCycle(() => 0.2);
   w.configure(80, 24);
   advance(w, 9);
   const x = w.pose.x;
@@ -41,7 +41,7 @@ it('입력 중에는 현재 위치에서 멈추고 쉬었다가 새 걸음을 �
   expect(w.pose.state).toBe('waiting');
 });
 it('화면 축소는 새 이동 한계에 맞추고 공간이 없으면 걷지 않는다', () => {
-  const w = new WalkCycle();
+  const w = new WalkCycle(() => 0.2);
   w.configure(100, 28);
   advance(w, 9);
   w.configure(12, 14);
@@ -154,4 +154,21 @@ it('발바닥 표면이 내려가면 원본을 바꾸지 않고 바닥 높이로
   expect(new THREE.Box3().setFromObject(mesh).min.y).toBeCloseTo(0);
   contact.restore();
   expect(root.position.y).toBe(0);
+});
+
+it('무작위 목적지가 중앙~오른쪽 범위 전체에 분포하고 매번 이동 거리가 다르다', () => {
+  const stops: number[] = [];
+  for (const sample of [0.05, 0.25, 0.6, 1]) {
+    const w = new WalkCycle(() => sample);
+    w.configure(600, 34);
+    advance(w, 6.8);
+    for (let i = 0; i < 60 * 25 && w.pose.state !== 'waiting'; i++)
+      w.update(1 / 60, true);
+    stops.push(w.pose.x);
+    expect(w.pose.x).toBeGreaterThanOrEqual(-600);
+    expect(w.pose.x).toBeLessThanOrEqual(0);
+  }
+  expect(new Set(stops.map((x) => Math.round(x))).size).toBe(4);
+  expect(Math.min(...stops)).toBeLessThan(-500);
+  expect(Math.max(...stops)).toBeGreaterThan(-100);
 });

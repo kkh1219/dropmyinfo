@@ -1,0 +1,52 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run --reporter=dot src/features/mascot/home-social.test.ts src/features/mascot/gecko-walk.test.ts
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+·······x
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/mascot/home-social.test.ts [ src/features/mascot/home-social.test.ts ]
+Error: Cannot find module './home-social' imported from '/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend/src/features/mascot/home-social.test.ts'
+ ❯ src/features/mascot/home-social.test.ts:2:1
+      1| import { expect, it } from 'vitest';
+      2| import { HomeSocialMotion } from './home-social';
+       | ^
+      3| const idle = { enabled: true, editing: false, busy: false };
+      4| it('첫 진입과 복귀에 한 번만 인사하고 입력/저장 뒤 대기 중인 인사를 몰아서 하지 않는다', () => {
+
+Caused by: Error: Failed to load url ./home-social (resolved id: ./home-social) in /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend/src/features/mascot/home-social.test.ts. Does the file exist?
+ ❯ loadAndTransform ../../class%20dropmyinfo/frontend/node_modules/vite/dist/node/chunks/config.js:22907:33
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/mascot/gecko-walk.test.ts > 무작위 목적지가 중앙~오른쪽 범위 전체에 분포하고 매번 이동 거리가 다르다
+AssertionError: expected 1 to be 4 // Object.is equality
+
+- Expected
++ Received
+
+- 4
++ 1
+
+ ❯ src/features/mascot/gecko-walk.test.ts:170:55
+    168|     expect(w.pose.x).toBeLessThanOrEqual(0);
+    169|   }
+    170|   expect(new Set(stops.map(x => Math.round(x))).size).toBe(4);
+       |                                                       ^
+    171|   expect(Math.min(...stops)).toBeLessThan(-500);
+    172|   expect(Math.max(...stops)).toBeGreaterThan(-100);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  2 failed (2)
+      Tests  1 failed | 7 passed (8)
+   Start at  02:24:56
+   Duration  226ms (transform 35ms, setup 0ms, collect 38ms, tests 40ms, environment 0ms, prepare 72ms)

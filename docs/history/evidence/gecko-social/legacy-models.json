@@ -1,0 +1,258 @@
+{
+  "results": [
+    {
+      "width": 320,
+      "height": 740,
+      "state": "normal",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "state": "empty",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "state": "loading",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "state": "error",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "state": "long",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": "normal",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": "empty",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": "loading",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": "error",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": "long",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "state": "normal",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "state": "empty",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "state": "loading",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "state": "error",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "state": "long",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "state": "normal",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "state": "empty",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "state": "loading",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "state": "error",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "state": "long",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "normal",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "empty",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "loading",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "error",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "long",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "state": "normal",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "state": "empty",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "state": "loading",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "state": "error",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "state": "long",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "state": "normal",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "state": "empty",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "state": "loading",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "state": "error",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "state": "long",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "asset": "rig",
+      "bones": 10
+    },
+    {
+      "asset": "original",
+      "bones": 0
+    }
+  ],
+  "errors": []
+}

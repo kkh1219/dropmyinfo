@@ -25,10 +25,10 @@ export class WalkCycle {
   private speed = 24;
   private quiet = 0;
   private elapsed = 0;
-  private trips = 0;
   private target = 0;
   private direction = 0;
   private stop = { yaw: 0, weight: 0, phase: 0, speed: 0 };
+  constructor(private random: () => number = Math.random) {}
   configure(range: number, speed: number) {
     const next = Number.isFinite(range) ? Math.max(0, range) : 0;
     this.speed = Number.isFinite(speed) ? Math.max(1, speed) : 24;
@@ -71,7 +71,14 @@ export class WalkCycle {
       this.quiet += dt;
       if (this.quiet < 6) return;
       this.quiet = 0;
-      this.target = this.trips++ % 2 === 0 ? -Math.min(this.range, 96) : 0;
+      const sample = this.random();
+      const unit = Number.isFinite(sample)
+        ? THREE.MathUtils.clamp(sample, 0, 1)
+        : 0.5;
+      this.target = -this.range * unit;
+      // Avoid stationary/tiny trips without limiting long destinations.
+      if (Math.abs(this.target - p.x) < Math.min(24, this.range * 0.15))
+        this.target = p.x < -this.range / 2 ? 0 : -this.range;
       this.direction = Math.sign(this.target - p.x);
       if (Math.abs(this.target - p.x) < 2) return;
       p.state = 'turning';

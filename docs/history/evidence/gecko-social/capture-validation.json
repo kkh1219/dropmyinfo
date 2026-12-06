@@ -1,0 +1,372 @@
+{
+  "results": [
+    {
+      "kind": "RWD-001-capture",
+      "size": [
+        320,
+        568
+      ],
+      "source": "file",
+      "target": {
+        "x": 96.64000000000001,
+        "y": 325.03828125
+      },
+      "carry": false,
+      "overflow": false,
+      "layer": "20",
+      "header": "30",
+      "pointer": "none"
+    },
+    {
+      "kind": "RWD-001-capture",
+      "size": [
+        320,
+        568
+      ],
+      "source": "text",
+      "target": {
+        "x": 160,
+        "y": 180.796875
+      },
+      "carry": false,
+      "overflow": false,
+      "layer": "20",
+      "header": "30",
+      "pointer": "none"
+    },
+    {
+      "kind": "RWD-001-capture",
+      "size": [
+        320,
+        740
+      ],
+      "source": "file",
+      "target": {
+        "x": 96.64000000000001,
+        "y": 402.43828125000005
+      },
+      "carry": false,
+      "overflow": false,
+      "layer": "20",
+      "header": "30",
+      "pointer": "none"
+    },
+    {
+      "kind": "RWD-001-capture",
+      "size": [
+        320,
+        740
+      ],
+      "source": "text",
+      "target": {
+        "x": 160,
+        "y": 180.796875
+      },
+      "carry": false,
+      "overflow": false,
+      "layer": "20",
+      "header": "30",
+      "pointer": "none"
+    },
+    {
+      "kind": "RWD-001-capture",
+      "size": [
+        375,
+        812
+      ],
+      "source": "file",
+      "target": {
+        "x": 112.04,
+        "y": 434.83828125
+      },
+      "carry": false,
+      "overflow": false,
+      "layer": "20",
+      "header": "30",
+      "pointer": "none"
+    },
+    {
+      "kind": "RWD-001-capture",
+      "size": [
+        375,
+        812
+      ],
+      "source": "text",
+      "target": {
+        "x": 187.5,
+        "y": 180.796875
+      },
+      "carry": false,
+      "overflow": false,
+      "layer": "20",
+      "header": "30",
+      "pointer": "none"
+    },
+    {
+      "kind": "RWD-001-capture",
+      "size": [
+        390,
+        844
+      ],
+      "source": "file",
+      "target": {
+        "x": 116.24000000000001,
+        "y": 449.23828125
+      },
+      "carry": false,
+      "overflow": false,
+      "layer": "20",
+      "header": "30",
+      "pointer": "none"
+    },
+    {
+      "kind": "RWD-001-capture",
+      "size": [
+        390,
+        844
+      ],
+      "source": "text",
+      "target": {
+        "x": 195,
+        "y": 180.796875
+      },
+      "carry": false,
+      "overflow": false,
+      "layer": "20",
+      "header": "30",
+      "pointer": "none"
+    },
+    {
+      "kind": "RWD-001-capture",
+      "size": [
+        768,
+        1024
+      ],
+      "source": "file",
+      "target": {
+        "x": 225.60000000000002,
+        "y": 494.8
+      },
+      "carry": false,
+      "overflow": false,
+      "layer": "20",
+      "header": "30",
+      "pointer": "none"
+    },
+    {
+      "kind": "RWD-001-capture",
+      "size": [
+        768,
+        1024
+      ],
+      "source": "text",
+      "target": {
+        "x": 334,
+        "y": 136
+      },
+      "carry": false,
+      "overflow": false,
+      "layer": "20",
+      "header": "30",
+      "pointer": "none"
+    },
+    {
+      "kind": "RWD-001-capture",
+      "size": [
+        1024,
+        768
+      ],
+      "source": "file",
+      "target": {
+        "x": 297.28000000000003,
+        "y": 379.6
+      },
+      "carry": false,
+      "overflow": false,
+      "layer": "20",
+      "header": "30",
+      "pointer": "none"
+    },
+    {
+      "kind": "RWD-001-capture",
+      "size": [
+        1024,
+        768
+      ],
+      "source": "text",
+      "target": {
+        "x": 462,
+        "y": 136
+      },
+      "carry": false,
+      "overflow": false,
+      "layer": "20",
+      "header": "30",
+      "pointer": "none"
+    },
+    {
+      "kind": "RWD-001-capture",
+      "size": [
+        1440,
+        900
+      ],
+      "source": "file",
+      "target": {
+        "x": 491.20000000000005,
+        "y": 439
+      },
+      "carry": false,
+      "overflow": false,
+      "layer": "20",
+      "header": "30",
+      "pointer": "none"
+    },
+    {
+      "kind": "RWD-001-capture",
+      "size": [
+        1440,
+        900
+      ],
+      "source": "text",
+      "target": {
+        "x": 670,
+        "y": 136
+      },
+      "carry": false,
+      "overflow": false,
+      "layer": "20",
+      "header": "30",
+      "pointer": "none"
+    },
+    {
+      "kind": "RWD-001-capture",
+      "size": [
+        1920,
+        1080
+      ],
+      "source": "file",
+      "target": {
+        "x": 731.2,
+        "y": 520
+      },
+      "carry": false,
+      "overflow": false,
+      "layer": "20",
+      "header": "30",
+      "pointer": "none"
+    },
+    {
+      "kind": "RWD-001-capture",
+      "size": [
+        1920,
+        1080
+      ],
+      "source": "text",
+      "target": {
+        "x": 910,
+        "y": 136
+      },
+      "carry": false,
+      "overflow": false,
+      "layer": "20",
+      "header": "30",
+      "pointer": "none"
+    },
+    {
+      "kind": "RWD-001-capture",
+      "size": [
+        844,
+        390
+      ],
+      "source": "file",
+      "target": {
+        "x": 246.88000000000002,
+        "y": 209.5
+      },
+      "carry": false,
+      "overflow": false,
+      "layer": "20",
+      "header": "30",
+      "pointer": "none"
+    },
+    {
+      "kind": "RWD-001-capture",
+      "size": [
+        844,
+        390
+      ],
+      "source": "text",
+      "target": {
+        "x": 372,
+        "y": 136
+      },
+      "carry": false,
+      "overflow": false,
+      "layer": "20",
+      "header": "30",
+      "pointer": "none"
+    },
+    {
+      "kind": "confirmed-drop",
+      "lockedTarget": true,
+      "storageRequests": 1,
+      "phases": [
+        "opening",
+        "extending",
+        "waiting",
+        "returning",
+        "closing",
+        "idle"
+      ]
+    },
+    {
+      "kind": "quick-confirmation-and-keyboard-save"
+    },
+    {
+      "kind": "failed-save-no-pickup",
+      "draftPreserved": true
+    },
+    {
+      "kind": "long-input-target-follows-current-card",
+      "target": 136.00944983462935,
+      "entry": 136
+    },
+    {
+      "kind": "partial-failure-no-batch-pickup"
+    },
+    {
+      "kind": "successive-saves-keep-independent-targets"
+    },
+    {
+      "kind": "capture-resize-reprojection",
+      "capturePhase": "waiting",
+      "captureId": "d1587325-683b-40e9-97e5-3a4121fdc55f",
+      "captureCarry": "false",
+      "captureExtension": "1",
+      "captureTargetX": "333.3333333333333",
+      "captureTargetY": "480",
+      "captureOriginX": "1700.003880122664",
+      "captureOriginY": "849.6790612186766"
+    },
+    {
+      "kind": "capture-hidden-pause-resume"
+    },
+    {
+      "kind": "capture-pause-does-not-replay"
+    },
+    {
+      "kind": "touch-save-and-reduced-motion-interrupt"
+    },
+    {
+      "kind": "search-hides-active-tongue"
+    },
+    {
+      "kind": "tongue-context-loss-storage-unaffected"
+    },
+    {
+      "kind": "model-unavailable-storage-unaffected"
+    }
+  ],
+  "errors": [],
+  "requests": []
+}

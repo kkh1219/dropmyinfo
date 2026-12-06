@@ -1,0 +1,91 @@
+{
+  "recorded_at": "2026-12-07",
+  "scope": "MASCOT-011, local opt-in review plus combined gaze/tongue transitions",
+  "unit": {
+    "files": 25,
+    "passed": 140,
+    "initial_failure": "new module missing; fixed-distance walk did not vary"
+  },
+  "browser": {
+    "social": 17,
+    "combined_transitions": 4,
+    "home_states": 97,
+    "capture": 31,
+    "gaze": 61,
+    "ambient": 21,
+    "expressions": 28,
+    "walking": 19,
+    "home_compatibility": 12,
+    "idle_native_preservation": 11,
+    "native_poses": 16,
+    "lifecycle": 6,
+    "model_RWD": 48,
+    "legacy_models": 37
+  },
+  "browser_total": 408,
+  "types_format_build": "passed",
+  "RWD-001": {
+    "sizes": [
+      [
+        320,
+        568
+      ],
+      [
+        320,
+        740
+      ],
+      [
+        375,
+        812
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        768,
+        1024
+      ],
+      [
+        1024,
+        768
+      ],
+      [
+        1440,
+        900
+      ],
+      [
+        1920,
+        1080
+      ],
+      [
+        844,
+        390
+      ]
+    ],
+    "states": [
+      "normal",
+      "empty",
+      "loading",
+      "error",
+      "long",
+      "long input",
+      "search"
+    ],
+    "page_overflow": false,
+    "major_touch_px": 44,
+    "mobile_input_px": 16
+  },
+  "actual_service_requests": 0,
+  "page_errors": 0,
+  "asset_sha256_unchanged": "25a9a05fd4a3f2f8f31926b1cc36e2776b5a7ffabf502e5886a1aa93dc30e0bb",
+  "production_deployed": false,
+  "database_changed": false,
+  "ai_called": false,
+  "seasonal_themes": "candidate only; unimplemented",
+  "limitations": [
+    "Software Chrome; physical mobile/GPU performance not measured",
+    "User visual approval pending",
+    "Web-only procedural walking/tilt; original GLB and eight clips unchanged"
+  ]
+}

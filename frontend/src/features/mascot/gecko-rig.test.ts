@@ -122,3 +122,23 @@ it('멈춘 대표 포즈가 일반 모드로 돌아와도 불필요한 연속 �
   rig.reduced = false;
   expect(rig.running).toBe(false);
 });
+
+it('갸웃은 시선에 더해지고 혀·감소 모션에서는 사라지며 누적되지 않는다', () => {
+  const { rig, bones } = fixture();
+  rig.setCuriousRoll(0.14);
+  for (let i = 0; i < 40; i++) rig.update(1 / 60);
+  const q = bones.get('mixamorigHead')!.quaternion.clone();
+  expect(q.angleTo(new THREE.Quaternion())).toBeCloseTo(0.14);
+  rig.shoot({ x: 0, y: 0 });
+  rig.update(0.1);
+  expect(
+    bones.get('mixamorigHead')!.quaternion.angleTo(new THREE.Quaternion()),
+  ).toBeLessThan(0.001);
+  rig.stop(true);
+  rig.reduced = true;
+  rig.setCuriousRoll(0.14);
+  rig.update(0.1);
+  expect(
+    bones.get('mixamorigHead')!.quaternion.angleTo(new THREE.Quaternion()),
+  ).toBeLessThan(0.001);
+});
