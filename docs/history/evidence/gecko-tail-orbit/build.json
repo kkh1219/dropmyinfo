@@ -1,0 +1,82 @@
+{
+  "source": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/checkpoints/gecko-19-joint-polish.blend",
+  "source_sha256": "dbc94de14065993048ae4c33183fa9bbada0b570da2c4f5fd05b88ba492f5d62",
+  "output": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/test-results/gecko-tail-orbit/gecko-manual-21-connected-tail-orbit.blend",
+  "default_action": "Tail_Circular_Sway",
+  "review_action": "Review_Fullbody_And_Connected_Tail",
+  "gesture_peaks": {
+    "wave-left": 16,
+    "wave-right": 46,
+    "arms-forward": 76,
+    "combined": 106,
+    "tail-left": 136,
+    "tail-right": 166,
+    "tail-curl": 196
+  },
+  "frames": [
+    1,
+    171
+  ],
+  "fps": 30,
+  "orbit_frames": [
+    31,
+    141
+  ],
+  "landing_frames": [
+    151,
+    171
+  ],
+  "path_cycles": 3,
+  "tip_orbit_radius_m": 0.075,
+  "max_target_error_m": 9.927058333636197e-07,
+  "max_local_bend_radians": 0.14866832609642822,
+  "fixed_bones": [
+    "Tail.01",
+    "Tail.02"
+  ],
+  "moving_bones": [
+    "Tail.03",
+    "Tail.04",
+    "Tail.05"
+  ],
+  "axial_spin": false,
+  "separated_tail": false,
+  "mesh_uv_weights_rest_bones_edited": false,
+  "calibration": {
+    "origin": [
+      0.2449999898672104,
+      0.4249999523162842,
+      0.48499998450279236
+    ],
+    "plane": [
+      [
+        -0.36302095651626587,
+        -0.6638917326927185,
+        0.6538069248199463
+      ],
+      [
+        0.82430499792099,
+        -0.5559701323509216,
+        -0.10685720294713974
+      ]
+    ],
+    "jacobian": [
+      [
+        0.5898861885070801,
+        -0.08806240558624268
+      ],
+      [
+        -0.07502482086420059,
+        -0.5025539398193359
+      ]
+    ]
+  },
+  "full_review_frames": [
+    1,
+    439
+  ],
+  "full_review_mouth_peak": 401,
+  "full_review_mouth_return": 406,
+  "full_review_mouth_closed": 420,
+  "web_integration": false
+}

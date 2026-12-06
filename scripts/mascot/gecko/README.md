@@ -1,5 +1,9 @@
 # Meshy 캐릭터 검토본 재생성
 
+## 최신 19→21: 고정 뿌리의 원형 흔들기
+
+`python3 scripts/mascot/gecko/rebuild_tail_orbit.py --video`는 거절된 20번의 실패를 먼저 재현하고, 승인한 19번의 이어진 표면에서 21번을 제작한다. 첫 두 꼬리 뼈는 고정하며 Tail.03/04/05의 제한된 두 방향 굽힘으로 끝의 원형 위치 궤적을 맞춘다. 표면·UV·가중치·39개 휴식 뼈는 바꾸지 않고 29개 조건을 검사한다. 출력은 `test-results/gecko-tail-orbit/`이며 기본 재생은 꼬리만 즉시 확인한다. `--no-render`는 정지 렌더를 생략한다. 기존 20번 제작 도구는 역사 보존용으로 두며 그 분리/축 회전 구조를 후속 웹 내보내기에 사용하지 않는다.
+
 ## 최신 19→20: 3단계 전신·꼬리
 
 `python3 scripts/mascot/gecko/rebuild_fullbody.py`는 승인한 19번에서 복합 자세·기울어진 꼬리 축의 실패를 재현한 뒤 수평 제어와 닫힌 별도 꼬리/본체 접속부를 준비한다. 바깥 정점·기존 UV와 연결부 밖 삼각형을 보존하고 176개 조건 및 0.5프레임 공중 동작 검사를 실행한다. 출력은 `test-results/gecko-fullbody/`의 .blend·JSON·렌더다. `--video`는 실제 속도 MP4를 만들고 `--no-render`는 정지 렌더를 생략한다. 웹 경량화와 드라이버 굽기·GLB 재로딩은 별도다. 상세: `docs/reviews/2026-12-06/gecko-fullbody.md`.

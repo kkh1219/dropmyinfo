@@ -1,0 +1,33 @@
+{
+  "asset": "assets/mascot/checkpoints/gecko-21-connected-tail-orbit.blend",
+  "status": "Blender review; 21 visual approval and web export pending",
+  "supersedes": "20 detached axial-spin interpretation rejected by user",
+  "geometry": "Same connected surface, UV, weights, textures and 39 rest bones as 19",
+  "motion": {
+    "default_action": "Tail_Circular_Sway",
+    "fixed_root_bones": [
+      "Tail.01",
+      "Tail.02"
+    ],
+    "moving_bones": [
+      "Tail.03",
+      "Tail.04",
+      "Tail.05"
+    ],
+    "tip_path_diameter_m": 0.15,
+    "max_tip_orientation_change_degrees": 15.044809873462896,
+    "actual_axial_spin": false,
+    "separate_tail_mesh": false,
+    "phase_is_position_path_not_bone_rotation": true
+  },
+  "required_before_web": [
+    "Use 21 connected surface; do not export 20 Tail.Surface/Tail.Spin",
+    "Reduce geometry and validate 4/8 influence pruning",
+    "Bake bounded quaternion sway and tongue morph drivers into GLB actions",
+    "Separate continuous sway phase from whole-body hover state if looping during work",
+    "Reload GLB and compare attachment, circular path, eye/iris and mouth/tongue timing",
+    "Run RWD-001 in the actual connected screen"
+  ],
+  "production_changed": false,
+  "ai_calls": false
+}

@@ -3553,6 +3553,120 @@
       "bytes": 2306,
       "sha256": "dc8add87d9ba93f1ea1328a4bce7435dbe1f7c2e4ede8d16d02ecb576f1cccaf",
       "archived": true
+    },
+    {
+      "path": "assets/mascot/checkpoints/gecko-21-connected-tail-orbit.blend",
+      "bytes": 40093245,
+      "sha256": "4209d42c1ba98f9d366d0f9b97b7981ce9ca1d3e00fccf5a4a0245222b227e91",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-tail-orbit/after-neutral.png",
+      "bytes": 813604,
+      "sha256": "26e0ca9b66a1e6138d5408f4621f5058423ef8508ec8969c5f8aa33c0c449a58",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-tail-orbit/after-orbit-0.png",
+      "bytes": 836252,
+      "sha256": "6d0bd98164ef08507cb96f0310625f8f4a8156da7167e7b6931dface6cd01128",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-tail-orbit/after-orbit-180.png",
+      "bytes": 835250,
+      "sha256": "5ac00d55a13d16264a851f9c537196a67e7f3653409fb4e5f5e82b14c280ad2b",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-tail-orbit/after-orbit-270.png",
+      "bytes": 840244,
+      "sha256": "772b70469232062b35f7699f25f273ae59ae03f594b66b200b72034f74479030",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-tail-orbit/after-orbit-90.png",
+      "bytes": 829318,
+      "sha256": "e197718f956ba10df95dc7ff30af889f4de4f8b87898b9901b014c9b2e4fca42",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-tail-orbit/baseline-failure.txt",
+      "bytes": 3943,
+      "sha256": "2d977b895646b163a40d5c164a96335eee552783d088e8c8b0aa1ce6d72ca325",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-tail-orbit/before-neutral.png",
+      "bytes": 813352,
+      "sha256": "ee7fd2099388b2636ea6915c91a739e2ebc9d31fdba0b7eaa6605997f047207c",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-tail-orbit/before-opposite.png",
+      "bytes": 845414,
+      "sha256": "03c2fd3430ebb6c303341d906f7a817831821f071221dbf3c28d45fb42e5b871",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-tail-orbit/build.json",
+      "bytes": 1829,
+      "sha256": "883eca9153d592b809b7faff785626b38f7f91066bc22a6e6be09da6018eeab6",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-tail-orbit/build.txt",
+      "bytes": 2186,
+      "sha256": "8a43e900be49d2ec428845b7c7f79b53c8c88f5798720b8e03bb243c4fe38c3f",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-tail-orbit/connected-tail-orbit.mp4",
+      "bytes": 180377,
+      "sha256": "cc8cea0be326a41dcf7dbbf1d4be5746e567c4acbae83bf229b610d8be86cf85",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-tail-orbit/renders.txt",
+      "bytes": 1190,
+      "sha256": "0082b2622d3122636beed3649cc7b265903f118b7374e7af9930e3c647101c92",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-tail-orbit/validation-after.json",
+      "bytes": 2408,
+      "sha256": "2e135aa7a50fd105844061e5a8158bed4613e3ca2c3034286df122ba6df9a9d0",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-tail-orbit/validation-before.json",
+      "bytes": 2312,
+      "sha256": "d02206a5dc5110353a377915f69b4cf6afe00ea08cd8cce3766017865bc45191",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-tail-orbit/validation.txt",
+      "bytes": 2945,
+      "sha256": "25175f10ef0385759b6314889f37500205cd02432bfa33e017773c5ed2748750",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-tail-orbit/video.json",
+      "bytes": 212,
+      "sha256": "b0893d66c651a02f25a5dc7e14f2eb06c44e8b0263587a78ef63258bf6a1699e",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-tail-orbit/video.txt",
+      "bytes": 9435,
+      "sha256": "91e9691a4569a8c4bb0418e470521c031ae4bf9aaa96754eb68c094718be21a8",
+      "archived": true
+    },
+    {
+      "path": "docs/history/evidence/gecko-tail-orbit/web-export-preflight.json",
+      "bytes": 1254,
+      "sha256": "94b7fcbd27d38ca6a2317dd8ff1c611e11bf6c5a911c3966e915029c0b013dcc",
+      "archived": true
     }
   ]
 }

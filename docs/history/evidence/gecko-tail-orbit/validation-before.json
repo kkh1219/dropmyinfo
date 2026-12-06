@@ -1,0 +1,62 @@
+{
+  "target": "assets/mascot/checkpoints/gecko-20-fullbody.blend",
+  "source": "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/assets/mascot/checkpoints/gecko-19-joint-polish.blend",
+  "source_sha256": "dbc94de14065993048ae4c33183fa9bbada0b570da2c4f5fd05b88ba492f5d62",
+  "checks": {
+    "one_connected_body_tail_surface": false,
+    "no_axial_spin_control": false,
+    "original_19_co_exact": false,
+    "original_19_faces_exact": false,
+    "original_19_uv_exact": false,
+    "original_19_weights_exact": false,
+    "original_39_rest_bones_exact": false,
+    "original_textures_exact": true,
+    "circular_sway_action_saved": false,
+    "first_two_tail_bones_fixed": false,
+    "hip_tail_attachment_skin_fixed": false,
+    "unrelated_body_fixed": false,
+    "shared_surface_seams_closed": false,
+    "no_new_collapsed_triangles": false,
+    "distal_tail_does_not_cut_through_body": false,
+    "bounded_orientation_no_actual_full_rotation": false,
+    "tip_path_is_round": false,
+    "tip_path_has_visible_diameter": true,
+    "three_circular_path_cycles": false,
+    "whole_action_clears_floor": true,
+    "returns_to_original_shape": true,
+    "preserved_mouth_char1": false,
+    "preserved_mouth_Eye.L": true,
+    "preserved_mouth_Eye.R": true,
+    "preserved_mouth_Tongue": true,
+    "preserved_mouth_Mouth.Interior": true,
+    "source_19_file_preserved": true,
+    "accepted_20_arm_motion_preserved": true,
+    "original_joint_review_action_retained": true
+  },
+  "details": {
+    "root_matrix_error": 8.237419128417969,
+    "attachment_max_motion_m": null,
+    "unrelated_body_max_motion_m": null,
+    "max_orientation_change_degrees": 237.59810235508175,
+    "tip_radius_range_m": [
+      1.9743492174484345e-08,
+      0.4664436876773834
+    ],
+    "tip_path_span_m": [
+      0.49728626012802124,
+      0.5528622269630432
+    ],
+    "path_cycles": 7.589098771632052e-08,
+    "max_seam_gap_m": null,
+    "new_collapsed_faces": null,
+    "min_height_m": -3.783253675485644e-08,
+    "sampled_tail_body_intersections": null,
+    "mouth_Eye.L_max_error_m": 0,
+    "mouth_Eye.R_max_error_m": 0,
+    "mouth_Tongue_max_error_m": 0,
+    "mouth_Mouth.Interior_max_error_m": 0,
+    "accepted_arm_transform_error": 0
+  },
+  "passed": false,
+  "responsive_impact": "N/A: no app UI or web deployment changed."
+}
