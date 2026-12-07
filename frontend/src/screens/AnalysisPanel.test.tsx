@@ -39,7 +39,7 @@ it('과거 요약은 전체 분석 완료로 표시하지 않고 명시적 분�
     '이전 방식의 요약입니다. 문서 전체 분석 여부는 확인되지 않았습니다.',
   );
   const button = await screen.findByRole('button', {
-    name: '추출 본문 전체 분석',
+    name: 'AI 다시 분석',
   });
   await waitFor(() =>
     expect((button as HTMLButtonElement).disabled).toBe(false),
@@ -61,8 +61,10 @@ it('과거 요약은 전체 분석 완료로 표시하지 않고 명시적 분�
 it('AI 차단 상태에서는 분석을 실행하지 않는다', async () => {
   vi.mocked(api).mockResolvedValue({ state: 'COST_POLICY_UNVERIFIED' });
   render(<SummaryPanel document={d} oldRevision={false} />);
-  await screen.findByText('AI 사용을 허용한 뒤 분석할 수 있습니다.');
-  fireEvent.click(screen.getByRole('button', { name: '추출 본문 전체 분석' }));
+  await screen.findByText(
+    'AI 연결과 사용 한도를 확인한 뒤 분석할 수 있습니다.',
+  );
+  fireEvent.click(screen.getByRole('button', { name: 'AI 다시 분석' }));
   expect(vi.mocked(api).mock.calls.every(([, m]) => !m || m === 'GET')).toBe(
     true,
   );

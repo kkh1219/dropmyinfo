@@ -70,6 +70,7 @@ export const screenRegistry: ScreenDefinition[] = [
           id={id}
           block={query.get('block')}
           revision={query.get('revision')}
+          focusAnalysis={query.get('analysis') === '1'}
         />
       ) : (
         <Empty>읽을 자료를 선택하세요.</Empty>

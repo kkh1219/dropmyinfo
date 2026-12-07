@@ -179,6 +179,13 @@ export function Cards({
               {!d.ai_allowed && <span className="tag">외부 AI 제외</span>}
               <span className="tag">{d.extraction_state}</span>
             </div>
+            <button
+              className="btn"
+              aria-label={d.title + ' AI 분석 열기'}
+              onClick={() => go('/reader/' + d.id + '?analysis=1')}
+            >
+              AI 분석
+            </button>
           </div>
           <button
             className="icon-btn"

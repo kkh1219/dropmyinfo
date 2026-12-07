@@ -1,0 +1,1718 @@
+{
+  "rows": [
+    {
+      "kind": "real-page-two-reader-return-refresh-prune-scroll",
+      "loaded": 44,
+      "selected": 1,
+      "unsent_input_preserved": true,
+      "scroll_before": 23718,
+      "scroll_after": 23718
+    },
+    {
+      "kind": "failed-return-hides-stale-results-and-retries-applied-query"
+    },
+    {
+      "kind": "fresh-token-scope-without-auto-inference"
+    },
+    {
+      "kind": "find-record-modes-kept-separate"
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "normal",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "empty",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "long-input-topic",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "loading",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "error",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "unavailable-topic",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "normal",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "empty",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "long-input-topic",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "loading",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "error",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "unavailable-topic",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "normal",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "empty",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "long-input-topic",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "loading",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "error",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "unavailable-topic",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "normal",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "empty",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "long-input-topic",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "loading",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "error",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "unavailable-topic",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "normal",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "empty",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "long-input-topic",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "loading",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "error",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "unavailable-topic",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "normal",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "empty",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "long-input-topic",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "loading",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "error",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "unavailable-topic",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "normal",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "empty",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "long-input-topic",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "loading",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "error",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "unavailable-topic",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "normal",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "empty",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "long-input-topic",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "loading",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "error",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "unavailable-topic",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "normal",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "empty",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "long-input-topic",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "loading",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "error",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "find",
+      "state": "unavailable-topic",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "normal",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "empty",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "long-input-topic",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "loading",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "error",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "notes-empty",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "normal",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "empty",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "long-input-topic",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "loading",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "error",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "notes-empty",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "normal",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "empty",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "long-input-topic",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "loading",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "error",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "notes-empty",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "normal",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "empty",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "long-input-topic",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "loading",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "error",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "notes-empty",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "normal",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "empty",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "long-input-topic",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "loading",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "error",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "notes-empty",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "normal",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "empty",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "long-input-topic",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "loading",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "error",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "notes-empty",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "normal",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "empty",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "long-input-topic",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "loading",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "error",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "notes-empty",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "normal",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "empty",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "long-input-topic",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "loading",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "error",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "notes-empty",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "normal",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "empty",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "long-input-topic",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "loading",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "error",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "mode": "library",
+      "state": "notes-empty",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "kind": "actual-session-change-clears-view-memory"
+    }
+  ],
+  "errors": [],
+  "real_ai_requests": 0
+}

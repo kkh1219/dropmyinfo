@@ -1,0 +1,33 @@
+{
+  "evidence": "Observed successful execution output and provider daily-request count; no replay",
+  "synthetic_only": true,
+  "production_documents_sent": false,
+  "actual_inference_requests": 3,
+  "daily_requests_before": 4,
+  "daily_requests_after": 7,
+  "cases": [
+    {
+      "title": "김치찌개 레시피",
+      "state": "READY",
+      "topics": [
+        "레시피"
+      ]
+    },
+    {
+      "title": "콘치즈 레시피",
+      "state": "READY",
+      "topics": [
+        "레시피"
+      ]
+    },
+    {
+      "title": "보안 강의 자료",
+      "state": "READY",
+      "topics": [
+        "정보보안"
+      ]
+    }
+  ],
+  "raw_summary_responses_archived": false,
+  "limitation": "The detailed report was written to container tmpfs and was lost on container exit. No additional paid or subscription calls were made to recreate evidence; only observed state/topic results are recorded."
+}

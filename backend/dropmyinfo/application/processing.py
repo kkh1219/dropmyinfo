@@ -69,8 +69,16 @@ class DocumentWorker:
             elif job['stage']=='MAP':
                 with self.repo.transaction() as tx:
                     self._assert_document(tx,d,job,token)
+                    d=tx.get('documents',d['id'],lock=True)
+                    documents={row['id']:row for row in tx.list('documents')}
+                    for relation in tx.list('relations'):
+                        if relation['kind']!='same_topic' or d['id'] not in {relation['from_id'],relation['to_id']}:continue
+                        left=documents.get(relation['from_id']);right=documents.get(relation['to_id'])
+                        shared=set(left['topic_ids'])&set(right['topic_ids']) if left and right and not left['deleted_at'] and not right['deleted_at'] else set()
+                        if not shared:tx.remove('relations',relation['id'])
+                        else:tx.update('relations',relation['id'],{'evidence':{**relation['evidence'],'topic_ids':sorted(shared),'source_revision':left['revision_id'],'target_revision':right['revision_id']}})
                     existing={(r['from_id'],r['to_id'],r['kind']) for r in tx.list('relations')}
-                    for other in tx.list('documents'):
+                    for other in documents.values():
                         if other['id']==d['id'] or other['deleted_at']:continue
                         shared=set(d['topic_ids'])&set(other['topic_ids'])
                         direct=other['title'] in d['search_text'] and len(other['title'])>3

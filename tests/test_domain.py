@@ -43,8 +43,8 @@ def test_user_supplied_title_is_display_only():
     assert '/' not in safe_title('../../회의/메모.txt')
 
 
-def test_local_classification_is_labelled_and_multitopic():
-    assert {'회사','브랜딩'} <= set(classify_topics('회사 신제품 브랜드 캠페인 제안서'))
+def test_local_classification_uses_one_representative_topic():
+    assert classify_topics('회사 신제품 브랜드 캠페인 제안서') == ['브랜딩']
 
 
 def test_unclassified_is_not_forced_into_a_fake_topic():

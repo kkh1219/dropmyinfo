@@ -1,4 +1,4 @@
-import { api, key, Row, locator } from '../../api';
+import { api, key, Row, locator, go } from '../../api';
 import { Button, Notice, useAction, useData } from '../../ui';
 
 export default function SummaryPanel({
@@ -26,7 +26,13 @@ export default function SummaryPanel({
     UNKNOWN: '분석 결과 확인 필요',
   };
   return (
-    <section className="reader-summary" aria-label="문서 요약과 전체 분석">
+    <section
+      id="document-analysis"
+      tabIndex={-1}
+      className="reader-summary"
+      aria-label="문서 요약과 전체 분석"
+    >
+      <h3>AI 분석·분류</h3>
       <h3>{d.summary_kind === 'chatgpt' ? 'ChatGPT 요약' : '본문 발췌'}</h3>
       <p>{d.summary || '본문이 준비되면 발췌를 보여드립니다.'}</p>
       {oldRevision && (
@@ -87,9 +93,32 @@ export default function SummaryPanel({
         그림·도표의 의미까지 해석했다는 뜻은 아닙니다. 추출 누락 안내와 원문도
         함께 확인하세요.
       </p>
+      {d.summary_kind !== 'chatgpt' && (
+        <p className="field-help">
+          아직 AI 분석 결과가 없는 자료입니다. 기존에 저장한 자료도 아래에서
+          분석할 수 있습니다.
+        </p>
+      )}
+      <label className="setting-row">
+        <span>외부 AI 사용 허용</span>
+        <input
+          type="checkbox"
+          checked={d.ai_allowed}
+          disabled={action.busy || oldRevision}
+          onChange={(e) =>
+            action.run(() =>
+              api('/documents/' + d.id, 'PATCH', {
+                expected_version: d.version,
+                ai_allowed: e.target.checked,
+              }),
+            )
+          }
+        />
+      </label>
       <Button
         disabled={
           action.busy ||
+          oldRevision ||
           busy ||
           ai?.state !== 'READY' ||
           !d.ai_allowed ||
@@ -102,7 +131,7 @@ export default function SummaryPanel({
                 expected_version: d.version,
                 idempotency_key: key(),
               }),
-            '전체 본문 분석을 요청했습니다.',
+            'AI 분석을 요청했습니다. 완료되면 요약과 대표 분류가 갱신됩니다.',
           )
         }
       >
@@ -110,16 +139,25 @@ export default function SummaryPanel({
           ? '분석 요청 중…'
           : resumable
             ? '분석 이어서'
-            : '추출 본문 전체 분석'}
+            : d.summary_kind === 'chatgpt'
+              ? 'AI 다시 분석'
+              : 'AI 분석하기'}
       </Button>
       {aiError ? (
         <p className="field-help">AI 연결 상태를 확인하지 못했습니다.</p>
       ) : !ai ? (
         <p className="field-help">AI 연결 상태 확인 중…</p>
       ) : ai.state !== 'READY' ? (
-        <p className="field-help">AI 사용을 허용한 뒤 분석할 수 있습니다.</p>
+        <>
+          <p className="field-help">
+            AI 연결과 사용 한도를 확인한 뒤 분석할 수 있습니다.
+          </p>
+          <Button onClick={() => go('/ai')}>AI 연결·한도 확인</Button>
+        </>
       ) : !d.ai_allowed ? (
         <p className="field-help">이 자료의 외부 AI 사용이 꺼져 있습니다.</p>
+      ) : !d.blocks?.length ? (
+        <p className="field-help">본문 추출이 끝나면 분석할 수 있습니다.</p>
       ) : null}
       {action.error && <Notice error>{action.error}</Notice>}
     </section>

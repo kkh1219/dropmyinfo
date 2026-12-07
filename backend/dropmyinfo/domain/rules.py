@@ -30,8 +30,10 @@ def safe_title(value):
 
 
 def classify_topics(text):
+    if re.search(r'레시피|조리법',text):return ['레시피']
+    if re.search(r'정보\s*보안|기밀성|취약점|심층\s*방어',text):return ['정보보안']
     rules={'브랜딩':['브랜드','브랜딩','캠페인','마케팅','로고','팝업'], '회사':['회사','프로젝트','회의','제안서','견적','매출'], '학교':['학교','강의','논문','장학금','수업','과제'], '생활':['계약','전세','보증금','보험','여행','이사','영수증'], '아이디어':['아이디어','생각','메모','회고']}
-    return [topic for topic,words in rules.items() if any(w in text for w in words)]
+    return [topic for topic,words in rules.items() if any(w in text for w in words)][:1]
 
 
 def ai_permission(allowed, granted, cost_policy):
@@ -46,11 +48,31 @@ def rrf(rankings):
     return sorted(scores,key=lambda k:(-scores[k],k))
 
 
-def query_terms(query):
+def query_concepts(query):
     query=unicodedata.normalize('NFKC',query).casefold()
-    cleaned=re.sub(r'(찾아줘|보여줘|저장한|지난번|관련된|자료|지난번에|했던)',' ',query)
-    words=[re.sub(r'(에서|으로|했던|의|를|을|은|는)$','',x) for x in re.findall(r'[\w가-힣]+',cleaned)]
-    words=[x for x in words if len(x)>=2]
-    synonyms=[('브랜드','브랜딩','캠페인','마케팅'),('계약','전세','임대차','특약'),('회의','회의록','결정'),('매출','판매','수익')]
-    extra=[w for group in synonyms if any(w in query for w in group) for w in group]
-    return list(dict.fromkeys(words+extra))[:24] or [query.strip()]
+    stop={'찾아줘','찾아주세요','보여줘','보여주세요','알려줘','저장한','저장했던','관련','관련된','자료','내용','지난번','지난번에','했던','아까','내가','내','좀','대한','대해'}
+    synonyms=[('요리','레시피','조리법'),('브랜드','브랜딩','캠페인','마케팅'),('계약','전세','임대차','특약'),('회의','회의록'),('매출','판매','수익'),('정보보안','정보 보안')]
+    groups=[]
+    for word in re.findall(r'[\w가-힣]+',query):
+        if word in stop:continue
+        stem=re.sub(r'(에서는|으로는|에서|으로|의|를|을|은|는)$','',word)
+        word=stem if len(stem)>=2 else word
+        if word in stop or len(word)<2:continue
+        group=next((list(g) for g in synonyms if word in g),[word])
+        if group not in groups:groups.append(group)
+    return groups[:24]
+
+
+def query_terms(query):
+    return list(dict.fromkeys(word for group in query_concepts(query) for word in group)) or [query.strip().casefold()]
+
+
+def representative_topics(names):
+    """Automatic classification uses one reusable shelf; manual choices stay separate."""
+    candidates=[]
+    for name in names:
+        name=safe_title(name)[:30]
+        if re.search(r'레시피|조리법',name):return ['레시피']
+        if re.search(r'정보\s*보안|보안\s*위험|기밀성|취약점|심층\s*방어',name):return ['정보보안']
+        if name:candidates.append(name)
+    return candidates[:1]

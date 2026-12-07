@@ -7,7 +7,8 @@ import hashlib
 import json
 import math
 import re
-from dropmyinfo.domain.rules import AppError,validate_capture,safe_title,classify_topics,query_terms,rrf
+from dropmyinfo.domain.rules import AppError,validate_capture,safe_title,classify_topics,query_terms,query_concepts,representative_topics,rrf
+from dropmyinfo.application.summarization import ALGORITHM
 
 
 DEFAULT_SETTINGS={'version':1,'file_limit_mib':200,'paused':False,'allow_ai':True,'backup_hour':3,'backup_retention':7}
@@ -120,14 +121,14 @@ class LibraryService:
                 from dropmyinfo.application.summarization import fingerprint
                 cached=tx.kv_get('summary-checkpoint:v1:'+report['job_id'])
                 task=tx.get('jobs',report['job_id'])
-                if cached and cached.get('signature')==fingerprint([2,d['revision_id'],d['blocks']]) and task and task['state'] not in {'READY','RUNNING','CANCELLED'}:
+                if cached and cached.get('signature')==fingerprint([ALGORITHM,d['revision_id'],d['blocks']]) and task and task['state'] not in {'READY','RUNNING','CANCELLED'}:
                     active=tx.update('jobs',task['id'],{'state':'PENDING','available_at':self.clock(),'error_code':'','lease_token':None,'lease_until':None})
             if not active:
-                active=tx.insert('jobs',{'id':self.id_factory(),'document_id':id,'revision_id':d['revision_id'],'stage':'SUMMARY','effect_key':'manual-summary:'+key,'payload':{'algorithm_version':2}})
+                active=tx.insert('jobs',{'id':self.id_factory(),'document_id':id,'revision_id':d['revision_id'],'stage':'SUMMARY','effect_key':'manual-summary:'+key,'payload':{'algorithm_version':ALGORITHM}})
                 tx.update('documents',id,{'ai_state':'PENDING'})
                 tx.emit('document.analysis.queued',id,job_id=active['id'])
             if active['state']=='PENDING':
-                progress=report if report and report.get('job_id')==active['id'] else {'schema_version':1,'algorithm_version':2,'job_id':active['id'],'document_id':id,'revision_id':d['revision_id'],'total_parts':0,'completed_parts':0,'sections':[],'coverage':'extracted_text','extraction_state':d['extraction_state']}
+                progress=report if report and report.get('job_id')==active['id'] else {'schema_version':1,'algorithm_version':ALGORITHM,'job_id':active['id'],'document_id':id,'revision_id':d['revision_id'],'total_parts':0,'completed_parts':0,'sections':[],'coverage':'extracted_text','extraction_state':d['extraction_state']}
                 tx.kv_set('summary-report:v1:'+id,{**progress,'state':'PENDING','stage':'queued'})
             result={'job_id':active['id'],'state':active['state']}
             tx.insert('idempotency',{'id':'summary-request:'+key,'payload_hash':digest([id,body]),'result':result})
@@ -160,7 +161,8 @@ class LibraryService:
 
     def enqueue(self,tx,stage,doc,payload=None):
         derived=digest([doc.get('blocks',[]),self.embedding.revision])[:16] if stage in {'INDEX','MAP','SUMMARY'} else 'original'
-        version='v2' if stage=='SUMMARY' else 'v1'
+        if stage=='MAP':derived=digest([doc.get('blocks',[]),sorted(doc.get('topic_ids',[]))])[:16]
+        version=f'v{ALGORITHM}' if stage=='SUMMARY' else 'v2' if stage=='MAP' else 'v1'
         effect=f"{doc['revision_id']}:{stage}:{version}:{derived}"
         if any(j['effect_key']==effect for j in tx.list('jobs',document_id=doc['id'])):return None
         return tx.insert('jobs',{'id':self.id_factory(),'document_id':doc['id'],'revision_id':doc['revision_id'],'stage':stage,'effect_key':effect,'payload':payload or {}})
@@ -200,12 +202,13 @@ class LibraryService:
                 except (ValueError,TypeError):raise AppError('INVALID_DATE_RANGE','날짜는 YYYY-MM-DD 형식으로 입력하세요.',422)
         if f.get('dateFrom') and f.get('dateTo') and f['dateFrom']>f['dateTo']:raise AppError('INVALID_DATE_RANGE','시작일이 종료일보다 늦습니다.',422)
         terms=query_terms(query)
-        lexical=self.repo.lexical_ids(terms,f)
+        lexical=self.repo.lexical_ids(terms,{**f,'_query_concepts':query_concepts(query)})
         semantic=[]
         if self.embedding.ready:
             try:semantic=self.repo.vector_search(self.embedding.encode([query],query=True)[0],{**f,'_model_revision':self.embedding.revision})
             except (ValueError,RuntimeError):pass
         ids=rrf([lexical,[d['id'] for d in semantic]])
+        semantic_matches={d['id']:d for d in semantic}
         items=[]
         cursor=max(0,int(cursor));limit=min(100,max(1,int(limit)))
         for id in ids[cursor:cursor+limit]:
@@ -213,7 +216,13 @@ class LibraryService:
             if not d or d['deleted_at'] or not self.matches(d,f):continue
             result=self.public_document({**d,'blocks':[],'search_text':d['search_text'][:300]})
             block=next((b for b in d['blocks'] if any(t in b['text'].casefold() for t in terms)),next(iter(d['blocks']),None))
-            result['snippet']=block['text'][:300] if block else d['title'];result['locator']=block['locator'] if block else None;result['block_id']=block['id'] if block else None
+            match=semantic_matches.get(id,{})
+            text=match.get('_match_text') or (block['text'] if block else d['title'])
+            positions=[text.casefold().find(t) for t in terms if t in text.casefold()]
+            start=max(0,min(positions)-70) if positions else 0
+            result['snippet']=text[start:start+300]
+            result['locator']=match.get('_match_locator') or (block['locator'] if block else None)
+            result['block_id']=next(iter(match.get('_match_block_ids') or []),None) or (block['id'] if block else None)
             items.append(result)
         token=self.id_factory();self.repo.kv_set('search:'+token,{'ids':ids,'created_at':self.clock().isoformat(),'filters':f})
         cursor=max(0,int(cursor));limit=min(100,max(1,int(limit)))
@@ -259,7 +268,31 @@ class LibraryService:
         with self.repo.transaction() as tx:
             ids=list(dict.fromkeys(body.get('topic_ids',[])))
             if not all(tx.get('topics',t) for t in ids):raise AppError('UNKNOWN_TOPIC',status=422)
-            d=tx.update('documents',id,{'topic_ids':ids,'manual_topics':True},body['expected_version']);tx.emit('topics.changed',id);return self.public_document(d)
+            d=tx.update('documents',id,{'topic_ids':ids,'manual_topics':True},body['expected_version'])
+            self.enqueue(tx,'MAP',d)
+            tx.emit('topics.changed',id);return self.public_document(d)
+
+    def regroup_auto_topics(self,apply=False):
+        """Explicit versioned derived-data migration; never invokes AI or changes manual topics."""
+        plan={'schema_version':1,'policy_version':1,'applied':False,'changes':[]}
+        with self.repo.transaction() as tx:
+            tx.advisory('regroup-auto-topics:v1')
+            topics={t['id']:t['name'] for t in tx.list('topics')}
+            for row in tx.list('documents'):
+                if row['deleted_at'] or row['manual_topics']:continue
+                d=tx.get('documents',row['id'],lock=True)
+                if d['deleted_at'] or d['manual_topics']:continue
+                before=[topics[id] for id in d['topic_ids'] if id in topics]
+                after=representative_topics(before)
+                if not after or before==after:continue
+                change={'id':d['id'],'before_ids':d['topic_ids'],'before_names':before,'after_names':after,'version_before':d['version']}
+                if apply:
+                    updated=tx.update('documents',d['id'],{'topic_ids':self._topics(tx,after)},d['version'])
+                    self.enqueue(tx,'MAP',updated)
+                    tx.emit('topics.changed',d['id']);change['version_after']=updated['version']
+                plan['changes'].append(change)
+        plan['applied']=apply
+        return plan
 
     def annotation(self,id):
         a=self.repo.get('annotations',id)
@@ -396,7 +429,7 @@ class LibraryService:
     def context(self,scope,question=''):
         allowed=[];terms=query_terms(question) if question else [];refs=scope['refs']
         if question and len(refs)>12:
-            scope_ids=[ref['document_id'] for ref in refs];filters={'document_ids':scope_ids}
+            scope_ids=[ref['document_id'] for ref in refs];filters={'document_ids':scope_ids,'_query_concepts':query_concepts(question)}
             ranked=self.repo.lexical(terms,filters,100);semantic=[]
             if self.embedding.ready:semantic=self.repo.vector_search(self.embedding.encode([question],query=True)[0],{**filters,'_model_revision':self.embedding.revision},100)
             ordered=rrf([[d['id'] for d in ranked],[d['id'] for d in semantic]])[:12]

@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-08",
+  "production_sources_included": false,
+  "files": [
+    {
+      "file": "backend-full.txt",
+      "bytes": 352,
+      "sha256": "f58392daa34b4652b24310de5f18a300ea767a6a05bac58abcfda1e80155714c"
+    },
+    {
+      "file": "deployment.json",
+      "bytes": 3153,
+      "sha256": "0c999675d9b74af2aadb945869c0d13df7323dfffb1c16aef48cb4e8c12c5169"
+    },
+    {
+      "file": "find-normal-1920.png",
+      "bytes": 108649,
+      "sha256": "12a82b0b5fe88b6ec0e779a3034211fa67e2cbbf0abf853519b59570ed74bcf7"
+    },
+    {
+      "file": "frontend-final.txt",
+      "bytes": 2754,
+      "sha256": "317dbfc5817d75681e62c86a3c19528fac0e66b229b185e2019bd73a844c536b"
+    },
+    {
+      "file": "library-return.json",
+      "bytes": 26527,
+      "sha256": "5ea7f4b43980b5a8d585a58bd0ed61137b62bd211d90cd503a5aa30e4b0cd3ab"
+    },
+    {
+      "file": "linux-converters.txt",
+      "bytes": 98,
+      "sha256": "22c6730bb7a71c8db53f6f1a481fc3a8e6eca8927605a693e96f299d76f5cd0a"
+    },
+    {
+      "file": "linux-related.txt",
+      "bytes": 99,
+      "sha256": "de3705bd5907610f6d2f826b203a22301d58263b93817308afae518fe384076d"
+    },
+    {
+      "file": "live-ai-execution.json",
+      "bytes": 911,
+      "sha256": "4c64086e88ef81102d28a8f9c71816bc75317042fc2049ac16195a610c0b9a7a"
+    },
+    {
+      "file": "reader-long-844.png",
+      "bytes": 60399,
+      "sha256": "2a485c19adf81f06d9e900d7be2d910755e19a1b58a0e184ddcc239b01de9bf2"
+    },
+    {
+      "file": "reader-ready-320.png",
+      "bytes": 33117,
+      "sha256": "da1cd3c55dd9e7c4d4256fb83498d0307a6a50054499466d7d9c10282f6ec29b"
+    },
+    {
+      "file": "rwd.json",
+      "bytes": 40278,
+      "sha256": "4387f1c31f784a99150c7caf03f37bb3a2a9053df06c0b2788e8c97f3265a953"
+    },
+    {
+      "file": "server.json",
+      "bytes": 907,
+      "sha256": "ac39635c1310611be3540ee6b0048745527d5d7cef232482b21ad8004ddf50e8"
+    }
+  ]
+}

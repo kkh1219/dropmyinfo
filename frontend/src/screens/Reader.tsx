@@ -8,10 +8,12 @@ export default function Reader({
   id,
   block,
   revision,
+  focusAnalysis = false,
 }: {
   id: string;
   block: string | null;
   revision: string | null;
+  focusAnalysis?: boolean;
 }) {
   const { data: d, error } = useData('/documents/' + id);
   const [view, setView] = useState('text'),
@@ -26,6 +28,13 @@ export default function Reader({
   const revisionInput = useRef<HTMLInputElement>(null);
   const { data: revisionList } = useData('/documents/' + id + '/revisions');
   const a = useAction();
+  useEffect(() => {
+    if (focusAnalysis && d) {
+      const panel = document.getElementById('document-analysis');
+      panel?.scrollIntoView({ block: 'start' });
+      panel?.focus({ preventScroll: true });
+    }
+  }, [focusAnalysis, d?.id]);
   useEffect(() => {
     setRevisionId(revision || '');
   }, [id, revision]);
@@ -276,21 +285,6 @@ export default function Reader({
             >
               이름 저장
             </Button>
-            <label className="setting-row">
-              <span>외부 AI 사용 허용</span>
-              <input
-                type="checkbox"
-                checked={d.ai_allowed}
-                onChange={(e) =>
-                  a.run(() =>
-                    api('/documents/' + id, 'PATCH', {
-                      ai_allowed: e.target.checked,
-                      expected_version: d.version,
-                    }),
-                  )
-                }
-              />
-            </label>
             <Button
               disabled={a.busy}
               onClick={() => {

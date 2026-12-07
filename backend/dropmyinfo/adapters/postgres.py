@@ -2,7 +2,7 @@ from contextlib import contextmanager
 from datetime import datetime,timezone,timedelta
 import hashlib
 import json
-from sqlalchemy import (create_engine,MetaData,Table,Column,String,Integer,BigInteger,Boolean,Text,DateTime,Float,ForeignKey,Index,select,insert,update,delete,text,func,or_,and_,literal,any_,cast)
+from sqlalchemy import (create_engine,MetaData,Table,Column,String,Integer,BigInteger,Boolean,Text,DateTime,Float,ForeignKey,Index,select,insert,update,delete,text,func,or_,and_,literal,any_,cast,case,exists)
 from sqlalchemy.dialects.postgresql import JSONB,ARRAY,insert as pg_insert
 from pgvector.sqlalchemy import Vector
 from dropmyinfo.domain.rules import AppError
@@ -189,11 +189,17 @@ class PostgresRepository:
 
     def _lexical_query(self,terms,filters,columns):
         hay=func.lower(DOCS.c.title+' '+DOCS.c.search_text)
-        matches=[hay.contains(term.casefold(),autoescape=True) for term in terms if term]
+        groups=filters.get('_query_concepts') or [[term] for term in terms if term]
+        matches=[]
+        for group in groups:
+            body=or_(*(hay.contains(term.casefold(),autoescape=True) for term in group))
+            topic=exists(select(TOPICS.c.id).where(DOCS.c.topic_ids.contains(func.jsonb_build_array(TOPICS.c.id)),or_(*(func.lower(TOPICS.c.name).contains(term.casefold(),autoescape=True) for term in group))))
+            matches.append(or_(body,topic))
+        coverage=sum((case((match,1),else_=0) for match in matches),literal(0))
         sim=func.similarity(DOCS.c.title,' '.join(terms))
         q=select(*columns).where(*self.document_conditions(filters))
-        if matches:q=q.where(or_(*matches,sim>0.12))
-        return q.order_by(sim.desc(),DOCS.c.created_at.desc(),DOCS.c.id)
+        q=q.where(coverage>=max(1,(len(matches)*3+4)//5))
+        return q.order_by(coverage.desc(),sim.desc(),DOCS.c.created_at.desc(),DOCS.c.id)
 
     def lexical_ids(self,terms,filters):
         # Complete ordered IDs only; full bodies are loaded for the visible page.
@@ -204,8 +210,13 @@ class PostgresRepository:
         with self.connection() as c:return [serial(dict(r)) for r in c.execute(q).mappings()]
 
     def vector_search(self,vector,filters,limit=100):
-        q=select(*self.document_projection()).join(CHUNKS,CHUNKS.c.document_id==DOCS.c.id).where(*self.document_conditions(filters),CHUNKS.c.embedding.is_not(None),CHUNKS.c.revision_id==DOCS.c.revision_id).order_by(CHUNKS.c.embedding.cosine_distance(vector)).limit(limit)
+        distance=CHUNKS.c.embedding.cosine_distance(vector)
+        q=select(*self.document_projection(),CHUNKS.c.text.label('_match_text'),CHUNKS.c.block_ids.label('_match_block_ids'),CHUNKS.c.locator.label('_match_locator'),distance.label('_distance'),func.row_number().over(partition_by=DOCS.c.id,order_by=(distance,CHUNKS.c.id)).label('_rank')).join(CHUNKS,CHUNKS.c.document_id==DOCS.c.id).where(*self.document_conditions(filters),CHUNKS.c.embedding.is_not(None),CHUNKS.c.revision_id==DOCS.c.revision_id)
         if filters.get('_model_revision'):q=q.where(CHUNKS.c.model_revision==filters['_model_revision'])
+        best=q.subquery()
+        # E5 scores are not probabilities. This conservative cutoff is tested
+        # against Korean positives/negatives; exact text/topic matches remain available.
+        q=select(best).where(best.c._rank==1,best.c._distance<=.18).order_by(best.c._distance,best.c.id).limit(limit)
         with self.connection() as c:return [serial(dict(r)) for r in c.execute(q).mappings()]
 
     def chunks(self,id):

@@ -1,0 +1,146 @@
+{
+  "search": [
+    {
+      "query": "레시피",
+      "expected": 3,
+      "actual": 3,
+      "source_locations_present": true
+    },
+    {
+      "query": "요리",
+      "expected": 3,
+      "actual": 3,
+      "source_locations_present": true
+    },
+    {
+      "query": "찌개",
+      "expected": 2,
+      "actual": 2,
+      "source_locations_present": true
+    },
+    {
+      "query": "정보보안",
+      "expected": 1,
+      "actual": 1,
+      "source_locations_present": true
+    },
+    {
+      "query": "기밀성",
+      "expected": 1,
+      "actual": 1,
+      "source_locations_present": true
+    },
+    {
+      "query": "우주선 연료 공급 장치",
+      "expected": 0,
+      "actual": 0,
+      "source_locations_present": true
+    },
+    {
+      "query": "고양이 건강검진",
+      "expected": 0,
+      "actual": 0,
+      "source_locations_present": true
+    }
+  ],
+  "tree": {
+    "total": 4,
+    "groups": [
+      {
+        "id": "115c6a8e-cafd-41aa-9385-ae823eadd4bf",
+        "name": "레시피",
+        "count": 3,
+        "types": [
+          {
+            "file_type": "TXT",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "id": "edb82bc3-b928-48d4-b963-c1f13ac43328",
+        "name": "정보보안",
+        "count": 1,
+        "types": [
+          {
+            "file_type": "PDF",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "ai_daily_requests": 7,
+  "algorithm_version": 3,
+  "classification_policy_version": 1,
+  "originals_and_annotations_preserved": true,
+  "existing_summaries_and_revisions_preserved": true,
+  "https_verified_without_trust_bypass": true,
+  "deployed_bundle": "/assets/index-KNYbI9Q6.js",
+  "production_documents": 4,
+  "production_ai_calls_in_migration": 0,
+  "services": [
+    {
+      "Service": "api",
+      "Image": "dropmyinfo-backend:0.1.0",
+      "State": "running",
+      "Health": "healthy",
+      "Publishers": [
+        {
+          "URL": "",
+          "TargetPort": 8000,
+          "PublishedPort": 0,
+          "Protocol": "tcp"
+        }
+      ]
+    },
+    {
+      "Service": "db",
+      "Image": "pgvector/pgvector:pg17@sha256:b513c48566e4777cd3370451400000c78eda6a08131d68f4c31d4a76f27bd8fd",
+      "State": "running",
+      "Health": "healthy",
+      "Publishers": [
+        {
+          "URL": "",
+          "TargetPort": 5432,
+          "PublishedPort": 0,
+          "Protocol": "tcp"
+        }
+      ]
+    },
+    {
+      "Service": "web",
+      "Image": "dropmyinfo-web",
+      "State": "running",
+      "Health": "",
+      "Publishers": [
+        {
+          "URL": "127.0.0.1",
+          "TargetPort": 8080,
+          "PublishedPort": 8080,
+          "Protocol": "tcp"
+        },
+        {
+          "URL": "127.0.0.1",
+          "TargetPort": 8090,
+          "PublishedPort": 8090,
+          "Protocol": "tcp"
+        }
+      ]
+    },
+    {
+      "Service": "worker",
+      "Image": "dropmyinfo-backend:0.1.0",
+      "State": "running",
+      "Health": "",
+      "Publishers": [
+        {
+          "URL": "",
+          "TargetPort": 8000,
+          "PublishedPort": 0,
+          "Protocol": "tcp"
+        }
+      ]
+    }
+  ]
+}

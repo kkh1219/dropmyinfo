@@ -278,7 +278,9 @@ class MaintenanceRunner:
                 if not task or task['state']!='RUNNING' or task['lease_token']!=job['lease_token']:raise AppError('STALE_JOB',status=409)
                 changes={'summary':parsed['summary'],'summary_kind':'chatgpt','ai_state':'READY'}
                 if not current['manual_topics']:changes['topic_ids']=self.library._topics(tx,parsed['topics'])
-                tx.update('documents',d['id'],changes);tx.kv_set(REPORT+d['id'],{**report,'state':'READY'});tx.emit('document.summarized',d['id'])
+                updated=tx.update('documents',d['id'],changes)
+                self.library.enqueue(tx,'MAP',updated)
+                tx.kv_set(REPORT+d['id'],{**report,'state':'READY'});tx.emit('document.summarized',d['id'])
         else:
             for ref in payload.get('source_refs',[]):
                 d=self.library.document(ref['document_id'])
