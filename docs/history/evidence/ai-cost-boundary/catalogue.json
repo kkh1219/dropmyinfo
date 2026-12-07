@@ -1,0 +1,17 @@
+{
+  "real_network": true,
+  "model_catalogue_accessible": true,
+  "selected_model_available": true,
+  "model_count": 8,
+  "inference_requests": 0,
+  "events": [
+    {
+      "path": "/api/accounts/oauth/token",
+      "status": 200
+    },
+    {
+      "path": "/v1/models",
+      "status": 200
+    }
+  ]
+}

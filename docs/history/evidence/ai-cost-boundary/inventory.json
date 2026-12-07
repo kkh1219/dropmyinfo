@@ -1,0 +1,42 @@
+[
+  {
+    "file": "after-validation.json",
+    "size": 483,
+    "sha256": "a66dc5abb058f5a5be329a006afd64e963bcfb8a70a2711c3d22ea2beb3699c3"
+  },
+  {
+    "file": "backend.log",
+    "size": 272,
+    "sha256": "9dd3c917ca9d73be97fff908af6f6cdb6b31a1e4caee7c9fe81b78cb22d595d4"
+  },
+  {
+    "file": "catalogue.json",
+    "size": 303,
+    "sha256": "730fa90cc6930c879152b31e03461d19ad0b04d62cd399b888eb23a4313ee3a3"
+  },
+  {
+    "file": "deployment.json",
+    "size": 301,
+    "sha256": "3261646750d88e227c11060be96ae08c062a2751adef8a2ea8c5564b0a33ea07"
+  },
+  {
+    "file": "failing.log",
+    "size": 7343,
+    "sha256": "63c243656d0048e2790c0f488906c249430c1a062f34207275b02f6c0f60d34d"
+  },
+  {
+    "file": "live.json",
+    "size": 499,
+    "sha256": "9f2893503e09505634a1c977337b092f8891870233cdd73727d780b4fa6bc9ba"
+  },
+  {
+    "file": "observed-cost-settings.json",
+    "size": 372,
+    "sha256": "13522e466ffcbf484712f197a00577775cc2501b0a029cf7a9799700da8d94b5"
+  },
+  {
+    "file": "target.log",
+    "size": 98,
+    "sha256": "0b0f944787b74eb2f646db3fee5e1b26b43ab1bdfd66a7442728b825a538f187"
+  }
+]

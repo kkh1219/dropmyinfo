@@ -1,0 +1,16 @@
+{
+  "original_and_note_fingerprint": {
+    "documents": 3,
+    "original_files": 3,
+    "original_hash": "23a0827cdc2c604b85df517ace7bb87ac92ef74ba344185c719329e28de3248e",
+    "annotation_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "ai": {
+    "connected": true,
+    "granted": true,
+    "state": "READY",
+    "cost_policy": "VERIFIED_PLAN_ONLY",
+    "cost_verified_until": "2026-12-08T02:29:44.776876+00:00",
+    "daily_requests_used": 1
+  }
+}

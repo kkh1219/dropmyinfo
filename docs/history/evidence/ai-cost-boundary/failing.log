@@ -1,0 +1,124 @@
+FFFF.F                                                                   [100%]
+=================================== FAILURES ===================================
+_ test_refresh_cannot_cross_final_cost_or_permission_boundary[expiry-COST_POLICY_UNVERIFIED] _
+
+gateway = (<dropmyinfo.adapters.auth.ChatGPTGateway object at 0x10b59bfe0>, [datetime.datetime(2026, 12, 7, 0, 2, tzinfo=datetime.timezone.utc)])
+change = 'expiry', code = 'COST_POLICY_UNVERIFIED'
+
+    @pytest.mark.parametrize('change,code', [('expiry', 'COST_POLICY_UNVERIFIED'), ('revoke', 'COST_POLICY_UNVERIFIED'), ('scope', 'WAITING_AUTH')])
+    def test_refresh_cannot_cross_final_cost_or_permission_boundary(gateway, change, code):
+        ai, clock = gateway; calls = []
+        def upstream(req):
+            calls.append(req.url.path)
+            if req.url.path.endswith('/oauth/token'):
+                if change == 'expiry': clock[0] += timedelta(minutes=2)
+                if change == 'revoke': ai.vault.remove('cost-policy')
+                tokens = {'access_token':'not-real-refreshed', 'expires_in':3600}
+                if change == 'scope': tokens['scope'] = 'openid profile'
+                return httpx.Response(200, json=tokens)
+            return completed()
+        ai.http = httpx.Client(transport=httpx.MockTransport(upstream))
+>       with pytest.raises(AppError) as error: ai.generate('', [], 'synthetic')
+             ^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE AppError
+
+tests/test_ai_cost_boundary.py:52: Failed
+_ test_refresh_cannot_cross_final_cost_or_permission_boundary[revoke-COST_POLICY_UNVERIFIED] _
+
+gateway = (<dropmyinfo.adapters.auth.ChatGPTGateway object at 0x10b650bc0>, [datetime.datetime(2026, 12, 7, 0, 0, tzinfo=datetime.timezone.utc)])
+change = 'revoke', code = 'COST_POLICY_UNVERIFIED'
+
+    @pytest.mark.parametrize('change,code', [('expiry', 'COST_POLICY_UNVERIFIED'), ('revoke', 'COST_POLICY_UNVERIFIED'), ('scope', 'WAITING_AUTH')])
+    def test_refresh_cannot_cross_final_cost_or_permission_boundary(gateway, change, code):
+        ai, clock = gateway; calls = []
+        def upstream(req):
+            calls.append(req.url.path)
+            if req.url.path.endswith('/oauth/token'):
+                if change == 'expiry': clock[0] += timedelta(minutes=2)
+                if change == 'revoke': ai.vault.remove('cost-policy')
+                tokens = {'access_token':'not-real-refreshed', 'expires_in':3600}
+                if change == 'scope': tokens['scope'] = 'openid profile'
+                return httpx.Response(200, json=tokens)
+            return completed()
+        ai.http = httpx.Client(transport=httpx.MockTransport(upstream))
+>       with pytest.raises(AppError) as error: ai.generate('', [], 'synthetic')
+             ^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE AppError
+
+tests/test_ai_cost_boundary.py:52: Failed
+_ test_refresh_cannot_cross_final_cost_or_permission_boundary[scope-WAITING_AUTH] _
+
+gateway = (<dropmyinfo.adapters.auth.ChatGPTGateway object at 0x10b653980>, [datetime.datetime(2026, 12, 7, 0, 0, tzinfo=datetime.timezone.utc)])
+change = 'scope', code = 'WAITING_AUTH'
+
+    @pytest.mark.parametrize('change,code', [('expiry', 'COST_POLICY_UNVERIFIED'), ('revoke', 'COST_POLICY_UNVERIFIED'), ('scope', 'WAITING_AUTH')])
+    def test_refresh_cannot_cross_final_cost_or_permission_boundary(gateway, change, code):
+        ai, clock = gateway; calls = []
+        def upstream(req):
+            calls.append(req.url.path)
+            if req.url.path.endswith('/oauth/token'):
+                if change == 'expiry': clock[0] += timedelta(minutes=2)
+                if change == 'revoke': ai.vault.remove('cost-policy')
+                tokens = {'access_token':'not-real-refreshed', 'expires_in':3600}
+                if change == 'scope': tokens['scope'] = 'openid profile'
+                return httpx.Response(200, json=tokens)
+            return completed()
+        ai.http = httpx.Client(transport=httpx.MockTransport(upstream))
+        with pytest.raises(AppError) as error: ai.generate('', [], 'synthetic')
+        assert error.value.code == code
+        assert calls == ['/api/accounts/oauth/token']
+>       assert ai.request_count == 0
+E       assert 1 == 0
+E        +  where 1 = <dropmyinfo.adapters.auth.ChatGPTGateway object at 0x10b653980>.request_count
+
+tests/test_ai_cost_boundary.py:55: AssertionError
+______ test_waiting_for_generation_lock_must_recheck_cost_before_refresh _______
+
+gateway = (<dropmyinfo.adapters.auth.ChatGPTGateway object at 0x10b6522d0>, [datetime.datetime(2026, 12, 7, 0, 0, tzinfo=datetime.timezone.utc)])
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10b650bc0>
+
+    def test_waiting_for_generation_lock_must_recheck_cost_before_refresh(gateway, monkeypatch):
+        ai, _ = gateway; entered = threading.Event(); calls = []
+        original = ai.status
+        def status():
+            result = original(); entered.set(); return result
+        monkeypatch.setattr(ai, 'status', status)
+        def upstream(req):
+            calls.append(req.url.path)
+            if req.url.path.endswith('/oauth/token'):
+                return httpx.Response(200, json={'access_token':'not-real-refreshed','expires_in':3600})
+            return completed()
+        ai.http = httpx.Client(transport=httpx.MockTransport(upstream))
+        with ThreadPoolExecutor(max_workers=1) as pool:
+            ai.generation_lock.acquire()
+            try:
+                future = pool.submit(ai.generate, '', [], 'synthetic')
+                assert entered.wait(3)
+                ai.vault.remove('cost-policy')
+            finally: ai.generation_lock.release()
+>           with pytest.raises(AppError) as error: future.result(timeout=3)
+                 ^^^^^^^^^^^^^^^^^^^^^^^
+E           Failed: DID NOT RAISE AppError
+
+tests/test_ai_cost_boundary.py:78: Failed
+____________ test_failed_token_refresh_is_not_counted_as_inference _____________
+
+gateway = (<dropmyinfo.adapters.auth.ChatGPTGateway object at 0x10b6af2c0>, [datetime.datetime(2026, 12, 7, 0, 0, tzinfo=datetime.timezone.utc)])
+
+    def test_failed_token_refresh_is_not_counted_as_inference(gateway):
+        ai, _ = gateway
+        ai.http = httpx.Client(transport=httpx.MockTransport(lambda req: httpx.Response(401)))
+        with pytest.raises(AppError) as error: ai.generate('', [], 'synthetic')
+        assert error.value.code == 'WAITING_AUTH'
+>       assert ai.request_count == 0 and ai.status()['daily_requests_used'] == 0
+E       assert (1 == 0)
+E        +  where 1 = <dropmyinfo.adapters.auth.ChatGPTGateway object at 0x10b6af2c0>.request_count
+
+tests/test_ai_cost_boundary.py:105: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_ai_cost_boundary.py::test_refresh_cannot_cross_final_cost_or_permission_boundary[expiry-COST_POLICY_UNVERIFIED]
+FAILED tests/test_ai_cost_boundary.py::test_refresh_cannot_cross_final_cost_or_permission_boundary[revoke-COST_POLICY_UNVERIFIED]
+FAILED tests/test_ai_cost_boundary.py::test_refresh_cannot_cross_final_cost_or_permission_boundary[scope-WAITING_AUTH]
+FAILED tests/test_ai_cost_boundary.py::test_waiting_for_generation_lock_must_recheck_cost_before_refresh
+FAILED tests/test_ai_cost_boundary.py::test_failed_token_refresh_is_not_counted_as_inference
+5 failed, 1 passed in 0.19s

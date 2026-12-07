@@ -1,0 +1,8 @@
+{
+  "deployed": true,
+  "api_worker_replaced": true,
+  "db_web_containers_preserved": true,
+  "original_and_note_fingerprint_unchanged": true,
+  "auth_sha256": "11a67c4e200c4f0607c88eaa8f23df5c321d5e140cbe9c6e19fdb2dd2e55340f",
+  "rollback_image": "dropmyinfo-backend:before-cost-boundary-20261207"
+}
