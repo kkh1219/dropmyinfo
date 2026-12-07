@@ -1,0 +1,12 @@
+# Opt-in: select with COMPOSE_FILE=compose.yaml:compose.tailscale.yaml in .env.
+# Set TAILSCALE_ORIGIN to the exact verified https://machine.tailnet.ts.net origin.
+services:
+  api:
+    environment:
+      DMI_APP_ORIGIN: ${TAILSCALE_ORIGIN:?Tailscale connection must be verified first}
+  web:
+    ports: !override
+      - "127.0.0.1:8090:8090"
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - ./infra/Caddyfile.tailscale:/etc/caddy/Caddyfile:ro

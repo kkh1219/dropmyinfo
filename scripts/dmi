@@ -5,6 +5,7 @@ cd "$ROOT"
 if [ -d /Applications/Docker.app/Contents/Resources/bin ]; then PATH="/Applications/Docker.app/Contents/Resources/bin:$PATH"; export PATH; fi
 case "${1:-help}" in
  start)
+   python3 scripts/tailscale_access.py --check-config
    python3 scripts/prepare_runtime.py
    python3 scripts/configure_network.py
    mkdir -p .runtime/models
@@ -12,7 +13,7 @@ case "${1:-help}" in
    python3 scripts/configure_network.py --check
    ;;
  stop) docker compose stop ;;
- status) docker compose ps; python3 scripts/configure_network.py --check ;;
+ status) docker compose ps; python3 scripts/configure_network.py --check; python3 scripts/tailscale_access.py --check-config ;;
  logs) docker compose logs --tail=100 ;;
  bootstrap) cat .runtime/bootstrap; printf '\n' ;;
  certificate) docker compose cp web:/data/caddy/pki/authorities/local/root.crt .runtime/dropmyinfo-root.crt; printf 'Certificate: %s/.runtime/dropmyinfo-root.crt\n' "$ROOT" ;;

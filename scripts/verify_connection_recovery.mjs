@@ -4,8 +4,10 @@ import { mkdir, writeFile } from "node:fs/promises";
 const { chromium } = createRequire(
   "/Users/kimkyunghan/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/package.json",
 )("playwright");
-const origin = "http://127.0.0.1:18769",
-  out = "test-results/connection-recovery";
+const origin = process.env.DMI_REVIEW_ORIGIN || "http://127.0.0.1:18769",
+  out = process.env.DMI_REVIEW_OUT || "test-results/connection-recovery";
+if (!/^http:\/\/127\.0\.0\.1:(18769|18090)$/.test(origin))
+  throw Error("Only the disposable loopback review servers are allowed");
 await mkdir(out, { recursive: true });
 const browser = await chromium.launch({
   executablePath:

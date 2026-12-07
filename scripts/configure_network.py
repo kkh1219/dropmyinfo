@@ -41,6 +41,12 @@ def configure(path,addresses,preferred=None,check=False):
     path=Path(path)
     original=path.read_text() if path.exists() else ''
     settings=dict(line.split('=',1) for line in original.splitlines() if '=' in line and not line.startswith('#'))
+    if settings.get('DMI_ACCESS_MODE')=='tailscale':
+        origin=settings.get('TAILSCALE_ORIGIN','')
+        label=r'[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?'
+        if not re.fullmatch(rf'https://{label}\.{label}\.ts\.net',origin) or settings.get('APP_ORIGIN')!=origin:
+            raise ValueError('Tailscale 접속 주소 설정이 일치하지 않습니다. LAN 주소로 자동 변경하지 않습니다.')
+        return {'changed':False,'origin':origin}
     current=settings.get('LAN_BIND_IP','127.0.0.1')
     if current=='127.0.0.1':
         return {'changed':False,'origin':settings.get('APP_ORIGIN','https://127.0.0.1:8443')}

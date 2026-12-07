@@ -46,3 +46,22 @@ def test_check_only_reports_mismatch_without_writing(tmp_path):
     p=config(tmp_path);old=p.read_bytes()
     result=network.configure(p,['10.0.0.7'],'10.0.0.7',check=True)
     assert result['changed'] is True and p.read_bytes()==old
+
+
+def test_tailscale_origin_survives_wifi_change_and_no_lan(tmp_path):
+    p=config(tmp_path)
+    p.write_text(p.read_text()+'DMI_ACCESS_MODE=tailscale\nTAILSCALE_ORIGIN=https://macbookpro.tail1234.ts.net\n')
+    p.write_text(p.read_text().replace('APP_ORIGIN=https://172.20.10.10:8443',
+                                    'APP_ORIGIN=https://macbookpro.tail1234.ts.net'))
+    original=p.read_bytes()
+    for addresses in ([], ['10.9.182.229']):
+        assert network.configure(p,addresses)=={'changed':False,'origin':'https://macbookpro.tail1234.ts.net'}
+        assert p.read_bytes()==original
+
+
+def test_tailscale_origin_mismatch_cannot_fall_back_to_lan(tmp_path):
+    p=config(tmp_path)
+    p.write_text(p.read_text()+'DMI_ACCESS_MODE=tailscale\nTAILSCALE_ORIGIN=https://macbookpro.tail1234.ts.net\n')
+    original=p.read_bytes()
+    with pytest.raises(ValueError):network.configure(p,['10.9.182.229'])
+    assert p.read_bytes()==original

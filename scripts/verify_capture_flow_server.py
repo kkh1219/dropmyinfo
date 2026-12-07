@@ -21,6 +21,7 @@ from dropmyinfo.bootstrap.config import Config
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--port', type=int, default=18769)
+    parser.add_argument('--origin', help='Optional loopback proxy origin for isolated HTTP checks')
     parser.add_argument('--report', type=Path, default=Path('test-results/capture-flow/server.json'))
     args = parser.parse_args()
     # No production environment variables, mounted secrets, or reset flags.
@@ -34,7 +35,7 @@ def main():
             cfg = Config(
                 database_url='postgresql+psycopg://postgres:isolated-test-password@127.0.0.1:55432/' + name,
                 data_dir=Path(folder), secrets_dir=Path(folder) / 'secrets',
-                app_origin=f'http://127.0.0.1:{args.port}', dev=True,
+                app_origin=args.origin or f'http://127.0.0.1:{args.port}', dev=True,
                 bootstrap_secret='isolated-flow-bootstrap', local_secret='isolated-flow-local',
                 internal_secret='isolated-flow-worker', embeddings_enabled=False,
                 home_mascot_enabled=True,
