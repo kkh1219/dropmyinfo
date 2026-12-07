@@ -1,0 +1,11 @@
+file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/scripts/verify_capture_flow.mjs:14
+const rows=[],errors=[],requests=[];const check=(v,m)=>{if(!v)throw Error(m)};
+                                                                    ^
+
+Error: Reader back lost the submitted home query: ""
+    at check (file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/scripts/verify_capture_flow.mjs:14:69)
+    at file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/scripts/verify_capture_flow.mjs:49:2
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at process.processImmediate (node:internal/timers:541:9)
+
+Node.js v26.8.2

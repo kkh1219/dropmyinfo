@@ -1,0 +1,16 @@
+{
+  "frontend_tests": 153,
+  "backend_tests": 58,
+  "browser_total": 143,
+  "browser_groups": {
+    "validation.json": 82,
+    "return-validation.json": 2,
+    "mascot-validation.json": 59
+  },
+  "production_build": "passed",
+  "typescript_review": "passed",
+  "prettier": "passed",
+  "docker_web_build": "passed",
+  "only_test_loading_and_errors_use_fault_injection": true,
+  "real_mobile_hardware_tested": false
+}

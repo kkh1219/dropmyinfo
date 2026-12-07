@@ -17,6 +17,7 @@ import { Ctx, Empty, Notice } from './ui';
 import Login from './screens/Login';
 import { renderScreen } from './screenRegistry';
 import WorkspaceHeader from './features/workspace/WorkspaceHeader';
+import HomeWorkspaceMemory from './features/home/HomeWorkspaceMemory';
 import NotificationToast, {
   aiProcessingNotice,
 } from './features/workspace/NotificationToast';
@@ -173,7 +174,9 @@ export default function App() {
           ) : !state.authenticated ? (
             <Login configured={state.owner_configured} done={refresh} />
           ) : (
-            renderScreen(screen, { id, query: q })
+            <HomeWorkspaceMemory key={state.session_id || 'owner'}>
+              {renderScreen(screen, { id, query: q })}
+            </HomeWorkspaceMemory>
           )}
         </main>
         {state?.authenticated &&

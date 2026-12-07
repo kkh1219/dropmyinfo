@@ -1,0 +1,40 @@
+{
+  "deployed": true,
+  "origin": "https://192.168.10.90:8443",
+  "web_only": true,
+  "api_db_worker_unchanged": true,
+  "data_fingerprint": {
+    "documents": 3,
+    "original_files": 3,
+    "original_hash": "23a0827cdc2c604b85df517ace7bb87ac92ef74ba344185c719329e28de3248e",
+    "annotation_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "ai_policy_before": {
+    "state": "COST_POLICY_UNVERIFIED",
+    "cost_policy": "UNVERIFIED",
+    "daily_requests_used": 0
+  },
+  "ai_policy_after": {
+    "state": "COST_POLICY_UNVERIFIED",
+    "cost_policy": "UNVERIFIED",
+    "daily_requests_used": 0
+  },
+  "glb_sha256": "25a9a05fd4a3f2f8f31926b1cc36e2776b5a7ffabf502e5886a1aa93dc30e0bb",
+  "https_verified_with_local_root": true,
+  "csp_unchanged": true,
+  "main_script": "/assets/index-BITcw-pP.js",
+  "backup": {
+    "id": "e31fcff3-8bba-4c43-82a9-9ee7f203c0cc",
+    "size": 38343,
+    "state": "READY",
+    "created_at": "2026-12-07T01:19:56.186344+00:00",
+    "verified_at": "2026-12-07T01:19:56.188491+00:00",
+    "document_count": 3,
+    "annotation_count": 0
+  },
+  "rollback_verification": {
+    "identical_site_files": true,
+    "file_count": 11,
+    "same_pinned_runtime": true
+  }
+}

@@ -1,0 +1,1542 @@
+{
+  "rows": [
+    {
+      "kind": "text-save-confirmed",
+      "aiAllowed": false,
+      "bytes": 181
+    },
+    {
+      "kind": "text-body-search-without-AI"
+    },
+    {
+      "kind": "original-download-and-preview",
+      "type": "TXT",
+      "sha256": "3369dbbcb250a903aaefe0bd09812791c4fa9583c7d36636475017a647bb3390",
+      "bytes": 181
+    },
+    {
+      "kind": "reader-back-restores-query-and-results"
+    },
+    {
+      "kind": "file-drop-and-real-worker-body-search"
+    },
+    {
+      "kind": "original-download-and-preview",
+      "type": "TXT",
+      "sha256": "3423dad5e0c5bc3c7150ce2819ba09ed2620b4d0fc2ec3c254fd775914be270c",
+      "bytes": 115
+    },
+    {
+      "kind": "original-download-and-preview",
+      "type": "PDF",
+      "sha256": "50497c86a3dc5e6e449dbe1adb24e43e4ac66e7e2ed73e3ea23065cdf4a7ced0",
+      "bytes": 596
+    },
+    {
+      "kind": "pdf-file-picker-real-extraction-body-search"
+    },
+    {
+      "kind": "pending-navigation-no-duplicate-and-newer-draft-preserved"
+    },
+    {
+      "kind": "injected-save-failure-preserves-draft-real-retry-succeeds"
+    },
+    {
+      "kind": "RWD-home-results",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "original-download-and-preview",
+      "type": "TXT",
+      "sha256": "3423dad5e0c5bc3c7150ce2819ba09ed2620b4d0fc2ec3c254fd775914be270c",
+      "bytes": 115
+    },
+    {
+      "kind": "RWD-reader-original",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-return-context",
+      "size": [
+        320,
+        568
+      ]
+    },
+    {
+      "kind": "RWD-empty",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-loading",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-error",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-long-input",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-home-results",
+      "size": [
+        320,
+        740
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "original-download-and-preview",
+      "type": "TXT",
+      "sha256": "3423dad5e0c5bc3c7150ce2819ba09ed2620b4d0fc2ec3c254fd775914be270c",
+      "bytes": 115
+    },
+    {
+      "kind": "RWD-reader-original",
+      "size": [
+        320,
+        740
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-return-context",
+      "size": [
+        320,
+        740
+      ]
+    },
+    {
+      "kind": "RWD-empty",
+      "size": [
+        320,
+        740
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-loading",
+      "size": [
+        320,
+        740
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-error",
+      "size": [
+        320,
+        740
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-long-input",
+      "size": [
+        320,
+        740
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-home-results",
+      "size": [
+        375,
+        812
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "original-download-and-preview",
+      "type": "TXT",
+      "sha256": "3423dad5e0c5bc3c7150ce2819ba09ed2620b4d0fc2ec3c254fd775914be270c",
+      "bytes": 115
+    },
+    {
+      "kind": "RWD-reader-original",
+      "size": [
+        375,
+        812
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-return-context",
+      "size": [
+        375,
+        812
+      ]
+    },
+    {
+      "kind": "RWD-empty",
+      "size": [
+        375,
+        812
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-loading",
+      "size": [
+        375,
+        812
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-error",
+      "size": [
+        375,
+        812
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-long-input",
+      "size": [
+        375,
+        812
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-home-results",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "original-download-and-preview",
+      "type": "TXT",
+      "sha256": "3423dad5e0c5bc3c7150ce2819ba09ed2620b4d0fc2ec3c254fd775914be270c",
+      "bytes": 115
+    },
+    {
+      "kind": "RWD-reader-original",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-return-context",
+      "size": [
+        390,
+        844
+      ]
+    },
+    {
+      "kind": "RWD-empty",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-loading",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-error",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-long-input",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-home-results",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "original-download-and-preview",
+      "type": "TXT",
+      "sha256": "3423dad5e0c5bc3c7150ce2819ba09ed2620b4d0fc2ec3c254fd775914be270c",
+      "bytes": 115
+    },
+    {
+      "kind": "RWD-reader-original",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-return-context",
+      "size": [
+        768,
+        1024
+      ]
+    },
+    {
+      "kind": "RWD-empty",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-loading",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-error",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-long-input",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-home-results",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "original-download-and-preview",
+      "type": "TXT",
+      "sha256": "3423dad5e0c5bc3c7150ce2819ba09ed2620b4d0fc2ec3c254fd775914be270c",
+      "bytes": 115
+    },
+    {
+      "kind": "RWD-reader-original",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-return-context",
+      "size": [
+        1024,
+        768
+      ]
+    },
+    {
+      "kind": "RWD-empty",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-loading",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-error",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-long-input",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-home-results",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "original-download-and-preview",
+      "type": "TXT",
+      "sha256": "3423dad5e0c5bc3c7150ce2819ba09ed2620b4d0fc2ec3c254fd775914be270c",
+      "bytes": 115
+    },
+    {
+      "kind": "RWD-reader-original",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-return-context",
+      "size": [
+        1440,
+        900
+      ]
+    },
+    {
+      "kind": "RWD-empty",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-loading",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-error",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-long-input",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-home-results",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "original-download-and-preview",
+      "type": "TXT",
+      "sha256": "3423dad5e0c5bc3c7150ce2819ba09ed2620b4d0fc2ec3c254fd775914be270c",
+      "bytes": 115
+    },
+    {
+      "kind": "RWD-reader-original",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-return-context",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "kind": "RWD-empty",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-loading",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-error",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-long-input",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-home-results",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "original-download-and-preview",
+      "type": "TXT",
+      "sha256": "3423dad5e0c5bc3c7150ce2819ba09ed2620b4d0fc2ec3c254fd775914be270c",
+      "bytes": 115
+    },
+    {
+      "kind": "RWD-reader-original",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-return-context",
+      "size": [
+        844,
+        390
+      ]
+    },
+    {
+      "kind": "RWD-empty",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-loading",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-error",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-long-input",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    }
+  ],
+  "errors": [],
+  "requests": [
+    {
+      "path": "/api/v1/app-state",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/events",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/mascot-state",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/captures",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/app-state",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/documents/5c78dcd4-a867-4b3c-82a2-09bac974ee77",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/5c78dcd4-a867-4b3c-82a2-09bac974ee77/revisions",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/5c78dcd4-a867-4b3c-82a2-09bac974ee77/original",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/5c78dcd4-a867-4b3c-82a2-09bac974ee77/preview-info",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/uploads",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/app-state",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/revisions",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/original",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/preview-info",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/uploads",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/app-state",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/documents/f1923006-d72a-46c0-97be-37134aafb7d2",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/f1923006-d72a-46c0-97be-37134aafb7d2/revisions",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/f1923006-d72a-46c0-97be-37134aafb7d2/original",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/f1923006-d72a-46c0-97be-37134aafb7d2/preview-info",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/f1923006-d72a-46c0-97be-37134aafb7d2/original",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/captures",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/revisions",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/app-state",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/captures",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/captures",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/app-state",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/revisions",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/original",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/preview-info",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/app-state",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/revisions",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/original",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/preview-info",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/revisions",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/original",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/preview-info",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/revisions",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/original",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/preview-info",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/app-state",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/revisions",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/original",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/preview-info",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/revisions",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/original",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/preview-info",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/revisions",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/original",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/preview-info",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/revisions",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/original",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/preview-info",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/revisions",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/original",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/documents/62f1fa6f-38e7-496b-86b8-f90711569841/preview-info",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/ai/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    },
+    {
+      "path": "/api/v1/search",
+      "method": "POST"
+    }
+  ]
+}

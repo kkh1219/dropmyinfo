@@ -1,0 +1,39 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run --run src/features/home/HomeReturn.test.tsx
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/features/home/HomeReturn.test.tsx (3 tests | 1 failed) 518ms
+   ✓ 원문에서 홈으로 돌아오면 작성 초안·허용 선택·검색 입력을 유지하고 마지막 제출 질의를 다시 조회한다 112ms
+   ✓ 서버 세션이 바뀌면 이전 세션의 홈 초안과 검색 맥락을 폐기한다  369ms
+   × 저장 응답을 기다리는 중 화면을 왕복해도 같은 초안을 중복 제출하지 않는다 36ms
+     → expected false to be true // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/home/HomeReturn.test.tsx > 저장 응답을 기다리는 중 화면을 왕복해도 같은 초안을 중복 제출하지 않는다
+AssertionError: expected false to be true // Object.is equality
+
+- Expected
++ Received
+
+- true
++ false
+
+ ❯ src/features/home/HomeReturn.test.tsx:160:97
+    158|   await navigate('/capture');
+    159|   expect((await screen.findByRole('textbox', {name:'링크 또는 메모'}) as HTM…
+    160|   expect((screen.getByRole('button', {name:'자료 저장',exact:true}) as HTM…
+       |                                                                                                 ^
+    161|   await act(async()=>complete({id:'saved',title:'응답 대기 중인 초안'}));
+    162|   await waitFor(()=>expect((screen.getByRole('textbox', {name:'링크 또는 메…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 2 passed (3)
+   Start at  10:13:31
+   Duration  1.11s (transform 126ms, setup 0ms, collect 252ms, tests 518ms, environment 195ms, prepare 30ms)

@@ -12,6 +12,10 @@ export default function Capture() {
   useLayoutEffect(() => {
     setHost(document.getElementById('canvas-entry-host'));
   }, []);
+  useLayoutEffect(() => {
+    if (w.result && !w.searching && area.current)
+      area.current.scrollTop = w.scroll.current;
+  }, [w.result, w.searching]);
   const entry = <CanvasEntry workspace={w} />;
   return (
     <div className="capture-home home-hub capture-canvas">
@@ -28,6 +32,9 @@ export default function Capture() {
         ref={area}
         className={'canvas-drop-surface' + (w.drag ? ' is-dragging' : '')}
         aria-label="자료 넣기"
+        onScroll={(e) => {
+          if (!w.searching) w.scroll.current = e.currentTarget.scrollTop;
+        }}
         onClick={(e) => {
           if (e.target === e.currentTarget && !w.a.busy)
             w.input.current?.click();

@@ -3,15 +3,28 @@ import { api, Row, key, go } from '../../api';
 import { useData, useAction, Ctx } from '../../ui';
 import { HomeFeedbackContext } from '../mascot/home-feedback';
 import { captureTarget, type CaptureTarget } from '../mascot/capture-motion';
+import { HomeWorkspaceMemoryContext } from './HomeWorkspaceMemory';
 
 export function useHomeWorkspace() {
-  const [text, setText] = useState(''),
-    [allowed, setAllowed] = useState(true),
+  const memory = useContext(HomeWorkspaceMemoryContext);
+  const [localText, setLocalText] = useState(''),
+    [localAllowed, setLocalAllowed] = useState(true),
     [drag, setDrag] = useState(false),
-    [query, setQuery] = useState(''),
+    [localQuery, setLocalQuery] = useState(''),
     [result, setResult] = useState<Row | null>(null),
     [searching, setSearching] = useState(false),
     [searchError, setSearchError] = useState('');
+  const text = memory?.text ?? localText,
+    setText = memory?.setText ?? setLocalText,
+    allowed = memory?.allowed ?? localAllowed,
+    setAllowed = memory?.setAllowed ?? setLocalAllowed,
+    query = memory?.query ?? localQuery,
+    setQuery = memory?.setQuery ?? setLocalQuery;
+  const localSubmittedQuery = useRef(''),
+    localScroll = useRef(0);
+  const submittedQuery = memory?.submittedQuery ?? localSubmittedQuery;
+  const scroll = memory?.scroll ?? localScroll;
+  const returnQuery = useRef(submittedQuery.current);
   const input = useRef<HTMLInputElement>(null);
   const dropTarget = useRef<HTMLButtonElement>(null);
   const entry = useRef<HTMLElement>(null);
@@ -21,7 +34,8 @@ export function useHomeWorkspace() {
     question = useAction();
   const { changed, notify } = useContext(Ctx);
   const feedback = useContext(HomeFeedbackContext);
-  const writeBusy = useRef(false);
+  const localWriteBusy = useRef(false);
+  const writeBusy = memory?.writeBusy ?? localWriteBusy;
   const operationId = useRef<string | null>(null);
   const { data: ai, error: aiError } = useData('/ai/status');
   const aiReady = ai?.state === 'READY';
@@ -36,12 +50,12 @@ export function useHomeWorkspace() {
     };
   }, []);
 
-  const search = async () => {
-    const value = query.trim();
+  const searchValue = async (value: string) => {
     if (!value || value.length > 2000 || searching) return;
     request.current?.abort();
     const controller = new AbortController();
     request.current = controller;
+    submittedQuery.current = value;
     setSearching(true);
     setSearchError('');
     setResult(null);
@@ -60,6 +74,15 @@ export function useHomeWorkspace() {
       if (!controller.signal.aborted) setSearching(false);
     }
   };
+  const search = () => {
+    scroll.current = 0;
+    return searchValue(query.trim());
+  };
+  useEffect(() => {
+    // Re-query the last submitted term; do not reuse stale document/policy data
+    // or submit a different term the user merely typed before leaving.
+    if (returnQuery.current) void searchValue(returnQuery.current);
+  }, []);
   const ask = () => {
     if (!aiReady || !result?.total || !result.search_token || question.busy)
       return;
@@ -102,6 +125,7 @@ export function useHomeWorkspace() {
   const upload = async (files: FileList | null, target?: CaptureTarget) => {
     if (!files?.length || writeBusy.current) return;
     writeBusy.current = true;
+    memory?.setSaving(true);
     const operation = key();
     operationId.current = operation;
     feedback({
@@ -146,6 +170,7 @@ export function useHomeWorkspace() {
     } finally {
       operationId.current = null;
       writeBusy.current = false;
+      memory?.setSaving(false);
       if (input.current) input.current.value = '';
     }
   };
@@ -157,6 +182,7 @@ export function useHomeWorkspace() {
     const value = content.trim();
     if (!value || writeBusy.current) return;
     writeBusy.current = true;
+    memory?.setSaving(true);
     const operation = key();
     operationId.current = operation;
     feedback({
@@ -191,6 +217,7 @@ export function useHomeWorkspace() {
     } finally {
       operationId.current = null;
       writeBusy.current = false;
+      memory?.setSaving(false);
     }
   };
   const save = () => saveContent(text, true);
@@ -210,7 +237,8 @@ export function useHomeWorkspace() {
     dropTarget,
     entry,
     searchInput,
-    a,
+    scroll,
+    a: { ...a, busy: a.busy || !!memory?.saving },
     question,
     aiReady,
     aiError,
