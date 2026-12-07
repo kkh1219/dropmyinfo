@@ -1,0 +1,328 @@
+{
+  "local_link_count": 62,
+  "missing_links": [],
+  "links": [
+    {
+      "from": "README.md",
+      "target": "docs/implementation-status.md",
+      "exists": true
+    },
+    {
+      "from": "README.md",
+      "target": "docs/reviews/2026-12-07/ai-cost-boundary.md",
+      "exists": true
+    },
+    {
+      "from": "README.md",
+      "target": "docs/history/README.md",
+      "exists": true
+    },
+    {
+      "from": "README.md",
+      "target": "docs/responsive-design.md",
+      "exists": true
+    },
+    {
+      "from": "README.md",
+      "target": "docs/network-and-demo-guide.md",
+      "exists": true
+    },
+    {
+      "from": "README.md",
+      "target": "docs/reviews/2026-12-07/ai-cost-boundary.md",
+      "exists": true
+    },
+    {
+      "from": "README.md",
+      "target": "docs/implementation-status.md",
+      "exists": true
+    },
+    {
+      "from": "README.md",
+      "target": "docs/reviews/2026-12-07/connection-recovery.md",
+      "exists": true
+    },
+    {
+      "from": "README.md",
+      "target": "docs/reviews/2026-12-07/ai-cost-boundary.md",
+      "exists": true
+    },
+    {
+      "from": "README.md",
+      "target": "docs/reviews/2026-12-07/save-recovery.md",
+      "exists": true
+    },
+    {
+      "from": "README.md",
+      "target": "docs/reviews/2026-12-07/library-return.md",
+      "exists": true
+    },
+    {
+      "from": "README.md",
+      "target": "docs/feature-development-guide.md",
+      "exists": true
+    },
+    {
+      "from": "README.md",
+      "target": "docs/reviews/2026-12-03/design-craft.md",
+      "exists": true
+    },
+    {
+      "from": "README.md",
+      "target": "docs/reviews/2026-12-05/sketch-workspace.md",
+      "exists": true
+    },
+    {
+      "from": "README.md",
+      "target": "docs/reviews/2026-12-05/quiet-canvas.md",
+      "exists": true
+    },
+    {
+      "from": "README.md",
+      "target": "docs/features/navigation-cleanup.md",
+      "exists": true
+    },
+    {
+      "from": "README.md",
+      "target": "docs/reviews/2026-12-05/ai-options.md",
+      "exists": true
+    },
+    {
+      "from": "README.md",
+      "target": "docs/reviews/2026-12-05/long-summary.md",
+      "exists": true
+    },
+    {
+      "from": "README.md",
+      "target": "docs/implementation-status.md",
+      "exists": true
+    },
+    {
+      "from": "README.md",
+      "target": "assets/mascot/README.md",
+      "exists": true
+    },
+    {
+      "from": "README.md",
+      "target": "docs/reviews/2026-12-07/gecko-production-home.md",
+      "exists": true
+    },
+    {
+      "from": "README.md",
+      "target": "docs/reviews/2026-12-07/mascot-integration.md",
+      "exists": true
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "dropmyinfo-implementation-design-v2.1.docx",
+      "exists": true
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "history/evidence/library-return/deployment.json",
+      "exists": true
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "reviews/2026-12-07/gecko-production-home.md",
+      "exists": true
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "reviews/2026-12-07/mascot-integration.md",
+      "exists": true
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "reviews/2026-12-07/gecko-motion-polish.md",
+      "exists": true
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "reviews/2026-12-07/connection-recovery.md",
+      "exists": true
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "reviews/2026-12-07/ai-cost-boundary.md",
+      "exists": true
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "reviews/2026-12-07/save-recovery.md",
+      "exists": true
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "reviews/2026-12-07/library-return.md",
+      "exists": true
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "reviews/2026-12-07/project-documentation.md",
+      "exists": true
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "history/evidence/library-return/inventory.json",
+      "exists": true
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "history/evidence/project-documentation/inventory.json",
+      "exists": true
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "../README.md",
+      "exists": true
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "feature-development-guide.md",
+      "exists": true
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "features/mascot-seasonal-theme-candidate.md",
+      "exists": true
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "history/README.md",
+      "exists": true
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "history/WORKFLOW.md",
+      "exists": true
+    },
+    {
+      "from": "assets/mascot/README.md",
+      "target": "../../docs/implementation-status.md",
+      "exists": true
+    },
+    {
+      "from": "assets/mascot/README.md",
+      "target": "../../docs/reviews/2026-12-07/gecko-production-home.md",
+      "exists": true
+    },
+    {
+      "from": "assets/mascot/README.md",
+      "target": "../../docs/reviews/2026-12-07/mascot-integration.md",
+      "exists": true
+    },
+    {
+      "from": "assets/mascot/README.md",
+      "target": "../../docs/reviews/2026-12-06/gecko-web-export.md",
+      "exists": true
+    },
+    {
+      "from": "assets/mascot/README.md",
+      "target": "../../docs/history/evidence/gecko-web-export/web-mouth-tongue.mp4",
+      "exists": true
+    },
+    {
+      "from": "assets/mascot/README.md",
+      "target": "../../docs/history/evidence/gecko-web-export/web-tail-orbit-loop.mp4",
+      "exists": true
+    },
+    {
+      "from": "assets/mascot/README.md",
+      "target": "../../docs/reviews/2026-12-06/gecko-connected-tail-orbit.md",
+      "exists": true
+    },
+    {
+      "from": "assets/mascot/README.md",
+      "target": "../../docs/history/evidence/gecko-tail-orbit/connected-tail-orbit.mp4",
+      "exists": true
+    },
+    {
+      "from": "assets/mascot/README.md",
+      "target": "../../docs/reviews/2026-12-06/gecko-fullbody.md",
+      "exists": true
+    },
+    {
+      "from": "assets/mascot/README.md",
+      "target": "../../docs/history/evidence/gecko-fullbody/flight-preview.mp4",
+      "exists": true
+    },
+    {
+      "from": "assets/mascot/README.md",
+      "target": "../../docs/reviews/2026-12-06/gecko-joint-polish.md",
+      "exists": true
+    },
+    {
+      "from": "assets/mascot/README.md",
+      "target": "../../docs/reviews/2026-12-06/gecko-smooth-tongue.md",
+      "exists": true
+    },
+    {
+      "from": "assets/mascot/README.md",
+      "target": "../../docs/history/evidence/gecko-tongue-smooth/motion-preview.mp4",
+      "exists": true
+    },
+    {
+      "from": "assets/mascot/README.md",
+      "target": "../../docs/reviews/2026-12-06/gecko-whole-tongue.md",
+      "exists": true
+    },
+    {
+      "from": "assets/mascot/README.md",
+      "target": "../../docs/reviews/2026-12-06/gecko-volumetric-tongue.md",
+      "exists": true
+    },
+    {
+      "from": "assets/mascot/README.md",
+      "target": "../../docs/reviews/2026-12-06/gecko-web-interaction.md",
+      "exists": true
+    },
+    {
+      "from": "docs/history/README.md",
+      "target": "../implementation-status.md",
+      "exists": true
+    },
+    {
+      "from": "docs/history/README.md",
+      "target": "DEVELOPMENT_LOG.md",
+      "exists": true
+    },
+    {
+      "from": "docs/history/README.md",
+      "target": "WORKFLOW.md",
+      "exists": true
+    },
+    {
+      "from": "docs/history/README.md",
+      "target": "artifact-inventory.json",
+      "exists": true
+    },
+    {
+      "from": "docs/history/DEVELOPMENT_LOG.md",
+      "target": "../implementation-status.md",
+      "exists": true
+    },
+    {
+      "from": "docs/reviews/2026-12-07/project-documentation.md",
+      "target": "../../history/evidence/project-documentation/inventory.json",
+      "exists": true
+    },
+    {
+      "from": "docs/reviews/2026-12-07/project-documentation.md",
+      "target": "library-return.md",
+      "exists": true
+    }
+  ],
+  "frontend_passed": 197,
+  "backend_passed": 192,
+  "backend_host_skipped": 5,
+  "library_browser": 113,
+  "library_rwd": 108,
+  "latest_deployment": "/assets/index-Cxv18CrP.js",
+  "new_ai_requests": 0,
+  "real_ai_validation_requests": 1,
+  "rwd_impact": "Documentation only; no executable UI change, latest affected-screen regression referenced",
+  "historical_reports_preserved": true,
+  "evidence_hashes_verified": true,
+  "commands_and_defaults_checked": true
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "path": "backend-full.log",
+    "bytes": 272,
+    "sha256": "66e0fcbf6655a584fdb769415f65c211723d6fd435aa90425206753be9e5138e"
+  },
+  {
+    "path": "checks.json",
+    "bytes": 8768,
+    "sha256": "e68315b9dc8217222fa3b428e5fdedec6613591ea84ef037c728507ce55478ca"
+  }
+]

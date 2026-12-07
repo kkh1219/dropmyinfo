@@ -1,5 +1,13 @@
 # 캐릭터 작업 파일
 
+## 현재 운영 기준 — 2026-12-07
+
+22번 웹 GLB가 인증된 실제 홈에 연결되어 있다.39뼈·121,135삼각형·8클립·13,796,536바이트이며 원본/Blender 파일은 보존한다. 웹 코드에서 손 모은 자세·얼굴 기준 시선·혀 수거·호흡/깜빡임/표정·인사/갸웃/무작위 걷기를 추가했다. 아래 번호별 기록의 “미연결/다음 단계”는 제작 당시 상태다.20번 실제 축 회전/분리 꼬리는 거절된 시안이며 현재 운영 기준이 아니다.
+
+[현재 구현 현황](../../docs/implementation-status.md), [운영 연결](../../docs/reviews/2026-12-07/gecko-production-home.md), [실제 저장 통합](../../docs/reviews/2026-12-07/mascot-integration.md)을 따른다. 환경 기본값은 비활성이며 승인된 맥북에서만 활성화했다. 실제 휴대폰/GPU·추가 미관 검토와 사계절 색상은 후속이다.
+
+## 제작 당시 체크포인트 기록
+
 ## 22번 — 승인한 21번의 웹 자산 준비
 
 `checkpoints/gecko-22-web-ready.blend`와 `export/gecko-22-web.glb`에 웹 경량화 결과를 저장했다. 삼각형 245,449→121,135개, 최대 4개 뼈 연결, 2048px 이하 텍스처, 뼈 39개와 8개 동작 클립이다. 웹 GLB는 약 13.8MB다. 원형 눈·기존 입/혀·이어진 꼬리를 보존했고 표면/Three.js 재로딩 검사 31개를 통과했다. 꼬리 반복과 입/혀는 동시에 사용할 수 있다. [상세 검증과 클립](../../docs/reviews/2026-12-06/gecko-web-export.md), [입·혀 미리보기](../../docs/history/evidence/gecko-web-export/web-mouth-tongue.mp4), [꼬리 반복](../../docs/history/evidence/gecko-web-export/web-tail-orbit-loop.mp4). 실제 앱 연결·GPU/모바일 성능·반응형 확인은 다음 단계다. 기존 운영/시안 화면은 교체하지 않았다.
