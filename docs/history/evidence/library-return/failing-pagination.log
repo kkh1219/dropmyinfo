@@ -1,0 +1,50 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run LibraryReturn -t 더 보기 실패
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/features/library/LibraryReturn.test.tsx (14 tests | 1 failed | 13 skipped) 95ms
+   ↓ 원문 왕복 뒤 검색어·형식·주제·선택을 유지하고 최신 자료를 다시 조회한다
+   ↓ 아직 제출하지 않은 입력을 보존하되 왕복 조회와 더 보기는 마지막 실행 조건을 사용한다
+   ↓ 이미 펼친 페이지와 남아 있는 선택을 복구하고 삭제된 선택만 정리한다
+   ↓ 서버 새 소식으로 다시 조회해도 현재 선택을 지우지 않는다
+   ↓ 늦은 이전 검색 실패가 최신 필터의 결과와 오류를 덮지 않는다
+   ↓ 복귀 조회가 실패하면 오래된 결과/질문 범위를 숨기고 같은 조건으로 다시 불러온다
+   ↓ 검색 화면의 스크롤을 복구하고 검색어·선택을 URL/브라우저 저장소에 기록하지 않는다
+   ↓ 세션이 바뀌면 이전 검색과 선택을 복구하지 않는다
+   ↓ 화면을 떠난 뒤 늦은 범위 응답이 다른 화면을 질문 화면으로 바꾸지 않는다
+   ↓ 기록의 메모 탭과 찾기의 검색·선택이 서로 섞이지 않는다
+   ↓ 주소로 명시한 새 검색은 별도로 열고 같은 주소의 원문 왕복은 문맥을 유지한다
+   ↓ 새 필터로 바꾼 뒤 늦은 범위 오류를 현재 검색 오류처럼 표시하지 않는다
+   ↓ 복귀 중 삭제된 주제의 필터를 모든 주제로 잘못 표시하지 않는다
+   × 더 보기 실패 뒤에는 기존 결과로 질문 범위를 만들지 않고 다시 조회한다 94ms
+     → expected false to be true // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/library/LibraryReturn.test.tsx > 더 보기 실패 뒤에는 기존 결과로 질문 범위를 만들지 않고 다시 조회한다
+AssertionError: expected false to be true // Object.is equality
+
+- Expected
++ Received
+
+- true
++ false
+
+ ❯ src/features/library/LibraryReturn.test.tsx:455:88
+    453|   vi.mocked(api).mockImplementation((path,method,body,...args)=>path==…
+    454|   fireEvent.click(screen.getByRole('button',{name:'더 보기'}));await scre…
+    455|   expect((screen.getByRole('button',{name:'이 범위에 질문'}) as HTMLButtonEl…
+       |                                                                                        ^
+    456|   fireEvent.click(screen.getByRole('button',{name:'다시 불러오기'}));await w…
+    457|   expect(screen.getByRole('button',{name:'선택 자료 A'})).toBeDefined();
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 13 skipped (14)
+   Start at  17:41:25
+   Duration  626ms (transform 140ms, setup 0ms, collect 261ms, tests 95ms, environment 122ms, prepare 25ms)

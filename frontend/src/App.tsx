@@ -18,6 +18,7 @@ import Login from './screens/Login';
 import { renderScreen } from './screenRegistry';
 import WorkspaceHeader from './features/workspace/WorkspaceHeader';
 import HomeWorkspaceMemory from './features/home/HomeWorkspaceMemory';
+import LibraryMemoryProvider from './features/library/LibraryMemory';
 import { useConnection } from './features/workspace/useConnection';
 import './features/workspace/connection.css';
 import NotificationToast, {
@@ -165,7 +166,9 @@ export default function App() {
               key={state.session_id || 'owner'}
               sessionId={state.session_id}
             >
-              {renderScreen(screen, { id, query: q })}
+              <LibraryMemoryProvider>
+                {renderScreen(screen, { id, query: q })}
+              </LibraryMemoryProvider>
             </HomeWorkspaceMemory>
           )}
         </main>

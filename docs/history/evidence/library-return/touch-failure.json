@@ -1,0 +1,23 @@
+{
+  "error": "Error: {\"mode\":\"find\",\"state\":\"normal\",\"size\":[320,568],\"overflow\":false,\"small\":[{\"tag\":\"INPUT\",\"label\":\"자료 검색\",\"w\":176.765625,\"h\":26.796875}],\"fonts\":[16,16,16]}",
+  "rows": [
+    {
+      "kind": "real-page-two-reader-return-refresh-prune-scroll",
+      "loaded": 44,
+      "selected": 1,
+      "unsent_input_preserved": true,
+      "scroll_before": 21826,
+      "scroll_after": 21826
+    },
+    {
+      "kind": "failed-return-hides-stale-results-and-retries-applied-query"
+    },
+    {
+      "kind": "fresh-token-scope-without-auto-inference"
+    },
+    {
+      "kind": "find-record-modes-kept-separate"
+    }
+  ],
+  "errors": []
+}

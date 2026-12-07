@@ -1,0 +1,37 @@
+{
+  "deployed": true,
+  "origin": "https://192.168.10.90:8443",
+  "web_only": true,
+  "api_db_worker_unchanged": true,
+  "data_fingerprint": {
+    "documents": 3,
+    "original_files": 3,
+    "original_hash": "23a0827cdc2c604b85df517ace7bb87ac92ef74ba344185c719329e28de3248e",
+    "annotation_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "ai_policy_before": {
+    "state": "READY",
+    "cost_policy": "VERIFIED_PLAN_ONLY",
+    "daily_requests_used": 1
+  },
+  "ai_policy_after": {
+    "state": "READY",
+    "cost_policy": "VERIFIED_PLAN_ONLY",
+    "daily_requests_used": 1
+  },
+  "glb_sha256": "25a9a05fd4a3f2f8f31926b1cc36e2776b5a7ffabf502e5886a1aa93dc30e0bb",
+  "https_verified_with_local_root": true,
+  "csp_unchanged": true,
+  "main_script": "/assets/index-Cxv18CrP.js",
+  "backup": {
+    "id": "624d30a1-285e-4996-8d73-404a4fc79127",
+    "state": "READY",
+    "created_at": "2026-12-07T09:03:13.659813+00:00",
+    "verified_at": "2026-12-07T09:03:13.662210+00:00"
+  },
+  "rollback_verification": {
+    "identical_site_files": true,
+    "files": 11,
+    "rollback_tag": "dropmyinfo-web:before-library-return-20261207"
+  }
+}

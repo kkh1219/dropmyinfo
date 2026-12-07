@@ -1,6 +1,6 @@
-import React, { useEffect, useRef, useState, useContext } from 'react';
+import React, { useRef, useContext } from 'react';
 import { Search, Plus } from 'lucide-react';
-import { api, Row, key, go, scopeBody } from '../api';
+import { api, Row, go, scopeBody } from '../api';
 import {
   useData,
   Notice,
@@ -9,8 +9,14 @@ import {
   Button,
   useAction,
   Cards,
-  Ctx,
 } from '../ui';
+import {
+  LibraryMemoryContext,
+  newLibraryMemory,
+  type LibraryMemory,
+} from '../features/library/LibraryMemory';
+import { useLibraryView } from '../features/library/useLibraryView';
+import '../features/library/library.css';
 export default function Library({
   find,
   initialQuery = '',
@@ -18,59 +24,61 @@ export default function Library({
   find: boolean;
   initialQuery?: string;
 }) {
-  const [query, setQuery] = useState(initialQuery.slice(0, 2000)),
-    [result, setResult] = useState<Row | null>(null),
-    [type, setType] = useState(''),
-    [topic, setTopic] = useState(''),
-    [selected, setSelected] = useState<string[]>([]),
-    [tab, setTab] = useState('documents');
+  const shared = useContext(LibraryMemoryContext),
+    local = useRef(new Map<string, LibraryMemory>());
+  const views = shared ?? local.current,
+    viewKey = find ? 'find:' + initialQuery.slice(0, 2000) : 'library';
+  let memory = views.get(viewKey);
+  if (!memory) {
+    memory = newLibraryMemory(find ? initialQuery : '');
+    views.set(viewKey, memory);
+  }
+  return <LibraryView key={viewKey} find={find} memory={memory} />;
+}
+function LibraryView({
+  find,
+  memory,
+}: {
+  find: boolean;
+  memory: LibraryMemory;
+}) {
+  const view = useLibraryView(memory);
+  const { query, type, topic, tab } = view.form;
+  const { result, selected, toggle, setQuery, setType, setTopic, setTab } =
+    view;
   const { data: topics } = useData('/topics'),
     { data: notes } = useData('/annotations');
   const a = useAction();
-  const filters = { type, topic };
-  const seq = useRef(0);
-  const { tick } = useContext(Ctx);
-  const load = async (search = false, cursor = 0) => {
-    const n = ++seq.current;
-    const r = await a.run(
-      () =>
-        search && query.trim()
-          ? api('/search', 'POST', { query, filters, cursor, limit: 40 })
-          : api(
-              '/documents?limit=40&cursor=' +
-                cursor +
-                (type ? '&type=' + type : '') +
-                (topic ? '&topic=' + topic : ''),
-            ),
+  const scopeErrorCurrent = useRef<(() => boolean) | null>(null);
+  const busy = view.busy || a.busy;
+  const ask = () => {
+    if (busy || view.error || !result?.total) return;
+    const current = view.scopeGuard();
+    scopeErrorCurrent.current = current;
+    return a.run(
+      async () => {
+        try {
+          const scope = await api(
+            '/scope-snapshots',
+            'POST',
+            scopeBody(selected, result?.search_token),
+          );
+          if (!current()) return;
+          sessionStorage.setItem('dropmyinfo:scope', JSON.stringify(scope));
+          go('/ask');
+        } catch (error) {
+          if (current()) throw error;
+        }
+      },
       undefined,
       false,
     );
-    if (r && n === seq.current) {
-      setResult((old) =>
-        cursor ? { ...r, items: [...(old?.items || []), ...r.items] } : r,
-      );
-      if (!cursor) setSelected([]);
-    }
   };
-  useEffect(() => {
-    load(find);
-  }, [find, tick, type, topic]);
-  const toggle = (id: string) =>
-    setSelected((s) =>
-      s.includes(id) ? s.filter((i) => i !== id) : [...s, id],
-    );
-  const ask = () =>
-    a.run(async () => {
-      const scope = await api(
-        '/scope-snapshots',
-        'POST',
-        scopeBody(selected, result?.search_token),
-      );
-      sessionStorage.setItem('dropmyinfo:scope', JSON.stringify(scope));
-      go('/ask');
-    });
   return (
-    <div className={find ? 'find-home' : ''}>
+    <div
+      ref={view.root}
+      className={'library-view' + (find ? ' find-home' : '')}
+    >
       <Heading
         title={find ? '기억나는 만큼만, 찾아보세요.' : '나의 기록'}
         description="저장한 내용과 원문을 한곳에서 확인하세요."
@@ -121,7 +129,7 @@ export default function Library({
             className="memory-find-form"
             onSubmit={(e) => {
               e.preventDefault();
-              load(true);
+              view.search();
             }}
           >
             <Search />
@@ -129,9 +137,10 @@ export default function Library({
               aria-label="자료 검색"
               placeholder="지난번 저장한 브랜드 사례, 회의록, 사진 속 문구…"
               value={query}
+              maxLength={2000}
               onChange={(e) => setQuery(e.target.value)}
             />
-            <button className="btn primary" disabled={a.busy}>
+            <button className="btn primary" disabled={busy}>
               찾기
             </button>
           </form>
@@ -167,6 +176,11 @@ export default function Library({
             >
               <option value="">모든 주제</option>
               <option value="unclassified">미분류</option>
+              {topic &&
+                topic !== 'unclassified' &&
+                !topics?.items?.some((t: Row) => t.id === topic) && (
+                  <option value={topic}>선택한 주제 · 목록 확인 필요</option>
+                )}
               {topics?.items.map((t: Row) => (
                 <option value={t.id} key={t.id}>
                   {t.name}
@@ -177,11 +191,14 @@ export default function Library({
               {result?.total || 0}개 · {selected.length}개 선택
             </span>
             <div className="grow" />
-            <Button disabled={!result?.total || a.busy} onClick={ask}>
+            <Button
+              disabled={!result?.total || busy || !!view.error}
+              onClick={ask}
+            >
               이 범위에 질문
             </Button>
             <Button
-              disabled={!result?.total}
+              disabled={!result?.total || busy || !!view.error}
               onClick={() =>
                 go(
                   '/space' +
@@ -194,18 +211,28 @@ export default function Library({
               공간으로 보기
             </Button>
           </div>
-          {a.error && <Notice error>{a.error}</Notice>}
+          {view.error && (
+            <div role="alert">
+              <Notice error>{view.error}</Notice>
+              <Button onClick={() => void view.refresh()} disabled={busy}>
+                다시 불러오기
+              </Button>
+            </div>
+          )}
+          {a.error && scopeErrorCurrent.current?.() && (
+            <Notice error>{a.error}</Notice>
+          )}
           {result?.items.length ? (
             <Cards items={result.items} selected={selected} toggle={toggle} />
           ) : (
             <Empty>
-              {a.busy
+              {view.busy
                 ? '찾고 있습니다.'
                 : '일치하는 자료가 없습니다. 다른 단어로 찾아보세요.'}
             </Empty>
           )}
           {result?.next_cursor != null && (
-            <Button onClick={() => load(find || !!query, result.next_cursor)}>
+            <Button onClick={view.more} disabled={busy || !!view.error}>
               더 보기
             </Button>
           )}

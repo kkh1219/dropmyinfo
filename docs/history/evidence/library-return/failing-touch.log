@@ -1,0 +1,12 @@
+file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/scripts/verify_library_return.mjs:28
+  if (!v) throw Error(m);
+                ^
+
+Error: {"mode":"find","state":"normal","size":[320,568],"overflow":false,"small":[{"tag":"INPUT","label":"자료 검색","w":176.765625,"h":26.796875}],"fonts":[16,16,16]}
+    at check (file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/scripts/verify_library_return.mjs:28:17)
+    at metrics (file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/scripts/verify_library_return.mjs:102:3)
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at process.processImmediate (node:internal/timers:541:9)
+    at async file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/scripts/verify_library_return.mjs:346:7
+
+Node.js v26.8.2
