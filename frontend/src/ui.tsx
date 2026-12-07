@@ -1,6 +1,6 @@
 import React, { createContext, useEffect, useState, useContext } from 'react';
 import { FileText, Database, ExternalLink } from 'lucide-react';
-import { api, ApiError, Row, key, go } from './api';
+import { api, ApiError, Row, key, go, locator, citationPath } from './api';
 export const Ctx = createContext<{
   notify: (s: string) => void;
   changed: () => void;
@@ -170,11 +170,27 @@ export function Cards({
                   : '원본 보관'}
             </div>
             <p className="snippet">
-              {d.snippet ||
-                d.summary ||
-                d.warning ||
-                '원본에서 내용을 확인하세요.'}
+              {d.snippet_parts?.length
+                ? d.snippet_parts.map((part: Row, i: number) =>
+                    part.strong ? (
+                      <strong key={i}>{part.text}</strong>
+                    ) : (
+                      <React.Fragment key={i}>{part.text}</React.Fragment>
+                    ),
+                  )
+                : d.snippet ||
+                  d.summary ||
+                  d.warning ||
+                  '원본에서 내용을 확인하세요.'}
             </p>
+            {d.block_id && (
+              <button
+                className="text-btn search-source"
+                onClick={() => go(citationPath({ ...d, document_id: d.id }))}
+              >
+                {locator(d.locator ?? {})} 원문 보기
+              </button>
+            )}
             <div className="tags">
               {!d.ai_allowed && <span className="tag">외부 AI 제외</span>}
               <span className="tag">{d.extraction_state}</span>

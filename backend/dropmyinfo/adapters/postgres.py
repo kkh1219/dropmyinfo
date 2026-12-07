@@ -216,7 +216,7 @@ class PostgresRepository:
         best=q.subquery()
         # E5 scores are not probabilities. This conservative cutoff is tested
         # against Korean positives/negatives; exact text/topic matches remain available.
-        q=select(best).where(best.c._rank==1,best.c._distance<=.18).order_by(best.c._distance,best.c.id).limit(limit)
+        q=select(best).where(best.c._rank==1,best.c._distance<=.12).order_by(best.c._distance,best.c.id).limit(limit)
         with self.connection() as c:return [serial(dict(r)) for r in c.execute(q).mappings()]
 
     def chunks(self,id):

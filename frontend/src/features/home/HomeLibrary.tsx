@@ -1,6 +1,7 @@
 import { Sparkles, Upload, Search } from 'lucide-react';
 import { go } from '../../api';
 import { Button, Cards, Notice } from '../../ui';
+import { SearchAnswer } from '../library/SearchAnswer';
 import type { HomeWorkspace } from './useHomeWorkspace';
 function HomeEmpty({
   kind,
@@ -77,7 +78,7 @@ export function HomeSearchResults({
       {result.total > 0 && (
         <p className="home-ai-status">
           {w.aiReady
-            ? '허용된 자료를 질문 범위로 전달합니다. 다음 화면에서 질문을 확인하고 보내세요.'
+            ? '질문으로 검색하면 허용한 자료를 읽고 아래에 답합니다. 자료별 굵은 문장과 원문도 확인해 보세요.'
             : w.aiError
               ? 'ChatGPT 상태를 확인하지 못했습니다. 자료 검색과 원문 열람은 계속할 수 있습니다.'
               : 'AI 답변은 ChatGPT 연결과 구독 비용 조건 확인 후 사용할 수 있습니다.'}
@@ -88,6 +89,7 @@ export function HomeSearchResults({
           )}
         </p>
       )}
+      {result.total > 0 && <SearchAnswer result={result} />}
       {w.question.error && <Notice error>{w.question.error}</Notice>}
       {result.items.length ? (
         <Cards items={result.items} />

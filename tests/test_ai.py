@@ -113,3 +113,17 @@ def test_emoji_selection_preserves_browser_utf16_offsets(owner):
     m=owner.app_container;ready(m.ai)
     r=m.library.edit_proposal({'content':'😀 문장 수정','selection_start':3,'selection_end':5,'instruction':'간결하게','client_request_id':'emoji-edit'})
     assert m.repo.get('jobs',r['id'])['payload']['selected_text']=='문장'
+
+
+def test_grounded_answer_requests_a_direct_explanation_before_details(owner):
+    m=owner.app_container;ready(m.ai)
+    d=m.library.capture('text','SSL은 서버와 클라이언트의 보안 연결에 쓰는 프로토콜이다.',idempotency_key='direct-definition')
+    scope=m.library.scope({'document_ids':[d['id']]})
+    a=m.library.answer({'question':'SSL이 뭐야?','scope_id':scope['id'],'client_request_id':'direct-definition'})
+    prompts=[]
+    def generate(instructions,context,question,delta):
+        prompts.append(instructions)
+        return 'SSL은 보안 연결에 쓰는 프로토콜입니다. [c1]'
+    m.ai.generate=generate;m.maintenance.run_once()
+    assert m.repo.kv_get('answer-result:'+a['id'])['state']=='READY'
+    assert '첫 문장' in prompts[0] and '직접' in prompts[0] and '굵게' in prompts[0]

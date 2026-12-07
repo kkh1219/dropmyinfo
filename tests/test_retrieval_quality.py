@@ -131,3 +131,38 @@ def test_changed_topics_refresh_derived_links_and_preserve_manual_relation(owner
         if not c.worker.run_once():break
     assert not any(r['kind']=='same_topic' for r in c.repo.list('relations'))
     assert c.repo.get('relations',manual['id'])
+
+
+def test_question_particles_find_the_actual_ssl_explanation_and_return_bold_passage(owner):
+    c=owner.app_container;c.library.embedding.ready=False
+    d=doc(c,'SSL은 서버와 클라이언트 사이의 통신을 보호하는 보안 프로토콜이다.\n\n레시피와 무관한 연결 설명.','데이터 암호화','ssl-question')
+    r=c.library.search('ssl이 뭐야?')
+    assert [x['id'] for x in r['items']]==[d['id']]
+    assert r['question_intent'] is True
+    assert any(p['strong'] and 'SSL은 서버와 클라이언트' in p['text'] for p in r['items'][0]['snippet_parts'])
+
+
+def test_definition_passage_beats_earlier_incidental_mention(owner):
+    c=owner.app_container;c.library.embedding.ready=False
+    d=doc(c,'지원 목록: TCP, SSL, IPC.\n\nSSL은 클라이언트와 서버의 데이터를 암호화해 통신을 보호하는 프로토콜이다.','암호화 강의','ssl-definition')
+    r=c.library.search('SSL이란?')
+    assert r['items'][0]['id']==d['id'] and r['items'][0]['block_id']=='b2'
+    assert 'SSL은 클라이언트' in r['items'][0]['snippet']
+
+
+def test_medium_vector_similarity_does_not_admit_an_unrelated_document(owner):
+    c=owner.app_container;c.library.embedding=QueryEmbedding()
+    d=doc(c,'톰캣 개발환경 설치','웹 개발','false-semantic')
+    c.repo.replace_chunks(d['id'],[chunk(c,d,'false-semantic','톰캣 개발환경 설치',.85)])
+    assert c.library.search('우주선 연료 공급 장치')['total']==0
+
+
+def test_answer_context_keeps_a_matching_passage_beyond_the_first_4000_chars(owner):
+    c=owner.app_container
+    text='도입 안내. '*900+'\nSSL은 서버와 클라이언트의 보안 연결을 제공한다.'
+    d=doc(c,text,'긴 자료','ssl-late')
+    c.repo.update('documents',d['id'],{'ai_allowed':True})
+    scope=c.library.scope({'document_ids':[d['id']]})
+    context=c.library.context(scope,'SSL이 뭐야?')
+    assert context and 'SSL은 서버와 클라이언트' in context[0]['text']
+    assert len(context[0]['text'])<=4000 and context[0]['revision_id']==d['revision_id']

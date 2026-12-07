@@ -18,6 +18,7 @@ import Login from './screens/Login';
 import { renderScreen } from './screenRegistry';
 import WorkspaceHeader from './features/workspace/WorkspaceHeader';
 import HomeWorkspaceMemory from './features/home/HomeWorkspaceMemory';
+import { SearchAnswerMemory } from './features/library/SearchAnswer';
 import LibraryMemoryProvider from './features/library/LibraryMemory';
 import { useConnection } from './features/workspace/useConnection';
 import './features/workspace/connection.css';
@@ -166,9 +167,11 @@ export default function App() {
               key={state.session_id || 'owner'}
               sessionId={state.session_id}
             >
-              <LibraryMemoryProvider>
-                {renderScreen(screen, { id, query: q })}
-              </LibraryMemoryProvider>
+              <SearchAnswerMemory>
+                <LibraryMemoryProvider>
+                  {renderScreen(screen, { id, query: q })}
+                </LibraryMemoryProvider>
+              </SearchAnswerMemory>
             </HomeWorkspaceMemory>
           )}
         </main>

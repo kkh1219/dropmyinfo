@@ -1,0 +1,36 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run --run src/features/library/SearchAnswer.test.tsx
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/library/SearchAnswer.test.tsx [ src/features/library/SearchAnswer.test.tsx ]
+Error: Failed to resolve import "./SearchAnswer" from "src/features/library/SearchAnswer.test.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend/src/features/library/SearchAnswer.test.tsx:8:0
+  6  |  const __vi_import_4__ = await import("../../api");
+  7  |  const __vi_import_5__ = await import("../../ui");
+  8  |  const __vi_import_6__ = await import("./SearchAnswer");
+     |                                       ^
+  9  |  
+  10 |  
+ ❯ TransformPluginContext._formatLog ../../class%20dropmyinfo/frontend/node_modules/vite/dist/node/chunks/config.js:29250:43
+ ❯ TransformPluginContext.error ../../class%20dropmyinfo/frontend/node_modules/vite/dist/node/chunks/config.js:29247:14
+ ❯ normalizeUrl ../../class%20dropmyinfo/frontend/node_modules/vite/dist/node/chunks/config.js:27370:18
+ ❯ ../../class%20dropmyinfo/frontend/node_modules/vite/dist/node/chunks/config.js:27428:32
+ ❯ TransformPluginContext.transform ../../class%20dropmyinfo/frontend/node_modules/vite/dist/node/chunks/config.js:27396:4
+ ❯ EnvironmentPluginContainer.transform ../../class%20dropmyinfo/frontend/node_modules/vite/dist/node/chunks/config.js:29048:14
+ ❯ loadAndTransform ../../class%20dropmyinfo/frontend/node_modules/vite/dist/node/chunks/config.js:22914:26
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  no tests
+   Start at  06:50:09
+   Duration  400ms (transform 13ms, setup 0ms, collect 0ms, tests 0ms, environment 229ms, prepare 44ms)
+

@@ -17,6 +17,7 @@ import {
 } from '../features/library/LibraryMemory';
 import { useLibraryView } from '../features/library/useLibraryView';
 import '../features/library/library.css';
+import { SearchAnswer } from '../features/library/SearchAnswer';
 export default function Library({
   find,
   initialQuery = '',
@@ -221,6 +222,9 @@ function LibraryView({
           )}
           {a.error && scopeErrorCurrent.current?.() && (
             <Notice error>{a.error}</Notice>
+          )}
+          {result?.submitted_query && !view.busy && !view.error && (
+            <SearchAnswer result={result} />
           )}
           {result?.items.length ? (
             <Cards items={result.items} selected={selected} toggle={toggle} />

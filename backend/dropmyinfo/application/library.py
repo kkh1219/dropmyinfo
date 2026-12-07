@@ -9,6 +9,7 @@ import math
 import re
 from dropmyinfo.domain.rules import AppError,validate_capture,safe_title,classify_topics,query_terms,query_concepts,representative_topics,rrf
 from dropmyinfo.application.summarization import ALGORITHM
+from dropmyinfo.domain.retrieval import is_question,excerpt,document_excerpt,passage_score
 
 
 DEFAULT_SETTINGS={'version':1,'file_limit_mib':200,'paused':False,'allow_ai':True,'backup_hour':3,'backup_retention':7}
@@ -237,24 +238,35 @@ class LibraryService:
             except (ValueError,RuntimeError):pass
         ids=rrf([lexical,[d['id'] for d in semantic]])
         semantic_matches={d['id']:d for d in semantic}
+        loaded={}
+        if is_question(query):
+            for id in ids[:100]:
+                if d:=self.repo.get('documents',id):loaded[id]=d
+            rank={id:i for i,id in enumerate(ids)}
+            ids=sorted(ids[:100],key=lambda id:(-document_excerpt(loaded.get(id,{}).get('blocks',[]),terms)[0]['score'],rank[id]))+ids[100:]
+
         items=[]
         cursor=max(0,int(cursor));limit=min(100,max(1,int(limit)))
         for id in ids[cursor:cursor+limit]:
-            d=self.repo.get('documents',id)
+            d=loaded.get(id) or self.repo.get('documents',id)
             if not d or d['deleted_at'] or not self.matches(d,f):continue
             result=self.public_document({**d,'blocks':[],'search_text':d['search_text'][:300]})
-            block=next((b for b in d['blocks'] if any(t in b['text'].casefold() for t in terms)),next(iter(d['blocks']),None))
+            passage,block=document_excerpt(d['blocks'],terms,d['title'])
             match=semantic_matches.get(id,{})
-            text=match.get('_match_text') or (block['text'] if block else d['title'])
-            positions=[text.casefold().find(t) for t in terms if t in text.casefold()]
-            start=max(0,min(positions)-70) if positions else 0
-            result['snippet']=text[start:start+300]
-            result['locator']=match.get('_match_locator') or (block['locator'] if block else None)
-            result['block_id']=next(iter(match.get('_match_block_ids') or []),None) or (block['id'] if block else None)
+            if not passage['score'] and match.get('_match_text'):
+                passage=excerpt(match['_match_text'],terms)
+                if passage['parts']:passage['parts'][0]['strong']=True
+                result['locator']=match.get('_match_locator')
+                result['block_id']=next(iter(match.get('_match_block_ids') or []),None)
+            else:
+                result['locator']=block['locator'] if block else None
+                result['block_id']=block['id'] if block else None
+            result['snippet']=passage['text'];result['snippet_parts']=passage['parts']
             items.append(result)
         token=self.id_factory();self.repo.kv_set('search:'+token,{'ids':ids,'created_at':self.clock().isoformat(),'filters':f})
         cursor=max(0,int(cursor));limit=min(100,max(1,int(limit)))
-        return {'items':items,'total':len(ids),'next_cursor':cursor+limit if cursor+limit<len(ids) else None,'search_token':token,'mode':'hybrid' if semantic else 'lexical','query':query}
+        result_ids=set(ids)
+        return {'items':items,'total':len(ids),'next_cursor':cursor+limit if cursor+limit<len(ids) else None,'search_token':token,'mode':'hybrid' if semantic else 'lexical','query':query,'question_intent':is_question(query),'evidence_signature':digest(sorted((d['id'],d['revision_id'],d['ai_allowed']) for d in self.repo.document_metadata() if d['id'] in result_ids))}
 
     def patch_document(self,id,body):
         expected=body.get('expected_version')
@@ -467,8 +479,9 @@ class LibraryService:
             d=self.repo.get('documents',ref['document_id'])
             if not d or d['deleted_at'] or not d['ai_allowed'] or d['revision_id']!=ref['revision_id']:continue
             for block in d['blocks']:
-                score=sum(t in block['text'].casefold() for t in terms)
-                allowed.append({'id':f"c{len(allowed)+1}",'document_id':d['id'],'revision_id':d['revision_id'],'block_id':block['id'],'locator':block['locator'],'title':d['title'],'text':block['text'][:4000],'score':score})
+                score=passage_score(block['text'],terms)
+                evidence=excerpt(block['text'],terms,4000)['text'] if score else block['text'][:4000]
+                allowed.append({'id':f"c{len(allowed)+1}",'document_id':d['id'],'revision_id':d['revision_id'],'block_id':block['id'],'locator':block['locator'],'title':d['title'],'text':evidence,'score':score})
         allowed.sort(key=lambda x:-x['score'])
         selected=[];budget=0
         for block in allowed[:8]:

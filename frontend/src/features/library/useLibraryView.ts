@@ -98,7 +98,7 @@ export function useLibraryView(memory: LibraryMemory) {
         cursor = next;
       } while (true);
       const unique = [...new Map(items.map((d) => [d.id, d])).values()];
-      const value = { ...last, items: unique };
+      const value = { ...last, items: unique, submitted_query: criteria.query };
       memory.pages = loaded;
       const ids = new Set(unique.map((d) => d.id));
       changeSelection(memory.selected.filter((id) => ids.has(id)));

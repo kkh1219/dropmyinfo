@@ -1,0 +1,28 @@
+..........FFFF                                                           [100%]
+=================================== FAILURES ===================================
+_ test_question_particles_find_the_actual_ssl_explanation_and_return_bold_passage _
+tests/test_retrieval_quality.py:140: in test_question_particles_find_the_actual_ssl_explanation_and_return_bold_passage
+    assert [x['id'] for x in r['items']]==[d['id']]
+E   AssertionError: assert [] == ['d1f5de0a-b0...4f68c14cf497']
+E     
+E     Right contains one more item: 'd1f5de0a-b0dc-4778-b7fb-4f68c14cf497'
+E     Use -v to get more diff
+___________ test_definition_passage_beats_earlier_incidental_mention ___________
+tests/test_retrieval_quality.py:149: in test_definition_passage_beats_earlier_incidental_mention
+    assert r['items'][0]['id']==d['id'] and r['items'][0]['block_id']=='b2'
+           ^^^^^^^^^^^^^
+E   IndexError: list index out of range
+______ test_medium_vector_similarity_does_not_admit_an_unrelated_document ______
+tests/test_retrieval_quality.py:157: in test_medium_vector_similarity_does_not_admit_an_unrelated_document
+    assert c.library.search('우주선 연료 공급 장치')['total']==0
+E   assert 1 == 0
+___ test_answer_context_keeps_a_matching_passage_beyond_the_first_4000_chars ___
+tests/test_retrieval_quality.py:167: in test_answer_context_keeps_a_matching_passage_beyond_the_first_4000_chars
+    assert context and 'SSL은 서버와 클라이언트' in context[0]['text']
+E   AssertionError: assert ([{'id': 'c1', 'document_id': 'e3fabd9c-5a20-4081-a3ab-6ea2f6ebb0ea', 'revision_id': 'e699bcfe-3e04-442d-aaed-b1942ec9045d', 'block_id': 'b1', ...}] and 'SSL은 서버와 클라이언트' in '도입 안내. 도입 안내. 도입 안내. 도입 안내. 도입 안내. 도입 안내. 도입 안내. 도입 안내. 도입 안내. 도입 안내. 도입 안내. 도입 안내. 도입 안내. 도입 안내. 도입 안내. 도입 안내. 도입 안내...내. 도입 안내. 도입 안내. 도입 안내. 도입 안내. 도입 안내. 도입 안내. 도입 안내. 도입 안내. 도입 안내. 도입 안내. 도입 안내. 도입 안내. 도입 안내. 도입 안내. 도입 안내. 도입 안내. 도입 ')
+=========================== short test summary info ============================
+FAILED tests/test_retrieval_quality.py::test_question_particles_find_the_actual_ssl_explanation_and_return_bold_passage
+FAILED tests/test_retrieval_quality.py::test_definition_passage_beats_earlier_incidental_mention
+FAILED tests/test_retrieval_quality.py::test_medium_vector_similarity_does_not_admit_an_unrelated_document
+FAILED tests/test_retrieval_quality.py::test_answer_context_keeps_a_matching_passage_beyond_the_first_4000_chars
+4 failed, 10 passed in 2.18s
