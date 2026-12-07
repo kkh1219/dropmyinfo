@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-08",
+  "production_sources_included": false,
+  "files": [
+    {
+      "file": "before.txt",
+      "bytes": 2000,
+      "sha256": "1d9e898d9bc7cf03f3d1dad5580f7d551079bbca1f45d0d8190787304353d94a"
+    },
+    {
+      "file": "capture-final.txt",
+      "bytes": 32,
+      "sha256": "9b7aa567d096d66d2b639bda8b1489d6a778272a6a7dfc561b931cb9ea9a69b5"
+    },
+    {
+      "file": "capture.json",
+      "bytes": 6976,
+      "sha256": "fdf0161088c4a66aa28db79bef3b832c102cc2bb61b6246a8c99e469df66a41e"
+    },
+    {
+      "file": "deployment.json",
+      "bytes": 766,
+      "sha256": "6580a21308a7bf630344bdc0afe0e50832b3bf372b2172970614ae5d8bf1eaec"
+    },
+    {
+      "file": "file-reach-390.png",
+      "bytes": 50572,
+      "sha256": "f15917642c71f6ec64afc8fc33d2eb1592cdc316c32397165571a3e182315be1"
+    },
+    {
+      "file": "frontend-final.txt",
+      "bytes": 2751,
+      "sha256": "fcb0f0b3dcef289d6db1270a040c0eccb90b5c94000b651eb7acaf4fdd4709b1"
+    },
+    {
+      "file": "legacy-feedback-incomplete.txt",
+      "bytes": 409,
+      "sha256": "c216214cfbea3ca64d3a07d2f2dc47d710a7006764740359f74ab0800eb7d1ff"
+    },
+    {
+      "file": "rwd-final.txt",
+      "bytes": 56,
+      "sha256": "2b2351d21d2afed6b71f18499a009bef151b8656bae8646933ae5b407e45a076"
+    },
+    {
+      "file": "rwd.json",
+      "bytes": 13319,
+      "sha256": "b24642a75f7d1fcfbf0ad7dbbeab02d46301878e74c94b04abfd89d53fd35875"
+    }
+  ]
+}

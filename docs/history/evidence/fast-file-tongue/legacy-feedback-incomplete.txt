@@ -1,0 +1,12 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+page.waitForFunction: Timeout 30000ms exceeded.
+    at clip (/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/scripts/mascot/gecko/verify_home_feedback.mjs:25:30)
+    at /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/scripts/mascot/gecko/verify_home_feedback.mjs:56:125 {
+  log: [],
+  name: 'TimeoutError'
+}
+
+Node.js v26.8.2

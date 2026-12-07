@@ -51,6 +51,10 @@ export class CaptureFlight {
   private current?: Flight;
   private queue: CaptureSignal[] = [];
   private finished = new Set<string>();
+  private get reachAt() {
+    // Restore the original two-frame launch for files; keep text collection gentle.
+    return this.current?.signal.target.kind === 'file' ? OPEN + 2 / 30 : REACH;
+  }
   receive(signal: CaptureSignal) {
     if (!signal.id || this.finished.has(signal.id)) return;
     if (this.current?.signal.id === signal.id) {
@@ -72,7 +76,7 @@ export class CaptureFlight {
     this.scheduleReturn();
   }
   private extensionAt(time: number) {
-    return smooth((time - OPEN) / (REACH - OPEN));
+    return smooth((time - OPEN) / (this.reachAt - OPEN));
   }
   private scheduleReturn() {
     const f = this.current;
@@ -88,7 +92,7 @@ export class CaptureFlight {
     }
     f.returnAt =
       f.signal.state === 'saved'
-        ? Math.max(f.elapsed, REACH + CONTACT)
+        ? Math.max(f.elapsed, this.reachAt + CONTACT)
         : Math.max(OPEN, f.elapsed);
     f.returnFrom = this.extensionAt(f.returnAt);
     f.returnDuration = 0.35 + 0.35 * f.returnFrom;
@@ -139,7 +143,7 @@ export class CaptureFlight {
           : held;
     } else if (t >= OPEN) {
       extension = this.extensionAt(t);
-      phase = t < REACH ? 'extending' : 'waiting';
+      phase = t < this.reachAt ? 'extending' : 'waiting';
       mouthTime = 0.18 + 0.12 * smooth((t - OPEN) / 0.2);
     }
     return {

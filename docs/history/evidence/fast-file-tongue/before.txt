@@ -1,0 +1,40 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run --run src/features/mascot/capture-motion.test.ts
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/features/mascot/capture-motion.test.ts (7 tests | 1 failed) 4ms
+   ✓ 드롭한 좌표와 수량을 정규화하며 잘못된 표시 크기에서는 동작을 만들지 않는다 1ms
+   ✓ 저장 확정 전에는 목표 지점에서 기다리고 자료를 가져오지 않는다 0ms
+   ✓ 빠른 저장 응답도 먼저 목표까지 뻗고 실패·취소는 자료를 가져오지 않는다 0ms
+   ✓ 중복 응답은 재시작하지 않고 다음 자료는 별도의 좌표를 유지한다 0ms
+   ✓ 혀가 입 절반부터 나오고 입 닫기로 전환할 때 타이밍이 튀지 않는다 0ms
+   × 파일 수거는 입이 열린 뒤 예전 발사 속도로 목표에 닿고 저장 확정까지 기다린다 3ms
+     → expected 'extending' to be 'waiting' // Object.is equality
+   ✓ 텍스트 수거는 기존의 부드러운 발사 속도를 유지한다 0ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/mascot/capture-motion.test.ts > 파일 수거는 입이 열린 뒤 예전 발사 속도로 목표에 닿고 저장 확정까지 기다린다
+AssertionError: expected 'extending' to be 'waiting' // Object.is equality
+
+Expected: "waiting"
+Received: "extending"
+
+ ❯ src/features/mascot/capture-motion.test.ts:89:31
+     87|   expect(f.snapshot()!.extension).toBe(0);
+     88|   f.advance(0.07);
+     89|   expect(f.snapshot()!.phase).toBe('waiting');
+       |                               ^
+     90|   expect(f.snapshot()!.extension).toBe(1);
+     91|   expect(f.snapshot()!.carry).toBe(false);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 6 passed (7)
+   Start at  02:51:57
+   Duration  159ms (transform 18ms, setup 0ms, collect 17ms, tests 4ms, environment 0ms, prepare 30ms)

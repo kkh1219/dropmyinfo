@@ -40,7 +40,7 @@ it('저장 확정 전에는 목표 지점에서 기다리고 자료를 가져오
 it('빠른 저장 응답도 먼저 목표까지 뻗고 실패·취소는 자료를 가져오지 않는다', () => {
   const f = new CaptureFlight();
   f.receive(signal('a', 'saved'));
-  f.advance(0.6);
+  f.advance(0.28);
   expect(f.snapshot()!.phase).toBe('extending');
   expect(f.snapshot()!.carry).toBe(false);
   f.receive(signal('a', 'error'));
@@ -79,4 +79,26 @@ it('혀가 입 절반부터 나오고 입 닫기로 전환할 때 타이밍이 �
   }
   expect(maxStep).toBeLessThan(0.04);
   expect(f.active).toBe(false);
+});
+it('파일 수거는 입이 열린 뒤 예전 발사 속도로 목표에 닿고 저장 확정까지 기다린다', () => {
+  const f = new CaptureFlight();
+  f.receive(signal());
+  f.advance(0.24);
+  expect(f.snapshot()!.extension).toBe(0);
+  f.advance(0.07);
+  expect(f.snapshot()!.phase).toBe('waiting');
+  expect(f.snapshot()!.extension).toBe(1);
+  expect(f.snapshot()!.carry).toBe(false);
+});
+it('텍스트 수거는 기존의 부드러운 발사 속도를 유지한다', () => {
+  const f = new CaptureFlight();
+  f.receive({
+    ...signal(),
+    target: captureTarget('text', 500, 100, 1000, 800)!,
+  });
+  f.advance(0.31);
+  expect(f.snapshot()!.phase).toBe('extending');
+  expect(f.snapshot()!.extension).toBeLessThan(0.1);
+  f.advance(0.65);
+  expect(f.snapshot()!.extension).toBe(1);
 });
