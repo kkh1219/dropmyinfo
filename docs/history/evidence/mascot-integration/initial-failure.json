@@ -1,0 +1,59 @@
+{
+  "error": "Error: Pending real save lost mascot state after route return: idle",
+  "rows": [
+    {
+      "kind": "real-home-arrival-greeting"
+    },
+    {
+      "kind": "file-drop-overrides-greeting-and-waits-at-real-target",
+      "waiting": {
+        "capturePhase": "waiting",
+        "captureId": "ab196c38-aa9e-4f1b-bc43-debaeb1fd81e",
+        "captureCarry": "false",
+        "captureExtension": "1",
+        "captureTargetX": "420",
+        "captureTargetY": "340",
+        "captureOriginX": "1233.2487275824228",
+        "captureOriginY": "669.3317950587841"
+      }
+    },
+    {
+      "kind": "confirmed-real-save-picks-up-identical-original"
+    }
+  ],
+  "errors": [],
+  "state": {
+    "socialRoll": "0",
+    "socialInputSeconds": "0",
+    "socialGreeting": "true",
+    "gazeLookX": "0",
+    "gazeLookY": "0",
+    "gazeHeadLookX": "0",
+    "ambientBreath": "0",
+    "ambientBlink": "0",
+    "ambientLids": "4",
+    "expressionMood": "idle",
+    "expressionUpper": "0",
+    "expressionLower": "0",
+    "expressionSlant": "0",
+    "expressionRoll": "0",
+    "activeClip": "Wave_Left",
+    "renderCount": "6",
+    "walkRange": "524",
+    "walkX": "0",
+    "walkYaw": "0",
+    "walkPhase": "0",
+    "walkState": "waiting",
+    "walkWeight": "0",
+    "greetingCount": "1",
+    "gazeHeadTargetX": "0",
+    "gazeOriginX": "1244.1069708821615",
+    "gazeOriginY": "639.1164273554556",
+    "gazeRadius": "144.87334238931172",
+    "gazeTargetX": "0",
+    "gazeTargetY": "0",
+    "walkLeftLift": "0",
+    "walkRightLift": "0",
+    "walkFootError": "0"
+  }
+}

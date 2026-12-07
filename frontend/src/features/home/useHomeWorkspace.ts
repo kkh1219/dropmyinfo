@@ -36,7 +36,8 @@ export function useHomeWorkspace() {
   const feedback = useContext(HomeFeedbackContext);
   const localWriteBusy = useRef(false);
   const writeBusy = memory?.writeBusy ?? localWriteBusy;
-  const operationId = useRef<string | null>(null);
+  const localOperationId = useRef<string | null>(null);
+  const operationId = memory?.operationId ?? localOperationId;
   const { data: ai, error: aiError } = useData('/ai/status');
   const aiReady = ai?.state === 'READY';
   const alive = useRef(true);
@@ -45,10 +46,13 @@ export function useHomeWorkspace() {
     return () => {
       alive.current = false;
       request.current?.abort();
-      if (operationId.current)
+      if (!memory && operationId.current)
         feedback({ kind: 'save', id: operationId.current, state: 'canceled' });
     };
   }, []);
+  // Saves belong to the authenticated session, while search/reading effects
+  // belong to this screen. Leaving home must not cancel a real pending save.
+  const saveActive = () => (memory ? memory.active.current : alive.current);
 
   const searchValue = async (value: string) => {
     if (!value || value.length > 2000 || searching) return;
@@ -140,6 +144,7 @@ export function useHomeWorkspace() {
         let stored = 0;
         const failed: string[] = [];
         for (const f of Array.from(files)) {
+          if (!saveActive()) break;
           const fd = new FormData();
           fd.set('file', f);
           fd.set('idempotency_key', key());
@@ -159,13 +164,14 @@ export function useHomeWorkspace() {
             (failed.length > 3 ? ' 외' : '') +
             ')'
           : '';
-        notify([success, errors].filter(Boolean).join(' · '));
-        if (alive.current)
+        if (saveActive()) {
+          notify([success, errors].filter(Boolean).join(' · '));
           feedback({
             kind: 'save',
             id: operation,
             state: failed.length ? 'error' : 'saved',
           });
+        }
       });
     } finally {
       operationId.current = null;
@@ -201,16 +207,18 @@ export function useHomeWorkspace() {
             ai_allowed: allowed,
             idempotency_key: key(),
           });
-          notify(d.title + ' · 원본 저장 완료');
-          if (alive.current)
+          if (saveActive()) {
+            notify(d.title + ' · 원본 저장 완료');
             feedback({ kind: 'save', id: operation, state: 'saved' });
+          }
           if (clearDraft)
             setText((current) => (current === content ? '' : current));
           return d;
         } catch (e) {
-          notify('저장 실패 · ' + (e as Error).message);
-          if (alive.current)
+          if (saveActive()) {
+            notify('저장 실패 · ' + (e as Error).message);
             feedback({ kind: 'save', id: operation, state: 'error' });
+          }
           throw e;
         }
       });

@@ -1,0 +1,252 @@
+{
+  "rows": [
+    {
+      "kind": "real-home-arrival-greeting"
+    },
+    {
+      "kind": "file-drop-overrides-greeting-and-waits-at-real-target",
+      "waiting": {
+        "capturePhase": "waiting",
+        "captureId": "a9b8a285-6d66-4022-8cec-f22d1f8670ae",
+        "captureCarry": "false",
+        "captureExtension": "1",
+        "captureTargetX": "420",
+        "captureTargetY": "340",
+        "captureOriginX": "1233.2487275824228",
+        "captureOriginY": "669.3317950587841"
+      }
+    },
+    {
+      "kind": "confirmed-real-save-picks-up-identical-original"
+    },
+    {
+      "kind": "pending-save-remains-saving-after-route-return"
+    },
+    {
+      "kind": "original-operation-settles-returned-capture"
+    },
+    {
+      "kind": "real-mobile-walking-to-file-capture",
+      "walking": {
+        "socialRoll": "0",
+        "socialInputSeconds": "0",
+        "socialGreeting": "false",
+        "gazeLookX": "-2.5876639981904485e-35",
+        "gazeLookY": "2.584552908005416e-35",
+        "gazeHeadLookX": "-9.671956018174512e-22",
+        "ambientBreath": "0.890747060082012",
+        "ambientBlink": "0",
+        "ambientLids": "4",
+        "expressionMood": "saved",
+        "expressionUpper": "4.898587196589415e-17",
+        "expressionLower": "1.4450832229938775e-16",
+        "expressionSlant": "0",
+        "expressionRoll": "3.0616169978683828e-18",
+        "activeClip": "rest",
+        "renderCount": "383",
+        "walkRange": "99.803125",
+        "walkX": "-4.212631747921909",
+        "walkYaw": "-1.5707963267948966",
+        "walkPhase": "0.893909090909092",
+        "walkState": "walking",
+        "walkWeight": "1",
+        "gazeHeadTargetX": "0",
+        "gazeOriginX": "292.0069994360925",
+        "gazeOriginY": "690.533754613391",
+        "gazeRadius": "48",
+        "gazeTargetX": "0",
+        "gazeTargetY": "0",
+        "capturePhase": "idle",
+        "walkLeftLift": "0.02164080985085093",
+        "walkRightLift": "6.284110051768543e-9",
+        "walkFootError": "1.1718636834498559e-8",
+        "greetingCount": "1",
+        "walkGroundOffset": "-0.00016872787302572945"
+      },
+      "stopped": {
+        "socialRoll": "0",
+        "socialInputSeconds": "0",
+        "socialGreeting": "false",
+        "gazeLookX": "-0.9984699628030232",
+        "gazeLookY": "0.9999187718169322",
+        "gazeHeadLookX": "-0.7613875813530907",
+        "ambientBreath": "-0.00001760189986864938",
+        "ambientBlink": "0",
+        "ambientLids": "4",
+        "expressionMood": "saving",
+        "expressionUpper": "0.06999556179275601",
+        "expressionLower": "0.03999746388157486",
+        "expressionSlant": "0",
+        "expressionRoll": "0",
+        "activeClip": "Mouth_Tongue",
+        "renderCount": "441",
+        "walkRange": "99.803125",
+        "walkX": "-4.212631747921909",
+        "walkYaw": "0",
+        "walkPhase": "0",
+        "walkState": "waiting",
+        "walkWeight": "0",
+        "gazeHeadTargetX": "0",
+        "gazeOriginX": "299.8395094747019",
+        "gazeOriginY": "690.5942596280655",
+        "gazeRadius": "70.62573942198995",
+        "gazeTargetX": "0",
+        "gazeTargetY": "0",
+        "capturePhase": "waiting",
+        "walkLeftLift": "0",
+        "walkRightLift": "0",
+        "walkFootError": "0",
+        "greetingCount": "1",
+        "walkGroundOffset": "-0.003059358497916141"
+      },
+      "reached": {
+        "capturePhase": "waiting",
+        "captureId": "a27cdaa6-701e-4650-89fb-d28f127b97ca",
+        "captureCarry": "false",
+        "captureExtension": "1",
+        "captureTargetX": "45",
+        "captureTargetY": "280",
+        "captureOriginX": "294.20362010640577",
+        "captureOriginY": "704.9441215671849"
+      }
+    },
+    {
+      "kind": "RWD-pending-return-and-settle",
+      "size": [
+        320,
+        568
+      ],
+      "reduced": false,
+      "overflow": false,
+      "font": 16,
+      "small": false,
+      "left": 184,
+      "right": 312
+    },
+    {
+      "kind": "RWD-pending-return-and-settle",
+      "size": [
+        320,
+        740
+      ],
+      "reduced": false,
+      "overflow": false,
+      "font": 16,
+      "small": false,
+      "left": 184,
+      "right": 312
+    },
+    {
+      "kind": "RWD-pending-return-and-settle",
+      "size": [
+        375,
+        812
+      ],
+      "reduced": false,
+      "overflow": false,
+      "font": 16,
+      "small": false,
+      "left": 217,
+      "right": 367
+    },
+    {
+      "kind": "RWD-pending-return-and-settle",
+      "size": [
+        390,
+        844
+      ],
+      "reduced": false,
+      "overflow": false,
+      "font": 16,
+      "small": false,
+      "left": 226,
+      "right": 382
+    },
+    {
+      "kind": "RWD-pending-return-and-settle",
+      "size": [
+        768,
+        1024
+      ],
+      "reduced": false,
+      "overflow": false,
+      "font": 16,
+      "small": false,
+      "left": 564.5,
+      "right": 748.8125
+    },
+    {
+      "kind": "RWD-pending-return-and-settle",
+      "size": [
+        1024,
+        768
+      ],
+      "reduced": false,
+      "overflow": false,
+      "font": 16,
+      "small": false,
+      "left": 752.65625,
+      "right": 998.40625
+    },
+    {
+      "kind": "RWD-pending-return-and-settle",
+      "size": [
+        1440,
+        900
+      ],
+      "reduced": false,
+      "overflow": false,
+      "font": 16,
+      "small": false,
+      "left": 1084,
+      "right": 1404
+    },
+    {
+      "kind": "RWD-pending-return-and-settle",
+      "size": [
+        1920,
+        1080
+      ],
+      "reduced": false,
+      "overflow": false,
+      "font": 16,
+      "small": false,
+      "left": 1552,
+      "right": 1872
+    },
+    {
+      "kind": "RWD-pending-return-and-settle",
+      "size": [
+        844,
+        390
+      ],
+      "reduced": true,
+      "overflow": false,
+      "font": 16,
+      "small": false,
+      "left": 696.90625,
+      "right": 822.90625
+    },
+    {
+      "kind": "returned-capture-failure-no-false-success",
+      "size": [
+        390,
+        844
+      ],
+      "reduced": false,
+      "overflow": false,
+      "font": 16,
+      "small": false,
+      "left": 226,
+      "right": 382
+    },
+    {
+      "kind": "completion-while-away-not-replayed",
+      "size": [
+        1440,
+        900
+      ]
+    }
+  ],
+  "errors": []
+}

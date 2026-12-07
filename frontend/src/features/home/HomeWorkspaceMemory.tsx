@@ -1,5 +1,7 @@
 import {
   createContext,
+  useContext,
+  useEffect,
   useRef,
   useState,
   type Dispatch,
@@ -7,6 +9,7 @@ import {
   type ReactNode,
   type SetStateAction,
 } from 'react';
+import { HomeFeedbackContext } from '../mascot/home-feedback';
 
 type HomeMemory = {
   text: string;
@@ -20,6 +23,8 @@ type HomeMemory = {
   writeBusy: MutableRefObject<boolean>;
   saving: boolean;
   setSaving: Dispatch<SetStateAction<boolean>>;
+  active: MutableRefObject<boolean>;
+  operationId: MutableRefObject<string | null>;
 };
 export const HomeWorkspaceMemoryContext = createContext<HomeMemory | null>(
   null,
@@ -38,6 +43,17 @@ export default function HomeWorkspaceMemory({
   const scroll = useRef(0);
   const writeBusy = useRef(false);
   const [saving, setSaving] = useState(false);
+  const active = useRef(true);
+  const operationId = useRef<string | null>(null);
+  const feedback = useContext(HomeFeedbackContext);
+  useEffect(() => {
+    active.current = true;
+    return () => {
+      active.current = false;
+      if (operationId.current)
+        feedback({ kind: 'save', id: operationId.current, state: 'canceled' });
+    };
+  }, [feedback]);
   return (
     <HomeWorkspaceMemoryContext.Provider
       value={{
@@ -52,6 +68,8 @@ export default function HomeWorkspaceMemory({
         writeBusy,
         saving,
         setSaving,
+        active,
+        operationId,
       }}
     >
       {children}

@@ -1,0 +1,14 @@
+{
+  "rows": [
+    {
+      "kind": "scroll-draft-policy-context-restored",
+      "scrollTop": 420,
+      "inMemoryOnly": true
+    },
+    {
+      "kind": "return-requeries-current-document-policy-and-deletion",
+      "remaining": 5
+    }
+  ],
+  "errors": []
+}

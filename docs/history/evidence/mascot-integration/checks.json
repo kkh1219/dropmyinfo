@@ -1,0 +1,18 @@
+{
+  "frontend_test_files": 30,
+  "frontend_tests": 161,
+  "browser_total": 160,
+  "browser_groups": {
+    "validation.json": 17,
+    "production-validation.json": 59,
+    "capture-validation.json": 82,
+    "return-validation.json": 2
+  },
+  "build": "passed",
+  "typescript_review": "passed",
+  "prettier": "passed",
+  "docker_web_build": "passed",
+  "backend_changed": false,
+  "backend_unit_tests_rerun": false,
+  "physical_phone_tested": false
+}

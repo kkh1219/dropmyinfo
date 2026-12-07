@@ -1,0 +1,366 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run --run src/features/mascot/LiveHomeMascot.test.tsx
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/features/mascot/LiveHomeMascot.test.tsx (5 tests | 3 failed) 3112ms
+   × 재진입 때 이어받은 대기 수거에는 이전에 시작한 작업의 saved 응답도 전달한다 1085ms
+     → expected last "spy" call to have been called with [ { id: 'pending', …(3) } ]
+
+Ignored nodes: comments, script, style
+[36m<html>[39m
+  [36m<head />[39m
+  [36m<body>[39m
+    [36m<div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"mascot-placement mascot-live"[39m
+        [33mdata-mascot-state[39m=[32m"ready"[39m
+        [33mdata-mood[39m=[32m"saved"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"mascot-live-host"[39m
+        [36m/>[39m
+      [36m</div>[39m
+      [36m<aside[39m
+        [33maria-label[39m=[32m"캐릭터 동작"[39m
+        [33mclass[39m=[32m"mascot-home-controls"[39m
+      [36m>[39m
+        [36m<span[39m
+          [33maria-live[39m=[32m"polite"[39m
+          [33mclass[39m=[32m"home-sr-only"[39m
+          [33mdata-feedback-status[39m=[32m"true"[39m
+          [33mrole[39m=[32m"status"[39m
+        [36m>[39m
+          [0m원본 저장 응답을 확인했어요.[0m
+        [36m</span>[39m
+        [36m<button[39m
+          [33maria-pressed[39m=[32m"false"[39m
+        [36m>[39m
+          [0m캐릭터 동작 멈추기[0m
+        [36m</button>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33maria-hidden[39m=[32m"true"[39m
+      [33mclass[39m=[32m"mascot-tongue-overlay"[39m
+      [33mdata-capture-phase[39m=[32m"idle"[39m
+    [36m/>[39m
+  [36m</body>[39m
+[36m</html>[39m
+   × 재진입 때 이어받은 대기 수거에는 이전에 시작한 작업의 error 응답도 전달한다 1006ms
+     → expected last "spy" call to have been called with [ { id: 'pending', …(3) } ]
+
+Ignored nodes: comments, script, style
+[36m<html>[39m
+  [36m<head />[39m
+  [36m<body>[39m
+    [36m<div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"mascot-placement mascot-live"[39m
+        [33mdata-mascot-state[39m=[32m"ready"[39m
+        [33mdata-mood[39m=[32m"error"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"mascot-live-host"[39m
+        [36m/>[39m
+      [36m</div>[39m
+      [36m<aside[39m
+        [33maria-label[39m=[32m"캐릭터 동작"[39m
+        [33mclass[39m=[32m"mascot-home-controls"[39m
+      [36m>[39m
+        [36m<span[39m
+          [33maria-live[39m=[32m"polite"[39m
+          [33mclass[39m=[32m"home-sr-only"[39m
+          [33mdata-feedback-status[39m=[32m"true"[39m
+          [33mrole[39m=[32m"status"[39m
+        [36m>[39m
+          [0m일부 저장·처리에 실패했거나 완료 여부를 확인하지 못했어요. 알림과 처리 현황을 확인해 주세요.[0m
+        [36m</span>[39m
+        [36m<button[39m
+          [33maria-pressed[39m=[32m"false"[39m
+        [36m>[39m
+          [0m캐릭터 동작 멈추기[0m
+        [36m</button>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33maria-hidden[39m=[32m"true"[39m
+      [33mclass[39m=[32m"mascot-tongue-overlay"[39m
+      [33mdata-capture-phase[39m=[32m"idle"[39m
+    [36m/>[39m
+  [36m</body>[39m
+[36m</html>[39m
+   × 재진입 때 이어받은 대기 수거에는 이전에 시작한 작업의 canceled 응답도 전달한다 1009ms
+     → expected last "spy" call to have been called with [ { id: 'pending', …(3) } ]
+
+Ignored nodes: comments, script, style
+[36m<html>[39m
+  [36m<head />[39m
+  [36m<body>[39m
+    [36m<div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"mascot-placement mascot-live"[39m
+        [33mdata-mascot-state[39m=[32m"ready"[39m
+        [33mdata-mood[39m=[32m"idle"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"mascot-live-host"[39m
+        [36m/>[39m
+      [36m</div>[39m
+      [36m<aside[39m
+        [33maria-label[39m=[32m"캐릭터 동작"[39m
+        [33mclass[39m=[32m"mascot-home-controls"[39m
+      [36m>[39m
+        [36m<span[39m
+          [33maria-live[39m=[32m"polite"[39m
+          [33mclass[39m=[32m"home-sr-only"[39m
+          [33mdata-feedback-status[39m=[32m"true"[39m
+          [33mrole[39m=[32m"status"[39m
+        [36m>[39m
+          [0m자료를 기다리고 있어요.[0m
+        [36m</span>[39m
+        [36m<button[39m
+          [33maria-pressed[39m=[32m"false"[39m
+        [36m>[39m
+          [0m캐릭터 동작 멈추기[0m
+        [36m</button>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33maria-hidden[39m=[32m"true"[39m
+      [33mclass[39m=[32m"mascot-tongue-overlay"[39m
+      [33mdata-capture-phase[39m=[32m"idle"[39m
+    [36m/>[39m
+  [36m</body>[39m
+[36m</html>[39m
+   ✓ 새로 표시할 때 이미 끝난 과거 수거를 다시 시작하지 않는다 5ms
+   ✓ 홈에 다시 올 때 이전 완료는 재생하지 않고 이후 완료만 반응한다 6ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 3 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/mascot/LiveHomeMascot.test.tsx > 재진입 때 이어받은 대기 수거에는 이전에 시작한 작업의 saved 응답도 전달한다
+AssertionError: expected last "spy" call to have been called with [ { id: 'pending', …(3) } ]
+
+Ignored nodes: comments, script, style
+[36m<html>[39m
+  [36m<head />[39m
+  [36m<body>[39m
+    [36m<div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"mascot-placement mascot-live"[39m
+        [33mdata-mascot-state[39m=[32m"ready"[39m
+        [33mdata-mood[39m=[32m"saved"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"mascot-live-host"[39m
+        [36m/>[39m
+      [36m</div>[39m
+      [36m<aside[39m
+        [33maria-label[39m=[32m"캐릭터 동작"[39m
+        [33mclass[39m=[32m"mascot-home-controls"[39m
+      [36m>[39m
+        [36m<span[39m
+          [33maria-live[39m=[32m"polite"[39m
+          [33mclass[39m=[32m"home-sr-only"[39m
+          [33mdata-feedback-status[39m=[32m"true"[39m
+          [33mrole[39m=[32m"status"[39m
+        [36m>[39m
+          [0m원본 저장 응답을 확인했어요.[0m
+        [36m</span>[39m
+        [36m<button[39m
+          [33maria-pressed[39m=[32m"false"[39m
+        [36m>[39m
+          [0m캐릭터 동작 멈추기[0m
+        [36m</button>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33maria-hidden[39m=[32m"true"[39m
+      [33mclass[39m=[32m"mascot-tongue-overlay"[39m
+      [33mdata-capture-phase[39m=[32m"idle"[39m
+    [36m/>[39m
+  [36m</body>[39m
+[36m</html>[39m
+
+- Expected
++ Received
+
+@@ -1,10 +1,10 @@
+  [
+    {
+      "id": "pending",
+      "startedAt": 1796607286136,
+-     "state": "saved",
++     "state": "saving",
+      "target": {
+        "anchor": "entry",
+        "count": 1,
+        "kind": "text",
+        "x": 0.4,
+
+ ❯ src/features/mascot/LiveHomeMascot.test.tsx:35:42
+     33|   const terminal={...capture,state};
+     34|   view.rerender(<LiveHomeMascot url="/model.glb" feedback={{...feedbac…
+     35|   await waitFor(()=>expect(mock.capture).toHaveBeenLastCalledWith(term…
+       |                                          ^
+     36| });
+     37|
+ ❯ runWithExpensiveErrorDiagnosticsDisabled node_modules/@testing-library/dom/dist/config.js:47:12
+ ❯ checkCallback node_modules/@testing-library/dom/dist/wait-for.js:124:77
+ ❯ Timeout.checkRealTimersCallback node_modules/@testing-library/dom/dist/wait-for.js:118:16
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/3]⎯
+
+ FAIL  src/features/mascot/LiveHomeMascot.test.tsx > 재진입 때 이어받은 대기 수거에는 이전에 시작한 작업의 error 응답도 전달한다
+AssertionError: expected last "spy" call to have been called with [ { id: 'pending', …(3) } ]
+
+Ignored nodes: comments, script, style
+[36m<html>[39m
+  [36m<head />[39m
+  [36m<body>[39m
+    [36m<div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"mascot-placement mascot-live"[39m
+        [33mdata-mascot-state[39m=[32m"ready"[39m
+        [33mdata-mood[39m=[32m"error"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"mascot-live-host"[39m
+        [36m/>[39m
+      [36m</div>[39m
+      [36m<aside[39m
+        [33maria-label[39m=[32m"캐릭터 동작"[39m
+        [33mclass[39m=[32m"mascot-home-controls"[39m
+      [36m>[39m
+        [36m<span[39m
+          [33maria-live[39m=[32m"polite"[39m
+          [33mclass[39m=[32m"home-sr-only"[39m
+          [33mdata-feedback-status[39m=[32m"true"[39m
+          [33mrole[39m=[32m"status"[39m
+        [36m>[39m
+          [0m일부 저장·처리에 실패했거나 완료 여부를 확인하지 못했어요. 알림과 처리 현황을 확인해 주세요.[0m
+        [36m</span>[39m
+        [36m<button[39m
+          [33maria-pressed[39m=[32m"false"[39m
+        [36m>[39m
+          [0m캐릭터 동작 멈추기[0m
+        [36m</button>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33maria-hidden[39m=[32m"true"[39m
+      [33mclass[39m=[32m"mascot-tongue-overlay"[39m
+      [33mdata-capture-phase[39m=[32m"idle"[39m
+    [36m/>[39m
+  [36m</body>[39m
+[36m</html>[39m
+
+- Expected
++ Received
+
+@@ -1,10 +1,10 @@
+  [
+    {
+      "id": "pending",
+      "startedAt": 1796607287221,
+-     "state": "error",
++     "state": "saving",
+      "target": {
+        "anchor": "entry",
+        "count": 1,
+        "kind": "text",
+        "x": 0.4,
+
+ ❯ src/features/mascot/LiveHomeMascot.test.tsx:35:42
+     33|   const terminal={...capture,state};
+     34|   view.rerender(<LiveHomeMascot url="/model.glb" feedback={{...feedbac…
+     35|   await waitFor(()=>expect(mock.capture).toHaveBeenLastCalledWith(term…
+       |                                          ^
+     36| });
+     37|
+ ❯ runWithExpensiveErrorDiagnosticsDisabled node_modules/@testing-library/dom/dist/config.js:47:12
+ ❯ checkCallback node_modules/@testing-library/dom/dist/wait-for.js:124:77
+ ❯ Timeout.checkRealTimersCallback node_modules/@testing-library/dom/dist/wait-for.js:118:16
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/3]⎯
+
+ FAIL  src/features/mascot/LiveHomeMascot.test.tsx > 재진입 때 이어받은 대기 수거에는 이전에 시작한 작업의 canceled 응답도 전달한다
+AssertionError: expected last "spy" call to have been called with [ { id: 'pending', …(3) } ]
+
+Ignored nodes: comments, script, style
+[36m<html>[39m
+  [36m<head />[39m
+  [36m<body>[39m
+    [36m<div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"mascot-placement mascot-live"[39m
+        [33mdata-mascot-state[39m=[32m"ready"[39m
+        [33mdata-mood[39m=[32m"idle"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"mascot-live-host"[39m
+        [36m/>[39m
+      [36m</div>[39m
+      [36m<aside[39m
+        [33maria-label[39m=[32m"캐릭터 동작"[39m
+        [33mclass[39m=[32m"mascot-home-controls"[39m
+      [36m>[39m
+        [36m<span[39m
+          [33maria-live[39m=[32m"polite"[39m
+          [33mclass[39m=[32m"home-sr-only"[39m
+          [33mdata-feedback-status[39m=[32m"true"[39m
+          [33mrole[39m=[32m"status"[39m
+        [36m>[39m
+          [0m자료를 기다리고 있어요.[0m
+        [36m</span>[39m
+        [36m<button[39m
+          [33maria-pressed[39m=[32m"false"[39m
+        [36m>[39m
+          [0m캐릭터 동작 멈추기[0m
+        [36m</button>[39m
+      [36m</aside>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33maria-hidden[39m=[32m"true"[39m
+      [33mclass[39m=[32m"mascot-tongue-overlay"[39m
+      [33mdata-capture-phase[39m=[32m"idle"[39m
+    [36m/>[39m
+  [36m</body>[39m
+[36m</html>[39m
+
+- Expected
++ Received
+
+@@ -1,10 +1,10 @@
+  [
+    {
+      "id": "pending",
+      "startedAt": 1796607288227,
+-     "state": "canceled",
++     "state": "saving",
+      "target": {
+        "anchor": "entry",
+        "count": 1,
+        "kind": "text",
+        "x": 0.4,
+
+ ❯ src/features/mascot/LiveHomeMascot.test.tsx:35:42
+     33|   const terminal={...capture,state};
+     34|   view.rerender(<LiveHomeMascot url="/model.glb" feedback={{...feedbac…
+     35|   await waitFor(()=>expect(mock.capture).toHaveBeenLastCalledWith(term…
+       |                                          ^
+     36| });
+     37|
+ ❯ runWithExpensiveErrorDiagnosticsDisabled node_modules/@testing-library/dom/dist/config.js:47:12
+ ❯ checkCallback node_modules/@testing-library/dom/dist/wait-for.js:124:77
+ ❯ Timeout.checkRealTimersCallback node_modules/@testing-library/dom/dist/wait-for.js:118:16
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/3]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  3 failed | 2 passed (5)
+   Start at  10:34:55
+   Duration  3.43s (transform 25ms, setup 0ms, collect 62ms, tests 3.11s, environment 116ms, prepare 27ms)

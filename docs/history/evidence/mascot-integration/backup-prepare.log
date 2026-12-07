@@ -1,0 +1,56 @@
+ dropmyinfo-web-1 Copying dropmyinfo-web-1:/srv to .runtime/mascot-integration-20261207/srv
+ dropmyinfo-web-1 Copied dropmyinfo-web-1:/srv to .runtime/mascot-integration-20261207/srv
+ dropmyinfo-web-1 Copying dropmyinfo-web-1:/etc/caddy/Caddyfile to .runtime/mascot-integration-20261207/Caddyfile
+ dropmyinfo-web-1 Copied dropmyinfo-web-1:/etc/caddy/Caddyfile to .runtime/mascot-integration-20261207/Caddyfile
+ dropmyinfo-web-1 Copying dropmyinfo-web-1:/usr/local/bin/start-web to .runtime/mascot-integration-20261207/start-web
+ dropmyinfo-web-1 Copied dropmyinfo-web-1:/usr/local/bin/start-web to .runtime/mascot-integration-20261207/start-web
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.rollback
+#1 transferring dockerfile: 368B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/caddy:2-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+#2 ...
+
+#3 [auth] library/caddy:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/caddy:2-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+#2 DONE 2.3s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/5] FROM docker.io/library/caddy:2-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+#5 resolve docker.io/library/caddy:2-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0 done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 14.85MB 0.1s done
+#6 DONE 0.1s
+
+#7 [2/5] RUN mkdir -p /srv /config/caddy /data/caddy && chown -R 1000:1000 /srv /config /data
+#7 CACHED
+
+#8 [3/5] COPY srv /srv
+#8 DONE 0.0s
+
+#9 [4/5] COPY Caddyfile /etc/caddy/Caddyfile
+#9 DONE 0.0s
+
+#10 [5/5] COPY start-web /usr/local/bin/start-web
+#10 DONE 0.0s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 0.2s done
+#11 exporting manifest sha256:f34ae62e55e52e2a01bf89ffd143c47b8421557a388922e8e8c12a87a44e2e66 done
+#11 exporting config sha256:e2e1c4289dc62159a8bbdb6c0dac32c1f8e843e8d7abf39709031dc7e25bed2b done
+#11 exporting attestation manifest sha256:6d456703a000b5c1ed0214076f669d3dc5b3861de02ee90c5a2fe7025682fefa done
+#11 exporting manifest list sha256:33b944e27ea34a83c4afc0d78576567ed13ba32baf2491d5efbc616a3b79c664 done
+#11 naming to docker.io/library/dropmyinfo-web:before-mascot-integration-20261207 done
+#11 unpacking to docker.io/library/dropmyinfo-web:before-mascot-integration-20261207 0.0s done
+#11 DONE 0.3s
+Current web image preserved; local backup requested: c0abc8f7-451f-4ffb-bc49-5d9907191556

@@ -1,0 +1,26 @@
+
+> dropmyinfo-web@0.1.0 build
+> tsc -b && vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 1643 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                 0.42 kB │ gzip:   0.31 kB
+dist/assets/gecko-22-web-LY_SRZAi.glb      13,796.54 kB
+dist/assets/ProductionMascot-DW2VoJIp.css       3.14 kB │ gzip:   0.98 kB
+dist/assets/index-DRveryxq.css                 73.00 kB │ gzip:  14.87 kB
+dist/assets/MapPage-4-nR0j8G.js                 3.06 kB │ gzip:   1.57 kB
+dist/assets/ProductionMascot-BhF1OFbY.js        4.42 kB │ gzip:   2.11 kB
+dist/assets/Experiments-CHydmIqq.js             7.71 kB │ gzip:   3.48 kB
+dist/assets/Space-BYFR_ina.js                  23.75 kB │ gzip:   6.66 kB
+dist/assets/home-viewer--qUy8C9s.js            84.45 kB │ gzip:  26.10 kB
+dist/assets/index-CdIhLOjr.js                 316.07 kB │ gzip:  98.42 kB
+dist/assets/three.module-BesWRWzv.js          535.50 kB │ gzip: 135.54 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 1.12s

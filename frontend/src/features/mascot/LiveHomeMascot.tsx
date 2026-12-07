@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import type { FeedbackState } from './home-feedback';
 import type { createHomeViewer } from './home-viewer';
+import type { CaptureSignal } from './capture-motion';
 
 export default function LiveHomeMascot({
   url,
@@ -17,6 +18,7 @@ export default function LiveHomeMascot({
   const host = useRef<HTMLDivElement>(null);
   const overlay = useRef<HTMLDivElement>(null);
   const mountedAt = useRef(Date.now());
+  const acceptedCapture = useRef<string | undefined>(undefined);
   const viewer = useRef<ReturnType<typeof createHomeViewer>>(undefined);
   const latest = useRef(feedback);
   latest.current = feedback;
@@ -25,6 +27,18 @@ export default function LiveHomeMascot({
     [paused, setPaused] = useState(false);
   const pauseRef = useRef(paused);
   pauseRef.current = paused;
+  const deliverCapture = (signal?: CaptureSignal) => {
+    if (
+      signal &&
+      viewer.current &&
+      (signal.startedAt >= mountedAt.current ||
+        signal.state === 'saving' ||
+        signal.id === acceptedCapture.current)
+    ) {
+      acceptedCapture.current = signal.id;
+      viewer.current.setCapture(signal);
+    }
+  };
   useEffect(() => {
     let canceled = false;
     setState(scenario === 'normal' ? 'loading' : scenario);
@@ -40,12 +54,7 @@ export default function LiveHomeMascot({
               if (canceled) return;
               setState('ready');
               viewer.current?.setPaused(pauseRef.current);
-              if (
-                latest.current.capture &&
-                (latest.current.capture.startedAt >= mountedAt.current ||
-                  latest.current.capture.state === 'saving')
-              )
-                viewer.current?.setCapture(latest.current.capture);
+              deliverCapture(latest.current.capture);
               viewer.current?.setMood(
                 latest.current.mood,
                 latest.current.source,
@@ -71,12 +80,7 @@ export default function LiveHomeMascot({
     };
   }, [url, attempt, scenario]);
   useEffect(() => {
-    if (
-      feedback.capture &&
-      (feedback.capture.startedAt >= mountedAt.current ||
-        feedback.capture.state === 'saving')
-    )
-      viewer.current?.setCapture(feedback.capture);
+    deliverCapture(feedback.capture);
     viewer.current?.setMood(feedback.mood, feedback.source);
   }, [feedback.revision]);
   useEffect(() => {

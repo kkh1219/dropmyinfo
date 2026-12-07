@@ -1,0 +1,62 @@
+{
+  "error": "TimeoutError: page.waitForFunction: Timeout 30000ms exceeded.",
+  "rows": [
+    {
+      "kind": "real-home-arrival-greeting"
+    },
+    {
+      "kind": "file-drop-overrides-greeting-and-waits-at-real-target",
+      "waiting": {
+        "capturePhase": "waiting",
+        "captureId": "44b35595-f4f9-4121-93f5-4eea059fc509",
+        "captureCarry": "false",
+        "captureExtension": "1",
+        "captureTargetX": "420",
+        "captureTargetY": "340",
+        "captureOriginX": "1233.2455582843581",
+        "captureOriginY": "669.3308012864934"
+      }
+    },
+    {
+      "kind": "confirmed-real-save-picks-up-identical-original"
+    },
+    {
+      "kind": "pending-save-remains-saving-after-route-return"
+    }
+  ],
+  "errors": [],
+  "state": {
+    "socialRoll": "0",
+    "socialInputSeconds": "0",
+    "socialGreeting": "false",
+    "gazeLookX": "-0.9992775439750571",
+    "gazeLookY": "0.9980761350744585",
+    "gazeHeadLookX": "-0.5464894707954853",
+    "ambientBreath": "0",
+    "ambientBlink": "0",
+    "ambientLids": "4",
+    "expressionMood": "saving",
+    "expressionUpper": "0.06999999999999999",
+    "expressionLower": "0.039999999999999994",
+    "expressionSlant": "0",
+    "expressionRoll": "0",
+    "activeClip": "Mouth_Tongue",
+    "renderCount": "661",
+    "walkRange": "524",
+    "walkX": "0",
+    "walkYaw": "0",
+    "walkPhase": "0",
+    "walkState": "waiting",
+    "walkWeight": "0",
+    "gazeHeadTargetX": "0",
+    "gazeOriginX": "1244.1069708821615",
+    "gazeOriginY": "639.1164273554556",
+    "gazeRadius": "144.87334238931172",
+    "gazeTargetX": "0",
+    "gazeTargetY": "0",
+    "capturePhase": "waiting",
+    "walkLeftLift": "0",
+    "walkRightLift": "0",
+    "walkFootError": "0"
+  }
+}
