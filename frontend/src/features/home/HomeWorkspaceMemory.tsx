@@ -11,6 +11,7 @@ import {
 } from 'react';
 import { HomeFeedbackContext } from '../mascot/home-feedback';
 import { readHomeDraft, writeHomeDraft } from './home-draft';
+import { useSaveRequests } from './save-requests';
 
 type HomeMemory = {
   text: string;
@@ -27,6 +28,7 @@ type HomeMemory = {
   active: MutableRefObject<boolean>;
   operationId: MutableRefObject<string | null>;
   storageUnavailable: boolean;
+  recovery: ReturnType<typeof useSaveRequests>;
 };
 export const HomeWorkspaceMemoryContext = createContext<HomeMemory | null>(
   null,
@@ -41,6 +43,7 @@ export default function HomeWorkspaceMemory({
   sessionId?: string;
 }) {
   const [initial] = useState(() => readHomeDraft(sessionId));
+  const recovery = useSaveRequests(sessionId);
   const [text, setText] = useState(initial?.text ?? '');
   const [allowed, setAllowed] = useState(initial?.allowed ?? true);
   const [storageUnavailable, setStorageUnavailable] = useState(false);
@@ -87,6 +90,7 @@ export default function HomeWorkspaceMemory({
         active,
         operationId,
         storageUnavailable,
+        recovery,
       }}
     >
       {children}

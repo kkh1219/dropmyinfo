@@ -342,7 +342,7 @@ try {
     }),
   );
   await page.getByRole("button", { name: "자료 저장", exact: true }).click();
-  await page.getByText(/저장 실패 · 검증용 저장 장애/).waitFor();
+  await page.getByText(/저장 결과 미확인 ·.*검증용 저장 장애/).waitFor();
   check(
     (await page
       .getByRole("textbox", { name: "링크 또는 메모" })

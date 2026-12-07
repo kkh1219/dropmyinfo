@@ -1,0 +1,15 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run SaveRecovery ConnectionRecovery
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ✓ src/features/home/SaveRecovery.test.tsx (11 tests) 424ms
+ ✓ src/features/home/ConnectionRecovery.test.tsx (9 tests) 602ms
+   ✓ 확인된 로그아웃 응답 뒤에는 늦은 이전 세션 응답이 화면을 되살리지 않는다  371ms
+
+ Test Files  2 passed (2)
+      Tests  20 passed (20)
+   Start at  17:11:08
+   Duration  1.22s (transform 164ms, setup 0ms, collect 543ms, tests 1.03s, environment 414ms, prepare 63ms)

@@ -1,0 +1,1037 @@
+{
+  "rows": [
+    {
+      "kind": "lost-committed-response-reload-keyboard-retry",
+      "same_id": true,
+      "same_key": true,
+      "documents": 1,
+      "new_draft_preserved": true
+    },
+    {
+      "kind": "confirmed-identical-content-is-a-new-intent"
+    },
+    {
+      "kind": "not-committed-before-send-route-return-safe-retry"
+    },
+    {
+      "kind": "committed-malformed-json-response-safe-retry"
+    },
+    {
+      "kind": "dropped-url-retry-retains-unrelated-draft"
+    },
+    {
+      "kind": "partial-file-batch-reload-reselect-skips-confirmed",
+      "posts": 3,
+      "documents": 2,
+      "original_hashes": [
+        "87b93ace578898b46bb99bd2fa1d925b7e58178e3b17842cc91fa88f53fdca49",
+        "4f135ddb415f1a678cba02ff6162ca9e1d0f24e474c9dcd48229b7489ab7aa0d"
+      ]
+    },
+    {
+      "kind": "same-name-size-changed-bytes-blocked-then-correct-file-recovered"
+    },
+    {
+      "kind": "storage-denied-same-tab-retry-safe"
+    },
+    {
+      "kind": "RWD-001",
+      "state": "empty",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "normal",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "long",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "unknown-response",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "mixed-long-file-name",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "retry-loading",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "storage-denied",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "empty",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "normal",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "long",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "unknown-response",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "mixed-long-file-name",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "retry-loading",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "storage-denied",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "empty",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "normal",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "long",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "unknown-response",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "mixed-long-file-name",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "retry-loading",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "storage-denied",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "empty",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "normal",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "long",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "unknown-response",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "mixed-long-file-name",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "retry-loading",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "storage-denied",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "empty",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "normal",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "long",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "unknown-response",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "mixed-long-file-name",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "retry-loading",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "storage-denied",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "empty",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "normal",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "long",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "unknown-response",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "mixed-long-file-name",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "retry-loading",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "storage-denied",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "empty",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "normal",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "long",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "unknown-response",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "mixed-long-file-name",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "retry-loading",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "storage-denied",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "empty",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "normal",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "long",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "unknown-response",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "mixed-long-file-name",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "retry-loading",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "storage-denied",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "empty",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "normal",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "long",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "unknown-response",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "mixed-long-file-name",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "retry-loading",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "storage-denied",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    }
+  ],
+  "captures": [
+    {
+      "key": "5957290d-6f46-47f2-8399-0e8adb6ac0a0",
+      "content": "실제 중복 방지 검증 mxczinju",
+      "allowed": false,
+      "fault": "after",
+      "id": "1aeab1f6-6364-4f9b-b411-c44bfa4a4b1f"
+    },
+    {
+      "key": "5957290d-6f46-47f2-8399-0e8adb6ac0a0",
+      "content": "실제 중복 방지 검증 mxczinju",
+      "allowed": false,
+      "fault": "",
+      "id": "1aeab1f6-6364-4f9b-b411-c44bfa4a4b1f"
+    },
+    {
+      "key": "8a5e470f-f9d4-4b45-a1cc-1e1122347c7c",
+      "content": "실제 중복 방지 검증 mxczinju",
+      "allowed": false,
+      "fault": "",
+      "id": "975c7273-1fb0-4dfe-9e9f-108a4ed7a471"
+    },
+    {
+      "key": "9f5f028c-a17e-4881-9b73-dccea14dc9ae",
+      "content": "전송 전 단절 mxczinju",
+      "allowed": false,
+      "fault": "before"
+    },
+    {
+      "key": "9f5f028c-a17e-4881-9b73-dccea14dc9ae",
+      "content": "전송 전 단절 mxczinju",
+      "allowed": false,
+      "fault": "",
+      "id": "6cb08e99-8d37-43bc-920c-5c39724ad19f"
+    },
+    {
+      "key": "2c161329-4284-44f2-a1c8-58eed338f629",
+      "content": "완료 본문 손상 mxczinju",
+      "allowed": false,
+      "fault": "json",
+      "id": "2eeea3ea-8abe-4bde-af5f-7cb82ba06878"
+    },
+    {
+      "key": "2c161329-4284-44f2-a1c8-58eed338f629",
+      "content": "완료 본문 손상 mxczinju",
+      "allowed": false,
+      "fault": "",
+      "id": "2eeea3ea-8abe-4bde-af5f-7cb82ba06878"
+    },
+    {
+      "key": "5bc3be73-9ed7-4105-8fad-cf150325e5a7",
+      "content": "http://127.0.0.1:1/recovery-mxczinju",
+      "allowed": false,
+      "fault": "after",
+      "id": "11d88e13-1bff-4261-9ab9-1d23620ad4ee"
+    },
+    {
+      "key": "5bc3be73-9ed7-4105-8fad-cf150325e5a7",
+      "content": "http://127.0.0.1:1/recovery-mxczinju",
+      "allowed": false,
+      "fault": "",
+      "id": "11d88e13-1bff-4261-9ab9-1d23620ad4ee"
+    },
+    {
+      "key": "b031477f-a25e-4d84-85d7-429e4905ecd5",
+      "content": "보관 차단 중 검증 mxczinju",
+      "allowed": false,
+      "fault": "after",
+      "id": "d95c1704-03b0-4f4b-b316-f8600b793c7b"
+    },
+    {
+      "key": "b031477f-a25e-4d84-85d7-429e4905ecd5",
+      "content": "보관 차단 중 검증 mxczinju",
+      "allowed": false,
+      "fault": "",
+      "id": "d95c1704-03b0-4f4b-b316-f8600b793c7b"
+    }
+  ],
+  "uploads": [
+    {
+      "name": "first.txt",
+      "key": "a901d746-fa26-4b26-a65a-dab4295144fa",
+      "allowed": "false",
+      "fault": false,
+      "id": "a3f8339c-9619-4962-b54d-2e752baa938c"
+    },
+    {
+      "name": "second.txt",
+      "key": "faf1ac37-49d9-400b-a072-604863a6c311",
+      "allowed": "false",
+      "fault": true,
+      "id": "c397cd39-446a-4f31-a842-1f1dfaebbb4a"
+    },
+    {
+      "name": "second.txt",
+      "key": "faf1ac37-49d9-400b-a072-604863a6c311",
+      "allowed": "false",
+      "fault": false,
+      "id": "c397cd39-446a-4f31-a842-1f1dfaebbb4a"
+    },
+    {
+      "name": "same-metadata.txt",
+      "key": "cb624c52-000c-43a5-9340-1477c4751a9a",
+      "allowed": "false",
+      "fault": true,
+      "id": "9d2b992d-5276-43ed-9af6-8016aff75fee"
+    },
+    {
+      "name": "same-metadata.txt",
+      "key": "cb624c52-000c-43a5-9340-1477c4751a9a",
+      "allowed": "false",
+      "fault": false,
+      "id": "9d2b992d-5276-43ed-9af6-8016aff75fee"
+    }
+  ],
+  "errors": [],
+  "real_ai_requests": 0
+}

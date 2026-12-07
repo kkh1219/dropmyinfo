@@ -4,6 +4,7 @@ import { ArrowUp } from 'lucide-react';
 import { HomeSearchResults } from '../features/home/HomeLibrary';
 import { useHomeWorkspace } from '../features/home/useHomeWorkspace';
 import CanvasEntry from '../features/home/CanvasEntry';
+import SaveRecovery from '../features/home/SaveRecovery';
 import { captureTarget } from '../features/mascot/capture-motion';
 export default function Capture() {
   const w = useHomeWorkspace();
@@ -26,7 +27,7 @@ export default function Capture() {
         aria-label="보관할 파일 선택"
         multiple
         hidden
-        onChange={(e) => w.upload(e.target.files)}
+        onChange={(e) => w.selectFiles(e.target.files)}
       />
       <section
         ref={area}
@@ -36,8 +37,7 @@ export default function Capture() {
           if (!w.searching) w.scroll.current = e.currentTarget.scrollTop;
         }}
         onClick={(e) => {
-          if (e.target === e.currentTarget && !w.a.busy)
-            w.input.current?.click();
+          if (e.target === e.currentTarget && !w.a.busy) w.openFiles();
         }}
         onDragOver={(e) => {
           e.preventDefault();
@@ -91,9 +91,11 @@ export default function Capture() {
         {w.draftStorageUnavailable && (
           <div className="notice error home-draft-warning" role="status">
             이 탭의 임시 보관을 사용할 수 없습니다. 서버에 저장하기 전에는
-            내용을 복사해 두세요.
+            내용을 복사해 두세요. 저장 결과를 확인할 때까지 새로고침하거나 탭을
+            닫지 마세요.
           </div>
         )}
+        <SaveRecovery workspace={w} />
         {w.searchError && (
           <div className="home-error" role="alert">
             <p>{w.searchError}</p>
@@ -111,7 +113,7 @@ export default function Capture() {
             ref={w.dropTarget}
             className="canvas-drop-target"
             disabled={w.a.busy}
-            onClick={() => w.input.current?.click()}
+            onClick={w.openFiles}
           />
         )}
       </section>

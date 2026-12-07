@@ -4,9 +4,18 @@ import { useData, useAction, Ctx } from '../../ui';
 import { HomeFeedbackContext } from '../mascot/home-feedback';
 import { captureTarget, type CaptureTarget } from '../mascot/capture-motion';
 import { HomeWorkspaceMemoryContext } from './HomeWorkspaceMemory';
+import {
+  useSaveRequests,
+  fileFingerprint,
+  type TextSave,
+  type UploadPlan,
+} from './save-requests';
 
 export function useHomeWorkspace() {
   const memory = useContext(HomeWorkspaceMemoryContext);
+  const localRecovery = useSaveRequests();
+  const recovery = memory?.recovery ?? localRecovery;
+  const fileRetry = useRef<string | null>(null);
   const [localText, setLocalText] = useState(''),
     [localAllowed, setLocalAllowed] = useState(true),
     [drag, setDrag] = useState(false),
@@ -126,8 +135,11 @@ export function useHomeWorkspace() {
       ? { ...target, anchor: 'entry' as const }
       : target;
   };
-  const upload = async (files: FileList | null, target?: CaptureTarget) => {
-    if (!files?.length || writeBusy.current) return;
+  const performWrite = async (
+    target: CaptureTarget | undefined,
+    work: () => Promise<{ message: string; ok: boolean; value?: Row }>,
+  ) => {
+    if (writeBusy.current || !saveActive()) return;
     writeBusy.current = true;
     memory?.setSaving(true);
     const operation = key();
@@ -136,41 +148,28 @@ export function useHomeWorkspace() {
       kind: 'save',
       id: operation,
       state: 'saving',
-      target: target ?? targetFor('file', dropTarget.current, files.length),
+      target,
       startedAt: Date.now(),
     });
     try {
-      await a.run(async () => {
-        let stored = 0;
-        const failed: string[] = [];
-        for (const f of Array.from(files)) {
-          if (!saveActive()) break;
-          const fd = new FormData();
-          fd.set('file', f);
-          fd.set('idempotency_key', key());
-          fd.set('ai_allowed', String(allowed));
-          try {
-            await api('/uploads', 'POST', fd);
-            stored++;
-          } catch (e) {
-            failed.push(f.name + ': ' + (e as Error).message);
+      return await a.run(async () => {
+        try {
+          const result = await work();
+          if (saveActive()) {
+            if (result.message) notify(result.message);
+            feedback({
+              kind: 'save',
+              id: operation,
+              state: result.ok ? 'saved' : 'error',
+            });
           }
-        }
-        const success = stored ? stored + '개 원본 저장 완료' : '';
-        const errors = failed.length
-          ? failed.length +
-            '개 저장 실패 (' +
-            failed.slice(0, 3).join(', ') +
-            (failed.length > 3 ? ' 외' : '') +
-            ')'
-          : '';
-        if (saveActive()) {
-          notify([success, errors].filter(Boolean).join(' · '));
-          feedback({
-            kind: 'save',
-            id: operation,
-            state: failed.length ? 'error' : 'saved',
-          });
+          return result.value;
+        } catch (error) {
+          if (saveActive()) {
+            notify((error as Error).message);
+            feedback({ kind: 'save', id: operation, state: 'error' });
+          }
+          throw error;
         }
       });
     } finally {
@@ -180,53 +179,142 @@ export function useHomeWorkspace() {
       if (input.current) input.current.value = '';
     }
   };
+  const sendText = async (
+    request: TextSave,
+    clearDraft = request.clearDraft,
+  ) => {
+    try {
+      const d = await api('/captures', 'POST', {
+        kind: request.kind,
+        content: request.content,
+        ai_allowed: request.allowed,
+        idempotency_key: request.id,
+      });
+      if (saveActive()) {
+        recovery.ledger.confirmed(request.id);
+        if (clearDraft)
+          setText((current) =>
+            (
+              request.kind === 'url'
+                ? current.trim() === request.content
+                : current === request.content
+            )
+              ? ''
+              : current,
+          );
+      }
+      return { message: d.title + ' · 원본 저장 완료', ok: true, value: d };
+    } catch (error) {
+      const uncertain = recovery.ledger.failed(request.id, error);
+      throw Error(
+        (uncertain
+          ? '저장 결과 미확인 · 같은 요청으로 다시 확인해 주세요. '
+          : '저장 실패 · ') + (error as Error).message,
+      );
+    }
+  };
+  const sendFiles = async (plans: UploadPlan[]) => {
+    let stored = 0,
+      unknown = 0;
+    const failed: string[] = [];
+    for (const { file, request } of plans) {
+      if (!saveActive()) break;
+      if (request.status === 'confirmed') {
+        stored++;
+        continue;
+      }
+      const fd = new FormData();
+      fd.set('file', file, request.name);
+      fd.set('idempotency_key', request.id);
+      fd.set('ai_allowed', String(request.allowed));
+      try {
+        await api('/uploads', 'POST', fd);
+        recovery.ledger.confirmed(request.id);
+        stored++;
+      } catch (error) {
+        if (recovery.ledger.failed(request.id, error)) unknown++;
+        else failed.push(request.name + ': ' + (error as Error).message);
+      }
+    }
+    return {
+      ok: !unknown && !failed.length,
+      message: [
+        stored ? stored + '개 원본 저장 완료' : '',
+        unknown
+          ? unknown + '개 저장 결과 미확인 · 같은 요청으로 다시 확인해 주세요.'
+          : '',
+        failed.length
+          ? failed.length +
+            '개 저장 실패 (' +
+            failed.slice(0, 3).join(', ') +
+            (failed.length > 3 ? ' 외' : '') +
+            ')'
+          : '',
+      ]
+        .filter(Boolean)
+        .join(' · '),
+    };
+  };
+  const upload = (files: FileList | File[] | null, target?: CaptureTarget) => {
+    fileRetry.current = null;
+    if (!files?.length) return;
+    return performWrite(
+      target ?? targetFor('file', dropTarget.current, files.length),
+      async () =>
+        sendFiles(await recovery.ledger.prepare(Array.from(files), allowed)),
+    );
+  };
+  const openFiles = () => {
+    fileRetry.current = null;
+    input.current?.click();
+  };
+  const selectFiles = (files: FileList | null) => {
+    const id = fileRetry.current;
+    fileRetry.current = null;
+    if (!id) return upload(files);
+    const record = recovery.entries.find((r) => r.id === id);
+    if (!files?.length || record?.kind !== 'file') return;
+    return performWrite(targetFor('file', dropTarget.current), async () => {
+      const file = files[0];
+      if (
+        files.length !== 1 ||
+        file.name !== record.name ||
+        file.type !== record.mime ||
+        file.size !== record.size ||
+        (await fileFingerprint(file)) !== record.fingerprint
+      )
+        throw Error(
+          '이전 요청과 같은 파일 한 개를 선택해 주세요. 파일 내용이 달라 전송하지 않았습니다.',
+        );
+      recovery.ledger.files.set(id, file);
+      return sendFiles([{ file, request: record }]);
+    });
+  };
+  const retrySave = (id: string) => {
+    if (writeBusy.current) return;
+    const record = recovery.entries.find((r) => r.id === id);
+    if (!record) return;
+    if (record.kind !== 'file')
+      return performWrite(targetFor('text', entry.current), () =>
+        sendText(record),
+      );
+    const file = recovery.ledger.files.get(id);
+    if (file)
+      return performWrite(targetFor('file', dropTarget.current), () =>
+        sendFiles([{ file, request: record }]),
+      );
+    fileRetry.current = id;
+    input.current?.click();
+  };
   const saveContent = async (
     content: string,
     clearDraft = false,
     target?: CaptureTarget,
   ) => {
-    const value = content.trim();
-    if (!value || writeBusy.current) return;
-    writeBusy.current = true;
-    memory?.setSaving(true);
-    const operation = key();
-    operationId.current = operation;
-    feedback({
-      kind: 'save',
-      id: operation,
-      state: 'saving',
-      target: target ?? targetFor('text', entry.current),
-      startedAt: Date.now(),
-    });
-    try {
-      return await a.run(async () => {
-        try {
-          const d = await api('/captures', 'POST', {
-            kind: /^https?:\/\/\S+$/.test(value) ? 'url' : 'text',
-            content: /^https?:\/\/\S+$/.test(value) ? value : content,
-            ai_allowed: allowed,
-            idempotency_key: key(),
-          });
-          if (saveActive()) {
-            notify(d.title + ' · 원본 저장 완료');
-            feedback({ kind: 'save', id: operation, state: 'saved' });
-          }
-          if (clearDraft)
-            setText((current) => (current === content ? '' : current));
-          return d;
-        } catch (e) {
-          if (saveActive()) {
-            notify('저장 실패 · ' + (e as Error).message);
-            feedback({ kind: 'save', id: operation, state: 'error' });
-          }
-          throw e;
-        }
-      });
-    } finally {
-      operationId.current = null;
-      writeBusy.current = false;
-      memory?.setSaving(false);
-    }
+    if (!content.trim()) return;
+    return performWrite(target ?? targetFor('text', entry.current), async () =>
+      sendText(recovery.ledger.text(content, allowed, clearDraft), clearDraft),
+    );
   };
   const save = () => saveContent(text, true);
   return {
@@ -246,7 +334,12 @@ export function useHomeWorkspace() {
     entry,
     searchInput,
     scroll,
-    draftStorageUnavailable: !!memory?.storageUnavailable && !!text,
+    draftStorageUnavailable:
+      (!!memory?.storageUnavailable && !!text) || recovery.storageUnavailable,
+    pendingSaves: recovery.entries.filter((r) => r.status !== 'confirmed'),
+    retrySave,
+    openFiles,
+    selectFiles,
     a: { ...a, busy: a.busy || !!memory?.saving },
     question,
     aiReady,

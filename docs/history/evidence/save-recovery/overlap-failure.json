@@ -1,0 +1,53 @@
+{
+  "error": "Error: {\"state\":\"unknown-response\",\"size\":[320,568],\"recovery_uncovered\":false,\"overflow\":false,\"small\":[],\"fonts\":[16,16]}",
+  "rows": [
+    {
+      "kind": "RWD-001",
+      "state": "empty",
+      "size": [
+        320,
+        568
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "normal",
+      "size": [
+        320,
+        568
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "long",
+      "size": [
+        320,
+        568
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    }
+  ],
+  "captures": [],
+  "uploads": [],
+  "errors": []
+}

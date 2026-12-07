@@ -1,0 +1,10 @@
+file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/scripts/verify_save_recovery.mjs:10
+const check=(v,m)=>{if(!v)throw Error(m);}; const sha=b=>createHash('sha256').update(b).digest('hex');
+                                ^
+
+Error: {"state":"unknown-response","size":[320,568],"recovery_uncovered":false,"overflow":false,"small":[],"fonts":[16,16]}
+    at check (file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/scripts/verify_save_recovery.mjs:10:33)
+    at metrics (file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/scripts/verify_save_recovery.mjs:24:2)
+    at async file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/scripts/verify_save_recovery.mjs:80:54
+
+Node.js v26.8.2

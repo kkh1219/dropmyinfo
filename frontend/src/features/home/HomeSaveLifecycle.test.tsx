@@ -15,6 +15,9 @@ import HomeFeedbackProvider, {
   HomeFeedbackStateContext,
 } from '../mascot/HomeFeedbackProvider';
 import type { FeedbackState } from '../mascot/home-feedback';
+const { webcrypto } = await vi.importActual<{ webcrypto: Crypto }>(
+  'node:crypto',
+);
 vi.mock('../../api', async (original) => ({
   ...(await original<typeof import('../../api')>()),
   api: vi.fn(),
@@ -27,6 +30,7 @@ function Observe() {
   return null;
 }
 beforeEach(() => {
+  vi.stubGlobal('crypto', webcrypto);
   sessionStorage.clear();
   vi.spyOn(HTMLElement.prototype, 'getBoundingClientRect').mockReturnValue(
     new DOMRect(100, 20, 900, 120),

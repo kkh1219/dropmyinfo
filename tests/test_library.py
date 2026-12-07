@@ -37,6 +37,18 @@ def test_same_request_returns_same_document(owner):
     assert capture(owner,'different payload').status_code==409
 
 
+def test_replayed_capture_preserves_later_metadata_and_does_not_enqueue_work(owner):
+    body={'kind':'text','content':'응답 단절 재시도 원문','idempotency_key':'retry-side-effects','ai_allowed':False}
+    first=owner.post('/api/v1/captures',json=body).json()
+    changed=owner.patch('/api/v1/documents/'+first['id'],json={'expected_version':first['version'],'title':'사용자가 바꾼 제목'}).json()
+    jobs={j['id'] for j in owner.get('/api/v1/jobs').json()['items']}
+    replay=owner.post('/api/v1/captures',json=body).json()
+    assert replay['id']==first['id'] and replay['sha256']==first['sha256']
+    assert replay['title']==changed['title'] and replay['ai_allowed'] is False
+    assert {j['id'] for j in owner.get('/api/v1/jobs').json()['items']}==jobs
+    assert owner.app_container.ai.request_count==0
+
+
 def test_policy_updates_are_optimistic(owner):
     d=capture(owner).json();url=f"/api/v1/documents/{d['id']}"
     assert owner.patch(url,json={'expected_version':1,'ai_allowed':False}).status_code==200

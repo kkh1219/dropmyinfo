@@ -1,0 +1,1519 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run SaveRecovery -t 서버 최대 크기
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/features/home/SaveRecovery.test.tsx (12 tests | 1 failed | 11 skipped) 1070ms
+   ↓ 완료 응답만 잃은 텍스트를 다시 저장해도 같은 요청으로 자료 하나만 남긴다
+   ↓ 새로고침에 해당하는 재진입 뒤 자동 제출하지 않고 이전 요청을 확인한다
+   ↓ 확인 전 AI 선택을 바꿔도 새 요청을 만들지 않고 명시적인 확인은 원래 선택을 보존한다
+   ↓ 파일 묶음 재선택은 확인된 파일을 건너뛰고 미확인 파일만 같은 번호로 확인한다
+   ↓ 같은 이름과 크기여도 파일 내용이 다르면 다른 저장으로 구분한다
+   ↓ 확정된 동일 본문을 사용자가 다시 저장하면 새 요청으로 허용한다
+   ↓ 새 세션은 이전 세션의 미확인 요청을 복구하지 않는다
+   ↓ 최초 요청의 명확한 입력 거절은 미확인 저장으로 표시하지 않는다
+   ↓ 이미 미확인인 저장의 재시도가 거절되어도 이전 요청을 잊지 않는다
+   ↓ 파일 재진입 뒤 원래 AI 선택으로 같은 파일을 확인하고 완료 항목을 지운다
+   ↓ 이전 세션의 늦은 통신 오류는 지운 임시 요청을 다시 만들지 않는다
+   × 서버 최대 크기를 넘는 파일은 지문 계산이나 전송 전에 거절한다 1069ms
+     → Unable to find an element with the text: /200 MiB/. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"memory-app canvas-shell is-authenticated"[39m
+      [33mstyle[39m=[32m"--app-vh: 768px;"[39m
+    [36m>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"canvas-header"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"sidebar-anchor"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33maria-controls[39m=[32m"workspace-sidebar"[39m
+            [33maria-expanded[39m=[32m"false"[39m
+            [33maria-label[39m=[32m"자료함 사이드바 열기"[39m
+            [33mclass[39m=[32m"canvas-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-panel-left"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"25"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"25"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<rect[39m
+                [33mheight[39m=[32m"18"[39m
+                [33mrx[39m=[32m"2"[39m
+                [33mwidth[39m=[32m"18"[39m
+                [33mx[39m=[32m"3"[39m
+                [33my[39m=[32m"3"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M9 3v18"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"canvas-entry-host"[39m
+          [33mid[39m=[32m"canvas-entry-host"[39m
+        [36m>[39m
+          [36m<section[39m
+            [33maria-label[39m=[32m"텍스트와 링크 넣기"[39m
+            [33mclass[39m=[32m"canvas-entry"[39m
+          [36m>[39m
+            [36m<textarea[39m
+              [33maria-label[39m=[32m"링크 또는 메모"[39m
+              [33mmaxlength[39m=[32m"250000"[39m
+              [33mplaceholder[39m=[32m"간직할 내용이나 링크를 여기에 적어보세요."[39m
+              [33mstyle[39m=[32m"height: 44px; overflow-y: hidden;"[39m
+            [36m/>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"canvas-entry-actions"[39m
+            [36m>[39m
+              [36m<label>[39m
+                [36m<input[39m
+                  [33mchecked[39m=[32m""[39m
+                  [33mtype[39m=[32m"checkbox"[39m
+                [36m/>[39m
+                [0mChatGPT로 요약·분류 허용[0m
+              [36m</label>[39m
+              [36m<button[39m
+                [33maria-label[39m=[32m"자료 저장"[39m
+                [33mclass[39m=[32m"canvas-icon"[39m
+                [33mdisabled[39m=[32m""[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-check"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"20"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"20"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M20 6 9 17l-5-5"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</section>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"canvas-header-actions"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"ai-usage-anchor"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33maria-controls[39m=[32m"ai-usage-popover"[39m
+              [33maria-expanded[39m=[32m"false"[39m
+              [33maria-haspopup[39m=[32m"dialog"[39m
+              [33maria-label[39m=[32m"AI 사용량: 앱 요청 수 미확인 · 구독 잔여량 미제공"[39m
+              [33mclass[39m=[32m"canvas-icon ai-usage-trigger"[39m
+              [33mtitle[39m=[32m"AI 사용량 · 앱 요청 수 미확인"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"ai-usage-ring"[39m
+                [33mviewBox[39m=[32m"0 0 32 32"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mclass[39m=[32m"ai-usage-track"[39m
+                  [33mcx[39m=[32m"16"[39m
+                  [33mcy[39m=[32m"16"[39m
+                  [33mr[39m=[32m"12"[39m
+                [36m/>[39m
+                [36m<circle[39m
+                  [33mclass[39m=[32m"ai-usage-unknown"[39m
+                  [33mcx[39m=[32m"16"[39m
+                  [33mcy[39m=[32m"16"[39m
+                  [33mr[39m=[32m"12"[39m
+                  [33mstroke-dasharray[39m=[32m"8 5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-diamond ai-usage-core"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"11"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"11"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M2.7 10.3a2.41 2.41 0 0 0 0 3.41l7.59 7.59a2.41 2.41 0 0 0 3.41 0l7.59-7.59a2.41 2.41 0 0 0 0-3.41l-7.59-7.59a2.41 2.41 0 0 0-3.41 0Z"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"캘린더 열기"[39m
+            [33mclass[39m=[32m"canvas-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-calendar-days"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"25"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"25"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M8 2v4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M16 2v4"[39m
+              [36m/>[39m
+              [36m<rect[39m
+                [33mheight[39m=[32m"18"[39m
+                [33mrx[39m=[32m"2"[39m
+                [33mwidth[39m=[32m"18"[39m
+                [33mx[39m=[32m"3"[39m
+                [33my[39m=[32m"4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 10h18"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M8 14h.01"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 14h.01"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M16 14h.01"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M8 18h.01"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 18h.01"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M16 18h.01"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+          [36m<details[39m
+            [33mclass[39m=[32m"more-menu canvas-more"[39m
+          [36m>[39m
+            [36m<summary[39m
+              [33maria-label[39m=[32m"더보기"[39m
+              [33mclass[39m=[32m"canvas-icon"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-menu"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"26"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"26"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<line[39m
+                  [33mx1[39m=[32m"4"[39m
+                  [33mx2[39m=[32m"20"[39m
+                  [33my1[39m=[32m"12"[39m
+                  [33my2[39m=[32m"12"[39m
+                [36m/>[39m
+                [36m<line[39m
+                  [33mx1[39m=[32m"4"[39m
+                  [33mx2[39m=[32m"20"[39m
+                  [33my1[39m=[32m"6"[39m
+                  [33my2[39m=[32m"6"[39m
+                [36m/>[39m
+                [36m<line[39m
+                  [33mx1[39m=[32m"4"[39m
+                  [33mx2[39m=[32m"20"[39m
+                  [33my1[39m=[32m"18"[39m
+                  [33my2[39m=[32m"18"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</summary>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"more-popover"[39m
+            [36m>[39m
+              [36m<button>[39m
+                [0m새 메모[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m주제 관리[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m휴지통[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m설정[0m
+              [36m</button>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"more-divider"[39m
+              [36m/>[39m
+              [36m<button>[39m
+                [0m로그아웃[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</details>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<main[39m
+        [33mclass[39m=[32m"content capture-content"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-home home-hub capture-canvas"[39m
+        [36m>[39m
+          [36m<input[39m
+            [33maria-label[39m=[32m"보관할 파일 선택"[39m
+            [33mhidden[39m=[32m""[39m
+            [33mmultiple[39m=[32m""[39m
+            [33mtype[39m=[32m"file"[39m
+          [36m/>[39m
+          [36m<section[39m
+            [33maria-label[39m=[32m"자료 넣기"[39m
+            [33mclass[39m=[32m"canvas-drop-surface"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"빈 공간을 눌러 파일 추가"[39m
+              [33mclass[39m=[32m"canvas-drop-target"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m/>[39m
+          [36m</section>[39m
+          [36m<form[39m
+            [33mclass[39m=[32m"canvas-search-bar"[39m
+            [33mrole[39m=[32m"search"[39m
+          [36m>[39m
+            [36m<label[39m
+              [33mclass[39m=[32m"home-sr-only"[39m
+              [33mfor[39m=[32m"home-query"[39m
+            [36m>[39m
+              [0m내 저장 자료 검색[0m
+            [36m</label>[39m
+            [36m<input[39m
+              [33mautocomplete[39m=[32m"off"[39m
+              [33mid[39m=[32m"home-query"[39m
+              [33mmaxlength[39m=[32m"2000"[39m
+              [33mplaceholder[39m=[32m"기억나는 단어나 내용으로 내 자료를 찾아보세요."[39m
+              [33mtype[39m=[32m"search"[39m
+              [33mvalue[39m=[32m""[39m
+            [36m/>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"내 자료 찾기"[39m
+              [33mclass[39m=[32m"canvas-search-send"[39m
+              [33mdisabled[39m=[32m""[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"26"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"26"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m5 12 7-7 7 7"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 19V5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</form>[39m
+        [36m</div>[39m
+      [36m</main>[39m
+      [36m<div[39m
+        [33maria-atomic[39m=[32m"true"[39m
+        [33maria-live[39m=[32m"polite"[39m
+        [33mclass[39m=[32m"workspace-notification"[39m
+        [33mrole[39m=[32m"status"[39m
+      [36m>[39m
+        [36m<span>[39m
+          [0mmust not read over-limit file[0m
+        [36m</span>[39m
+        [36m<button[39m
+          [33maria-label[39m=[32m"알림 닫기"[39m
+          [33mclass[39m=[32m"canvas-icon"[39m
+          [33mtype[39m=[32m"button"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mclass[39m=[32m"lucide lucide-x"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"17"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"17"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M18 6 6 18"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m6 6 12 12"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</button>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"memory-app canvas-shell is-authenticated"[39m
+      [33mstyle[39m=[32m"--app-vh: 768px;"[39m
+    [36m>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"canvas-header"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"sidebar-anchor"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33maria-controls[39m=[32m"workspace-sidebar"[39m
+            [33maria-expanded[39m=[32m"false"[39m
+            [33maria-label[39m=[32m"자료함 사이드바 열기"[39m
+            [33mclass[39m=[32m"canvas-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-panel-left"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"25"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"25"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<rect[39m
+                [33mheight[39m=[32m"18"[39m
+                [33mrx[39m=[32m"2"[39m
+                [33mwidth[39m=[32m"18"[39m
+                [33mx[39m=[32m"3"[39m
+                [33my[39m=[32m"3"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M9 3v18"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"canvas-entry-host"[39m
+          [33mid[39m=[32m"canvas-entry-host"[39m
+        [36m>[39m
+          [36m<section[39m
+            [33maria-label[39m=[32m"텍스트와 링크 넣기"[39m
+            [33mclass[39m=[32m"canvas-entry"[39m
+          [36m>[39m
+            [36m<textarea[39m
+              [33maria-label[39m=[32m"링크 또는 메모"[39m
+              [33mmaxlength[39m=[32m"250000"[39m
+              [33mplaceholder[39m=[32m"간직할 내용이나 링크를 여기에 적어보세요."[39m
+              [33mstyle[39m=[32m"height: 44px; overflow-y: hidden;"[39m
+            [36m/>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"canvas-entry-actions"[39m
+            [36m>[39m
+              [36m<label>[39m
+                [36m<input[39m
+                  [33mchecked[39m=[32m""[39m
+                  [33mtype[39m=[32m"checkbox"[39m
+                [36m/>[39m
+                [0mChatGPT로 요약·분류 허용[0m
+              [36m</label>[39m
+              [36m<button[39m
+                [33maria-label[39m=[32m"자료 저장"[39m
+                [33mclass[39m=[32m"canvas-icon"[39m
+                [33mdisabled[39m=[32m""[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-check"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"20"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"20"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M20 6 9 17l-5-5"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</section>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"canvas-header-actions"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"ai-usage-anchor"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33maria-controls[39m=[32m"ai-usage-popover"[39m
+              [33maria-expanded[39m=[32m"false"[39m
+              [33maria-haspopup[39m=[32m"dialog"[39m
+              [33maria-label[39m=[32m"AI 사용량: 앱 요청 수 미확인 · 구독 잔여량 미제공"[39m
+              [33mclass[39m=[32m"canvas-icon ai-usage-trigger"[39m
+              [33mtitle[39m=[32m"AI 사용량 · 앱 요청 수 미확인"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"ai-usage-ring"[39m
+                [33mviewBox[39m=[32m"0 0 32 32"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mclass[39m=[32m"ai-usage-track"[39m
+                  [33mcx[39m=[32m"16"[39m
+                  [33mcy[39m=[32m"16"[39m
+                  [33mr[39m=[32m"12"[39m
+                [36m/>[39m
+                [36m<circle[39m
+                  [33mclass[39m=[32m"ai-usage-unknown"[39m
+                  [33mcx[39m=[32m"16"[39m
+                  [33mcy[39m=[32m"16"[39m
+                  [33mr[39m=[32m"12"[39m
+                  [33mstroke-dasharray[39m=[32m"8 5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-diamond ai-usage-core"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"11"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"11"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M2.7 10.3a2.41 2.41 0 0 0 0 3.41l7.59 7.59a2.41 2.41 0 0 0 3.41 0l7.59-7.59a2.41 2.41 0 0 0 0-3.41l-7.59-7.59a2.41 2.41 0 0 0-3.41 0Z"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"캘린더 열기"[39m
+            [33mclass[39m=[32m"canvas-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-calendar-days"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"25"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"25"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M8 2v4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M16 2v4"[39m
+              [36m/>[39m
+              [36m<rect[39m
+                [33mheight[39m=[32m"18"[39m
+                [33mrx[39m=[32m"2"[39m
+                [33mwidth[39m=[32m"18"[39m
+                [33mx[39m=[32m"3"[39m
+                [33my[39m=[32m"4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 10h18"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M8 14h.01"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 14h.01"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M16 14h.01"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M8 18h.01"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 18h.01"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M16 18h.01"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+          [36m<details[39m
+            [33mclass[39m=[32m"more-menu canvas-more"[39m
+          [36m>[39m
+            [36m<summary[39m
+              [33maria-label[39m=[32m"더보기"[39m
+              [33mclass[39m=[32m"canvas-icon"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-menu"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"26"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"26"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<line[39m
+                  [33mx1[39m=[32m"4"[39m
+                  [33mx2[39m=[32m"20"[39m
+                  [33my1[39m=[32m"12"[39m
+                  [33my2[39m=[32m"12"[39m
+                [36m/>[39m
+                [36m<line[39m
+                  [33mx1[39m=[32m"4"[39m
+                  [33mx2[39m=[32m"20"[39m
+                  [33my1[39m=[32m"6"[39m
+                  [33my2[39m=[32m"6"[39m
+                [36m/>[39m
+                [36m<line[39m
+                  [33mx1[39m=[32m"4"[39m
+                  [33mx2[39m=[32m"20"[39m
+                  [33my1[39m=[32m"18"[39m
+                  [33my2[39m=[32m"18"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</summary>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"more-popover"[39m
+            [36m>[39m
+              [36m<button>[39m
+                [0m새 메모[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m주제 관리[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m휴지통[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m설정[0m
+              [36m</button>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"more-divider"[39m
+              [36m/>[39m
+              [36m<button>[39m
+                [0m로그아웃[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</details>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<main[39m
+        [33mclass[39m=[32m"content capture-content"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-home home-hub capture-canvas"[39m
+        [36m>[39m
+          [36m<input[39m
+            [33maria-label[39m=[32m"보관할 파일 선택"[39m
+            [33mhidden[39m=[32m""[39m
+            [33mmultiple[39m=[32m""[39m
+            [33mtype[39m=[32m"file"[39m
+          [36m/>[39m
+          [36m<section[39m
+            [33maria-label[39m=[32m"자료 넣기"[39m
+            [33mclass[39m=[32m"canvas-drop-surface"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"빈 공간을 눌러 파일 추가"[39m
+              [33mclass[39m=[32m"canvas-drop-target"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m/>[39m
+          [36m</section>[39m
+          [36m<form[39m
+            [33mclass[39m=[32m"canvas-search-bar"[39m
+            [33mrole[39m=[32m"search"[39m
+          [36m>[39m
+            [36m<label[39m
+              [33mclass[39m=[32m"home-sr-only"[39m
+              [33mfor[39m=[32m"home-query"[39m
+            [36m>[39m
+              [0m내 저장 자료 검색[0m
+            [36m</label>[39m
+            [36m<input[39m
+              [33mautocomplete[39m=[32m"off"[39m
+              [33mid[39m=[32m"home-query"[39m
+              [33mmaxlength[39m=[32m"2000"[39m
+              [33mplaceholder[39m=[32m"기억나는 단어나 내용으로 내 자료를 찾아보세요."[39m
+              [33mtype[39m=[32m"search"[39m
+              [33mvalue[39m=[32m""[39m
+            [36m/>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"내 자료 찾기"[39m
+              [33mclass[39m=[32m"canvas-search-send"[39m
+              [33mdisabled[39m=[32m""[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"26"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"26"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m5 12 7-7 7 7"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 19V5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</form>[39m
+        [36m</div>[39m
+      [36m</main>[39m
+      [36m<div[39m
+        [33maria-atomic[39m=[32m"true"[39m
+        [33maria-live[39m=[32m"polite"[39m
+        [33mclass[39m=[32m"workspace-notification"[39m
+        [33mrole[39m=[32m"status"[39m
+      [36m>[39m
+        [36m<span>[39m
+          [0mmust not read over-limit file[0m
+        [36m</span>[39m
+        [36m<button[39m
+          [33maria-label[39m=[32m"알림 닫기"[39m
+          [33mclass[39m=[32m"canvas-icon"[39m
+          [33mtype[39m=[32m"button"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mclass[39m=[32m"lucide lucide-x"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"17"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"17"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M18 6 6 18"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m6 6 12 12"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</button>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/home/SaveRecovery.test.tsx > 서버 최대 크기를 넘는 파일은 지문 계산이나 전송 전에 거절한다
+TestingLibraryElementError: Unable to find an element with the text: /200 MiB/. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"memory-app canvas-shell is-authenticated"[39m
+      [33mstyle[39m=[32m"--app-vh: 768px;"[39m
+    [36m>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"canvas-header"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"sidebar-anchor"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33maria-controls[39m=[32m"workspace-sidebar"[39m
+            [33maria-expanded[39m=[32m"false"[39m
+            [33maria-label[39m=[32m"자료함 사이드바 열기"[39m
+            [33mclass[39m=[32m"canvas-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-panel-left"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"25"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"25"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<rect[39m
+                [33mheight[39m=[32m"18"[39m
+                [33mrx[39m=[32m"2"[39m
+                [33mwidth[39m=[32m"18"[39m
+                [33mx[39m=[32m"3"[39m
+                [33my[39m=[32m"3"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M9 3v18"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"canvas-entry-host"[39m
+          [33mid[39m=[32m"canvas-entry-host"[39m
+        [36m>[39m
+          [36m<section[39m
+            [33maria-label[39m=[32m"텍스트와 링크 넣기"[39m
+            [33mclass[39m=[32m"canvas-entry"[39m
+          [36m>[39m
+            [36m<textarea[39m
+              [33maria-label[39m=[32m"링크 또는 메모"[39m
+              [33mmaxlength[39m=[32m"250000"[39m
+              [33mplaceholder[39m=[32m"간직할 내용이나 링크를 여기에 적어보세요."[39m
+              [33mstyle[39m=[32m"height: 44px; overflow-y: hidden;"[39m
+            [36m/>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"canvas-entry-actions"[39m
+            [36m>[39m
+              [36m<label>[39m
+                [36m<input[39m
+                  [33mchecked[39m=[32m""[39m
+                  [33mtype[39m=[32m"checkbox"[39m
+                [36m/>[39m
+                [0mChatGPT로 요약·분류 허용[0m
+              [36m</label>[39m
+              [36m<button[39m
+                [33maria-label[39m=[32m"자료 저장"[39m
+                [33mclass[39m=[32m"canvas-icon"[39m
+                [33mdisabled[39m=[32m""[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-check"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"20"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"20"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M20 6 9 17l-5-5"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</section>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"canvas-header-actions"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"ai-usage-anchor"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33maria-controls[39m=[32m"ai-usage-popover"[39m
+              [33maria-expanded[39m=[32m"false"[39m
+              [33maria-haspopup[39m=[32m"dialog"[39m
+              [33maria-label[39m=[32m"AI 사용량: 앱 요청 수 미확인 · 구독 잔여량 미제공"[39m
+              [33mclass[39m=[32m"canvas-icon ai-usage-trigger"[39m
+              [33mtitle[39m=[32m"AI 사용량 · 앱 요청 수 미확인"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"ai-usage-ring"[39m
+                [33mviewBox[39m=[32m"0 0 32 32"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mclass[39m=[32m"ai-usage-track"[39m
+                  [33mcx[39m=[32m"16"[39m
+                  [33mcy[39m=[32m"16"[39m
+                  [33mr[39m=[32m"12"[39m
+                [36m/>[39m
+                [36m<circle[39m
+                  [33mclass[39m=[32m"ai-usage-unknown"[39m
+                  [33mcx[39m=[32m"16"[39m
+                  [33mcy[39m=[32m"16"[39m
+                  [33mr[39m=[32m"12"[39m
+                  [33mstroke-dasharray[39m=[32m"8 5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-diamond ai-usage-core"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"11"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"11"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M2.7 10.3a2.41 2.41 0 0 0 0 3.41l7.59 7.59a2.41 2.41 0 0 0 3.41 0l7.59-7.59a2.41 2.41 0 0 0 0-3.41l-7.59-7.59a2.41 2.41 0 0 0-3.41 0Z"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"캘린더 열기"[39m
+            [33mclass[39m=[32m"canvas-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-calendar-days"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"25"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"25"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M8 2v4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M16 2v4"[39m
+              [36m/>[39m
+              [36m<rect[39m
+                [33mheight[39m=[32m"18"[39m
+                [33mrx[39m=[32m"2"[39m
+                [33mwidth[39m=[32m"18"[39m
+                [33mx[39m=[32m"3"[39m
+                [33my[39m=[32m"4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 10h18"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M8 14h.01"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 14h.01"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M16 14h.01"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M8 18h.01"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 18h.01"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M16 18h.01"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+          [36m<details[39m
+            [33mclass[39m=[32m"more-menu canvas-more"[39m
+          [36m>[39m
+            [36m<summary[39m
+              [33maria-label[39m=[32m"더보기"[39m
+              [33mclass[39m=[32m"canvas-icon"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-menu"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"26"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"26"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<line[39m
+                  [33mx1[39m=[32m"4"[39m
+                  [33mx2[39m=[32m"20"[39m
+                  [33my1[39m=[32m"12"[39m
+                  [33my2[39m=[32m"12"[39m
+                [36m/>[39m
+                [36m<line[39m
+                  [33mx1[39m=[32m"4"[39m
+                  [33mx2[39m=[32m"20"[39m
+                  [33my1[39m=[32m"6"[39m
+                  [33my2[39m=[32m"6"[39m
+                [36m/>[39m
+                [36m<line[39m
+                  [33mx1[39m=[32m"4"[39m
+                  [33mx2[39m=[32m"20"[39m
+                  [33my1[39m=[32m"18"[39m
+                  [33my2[39m=[32m"18"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</summary>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"more-popover"[39m
+            [36m>[39m
+              [36m<button>[39m
+                [0m새 메모[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m주제 관리[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m휴지통[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m설정[0m
+              [36m</button>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"more-divider"[39m
+              [36m/>[39m
+              [36m<button>[39m
+                [0m로그아웃[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</details>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<main[39m
+        [33mclass[39m=[32m"content capture-content"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-home home-hub capture-canvas"[39m
+        [36m>[39m
+          [36m<input[39m
+            [33maria-label[39m=[32m"보관할 파일 선택"[39m
+            [33mhidden[39m=[32m""[39m
+            [33mmultiple[39m=[32m""[39m
+            [33mtype[39m=[32m"file"[39m
+          [36m/>[39m
+          [36m<section[39m
+            [33maria-label[39m=[32m"자료 넣기"[39m
+            [33mclass[39m=[32m"canvas-drop-surface"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"빈 공간을 눌러 파일 추가"[39m
+              [33mclass[39m=[32m"canvas-drop-target"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m/>[39m
+          [36m</section>[39m
+          [36m<form[39m
+            [33mclass[39m=[32m"canvas-search-bar"[39m
+            [33mrole[39m=[32m"search"[39m
+          [36m>[39m
+            [36m<label[39m
+              [33mclass[39m=[32m"home-sr-only"[39m
+              [33mfor[39m=[32m"home-query"[39m
+            [36m>[39m
+              [0m내 저장 자료 검색[0m
+            [36m</label>[39m
+            [36m<input[39m
+              [33mautocomplete[39m=[32m"off"[39m
+              [33mid[39m=[32m"home-query"[39m
+              [33mmaxlength[39m=[32m"2000"[39m
+              [33mplaceholder[39m=[32m"기억나는 단어나 내용으로 내 자료를 찾아보세요."[39m
+              [33mtype[39m=[32m"search"[39m
+              [33mvalue[39m=[32m""[39m
+            [36m/>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"내 자료 찾기"[39m
+              [33mclass[39m=[32m"canvas-search-send"[39m
+              [33mdisabled[39m=[32m""[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"26"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"26"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m5 12 7-7 7 7"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 19V5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</form>[39m
+        [36m</div>[39m
+      [36m</main>[39m
+      [36m<div[39m
+        [33maria-atomic[39m=[32m"true"[39m
+        [33maria-live[39m=[32m"polite"[39m
+        [33mclass[39m=[32m"workspace-notification"[39m
+        [33mrole[39m=[32m"status"[39m
+      [36m>[39m
+        [36m<span>[39m
+          [0mmust not read over-limit file[0m
+        [36m</span>[39m
+        [36m<button[39m
+          [33maria-label[39m=[32m"알림 닫기"[39m
+          [33mclass[39m=[32m"canvas-icon"[39m
+          [33mtype[39m=[32m"button"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mclass[39m=[32m"lucide lucide-x"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"17"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"17"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M18 6 6 18"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m6 6 12 12"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</button>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"memory-app canvas-shell is-authenticated"[39m
+      [33mstyle[39m=[32m"--app-vh: 768px;"[39m
+    [36m>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"canvas-header"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"sidebar-anchor"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33maria-controls[39m=[32m"workspace-sidebar"[39m
+            [33maria-expanded[39m=[32m"false"[39m
+            [33maria-label[39m=[32m"자료함 사이드바 열기"[39m
+            [33mclass[39m=[32m"canvas-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-panel-left"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"25"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"25"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<rect[39m
+                [33mheight[39m=[32m"18"[39m
+                [33mrx[39m=[32m"2"[39m
+                [33mwidth[39m=[32m"18"[39m
+                [33mx[39m=[32m"3"[39m
+                [33my[39m=[32m"3"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M9 3v18"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"canvas-entry-host"[39m
+          [33mid[39m=[32m"canvas-entry-host"[39m
+        [36m>[39m
+          [36m<section[39m
+            [33maria-label[39m=[32m"텍스트와 링크 넣기"[39m
+            [33mclass[39m=[32m"canvas-entry"[39m
+          [36m>[39m
+            [36m<textarea[39m
+              [33maria-label[39m=[32m"링크 또는 메모"[39m
+              [33mmaxlength[39m=[32m"250000"[39m
+              [33mplaceholder[39m=[32m"간직할 내용이나 링크를 여기에 적어보세요."[39m
+              [33mstyle[39m=[32m"height: 44px; overflow-y: hidden;"[39m
+            [36m/>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"canvas-entry-actions"[39m
+            [36m>[39m
+              [36m<label>[39m
+                [36m<input[39m
+                  [33mchecked[39m=[32m""[39m
+                  [33mtype[39m=[32m"checkbox"[39m
+                [36m/>[39m
+                [0mChatGPT로 요약·분류 허용[0m
+              [36m</label>[39m
+              [36m<button[39m
+                [33maria-label[39m=[32m"자료 저장"[39m
+                [33mclass[39m=[32m"canvas-icon"[39m
+                [33mdisabled[39m=[32m""[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-check"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"20"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"20"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M20 6 9 17l-5-5"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</section>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"canvas-header-actions"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"ai-usage-anchor"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33maria-controls[39m=[32m"ai-usage-popover"[39m
+              [33maria-expanded[39m=[32m"false"[39m
+              [33maria-haspopup[39m=[32m"dialog"[39m
+              [33maria-label[39m=[32m"AI 사용량: 앱 요청 수 미확인 · 구독 잔여량 미제공"[39m
+              [33mclass[39m=[32m"canvas-icon ai-usage-trigger"[39m
+              [33mtitle[39m=[32m"AI 사용량 · 앱 요청 수 미확인"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"ai-usage-ring"[39m
+                [33mviewBox[39m=[32m"0 0 32 32"[39m
+              [36m>[39m
+                [36m<circle[39m
+                  [33mclass[39m=[32m"ai-usage-track"[39m
+                  [33mcx[39m=[32m"16"[39m
+                  [33mcy[39m=[32m"16"[39m
+                  [33mr[39m=[32m"12"[39m
+                [36m/>[39m
+                [36m<circle[39m
+                  [33mclass[39m=[32m"ai-usage-unknown"[39m
+                  [33mcx[39m=[32m"16"[39m
+                  [33mcy[39m=[32m"16"[39m
+                  [33mr[39m=[32m"12"[39m
+                  [33mstroke-dasharray[39m=[32m"8 5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-diamond ai-usage-core"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"11"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"11"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M2.7 10.3a2.41 2.41 0 0 0 0 3.41l7.59 7.59a2.41 2.41 0 0 0 3.41 0l7.59-7.59a2.41 2.41 0 0 0 0-3.41l-7.59-7.59a2.41 2.41 0 0 0-3.41 0Z"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"캘린더 열기"[39m
+            [33mclass[39m=[32m"canvas-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-calendar-days"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"25"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"25"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M8 2v4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M16 2v4"[39m
+              [36m/>[39m
+              [36m<rect[39m
+                [33mheight[39m=[32m"18"[39m
+                [33mrx[39m=[32m"2"[39m
+                [33mwidth[39m=[32m"18"[39m
+                [33mx[39m=[32m"3"[39m
+                [33my[39m=[32m"4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 10h18"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M8 14h.01"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 14h.01"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M16 14h.01"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M8 18h.01"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 18h.01"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M16 18h.01"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+          [36m<details[39m
+            [33mclass[39m=[32m"more-menu canvas-more"[39m
+          [36m>[39m
+            [36m<summary[39m
+              [33maria-label[39m=[32m"더보기"[39m
+              [33mclass[39m=[32m"canvas-icon"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-menu"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"26"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"26"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<line[39m
+                  [33mx1[39m=[32m"4"[39m
+                  [33mx2[39m=[32m"20"[39m
+                  [33my1[39m=[32m"12"[39m
+                  [33my2[39m=[32m"12"[39m
+                [36m/>[39m
+                [36m<line[39m
+                  [33mx1[39m=[32m"4"[39m
+                  [33mx2[39m=[32m"20"[39m
+                  [33my1[39m=[32m"6"[39m
+                  [33my2[39m=[32m"6"[39m
+                [36m/>[39m
+                [36m<line[39m
+                  [33mx1[39m=[32m"4"[39m
+                  [33mx2[39m=[32m"20"[39m
+                  [33my1[39m=[32m"18"[39m
+                  [33my2[39m=[32m"18"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</summary>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"more-popover"[39m
+            [36m>[39m
+              [36m<button>[39m
+                [0m새 메모[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m주제 관리[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m휴지통[0m
+              [36m</button>[39m
+              [36m<button>[39m
+                [0m설정[0m
+              [36m</button>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"more-divider"[39m
+              [36m/>[39m
+              [36m<button>[39m
+                [0m로그아웃[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</details>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<main[39m
+        [33mclass[39m=[32m"content capture-content"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"capture-home home-hub capture-canvas"[39m
+        [36m>[39m
+          [36m<input[39m
+            [33maria-label[39m=[32m"보관할 파일 선택"[39m
+            [33mhidden[39m=[32m""[39m
+            [33mmultiple[39m=[32m""[39m
+            [33mtype[39m=[32m"file"[39m
+          [36m/>[39m
+          [36m<section[39m
+            [33maria-label[39m=[32m"자료 넣기"[39m
+            [33mclass[39m=[32m"canvas-drop-surface"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"빈 공간을 눌러 파일 추가"[39m
+              [33mclass[39m=[32m"canvas-drop-target"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m/>[39m
+          [36m</section>[39m
+          [36m<form[39m
+            [33mclass[39m=[32m"canvas-search-bar"[39m
+            [33mrole[39m=[32m"search"[39m
+          [36m>[39m
+            [36m<label[39m
+              [33mclass[39m=[32m"home-sr-only"[39m
+              [33mfor[39m=[32m"home-query"[39m
+            [36m>[39m
+              [0m내 저장 자료 검색[0m
+            [36m</label>[39m
+            [36m<input[39m
+              [33mautocomplete[39m=[32m"off"[39m
+              [33mid[39m=[32m"home-query"[39m
+              [33mmaxlength[39m=[32m"2000"[39m
+              [33mplaceholder[39m=[32m"기억나는 단어나 내용으로 내 자료를 찾아보세요."[39m
+              [33mtype[39m=[32m"search"[39m
+              [33mvalue[39m=[32m""[39m
+            [36m/>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"내 자료 찾기"[39m
+              [33mclass[39m=[32m"canvas-search-send"[39m
+              [33mdisabled[39m=[32m""[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"26"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"26"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m5 12 7-7 7 7"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 19V5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</form>[39m
+        [36m</div>[39m
+      [36m</main>[39m
+      [36m<div[39m
+        [33maria-atomic[39m=[32m"true"[39m
+        [33maria-live[39m=[32m"polite"[39m
+        [33mclass[39m=[32m"workspace-notification"[39m
+        [33mrole[39m=[32m"status"[39m
+      [36m>[39m
+        [36m<span>[39m
+          [0mmust not read over-limit file[0m
+        [36m</span>[39m
+        [36m<button[39m
+          [33maria-label[39m=[32m"알림 닫기"[39m
+          [33mclass[39m=[32m"canvas-icon"[39m
+          [33mtype[39m=[32m"button"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mclass[39m=[32m"lucide lucide-x"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"17"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"17"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M18 6 6 18"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m6 6 12 12"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</button>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ waitForWrapper node_modules/@testing-library/dom/dist/wait-for.js:163:27
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:86:33
+ ❯ src/features/home/SaveRecovery.test.tsx:310:16
+    308|   const read=vi.spyOn(FileReader.prototype,'readAsArrayBuffer').mockIm…
+    309|   fireEvent.change(screen.getByLabelText('보관할 파일 선택'),{target:{files:[…
+    310|   await screen.findByText(/200 MiB/);
+       |                ^
+    311|   expect(read).not.toHaveBeenCalled();expect(submissions).toHaveLength…
+    312| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 11 skipped (12)
+   Start at  17:14:36
+   Duration  1.69s (transform 141ms, setup 0ms, collect 276ms, tests 1.07s, environment 194ms, prepare 31ms)

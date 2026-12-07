@@ -1,3 +1,4 @@
+import { retainSaveRequests } from './save-requests';
 const PREFIX = 'dropmyinfo:home-draft:v1:';
 export type HomeDraft = { text: string; allowed: boolean };
 export function readHomeDraft(session?: string): HomeDraft | null {
@@ -32,6 +33,7 @@ export function writeHomeDraft(session: string | undefined, draft: HomeDraft) {
 }
 /** Only our tab-scoped draft keys; never clears original/note storage. */
 export function retainHomeDraft(session?: string) {
+  retainSaveRequests(session);
   try {
     for (const key of Object.keys(sessionStorage))
       if (key.startsWith(PREFIX) && key !== (session ? PREFIX + session : ''))

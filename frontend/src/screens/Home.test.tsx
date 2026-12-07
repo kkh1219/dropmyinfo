@@ -15,6 +15,9 @@ import Login from './Login';
 import DocumentTree from '../features/workspace/DocumentTree';
 import { api } from '../api';
 import { Ctx } from '../ui';
+const { webcrypto } = await vi.importActual<{ webcrypto: Crypto }>(
+  'node:crypto',
+);
 
 vi.mock('../api', async (original) => ({
   ...(await original<typeof import('../api')>()),
@@ -34,6 +37,7 @@ const found = {
   mode: 'hybrid',
 };
 beforeEach(() => {
+  vi.stubGlobal('crypto', webcrypto);
   location.hash = '';
   sessionStorage.clear();
   vi.mocked(api).mockReset();
@@ -209,7 +213,7 @@ it('파일 하나가 실패해도 나머지를 저장하고 합쳐서 알린다'
   });
   await waitFor(() =>
     expect(notify).toHaveBeenCalledWith(
-      expect.stringMatching(/2개 원본 저장 완료.*1개 저장 실패/),
+      expect.stringMatching(/2개 원본 저장 완료.*1개 저장 결과 미확인/),
     ),
   );
   expect(
@@ -366,6 +370,7 @@ it('파일 원본 저장이 확정되기 전에는 완료 알림을 표시하지
     target: { files: [new File(['원본'], '자료.txt', { type: 'text/plain' })] },
   });
   expect(notify).not.toHaveBeenCalled();
+  await waitFor(() => expect(saved).toBeTypeOf('function'));
   saved({ id: 'stored', title: '자료.txt' });
   await waitFor(() =>
     expect(notify).toHaveBeenCalledWith(

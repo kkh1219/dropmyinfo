@@ -13,12 +13,16 @@ import Capture from '../../screens/Capture';
 import { api } from '../../api';
 import { Ctx } from '../../ui';
 import { HomeFeedbackContext } from '../mascot/home-feedback';
+const { webcrypto } = await vi.importActual<{ webcrypto: Crypto }>(
+  'node:crypto',
+);
 vi.mock('../../api', async (original) => ({
   ...(await original<typeof import('../../api')>()),
   api: vi.fn(),
 }));
 let source: { onmessage: ((event: { data: string }) => void) | null };
 beforeEach(() => {
+  vi.stubGlobal('crypto', webcrypto);
   location.hash = '#/capture';
   vi.stubGlobal(
     'EventSource',
@@ -146,9 +150,10 @@ it('저장 확정 전 알림이 없고 실패시 입력을 유지한다', async 
     ),
   );
   expect((memo as HTMLTextAreaElement).value).toBe('아직 저장되지 않은 메모');
-  expect(screen.getByRole('region', { name: '자료 넣기' }).textContent).toBe(
-    '',
-  );
+  expect(screen.getByRole('region', { name: '저장 결과 확인' })).toBeDefined();
+  expect(
+    screen.getByRole('button', { name: '저장 결과 다시 확인' }),
+  ).toBeDefined();
 });
 it('다중 업로드 일부 실패를 합쳐 알리며 나머지는 계속 저장한다', async () => {
   const notify = vi.fn();
@@ -177,7 +182,7 @@ it('다중 업로드 일부 실패를 합쳐 알리며 나머지는 계속 저�
   });
   await waitFor(() =>
     expect(notify).toHaveBeenCalledWith(
-      expect.stringMatching(/2개 원본 저장 완료.*1개 저장 실패/),
+      expect.stringMatching(/2개 원본 저장 완료.*1개 저장 결과 미확인/),
     ),
   );
   expect(
