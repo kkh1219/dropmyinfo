@@ -1,0 +1,809 @@
+{
+  "rows": [
+    {
+      "kind": "real-network-offline-online-preserves-context"
+    },
+    {
+      "kind": "same-session-reload-restores-without-auto-save"
+    },
+    {
+      "kind": "confirmed-server-save-clears-draft"
+    },
+    {
+      "state": "empty",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "normal",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "long",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "connection-error",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "reconnecting",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "initial-loading",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "state": "empty",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "normal",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "long",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "connection-error",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "reconnecting",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "initial-loading",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "state": "empty",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "normal",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "long",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "connection-error",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "reconnecting",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "initial-loading",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "state": "empty",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "normal",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "long",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "connection-error",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "reconnecting",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "initial-loading",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "state": "empty",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "normal",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "long",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "connection-error",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "reconnecting",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "initial-loading",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "state": "empty",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "normal",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "long",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "connection-error",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "reconnecting",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "initial-loading",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "state": "empty",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "normal",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "long",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "connection-error",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "reconnecting",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "initial-loading",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "state": "empty",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "normal",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "long",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "connection-error",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "reconnecting",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "initial-loading",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "state": "empty",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "normal",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "long",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "connection-error",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "reconnecting",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "initial-loading",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "state": "storage-denied",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "storage-denied",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "storage-denied",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "storage-denied",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "storage-denied",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "storage-denied",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "storage-denied",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "storage-denied",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "state": "storage-denied",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "verified-logout-clears-only-home-draft"
+    }
+  ],
+  "errors": []
+}

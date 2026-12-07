@@ -246,6 +246,7 @@ export function useHomeWorkspace() {
     entry,
     searchInput,
     scroll,
+    draftStorageUnavailable: !!memory?.storageUnavailable && !!text,
     a: { ...a, busy: a.busy || !!memory?.saving },
     question,
     aiReady,

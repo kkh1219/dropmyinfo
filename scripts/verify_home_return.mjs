@@ -105,10 +105,13 @@ try {
   );
   const savedInStorage = await page.evaluate(
     ({ term, draft }) =>
-      [localStorage, sessionStorage].some((s) =>
-        Object.keys(s).some(
-          (k) => s.getItem(k)?.includes(term) || s.getItem(k)?.includes(draft),
-        ),
+      Object.keys(localStorage).some(
+        (k) =>
+          localStorage.getItem(k)?.includes(term) ||
+          localStorage.getItem(k)?.includes(draft),
+      ) ||
+      Object.keys(sessionStorage).some((k) =>
+        sessionStorage.getItem(k)?.includes(term),
       ),
     { term, draft },
   );
@@ -119,7 +122,8 @@ try {
   rows.push({
     kind: "scroll-draft-policy-context-restored",
     scrollTop: before,
-    inMemoryOnly: true,
+    queryInMemoryOnly: true,
+    draftInSameTabSession: true,
   });
   await page.screenshot({
     path: path.join(out, "return-scroll-390.png"),

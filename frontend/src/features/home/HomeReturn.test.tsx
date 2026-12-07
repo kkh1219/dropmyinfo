@@ -17,6 +17,7 @@ vi.mock('../../api', async (original) => ({
 let currentSession = 'owner-session-a';
 let source: { onmessage: ((event: { data: string }) => void) | null };
 beforeEach(() => {
+  sessionStorage.clear();
   location.hash = '#/capture';
   currentSession = 'owner-session-a';
   vi.stubGlobal(
@@ -58,6 +59,7 @@ beforeEach(() => {
     });
 });
 afterEach(() => {
+  sessionStorage.clear();
   cleanup();
   vi.unstubAllGlobals();
 });

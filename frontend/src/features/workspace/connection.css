@@ -1,0 +1,32 @@
+.connection-notice {
+  position: fixed;
+  z-index: 90;
+  left: 50%;
+  bottom: calc(104px + env(safe-area-inset-bottom, 0px));
+  transform: translateX(-50%);
+  width: min(620px, calc(100vw - 32px));
+  box-sizing: border-box;
+  padding: 12px 16px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 0 6px 24px #0002;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.connection-notice > span {
+  flex: 1 1 260px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.connection-notice .btn {
+  min-width: 44px;
+  min-height: 44px;
+}
+.home-draft-warning {
+  margin: 12px;
+  overflow-wrap: anywhere;
+}

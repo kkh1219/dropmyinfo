@@ -10,6 +10,7 @@ import {
   type SetStateAction,
 } from 'react';
 import { HomeFeedbackContext } from '../mascot/home-feedback';
+import { readHomeDraft, writeHomeDraft } from './home-draft';
 
 type HomeMemory = {
   text: string;
@@ -25,19 +26,24 @@ type HomeMemory = {
   setSaving: Dispatch<SetStateAction<boolean>>;
   active: MutableRefObject<boolean>;
   operationId: MutableRefObject<string | null>;
+  storageUnavailable: boolean;
 };
 export const HomeWorkspaceMemoryContext = createContext<HomeMemory | null>(
   null,
 );
 
-/** Session-scoped, in-memory UI context. No drafts or queries in URLs/storage. */
+/** Session-scoped UI context; only the unsaved draft is restored in this tab. */
 export default function HomeWorkspaceMemory({
   children,
+  sessionId,
 }: {
   children: ReactNode;
+  sessionId?: string;
 }) {
-  const [text, setText] = useState('');
-  const [allowed, setAllowed] = useState(true);
+  const [initial] = useState(() => readHomeDraft(sessionId));
+  const [text, setText] = useState(initial?.text ?? '');
+  const [allowed, setAllowed] = useState(initial?.allowed ?? true);
+  const [storageUnavailable, setStorageUnavailable] = useState(false);
   const [query, setQuery] = useState('');
   const submittedQuery = useRef('');
   const scroll = useRef(0);
@@ -46,6 +52,16 @@ export default function HomeWorkspaceMemory({
   const active = useRef(true);
   const operationId = useRef<string | null>(null);
   const feedback = useContext(HomeFeedbackContext);
+  useEffect(() => {
+    setStorageUnavailable(!writeHomeDraft(sessionId, { text, allowed }));
+  }, [sessionId, text, allowed]);
+  useEffect(() => {
+    const flush = () => {
+      writeHomeDraft(sessionId, { text, allowed });
+    };
+    window.addEventListener('pagehide', flush);
+    return () => window.removeEventListener('pagehide', flush);
+  }, [sessionId, text, allowed]);
   useEffect(() => {
     active.current = true;
     return () => {
@@ -70,6 +86,7 @@ export default function HomeWorkspaceMemory({
         setSaving,
         active,
         operationId,
+        storageUnavailable,
       }}
     >
       {children}

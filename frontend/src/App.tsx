@@ -12,12 +12,14 @@ import MascotBoundary from './features/mascot/MascotBoundary';
 import { JobFeedbackBridge } from './features/mascot/job-feedback';
 import { HomeFeedbackContext } from './features/mascot/home-feedback';
 import { ShieldCheck } from 'lucide-react';
-import { api, setCSRF, Row } from './api';
-import { Ctx, Empty, Notice } from './ui';
+import { api } from './api';
+import { Ctx, Empty } from './ui';
 import Login from './screens/Login';
 import { renderScreen } from './screenRegistry';
 import WorkspaceHeader from './features/workspace/WorkspaceHeader';
 import HomeWorkspaceMemory from './features/home/HomeWorkspaceMemory';
+import { useConnection } from './features/workspace/useConnection';
+import './features/workspace/connection.css';
 import NotificationToast, {
   aiProcessingNotice,
 } from './features/workspace/NotificationToast';
@@ -27,10 +29,10 @@ const ProductionMascot = lazy(
 export default function App() {
   const feedback = useContext(HomeFeedbackContext);
   const managedFeedback = useContext(HomeFeedbackManagedContext);
-  const [state, setState] = useState<Row | null>(null),
-    [route, setRoute] = useState(location.hash.slice(1) || '/capture'),
-    [toast, setToast] = useState<{ id: number; message: string } | null>(null),
-    [tick, setTick] = useState(0);
+  const { state, offline, checking, tick, refresh, retry, signedOut } =
+    useConnection();
+  const [route, setRoute] = useState(location.hash.slice(1) || '/capture'),
+    [toast, setToast] = useState<{ id: number; message: string } | null>(null);
   const shell = useRef<HTMLDivElement>(null);
   const sequence = useRef(0);
   const notify = useCallback(
@@ -38,20 +40,11 @@ export default function App() {
     [],
   );
   const dismiss = useCallback(() => setToast(null), []);
-  const refresh = () => setTick((t) => t + 1);
   useEffect(() => {
     const f = () => setRoute(location.hash.slice(1) || '/capture');
     addEventListener('hashchange', f);
     return () => removeEventListener('hashchange', f);
   }, []);
-  useEffect(() => {
-    api('/app-state')
-      .then((s) => {
-        setState(s);
-        setCSRF(s.csrf_token || '');
-      })
-      .catch(() => setState({ offline: true }));
-  }, [tick]);
   useEffect(() => {
     const resize = () =>
       shell.current?.style.setProperty(
@@ -78,15 +71,13 @@ export default function App() {
     const s = new EventSource(
       '/api/v1/events?after=' + (state.event_cursor || 0),
     );
-    if (bridge) {
-      s.onopen = () => {
-        void bridge.synchronize();
-      };
-      s.onerror = () => {
-        bridge.disconnected();
-        refresh();
-      };
-    }
+    s.onopen = () => {
+      void bridge?.synchronize();
+    };
+    s.onerror = () => {
+      bridge?.disconnected();
+      refresh();
+    };
     let timer: number | undefined;
     let cursor = Number(state.event_cursor) || 0;
     s.onmessage = (message) => {
@@ -144,10 +135,7 @@ export default function App() {
             home={screen === 'capture'}
             onLogout={() =>
               api('/session/logout', 'POST', {})
-                .then(() => {
-                  setState(null);
-                  refresh();
-                })
+                .then(signedOut)
                 .catch((e) => notify(e.message))
             }
           />
@@ -165,20 +153,33 @@ export default function App() {
           }
         >
           {!state ? (
-            <Empty>자료함에 연결하고 있습니다.</Empty>
-          ) : state.offline ? (
-            <Notice error>
-              서버에 연결할 수 없습니다. Docker 컨테이너 상태를 확인하고
-              새로고침하세요.
-            </Notice>
+            <Empty>
+              {offline
+                ? '서버 연결을 기다리고 있습니다.'
+                : '자료함에 연결하고 있습니다.'}
+            </Empty>
           ) : !state.authenticated ? (
             <Login configured={state.owner_configured} done={refresh} />
           ) : (
-            <HomeWorkspaceMemory key={state.session_id || 'owner'}>
+            <HomeWorkspaceMemory
+              key={state.session_id || 'owner'}
+              sessionId={state.session_id}
+            >
               {renderScreen(screen, { id, query: q })}
             </HomeWorkspaceMemory>
           )}
         </main>
+        {offline && (
+          <aside className="connection-notice" role="status" aria-live="polite">
+            <span>
+              서버 연결이 끊겼어요. 작성 내용은 유지하며 다시 연결하고 있습니다.
+              서버 저장은 아직 확인되지 않았어요.
+            </span>
+            <button className="btn" onClick={retry} disabled={checking}>
+              {checking ? '연결 확인 중…' : '다시 연결'}
+            </button>
+          </aside>
+        )}
         {state?.authenticated &&
           state.features?.home_mascot === true &&
           screen === 'capture' && (

@@ -27,6 +27,7 @@ function Observe() {
   return null;
 }
 beforeEach(() => {
+  sessionStorage.clear();
   vi.spyOn(HTMLElement.prototype, 'getBoundingClientRect').mockReturnValue(
     new DOMRect(100, 20, 900, 120),
   );
@@ -65,6 +66,7 @@ beforeEach(() => {
     });
 });
 afterEach(() => {
+  sessionStorage.clear();
   cleanup();
   vi.restoreAllMocks();
   vi.unstubAllGlobals();

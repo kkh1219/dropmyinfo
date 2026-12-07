@@ -88,6 +88,12 @@ export default function Capture() {
             );
         }}
       >
+        {w.draftStorageUnavailable && (
+          <div className="notice error home-draft-warning" role="status">
+            이 탭의 임시 보관을 사용할 수 없습니다. 서버에 저장하기 전에는
+            내용을 복사해 두세요.
+          </div>
+        )}
         {w.searchError && (
           <div className="home-error" role="alert">
             <p>{w.searchError}</p>
