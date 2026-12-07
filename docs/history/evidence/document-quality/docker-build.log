@@ -1,0 +1,98 @@
+ Image dropmyinfo-backend:0.1.0 Building
+ Image dropmyinfo-backend:0.1.0 Building
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.05kB done
+#1 DONE 0.0s
+
+#2 [api internal] load build definition from Dockerfile
+#2 transferring dockerfile: 1.06kB done
+#2 DONE 0.0s
+
+#3 [worker internal] load metadata for docker.io/library/python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64
+#3 ...
+
+#4 [auth] library/python:pull token for registry-1.docker.io
+#4 DONE 0.0s
+
+#3 [worker internal] load metadata for docker.io/library/python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64
+#3 DONE 1.2s
+
+#5 [worker internal] load .dockerignore
+#5 transferring context: 430B done
+#5 DONE 0.0s
+
+#6 [worker stage-0 1/8] FROM docker.io/library/python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64
+#6 resolve docker.io/library/python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64 done
+#6 DONE 0.0s
+
+#7 [api internal] load build context
+#7 transferring context: 695.50kB 0.0s done
+#7 DONE 0.0s
+
+#8 [api stage-0 3/8] WORKDIR /app
+#8 CACHED
+
+#9 [api stage-0 2/8] RUN apt-get update && apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-kor poppler-utils libreoffice-writer libreoffice-calc libreoffice-impress fonts-noto-cjk && rm -rf /var/lib/apt/lists/*
+#9 CACHED
+
+#10 [api stage-0 4/8] COPY requirements.lock pyproject.toml ./
+#10 CACHED
+
+#11 [api stage-0 5/8] RUN --mount=type=cache,target=/root/.cache/pip PIP_NO_CACHE_DIR=0 pip install --no-deps --index-url https://download.pytorch.org/whl/cpu torch==2.15.0+cpu && PIP_NO_CACHE_DIR=0 pip install -r requirements.lock
+#11 CACHED
+
+#12 [api stage-0 6/8] COPY backend ./backend
+#12 DONE 0.0s
+
+#13 [api stage-0 7/8] COPY scripts ./scripts
+#13 DONE 0.0s
+
+#14 [worker stage-0 8/8] RUN pip install --no-deps . && useradd --uid 1000 --create-home app && mkdir -p /data/originals/tmp /data/artifacts /data/backups /data/credentials /models /tmp/work && chown -R app:app /data /models /tmp/work
+#14 0.738 Processing /app
+#14 0.740   Installing build dependencies: started
+#14 2.026   Installing build dependencies: finished with status 'done'
+#14 2.027   Getting requirements to build wheel: started
+#14 2.312   Getting requirements to build wheel: finished with status 'done'
+#14 2.313   Preparing metadata (pyproject.toml): started
+#14 2.611   Preparing metadata (pyproject.toml): finished with status 'done'
+#14 2.613 Building wheels for collected packages: dropmyinfo
+#14 2.615   Building wheel for dropmyinfo (pyproject.toml): started
+#14 2.922   Building wheel for dropmyinfo (pyproject.toml): finished with status 'done'
+#14 2.923   Created wheel for dropmyinfo: filename=dropmyinfo-0.1.0-py3-none-any.whl size=67031 sha256=100fd5e6f25b0ddbc7fa1331573d97bf287478250f5eb4431be3a9f21002c337
+#14 2.923   Stored in directory: /tmp/pip-ephem-wheel-cache-d8t76zd0/wheels/54/1b/b7/aa63e25c8f14f4f2ae7b04e6097bdecb770e455c5c1ee0a600
+#14 2.925 Successfully built dropmyinfo
+#14 2.925 Installing collected packages: dropmyinfo
+#14 2.962 Successfully installed dropmyinfo-0.1.0
+#14 2.962 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#14 3.050
+#14 3.050 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#14 3.050 [notice] To update, run: pip install --upgrade pip
+#14 DONE 3.1s
+
+#15 [api] exporting to image
+#15 exporting layers 0.0s done
+#15 exporting manifest sha256:6aaa771434fe1dc1080b0d1bf747aebaa3722b5f4fa58dffb5b2ef542992fb5c done
+#15 exporting config sha256:1c257b91d59fee640c0c622f457353dbb3e31ff19255613d7f48a25c14955dc9 done
+#15 exporting attestation manifest sha256:8292d3bca0797b701144539191f4f88e27414c16501d1c87ece7d47cd5e6638e done
+#15 exporting manifest list sha256:75cc1d443d1fa7ba585cf3c095223e719590f5b5ba9fb2396661f45510add06a done
+#15 naming to docker.io/library/dropmyinfo-backend:0.1.0 done
+#15 unpacking to docker.io/library/dropmyinfo-backend:0.1.0 0.0s done
+#15 DONE 0.1s
+
+#16 [worker] exporting to image
+#16 exporting layers 0.0s done
+#16 exporting manifest sha256:2e057ef90175b6d7a8130622e85c272f94020bfd46cd5cd41027bae54e79318c done
+#16 exporting config sha256:8cf286e2f4aeaa744d501ce19c45321fea477f2bc04b4aa49cc8835f8d023c9b done
+#16 exporting attestation manifest sha256:4f89977049616072b88fd45ac0b0ddab3b55823ae14de521f3a0ba51cb6fa121 done
+#16 exporting manifest list sha256:5889a43a9c8bd17936755dcc4607c81cd68a2ae10ca0117720d261ebce7a92c0 done
+#16 naming to docker.io/library/dropmyinfo-backend:0.1.0 done
+#16 unpacking to docker.io/library/dropmyinfo-backend:0.1.0 0.0s done
+#16 DONE 0.1s
+
+#17 [api] resolving provenance for metadata file
+#17 DONE 0.0s
+
+#18 [worker] resolving provenance for metadata file
+#18 DONE 0.0s
+ Image dropmyinfo-backend:0.1.0 Built
+ Image dropmyinfo-backend:0.1.0 Built

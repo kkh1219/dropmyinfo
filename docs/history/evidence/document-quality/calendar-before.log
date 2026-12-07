@@ -1,0 +1,124 @@
+...........FFFF.....FF                                                   [100%]
+=================================== FAILURES ===================================
+_ test_explicitly_cancelled_event_is_not_a_calendar_candidate[\ud68c\uc758 \uc77c\uc815 2027\ub144 3\uc6d4 13\uc77c\uc740 \ucde8\uc18c\ub418\uc5c8\uc2b5\ub2c8\ub2e4.] _
+
+text = '회의 일정 2027년 3월 13일은 취소되었습니다.'
+
+    @pytest.mark.parametrize('text',[
+        '회의 일정 2027년 3월 13일은 취소되었습니다.',
+        '취소된 회의 일정은 2027-03-13입니다.',
+        '발표 2027-03-13 취소.',
+        '세미나 일정 2027-03-13은 무산됐습니다.',
+    ])
+    def test_explicitly_cancelled_event_is_not_a_calendar_candidate(text):
+        from dropmyinfo.domain.dates import extract_dates
+        d={'id':'cancel-test','revision_id':'rev-1','title':'일정','search_text':text}
+>       assert extract_dates(d)==[]
+E       AssertionError: assert [{'id': 'ead3...l-test', ...}] == []
+E
+E         Left contains one more item: {'id': 'ead34bfc837d3bb675c2053fef5a9a75', 'date': '2027-03-13', 'title': '회의 일정 은 취소되었습니다', 'document_id': 'cancel-test', ...}
+E         Use -v to get more diff
+
+tests/test_calendar.py:103: AssertionError
+_ test_explicitly_cancelled_event_is_not_a_calendar_candidate[\ucde8\uc18c\ub41c \ud68c\uc758 \uc77c\uc815\uc740 2027-03-13\uc785\ub2c8\ub2e4.] _
+
+text = '취소된 회의 일정은 2027-03-13입니다.'
+
+    @pytest.mark.parametrize('text',[
+        '회의 일정 2027년 3월 13일은 취소되었습니다.',
+        '취소된 회의 일정은 2027-03-13입니다.',
+        '발표 2027-03-13 취소.',
+        '세미나 일정 2027-03-13은 무산됐습니다.',
+    ])
+    def test_explicitly_cancelled_event_is_not_a_calendar_candidate(text):
+        from dropmyinfo.domain.dates import extract_dates
+        d={'id':'cancel-test','revision_id':'rev-1','title':'일정','search_text':text}
+>       assert extract_dates(d)==[]
+E       AssertionError: assert [{'id': 'b3ed...l-test', ...}] == []
+E
+E         Left contains one more item: {'id': 'b3ed45a4eff27d9010e965bd92759ac1', 'date': '2027-03-13', 'title': '취소된 회의 일정은 입니다', 'document_id': 'cancel-test', ...}
+E         Use -v to get more diff
+
+tests/test_calendar.py:103: AssertionError
+_ test_explicitly_cancelled_event_is_not_a_calendar_candidate[\ubc1c\ud45c 2027-03-13 \ucde8\uc18c.] _
+
+text = '발표 2027-03-13 취소.'
+
+    @pytest.mark.parametrize('text',[
+        '회의 일정 2027년 3월 13일은 취소되었습니다.',
+        '취소된 회의 일정은 2027-03-13입니다.',
+        '발표 2027-03-13 취소.',
+        '세미나 일정 2027-03-13은 무산됐습니다.',
+    ])
+    def test_explicitly_cancelled_event_is_not_a_calendar_candidate(text):
+        from dropmyinfo.domain.dates import extract_dates
+        d={'id':'cancel-test','revision_id':'rev-1','title':'일정','search_text':text}
+>       assert extract_dates(d)==[]
+E       AssertionError: assert [{'id': '16ae...l-test', ...}] == []
+E
+E         Left contains one more item: {'id': '16ae1cf41636f54e9c1be92c43a12c20', 'date': '2027-03-13', 'title': '발표  취소', 'document_id': 'cancel-test', ...}
+E         Use -v to get more diff
+
+tests/test_calendar.py:103: AssertionError
+_ test_explicitly_cancelled_event_is_not_a_calendar_candidate[\uc138\ubbf8\ub098 \uc77c\uc815 2027-03-13\uc740 \ubb34\uc0b0\ub410\uc2b5\ub2c8\ub2e4.] _
+
+text = '세미나 일정 2027-03-13은 무산됐습니다.'
+
+    @pytest.mark.parametrize('text',[
+        '회의 일정 2027년 3월 13일은 취소되었습니다.',
+        '취소된 회의 일정은 2027-03-13입니다.',
+        '발표 2027-03-13 취소.',
+        '세미나 일정 2027-03-13은 무산됐습니다.',
+    ])
+    def test_explicitly_cancelled_event_is_not_a_calendar_candidate(text):
+        from dropmyinfo.domain.dates import extract_dates
+        d={'id':'cancel-test','revision_id':'rev-1','title':'일정','search_text':text}
+>       assert extract_dates(d)==[]
+E       AssertionError: assert [{'id': 'f54a...l-test', ...}] == []
+E
+E         Left contains one more item: {'id': 'f54a897488cc77397f20ea4e9875feb1', 'date': '2027-03-13', 'title': '세미나 일정 은 무산됐습니다', 'document_id': 'cancel-test', ...}
+E         Use -v to get more diff
+
+tests/test_calendar.py:103: AssertionError
+______________ test_cancelled_clause_does_not_hide_another_event _______________
+
+    def test_cancelled_clause_does_not_hide_another_event():
+        from dropmyinfo.domain.dates import extract_dates
+        d={'id':'mixed-test','revision_id':'rev-1','title':'일정','search_text':'회의 2027-03-13은 취소되었습니다, 발표 2027-03-14는 진행합니다.'}
+>       assert [x['date'] for x in extract_dates(d)]==['2027-03-14']
+E       AssertionError: assert ['2027-03-13', '2027-03-14'] == ['2027-03-14']
+E
+E         At index 0 diff: '2027-03-13' != '2027-03-14'
+E         Left contains one more item: '2027-03-14'
+E         Use -v to get more diff
+
+tests/test_calendar.py:122: AssertionError
+__ test_calendar_rebuilds_old_extractor_cache_without_modifying_saved_entries __
+
+owner = <starlette.testclient.TestClient object at 0x111005d90>
+
+    def test_calendar_rebuilds_old_extractor_cache_without_modifying_saved_entries(owner):
+        from dropmyinfo.application.calendar import CalendarService
+        d=capture(owner,'회의 일정 2027-03-13은 취소되었습니다.')
+        c=owner.app_container;service=CalendarService(c.repo)
+        old={'id':'old-cancel','date':'2027-03-13','title':'과거 후보','document_id':d['id'],'revision_id':d['revision_id'],'document_title':d['title'],'block_id':'b1','locator':{},'quote':d['search_text'],'state':'candidate'}
+        c.repo.kv_set('calendar-index:v1:'+d['id'],{'schema_version':1,'revision_id':d['revision_id'],'document_version':d['version'],'items':[old]})
+        state={'schema_version':1,'version':2,'items':{'saved-manual':{**old,'id':'saved-manual','title':'직접 저장한 일정','state':'saved'}}}
+        c.repo.kv_set('calendar-state:v1',state)
+        result=service.month('2027-03')
+>       assert [x['id'] for x in result['items']]==['saved-manual']
+E       AssertionError: assert ['old-cancel', 'saved-manual'] == ['saved-manual']
+E
+E         At index 0 diff: 'old-cancel' != 'saved-manual'
+E         Left contains one more item: 'saved-manual'
+E         Use -v to get more diff
+
+tests/test_calendar.py:134: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_calendar.py::test_explicitly_cancelled_event_is_not_a_calendar_candidate[\ud68c\uc758 \uc77c\uc815 2027\ub144 3\uc6d4 13\uc77c\uc740 \ucde8\uc18c\ub418\uc5c8\uc2b5\ub2c8\ub2e4.]
+FAILED tests/test_calendar.py::test_explicitly_cancelled_event_is_not_a_calendar_candidate[\ucde8\uc18c\ub41c \ud68c\uc758 \uc77c\uc815\uc740 2027-03-13\uc785\ub2c8\ub2e4.]
+FAILED tests/test_calendar.py::test_explicitly_cancelled_event_is_not_a_calendar_candidate[\ubc1c\ud45c 2027-03-13 \ucde8\uc18c.]
+FAILED tests/test_calendar.py::test_explicitly_cancelled_event_is_not_a_calendar_candidate[\uc138\ubbf8\ub098 \uc77c\uc815 2027-03-13\uc740 \ubb34\uc0b0\ub410\uc2b5\ub2c8\ub2e4.]
+FAILED tests/test_calendar.py::test_cancelled_clause_does_not_hide_another_event
+FAILED tests/test_calendar.py::test_calendar_rebuilds_old_extractor_cache_without_modifying_saved_entries
+6 failed, 16 passed in 2.19s

@@ -1,0 +1,112 @@
+[
+  {
+    "path": "ai-gate.json",
+    "bytes": 384,
+    "sha256": "2f4540fbca8fdccc8ffbb90e4dcf23da1f2fda3104370625671e13b73abbb2a6"
+  },
+  {
+    "path": "backend-full.log",
+    "bytes": 272,
+    "sha256": "c2d724e812e1db618b6d8338c814796e8ca6d94f0fbaf1cc270e6de3a024b856"
+  },
+  {
+    "path": "backup-status.json",
+    "bytes": 189,
+    "sha256": "1081d92e9751f28b0fd960c18b34941a91060e5e2338f9b574fc7d0f4edc5b40"
+  },
+  {
+    "path": "calendar-before.log",
+    "bytes": 7497,
+    "sha256": "fef18b81ac7eee4c1da659abd4461a012f135d8f4e32b223d701f0c6f3283033"
+  },
+  {
+    "path": "calendar-long-320.png",
+    "bytes": 35531,
+    "sha256": "70e963b5c488796a1124a053f04026d5ff41602240484291289877d1e898073a"
+  },
+  {
+    "path": "calendar-normal-844.png",
+    "bytes": 28023,
+    "sha256": "95a809095bff29659d05ef18ee9b45b60c1c9cf45699b4399d4e244e941e2385"
+  },
+  {
+    "path": "cleanup.json",
+    "bytes": 562,
+    "sha256": "519675288b168b8803a06c6b2162e38abe7847116ec038ee8b6e1dfa9c2b05f1"
+  },
+  {
+    "path": "corpus-before.log",
+    "bytes": 594,
+    "sha256": "24da39cfa9df88d1463caf2e5fbdb5e430f09dd8ef44ca7758ec141fcc5fd513"
+  },
+  {
+    "path": "corpus.json",
+    "bytes": 5421,
+    "sha256": "fd6b1751e42e813ef4bbbbf61e0852b2487764dbb008b99082a3a7dfd2b90daa"
+  },
+  {
+    "path": "corpus.log",
+    "bytes": 58,
+    "sha256": "9c219103fd1fea2c8eecebd5258b157d837ad4c9881ef731d1ab0838f220f441"
+  },
+  {
+    "path": "deployment.json",
+    "bytes": 1742,
+    "sha256": "c1508d43f863b90ec31264b04094c38337be4cc907f01af32964a66a1e436ecb"
+  },
+  {
+    "path": "docker-build.log",
+    "bytes": 5189,
+    "sha256": "2f7b7866f8b471ea78e6b72b76432eb5de667a3f2bec4180448511f122cffae9"
+  },
+  {
+    "path": "docker-tests.log",
+    "bytes": 99,
+    "sha256": "b7740c283ad0a559b0699b8d7c159fd1835f8fdeeb99f400e10f274a5f440bc7"
+  },
+  {
+    "path": "documentation-check.json",
+    "bytes": 4999,
+    "sha256": "5d0666208d6726af2a54d01afbe16f504dfd947f92b509074a00cee3724f7b2a"
+  },
+  {
+    "path": "parser-before.log",
+    "bytes": 2829,
+    "sha256": "dd06615b52be05c2014e294fdf5bfc691df7a49fc46b63a27c3206967fa42f5f"
+  },
+  {
+    "path": "reader-long-844.png",
+    "bytes": 84799,
+    "sha256": "d84985b23a54e1e528ad23611dacd03c526349121ae1ab55cb049e0f4e83c8de"
+  },
+  {
+    "path": "reader-normal-320.png",
+    "bytes": 28977,
+    "sha256": "b9e2ad1fb24d53b9aa350a7fc203512d847e2a0124bba19e2778d05ed0e0ad9e"
+  },
+  {
+    "path": "rwd.json",
+    "bytes": 20964,
+    "sha256": "6360bf4e228adf0c6e63bd544a1fddf809e5d37210c977ecde101cd9efa19759"
+  },
+  {
+    "path": "rwd.log",
+    "bytes": 47,
+    "sha256": "1d116d04c0e401a7e1ea50c9f1adc504cbf7dd7ae2c3b7d26aefe9778530b0c0"
+  },
+  {
+    "path": "server-before.json",
+    "bytes": 435,
+    "sha256": "d59272364cac014004171eeccdf319dd5fa6162373afdf00fd8b607da29f7494"
+  },
+  {
+    "path": "server.json",
+    "bytes": 540,
+    "sha256": "284eca18186e2c7ea5dd09ae2ccfb9b26bd735b66b7178edc674525726147aaf"
+  },
+  {
+    "path": "target.log",
+    "bytes": 99,
+    "sha256": "ec624901831e2a7dcd832a8c4fcc6ef55e6a9814f9341c569e90f9dcea519ac9"
+  }
+]

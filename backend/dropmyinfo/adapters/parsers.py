@@ -124,18 +124,22 @@ class DocumentParser:
                                 for ci,cell in enumerate(row.cells,1):add(cell.text,{'kind':'slide','slide':i,'cell_range':f'R{ri}C{ci}'},'cell')
             elif file_type=='XLSX':
                 import openpyxl
-                formulas=openpyxl.load_workbook(path,data_only=False,read_only=True,keep_links=False)
-                values=openpyxl.load_workbook(path,data_only=True,read_only=True,keep_links=False)
-                for sheet in formulas:
-                    cached=values[sheet.title]
-                    for row,cached_row in zip(sheet.iter_rows(),cached.iter_rows()):
-                        for cell,cached_cell in zip(row,cached_row):
-                            if cell.value is None:continue
-                            formula=str(cell.value) if cell.data_type=='f' else None
-                            value=cached_cell.value if formula else cell.value
-                            add(str(value) if value is not None else '[수식 캐시 없음] '+formula,{'kind':'cell','sheet':sheet.title,'cell_range':cell.coordinate},'cell',value=str(value) if value is not None else None,formula=formula)
-                        if len(blocks)>100000:partial=True;break
-                formulas.close();values.close()
+                # Blob paths are SHA-256 names without an .xlsx extension.
+                # File objects preserve ZIP validation without filename rejection.
+                with path.open('rb') as formula_stream,path.open('rb') as value_stream:
+                    formulas=openpyxl.load_workbook(formula_stream,data_only=False,read_only=True,keep_links=False)
+                    values=openpyxl.load_workbook(value_stream,data_only=True,read_only=True,keep_links=False)
+                    try:
+                        for sheet in formulas:
+                            cached=values[sheet.title]
+                            for row,cached_row in zip(sheet.iter_rows(),cached.iter_rows()):
+                                for cell,cached_cell in zip(row,cached_row):
+                                    if cell.value is None:continue
+                                    formula=str(cell.value) if cell.data_type=='f' else None
+                                    value=cached_cell.value if formula else cell.value
+                                    add(str(value) if value is not None else '[수식 캐시 없음] '+formula,{'kind':'cell','sheet':sheet.title,'cell_range':cell.coordinate},'cell',value=str(value) if value is not None else None,formula=formula)
+                                if len(blocks)>100000:partial=True;break
+                    finally:formulas.close();values.close()
             elif file_type=='HWPX':
                 with zipfile.ZipFile(path) as z:
                     for name in sorted(x for x in z.namelist() if re.fullmatch(r'Contents/section\d+\.xml',x)):

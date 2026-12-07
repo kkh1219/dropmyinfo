@@ -1,0 +1,188 @@
+{
+  "rows": [
+    {
+      "kind": "real-upload-extract-original",
+      "file": "無関係な題名.txt",
+      "id": "0d14748f-510f-4570-8273-cf5018c42e7a",
+      "revision_id": "1d0c3b49-b2ce-49b1-a87a-ec66bf1f5d31",
+      "sha256": "3f4c24c8d2a248fe915c0256060852d7f1f4e0c32990b69959d79c273229a7b2",
+      "blocks": 1,
+      "ai_allowed": false
+    },
+    {
+      "kind": "real-upload-extract-original",
+      "file": "식단.docx",
+      "id": "e1002fa3-7fe9-4d7e-9e28-18d0dbd4adef",
+      "revision_id": "a99ad6db-1bc4-47cc-bfd7-f20a2a5e2abf",
+      "sha256": "38b75d8519553fb8d09a451cf3d74351c4ce8945b3c43c1f1bffd8632e4d9a82",
+      "blocks": 60,
+      "ai_allowed": false
+    },
+    {
+      "kind": "real-upload-extract-original",
+      "file": "요리레시피.pptx",
+      "id": "b2c2f8d5-c96c-4d8d-84b4-a36fac94f1ce",
+      "revision_id": "13449cb4-a444-4759-880c-8c6bdca93b16",
+      "sha256": "71823db262f9f90b40006fc0f0671a3f7cea19a33a5d2a5f36013362c34a4270",
+      "blocks": 60,
+      "ai_allowed": false
+    },
+    {
+      "kind": "real-upload-extract-original",
+      "file": "표.xlsx",
+      "id": "0b095af2-214d-4ba8-b2ee-d85b0fb8a685",
+      "revision_id": "18b5af19-63ad-44f3-be70-bc22952b8612",
+      "sha256": "9297e247cf757d5ebb02278f7e535d2aae98c6f21bc13567816bddb386e68847",
+      "blocks": 5,
+      "ai_allowed": false
+    },
+    {
+      "kind": "real-upload-extract-original",
+      "file": "페이지.pdf",
+      "id": "f22939df-40c1-4991-a5a5-f9452a7e2fef",
+      "revision_id": "dda08cd8-7e53-461a-8836-f86b2cc6a8bb",
+      "sha256": "4d3dc70494d960c0a8f0e8a5e7c121c6cfc427dbac94563864e648adc7a4bb8d",
+      "blocks": 60,
+      "ai_allowed": false
+    },
+    {
+      "kind": "real-upload-extract-original",
+      "file": "한글.hwpx",
+      "id": "a1b3e305-eee9-436a-890a-16888035c143",
+      "revision_id": "17e991f3-5df5-4a46-9fe7-bbe1b3fea9e8",
+      "sha256": "de4656946052dbf80d759c17f9dfaafd66d5495a31d6b67e63cfcfb12d42823f",
+      "blocks": 1,
+      "ai_allowed": false
+    },
+    {
+      "kind": "body-search-late-source",
+      "file": "식단.docx",
+      "term": "FINAL_DOCX_060",
+      "locator": {
+        "kind": "paragraph",
+        "paragraph_id": "p60"
+      }
+    },
+    {
+      "kind": "body-search-late-source",
+      "file": "요리레시피.pptx",
+      "term": "FINAL_TLS_060",
+      "locator": {
+        "kind": "slide",
+        "slide": 60
+      }
+    },
+    {
+      "kind": "body-search-late-source",
+      "file": "페이지.pdf",
+      "term": "FINAL_PDF_060",
+      "locator": {
+        "kind": "page",
+        "page": 60
+      }
+    },
+    {
+      "kind": "body-search-late-source",
+      "file": "표.xlsx",
+      "term": "XLSX_SAVED_VALUE",
+      "locator": {
+        "kind": "cell",
+        "sheet": "측정 결과",
+        "cell_range": "A2"
+      }
+    },
+    {
+      "kind": "body-search-late-source",
+      "file": "한글.hwpx",
+      "term": "HWPX_ORIGINAL",
+      "locator": {
+        "kind": "paragraph",
+        "paragraph_id": "Contents/section0.xml:p1"
+      }
+    },
+    {
+      "kind": "body-search-late-source",
+      "file": "無関係な題名.txt",
+      "term": "청록수달텍스트",
+      "locator": {
+        "kind": "paragraph",
+        "paragraph_id": "p1"
+      }
+    },
+    {
+      "kind": "all-60-source-units",
+      "file": "요리레시피.pptx",
+      "units": 60
+    },
+    {
+      "kind": "all-60-source-units",
+      "file": "페이지.pdf",
+      "units": 60
+    },
+    {
+      "kind": "summary-input-coverage-without-generation",
+      "source_units": 60,
+      "parts": 3,
+      "first_middle_last_present": true,
+      "actual_model_quality": "NOT_RUN"
+    },
+    {
+      "kind": "formula-preserved-not-executed"
+    },
+    {
+      "kind": "saved-values-calculation-without-formula-execution",
+      "result": "480000",
+      "numeric_count": 1
+    },
+    {
+      "kind": "all-originals-revisions-and-note-preserved"
+    },
+    {
+      "kind": "ai-excluded-source-rejected-before-inference",
+      "error_code": "NO_EVIDENCE"
+    },
+    {
+      "kind": "calendar-positive-and-negative",
+      "dates": [
+        "2027-03-12"
+      ],
+      "cancelled_date_absent": true,
+      "source_refs_valid": true
+    }
+  ],
+  "documents": {
+    "無関係な題名.txt": {
+      "id": "0d14748f-510f-4570-8273-cf5018c42e7a",
+      "revision_id": "1d0c3b49-b2ce-49b1-a87a-ec66bf1f5d31",
+      "title": "無関係な題名"
+    },
+    "식단.docx": {
+      "id": "e1002fa3-7fe9-4d7e-9e28-18d0dbd4adef",
+      "revision_id": "a99ad6db-1bc4-47cc-bfd7-f20a2a5e2abf",
+      "title": "식단"
+    },
+    "요리레시피.pptx": {
+      "id": "b2c2f8d5-c96c-4d8d-84b4-a36fac94f1ce",
+      "revision_id": "13449cb4-a444-4759-880c-8c6bdca93b16",
+      "title": "요리레시피"
+    },
+    "표.xlsx": {
+      "id": "0b095af2-214d-4ba8-b2ee-d85b0fb8a685",
+      "revision_id": "18b5af19-63ad-44f3-be70-bc22952b8612",
+      "title": "표"
+    },
+    "페이지.pdf": {
+      "id": "f22939df-40c1-4991-a5a5-f9452a7e2fef",
+      "revision_id": "dda08cd8-7e53-461a-8836-f86b2cc6a8bb",
+      "title": "페이지"
+    },
+    "한글.hwpx": {
+      "id": "a1b3e305-eee9-436a-890a-16888035c143",
+      "revision_id": "17e991f3-5df5-4a46-9fe7-bbe1b3fea9e8",
+      "title": "한글"
+    }
+  },
+  "calendar_doc_id": "2782a206-01f7-4687-8c67-98760ee00e46",
+  "actual_model_quality": "NOT_RUN_PROVIDER_LIMIT_UNCONFIRMED",
+  "real_ai_requests": 0
+}

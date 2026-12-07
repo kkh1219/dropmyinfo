@@ -1,0 +1,48 @@
+{
+  "deployed": true,
+  "backend_only": true,
+  "api_worker_source_hashes": {
+    "adapters/parsers.py": "d1bcf0185096de8dd068b4161ac87fb840df81eff1c8c08f1f27ed44cb94695c",
+    "application/calendar.py": "0478f1416399ca19a12c7333d539e0936778f326162acc79be3589f8418f8ea2",
+    "domain/dates.py": "c96ad4c519914da49de07ec23bd2040763160f0cf12f8611dacdfdaf4e7db2a7"
+  },
+  "db_web_containers_unchanged": true,
+  "fingerprint": {
+    "documents": 3,
+    "original_files": 3,
+    "original_hash": "23a0827cdc2c604b85df517ace7bb87ac92ef74ba344185c719329e28de3248e",
+    "annotation_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "ai_policy_before": {
+    "state": "READY",
+    "cost_policy": "VERIFIED_PLAN_ONLY",
+    "cost_verified_until": "2026-12-08T02:29:44.776876+00:00",
+    "daily_requests_used": 1
+  },
+  "ai_policy_after": {
+    "state": "READY",
+    "cost_policy": "VERIFIED_PLAN_ONLY",
+    "cost_verified_until": "2026-12-08T02:29:44.776876+00:00",
+    "daily_requests_used": 1
+  },
+  "actual_ai_requests_added": 0,
+  "https_root_verified": true,
+  "unauthenticated_documents_status": 401,
+  "main_script_unchanged": "/assets/index-Cxv18CrP.js",
+  "backup": {
+    "id": "588103ff-70d2-4f70-8c4e-98fa0511f75d",
+    "state": "READY",
+    "size": 39193,
+    "document_count": 3,
+    "annotation_count": 0,
+    "verified_at": "2026-12-07T11:25:58.665544+00:00"
+  },
+  "rollback_image": {
+    "image": "sha256:40a00b1b5bb2df9a72656d0690b755369c3fde4d0fd28669b1b81947c5812f99",
+    "tag": "dropmyinfo-backend:before-document-quality-20261207"
+  },
+  "calendar_extractor_version": 2,
+  "sql_schema_changed": false,
+  "manual_calendar_state_modified": false,
+  "operating_failed_documents_auto_retried": false
+}

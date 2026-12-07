@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/scripts/verify_document_quality.py", line 110, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "/Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/scripts/verify_document_quality.py", line 74, in main
+    assert d['extraction_state']=='READY',(name,d['extraction_state'],d.get('warning'))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('표.xlsx', 'FAILED', '내용 추출 중 오류가 발생했습니다. 원문은 보관했습니다.')

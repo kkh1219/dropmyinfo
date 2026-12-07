@@ -1,7 +1,7 @@
 from datetime import datetime, timezone
 import re
 from dropmyinfo.domain.rules import AppError
-from dropmyinfo.domain.dates import extract_dates
+from dropmyinfo.domain.dates import extract_dates, EXTRACTOR_VERSION
 from dropmyinfo.ports.contracts import Repository
 
 KEY = 'calendar-state:v1'
@@ -21,12 +21,12 @@ class CalendarService:
     def _index(self, meta):
         key = 'calendar-index:v1:' + meta['id']
         value = self.repo.kv_get(key, {})
-        if value.get('revision_id') == meta['revision_id'] and value.get('document_version') == meta['version']:
+        if value.get('extractor_version') == EXTRACTOR_VERSION and value.get('revision_id') == meta['revision_id'] and value.get('document_version') == meta['version']:
             return value
         document = self.repo.get('documents', meta['id'])
         if not document or document['deleted_at']:
             return {'items': []}
-        value = {'schema_version': 1, 'revision_id': document['revision_id'], 'document_version': document['version'], 'items': extract_dates(document)}
+        value = {'schema_version': 1, 'extractor_version': EXTRACTOR_VERSION, 'revision_id': document['revision_id'], 'document_version': document['version'], 'items': extract_dates(document)}
         self.repo.kv_set(key, value)
         return value
 
@@ -48,7 +48,7 @@ class CalendarService:
                 pending += 1
                 continue
             cached = self.repo.kv_get('calendar-index:v1:' + meta['id'], {})
-            changed = cached.get('revision_id') != meta['revision_id'] or cached.get('document_version') != meta['version']
+            changed = cached.get('extractor_version') != EXTRACTOR_VERSION or cached.get('revision_id') != meta['revision_id'] or cached.get('document_version') != meta['version']
             if changed and new_indexes >= 200:
                 pending += 1
                 continue

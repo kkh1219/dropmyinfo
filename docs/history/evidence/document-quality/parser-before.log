@@ -1,0 +1,50 @@
+.............FF                                                          [100%]
+=================================== FAILURES ===================================
+__ test_xlsx_reads_extensionless_original_blob_and_retains_cell_values[False] __
+
+tmp_path = PosixPath('/private/var/folders/4q/1x1xbt5512bdttrktctv_vyc0000gn/T/pytest-of-kimkyunghan/pytest-44/test_xlsx_reads_extensionless_0')
+isolated = False
+
+    @pytest.mark.parametrize('isolated',[False,True])
+    def test_xlsx_reads_extensionless_original_blob_and_retains_cell_values(tmp_path,isolated):
+        import openpyxl
+        from dropmyinfo.adapters.artifacts import IsolatedParser
+        w=openpyxl.Workbook();w.active['A1']='원문 값';w.active['B2']=480000;w.active['C3']='=SUM(B2:B2)'
+        source=tmp_path/'source.xlsx';w.save(source)
+        blob=tmp_path/('a'*64);blob.write_bytes(source.read_bytes())
+        parser=IsolatedParser() if isolated else DocumentParser()
+        result=parser.extract(blob,'XLSX')
+>       assert result['state']=='READY',result
+E       AssertionError: {'state': 'FAILED', 'blocks': [], 'warning': '내용 추출 중 오류가 발생했습니다. 원문은 보관했습니다.', 'error_code': 'InvalidFileException'}
+E       assert 'FAILED' == 'READY'
+E
+E         - READY
+E         + FAILED
+
+tests/test_parsers.py:63: AssertionError
+__ test_xlsx_reads_extensionless_original_blob_and_retains_cell_values[True] ___
+
+tmp_path = PosixPath('/private/var/folders/4q/1x1xbt5512bdttrktctv_vyc0000gn/T/pytest-of-kimkyunghan/pytest-44/test_xlsx_reads_extensionless_1')
+isolated = True
+
+    @pytest.mark.parametrize('isolated',[False,True])
+    def test_xlsx_reads_extensionless_original_blob_and_retains_cell_values(tmp_path,isolated):
+        import openpyxl
+        from dropmyinfo.adapters.artifacts import IsolatedParser
+        w=openpyxl.Workbook();w.active['A1']='원문 값';w.active['B2']=480000;w.active['C3']='=SUM(B2:B2)'
+        source=tmp_path/'source.xlsx';w.save(source)
+        blob=tmp_path/('a'*64);blob.write_bytes(source.read_bytes())
+        parser=IsolatedParser() if isolated else DocumentParser()
+        result=parser.extract(blob,'XLSX')
+>       assert result['state']=='READY',result
+E       AssertionError: {'state': 'FAILED', 'blocks': [], 'warning': '내용 추출 중 오류가 발생했습니다. 원문은 보관했습니다.', 'error_code': 'InvalidFileException'}
+E       assert 'FAILED' == 'READY'
+E
+E         - READY
+E         + FAILED
+
+tests/test_parsers.py:63: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_parsers.py::test_xlsx_reads_extensionless_original_blob_and_retains_cell_values[False]
+FAILED tests/test_parsers.py::test_xlsx_reads_extensionless_original_blob_and_retains_cell_values[True]
+2 failed, 13 passed in 0.36s

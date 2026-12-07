@@ -1,0 +1,10 @@
+{
+  "actual_inference_run": false,
+  "provider_app_limit_confirmed": false,
+  "reason": "Owner could not confirm the provider app plan limit now; actual inference remains deferred.",
+  "cost_policy_changed": false,
+  "oauth_credentials_copied": false,
+  "api_key_or_paid_fallback": false,
+  "operating_documents_used_as_test_input": false,
+  "seasonal_customization_started": false
+}

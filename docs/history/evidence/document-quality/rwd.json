@@ -1,0 +1,1317 @@
+{
+  "rows": [
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "normal",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "empty",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "long",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "loading",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "error",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "normal",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "empty",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "long",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "loading",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "error",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "normal",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "empty",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "long",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "loading",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "error",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "normal",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "empty",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "long",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "loading",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "error",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "normal",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "empty",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "long",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "loading",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "error",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "normal",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "empty",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "long",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "loading",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "error",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "normal",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "empty",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "long",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "loading",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "error",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "normal",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "empty",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "long",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "loading",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "error",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "normal",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "empty",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "long",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "loading",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "error",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "normal",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "empty",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "long",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "loading",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "error",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "normal",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "empty",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "long",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "loading",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "error",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "normal",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "empty",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "long",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "loading",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "error",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "normal",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "empty",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "long",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "loading",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "error",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "normal",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "empty",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "long",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "loading",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "error",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "normal",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "empty",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "long",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "loading",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "error",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "normal",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "empty",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "long",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "loading",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "error",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "normal",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "empty",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "long",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "loading",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "reader",
+      "state": "error",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": []
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "normal",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "empty",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "long",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "loading",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "screen": "calendar",
+      "state": "error",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16
+      ]
+    },
+    {
+      "kind": "real-reader-corpus",
+      "file": "無関係な題名.txt",
+      "source_download_available": true
+    },
+    {
+      "kind": "real-reader-corpus",
+      "file": "식단.docx",
+      "source_download_available": true
+    },
+    {
+      "kind": "real-reader-corpus",
+      "file": "요리레시피.pptx",
+      "source_download_available": true
+    },
+    {
+      "kind": "real-reader-corpus",
+      "file": "표.xlsx",
+      "source_download_available": true
+    },
+    {
+      "kind": "real-reader-corpus",
+      "file": "페이지.pdf",
+      "source_download_available": true
+    },
+    {
+      "kind": "real-reader-corpus",
+      "file": "한글.hwpx",
+      "source_download_available": true
+    },
+    {
+      "kind": "keyboard-focus-accessible"
+    }
+  ],
+  "errors": [],
+  "actual_ai_requests": 0
+}

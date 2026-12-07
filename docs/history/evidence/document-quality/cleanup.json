@@ -1,0 +1,17 @@
+{
+  "runs": [
+    {
+      "isolated_database": "flow_review_f1a221bb2fba43e5ab3fdd1097ffb9fa",
+      "server_exit_code": 0,
+      "cleanup_in_normal_finally": true
+    },
+    {
+      "isolated_database": "flow_review_9685489d6d6b4d669960bf28f02341e2",
+      "server_exit_code": 0,
+      "cleanup_in_normal_finally": true
+    }
+  ],
+  "evidence": "Observed exit code 0 after verify_capture_flow_server.py finally executes DROP DATABASE. No separate database existence query was run.",
+  "separate_database_query_run": false,
+  "production_data_accessed": false
+}

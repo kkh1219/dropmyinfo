@@ -1,0 +1,190 @@
+{
+  "checked_local_links": 46,
+  "missing": [],
+  "links": [
+    {
+      "from": "README.md",
+      "target": "docs/implementation-status.md"
+    },
+    {
+      "from": "README.md",
+      "target": "docs/reviews/2026-12-07/ai-cost-boundary.md"
+    },
+    {
+      "from": "README.md",
+      "target": "docs/history/README.md"
+    },
+    {
+      "from": "README.md",
+      "target": "docs/responsive-design.md"
+    },
+    {
+      "from": "README.md",
+      "target": "docs/network-and-demo-guide.md"
+    },
+    {
+      "from": "README.md",
+      "target": "docs/reviews/2026-12-07/ai-cost-boundary.md"
+    },
+    {
+      "from": "README.md",
+      "target": "docs/implementation-status.md"
+    },
+    {
+      "from": "README.md",
+      "target": "docs/reviews/2026-12-07/connection-recovery.md"
+    },
+    {
+      "from": "README.md",
+      "target": "docs/reviews/2026-12-07/ai-cost-boundary.md"
+    },
+    {
+      "from": "README.md",
+      "target": "docs/reviews/2026-12-07/save-recovery.md"
+    },
+    {
+      "from": "README.md",
+      "target": "docs/reviews/2026-12-07/library-return.md"
+    },
+    {
+      "from": "README.md",
+      "target": "docs/reviews/2026-12-07/document-quality.md"
+    },
+    {
+      "from": "README.md",
+      "target": "docs/feature-development-guide.md"
+    },
+    {
+      "from": "README.md",
+      "target": "docs/reviews/2026-12-03/design-craft.md"
+    },
+    {
+      "from": "README.md",
+      "target": "docs/reviews/2026-12-05/sketch-workspace.md"
+    },
+    {
+      "from": "README.md",
+      "target": "docs/reviews/2026-12-05/quiet-canvas.md"
+    },
+    {
+      "from": "README.md",
+      "target": "docs/features/navigation-cleanup.md"
+    },
+    {
+      "from": "README.md",
+      "target": "docs/reviews/2026-12-05/ai-options.md"
+    },
+    {
+      "from": "README.md",
+      "target": "docs/reviews/2026-12-05/long-summary.md"
+    },
+    {
+      "from": "README.md",
+      "target": "docs/implementation-status.md"
+    },
+    {
+      "from": "README.md",
+      "target": "assets/mascot/README.md"
+    },
+    {
+      "from": "README.md",
+      "target": "docs/reviews/2026-12-07/gecko-production-home.md"
+    },
+    {
+      "from": "README.md",
+      "target": "docs/reviews/2026-12-07/mascot-integration.md"
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "dropmyinfo-implementation-design-v2.1.docx"
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "history/evidence/library-return/deployment.json"
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "reviews/2026-12-07/gecko-production-home.md"
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "reviews/2026-12-07/mascot-integration.md"
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "reviews/2026-12-07/gecko-motion-polish.md"
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "reviews/2026-12-07/connection-recovery.md"
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "reviews/2026-12-07/ai-cost-boundary.md"
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "reviews/2026-12-07/save-recovery.md"
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "reviews/2026-12-07/library-return.md"
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "reviews/2026-12-07/project-documentation.md"
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "history/evidence/library-return/inventory.json"
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "history/evidence/project-documentation/inventory.json"
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "../README.md"
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "feature-development-guide.md"
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "reviews/2026-12-07/document-quality.md"
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "features/mascot-seasonal-theme-candidate.md"
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "history/README.md"
+    },
+    {
+      "from": "docs/implementation-status.md",
+      "target": "history/WORKFLOW.md"
+    },
+    {
+      "from": "docs/ai-validation-checklist.md",
+      "target": "reviews/2026-12-07/ai-cost-boundary.md"
+    },
+    {
+      "from": "docs/ai-validation-checklist.md",
+      "target": "reviews/2026-12-07/document-quality.md"
+    },
+    {
+      "from": "docs/ai-validation-checklist.md",
+      "target": "reviews/2026-12-05/original-ideas-and-long-documents.md"
+    },
+    {
+      "from": "docs/reviews/2026-12-07/document-quality.md",
+      "target": "../../features/document-quality.md"
+    },
+    {
+      "from": "docs/reviews/2026-12-07/document-quality.md",
+      "target": "../../history/evidence/document-quality/inventory.json"
+    }
+  ]
+}
