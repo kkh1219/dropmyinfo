@@ -64,7 +64,7 @@ class DocumentWorker:
                     self._assert_document(tx,d,job,token);tx.replace_chunks(d['id'],pieces)
                     d=tx.update('documents',d['id'],{'search_state':'HYBRID_READY' if self.embedding.ready else 'LEXICAL_READY'})
                     tx.update('jobs',job['id'],{'state':'READY','lease_token':None,'lease_until':None});self.library.enqueue(tx,'MAP',d)
-                    if d['ai_allowed']:self.library.enqueue(tx,'SUMMARY',d)
+                    if d['ai_allowed'] and not job['payload'].get('skip_auto_ai'):self.library.enqueue(tx,'SUMMARY',d)
                     tx.emit('document.indexed',d['id'],state=d['search_state'])
             elif job['stage']=='MAP':
                 with self.repo.transaction() as tx:

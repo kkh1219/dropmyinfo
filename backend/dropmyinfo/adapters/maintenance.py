@@ -229,14 +229,19 @@ class MaintenanceRunner:
 
     def _url(self,job):
         d=self.library.document(job['document_id'])
+        if d['revision_id']!=job['revision_id']:raise AppError('STALE_JOB',status=409)
         try:
             page=self.collector.fetch(d['url']);content=page['text']
             from dropmyinfo.application.library import text_blocks
-            result={'state':'READY' if content else 'PARTIAL','blocks':text_blocks(content),'warning':'공개 웹페이지를 저장한 시점의 본문입니다. 로그인 자료·유튜브 자막은 포함되지 않을 수 있습니다.','error_code':''}
+            result={'state':'READY' if content else 'PARTIAL','blocks':text_blocks(content),'warning':'댓글·메뉴를 제외해 수집한 공개 웹 본문입니다. 사이트 구조에 따라 일부 내용이 빠질 수 있으며 로그인 자료·유튜브 자막은 포함되지 않을 수 있습니다.','error_code':''}
             with self.repo.transaction() as tx:
                 current=tx.get('documents',d['id'],lock=True)
                 if not current or current['deleted_at'] or current['revision_id']!=d['revision_id']:raise AppError('STALE_JOB',status=409)
+                if page.get('snapshot'):self.artifacts.write_snapshot(d['revision_id'],page['snapshot'])
                 changes={'blocks':result['blocks'],'search_text':content,'extraction_state':result['state'],'search_state':'LEXICAL_READY','summary':content[:240],'summary_kind':'excerpt','warning':result['warning']}
+                from urllib.parse import urlsplit
+                if current['title']==urlsplit(current['url']).hostname and page.get('title'):changes['title']=page['title'][:200]
+                tx.kv_set('url-extractor:v1:'+d['revision_id'],{'schema_version':1,'extractor_version':page.get('extractor_version',2),'method':page.get('extraction_method','article')})
                 if not current['manual_topics']:changes['topic_ids']=self.library._topics(tx,classify_topics(d['title']+' '+content[:5000]))
                 current=tx.update('documents',d['id'],changes);self.library.enqueue(tx,'INDEX',current);tx.emit('document.processed',d['id'],stage='url')
         except (AppError,OSError,ValueError) as e:
@@ -298,7 +303,7 @@ class MaintenanceRunner:
                 current=tx.get('documents',d['id'],lock=True)
                 if not current or not current['deleted_at']:raise AppError('NOT_IN_TRASH',status=409)
                 for row in tx.list('settings_and_operations'):
-                    if row['id'].startswith((REPORT,CHECKPOINT)) and isinstance(row['value'],dict) and row['value'].get('document_id')==d['id']:tx.remove('settings_and_operations',row['id'])
+                    if row['id'].startswith((REPORT,CHECKPOINT,'url-extraction-history:v1:','url-extractor:v1:')) and isinstance(row['value'],dict) and (row['value'].get('document_id')==d['id'] or row['id'].rsplit(':',1)[-1] in {r['id'] for r in revisions}):tx.remove('settings_and_operations',row['id'])
                 tx.remove('documents',d['id']);tx.kv_set('tombstone:'+d['id'],{'deleted_at':now().isoformat()})
                 tx.insert('jobs',{'id':child,'stage':'ARTIFACT_PURGE','document_id':d['id'],'effect_key':'artifact-purge:'+job['id'],'payload':{'revisions':[r['id'] for r in revisions],'parent':job['id']}})
                 tx.update('jobs',job['id'],{'state':'WAITING_ARTIFACT','payload':{'shas':shas},'lease_token':None,'lease_until':None});tx.emit('document.purging',d['id'])

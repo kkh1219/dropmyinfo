@@ -17,6 +17,9 @@ class ArtifactStore:
     def write_extraction(self,revision,result):
         target=self.folder(revision);target.mkdir(parents=True,exist_ok=True)
         temp=target/'extraction.tmp';temp.write_text(json.dumps(result,ensure_ascii=False));os.replace(temp,target/'extraction.json')
+    def write_snapshot(self,revision,content):
+        target=self.folder(revision);target.mkdir(parents=True,exist_ok=True)
+        temp=target/'snapshot.tmp';temp.write_bytes(content);os.replace(temp,target/'snapshot.html')
     def delete_revision(self,revision):shutil.rmtree(self.folder(revision),ignore_errors=False) if self.folder(revision).exists() else None
     def preview(self,revision):return self.folder(revision)/'preview.pdf'
     def preview_info(self,source,revision,file_type):

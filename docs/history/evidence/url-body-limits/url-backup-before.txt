@@ -1,0 +1,10 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_____ test_url_extraction_history_and_policy_metadata_are_in_full_backups ______
+tests/test_url_body.py:121: in test_url_extraction_history_and_policy_metadata_are_in_full_backups
+    assert kv['url-extraction-history:v1:'+d['revision_id']]['summary']=='이전 요약'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   KeyError: 'url-extraction-history:v1:22660c34-c05b-49d7-ab20-f930449775e2'
+=========================== short test summary info ============================
+FAILED tests/test_url_body.py::test_url_extraction_history_and_policy_metadata_are_in_full_backups
+1 failed in 0.81s

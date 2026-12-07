@@ -25,7 +25,7 @@ def test_efficiency_defaults_and_persisted_options_do_not_approve_cost(owner):
     view=owner.get('/api/v1/ai/options')
     assert view.status_code==200
     data=view.json()
-    assert data['schema_version']==1 and data['reasoning_effort']=='low' and data['max_output_tokens']==2048 and data['daily_request_limit']==50 and data['fallback_policy']=='disabled'
+    assert data['schema_version']==2 and data['reasoning_effort']=='low' and data['max_output_tokens']==2048 and data['daily_request_limit'] is None and data['fallback_policy']=='disabled'
     r=owner.patch('/api/v1/ai/options',json={'expected_version':data['version'],'reasoning_effort':'medium','max_output_tokens':4096,'daily_request_limit':10})
     assert r.status_code==200
     assert r.json()['version']==2
@@ -84,3 +84,27 @@ def test_ai_options_are_in_full_backup_without_credentials(owner):
     kv={r['id']:r['value'] for r in snapshot['settings_and_operations']}
     assert kv['ai-options:v1']['reasoning_effort']=='low'
     assert 'access_token' not in json.dumps(snapshot)
+
+
+def test_unlimited_local_requests_keep_accounting_and_provider_limits(owner):
+    ai=owner.app_container.ai;connected(ai,True)
+    result=owner.patch('/api/v1/ai/options',json={'expected_version':1,'daily_request_limit':None})
+    assert result.status_code==200 and result.json()['daily_request_limit'] is None
+    from dropmyinfo.adapters.auth import utcnow
+    usage_key='ai-daily:'+utcnow().date().isoformat();ai.repo.kv_set(usage_key,900)
+    calls=[]
+    def limited(request):calls.append(request);return httpx.Response(429)
+    ai.http=httpx.Client(transport=httpx.MockTransport(limited))
+    with pytest.raises(AppError) as error:ai.generate('',[],'synthetic')
+    assert error.value.code=='WAITING_LIMIT'
+    assert len(calls)==1 and ai.status()['daily_requests_used']==901
+    assert json.loads(calls[0].content)['model']=='gpt-6-luna'
+
+
+def test_legacy_daily_limit_remains_valid_and_can_be_explicitly_disabled(owner):
+    ai=owner.app_container.ai
+    ai.repo.kv_set('ai-options:v1',{'schema_version':1,'version':7,'reasoning_effort':'low','max_output_tokens':2048,'daily_request_limit':10,'fallback_policy':'disabled'})
+    assert ai.options()['daily_request_limit']==10
+    value=ai.update_options({'expected_version':7,'daily_request_limit':None})
+    assert value['schema_version']==2 and value['version']==8
+    assert ai.status()['cost_policy']=='UNVERIFIED'

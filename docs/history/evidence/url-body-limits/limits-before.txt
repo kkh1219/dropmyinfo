@@ -1,0 +1,24 @@
+FF                                                                       [100%]
+=================================== FAILURES ===================================
+______ test_unlimited_local_requests_keep_accounting_and_provider_limits _______
+tests/test_ai_options.py:92: in test_unlimited_local_requests_keep_accounting_and_provider_limits
+    assert result.status_code==200 and result.json()['daily_request_limit'] is None
+E   assert (422 == 200)
+E    +  where 422 = <Response [422 Unprocessable Content]>.status_code
+_____ test_legacy_daily_limit_remains_valid_and_can_be_explicitly_disabled _____
+tests/test_ai_options.py:108: in test_legacy_daily_limit_remains_valid_and_can_be_explicitly_disabled
+    value=ai.update_options({'expected_version':7,'daily_request_limit':None})
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend/dropmyinfo/adapters/auth.py:107: in update_options
+    value = patch_options(current, body)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend/dropmyinfo/domain/ai_options.py:34: in patch_options
+    return validate_values({**current, **changes, 'version': current['version'] + 1})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend/dropmyinfo/domain/ai_options.py:14: in validate_values
+    raise AppError('INVALID_AI_OPTIONS', '하루 요청 제한은 1~50회로 설정하세요.', 422)
+E   dropmyinfo.domain.rules.AppError: INVALID_AI_OPTIONS
+=========================== short test summary info ============================
+FAILED tests/test_ai_options.py::test_unlimited_local_requests_keep_accounting_and_provider_limits
+FAILED tests/test_ai_options.py::test_legacy_daily_limit_remains_valid_and_can_be_explicitly_disabled
+2 failed in 0.83s

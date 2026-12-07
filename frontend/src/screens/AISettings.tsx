@@ -139,11 +139,17 @@ export default function AISettings() {
                   <select
                     aria-label="하루 AI 요청 제한"
                     disabled={a.busy}
-                    value={options.daily_request_limit}
+                    value={options.daily_request_limit ?? 'unlimited'}
                     onChange={(e) =>
-                      update({ daily_request_limit: Number(e.target.value) })
+                      update({
+                        daily_request_limit:
+                          e.target.value === 'unlimited'
+                            ? null
+                            : Number(e.target.value),
+                      })
                     }
                   >
+                    <option value="unlimited">앱 자체 횟수 제한 없음</option>
                     {Array.from({ length: 50 }, (_, i) => i + 1).map((n) => (
                       <option key={n} value={n}>
                         {n}회
@@ -152,8 +158,9 @@ export default function AISettings() {
                   </select>
                 </label>
                 <p className="micro muted">
-                  한국 시간 오전 9시에 요청 수를 초기화합니다. 모델이나 구독
-                  한도가 먼저 도달하면 중단합니다.
+                  횟수 제한을 해제해도 ChatGPT에 설정한 앱의 주간 한도와 계정의
+                  남은 사용량을 따릅니다. 크레딧 사용·자동 충전은 꺼 두세요.
+                  오늘 요청 수는 기록용이며 한국 시간 오전 9시에 초기화됩니다.
                 </p>
                 <span className="tag">자동 모델 전환 없음</span>
                 <p className="micro muted">

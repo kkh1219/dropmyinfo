@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-08",
+  "production_sources_included": false,
+  "files": [
+    {
+      "file": "ai-options-focused-390.png",
+      "bytes": 52778,
+      "sha256": "42cc22b20a7cbf6e121d1548010c55b930d1a0fd7945f611b38a1427bb68369c"
+    },
+    {
+      "file": "ai-usage-normal-320.png",
+      "bytes": 39907,
+      "sha256": "86a8117e8874f0eb51afbf16622119364386f99f6b48503dc5218bef38153710"
+    },
+    {
+      "file": "backend-final.txt",
+      "bytes": 352,
+      "sha256": "f49d397e2e8dc026f261ab7ad48d3dd62029ce18fc0bf8e4bdf71885b9554fa8"
+    },
+    {
+      "file": "deployment.json",
+      "bytes": 1820,
+      "sha256": "a15ee3454fc8a8e570855bf10e57f54245688f0a01c2ad9fea22daae06c99884"
+    },
+    {
+      "file": "frontend-final.txt",
+      "bytes": 2754,
+      "sha256": "69d360593a4f722006ec8631b2112665924f026141117d5c13d71d65dbbf4458"
+    },
+    {
+      "file": "limits-before.txt",
+      "bytes": 1755,
+      "sha256": "02896110ba4828879fe7ccd8367336a65f0e1af2692e45785d7351da878636ba"
+    },
+    {
+      "file": "linux-final.txt",
+      "bytes": 99,
+      "sha256": "a315e2d96a7f570dcb0a67a438692c32b67a0f989e5f81c0f433bd8f06f51afd"
+    },
+    {
+      "file": "post-backup.json",
+      "bytes": 269,
+      "sha256": "cd4ff6e486bdea56dbac468e9f7e70801f36818d6920f557d495c8744c10d5e6"
+    },
+    {
+      "file": "public-page-extraction.json",
+      "bytes": 479,
+      "sha256": "2bbbd83ad05fce042e5b185cc5e7922334f40fd69df8a2f4ca192854440d7a34"
+    },
+    {
+      "file": "rwd.json",
+      "bytes": 28177,
+      "sha256": "e318663f566b4e38eb688b5a6e15d7852aa2843e97f846e8f87a35919b61b7d2"
+    },
+    {
+      "file": "server.json",
+      "bytes": 399,
+      "sha256": "174a0dac7dafcf9f16aa0a1d274aaac045feaa45eba61c969858a486a483277a"
+    },
+    {
+      "file": "url-backup-before.txt",
+      "bytes": 768,
+      "sha256": "9c36aae35eec1c778de728c24b1155331aef996a97814e8bbb68599fa0d021fe"
+    },
+    {
+      "file": "url-reader-long-844.png",
+      "bytes": 47183,
+      "sha256": "315c68da0124a5457cb984f898e5804d06a04cf9a0b5b2f0174556d4353cc925"
+    },
+    {
+      "file": "url-reader-normal-320.png",
+      "bytes": 28983,
+      "sha256": "2a117efc90e0d1454d090d2bd8491c487ef0b6fbf7b53f1e984e796dc811f508"
+    },
+    {
+      "file": "url-refresh-before.txt",
+      "bytes": 3043,
+      "sha256": "f12793016e1263709965e250c11fc8ded97dd7ad44e5c5c5bd3b7178fcb2888d"
+    },
+    {
+      "file": "usage-ui-before.txt",
+      "bytes": 36709,
+      "sha256": "447eed169bfa6bd13a4c51bc4564927c5d2a5e5e0c80f922c1a0ddb828d684bd"
+    }
+  ]
+}

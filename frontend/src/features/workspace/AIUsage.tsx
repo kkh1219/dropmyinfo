@@ -9,13 +9,10 @@ const labels: Record<string, string> = {
 export function requestUsage(data: Row | null) {
   const used = data?.daily_requests_used;
   const limit = data?.options?.daily_request_limit;
-  if (
-    !Number.isSafeInteger(used) ||
-    used < 0 ||
-    !Number.isSafeInteger(limit) ||
-    limit <= 0
-  )
-    return null;
+  if (!Number.isSafeInteger(used) || used < 0) return null;
+  if (limit === null)
+    return { used: Number(used), limit: null, fraction: null };
+  if (!Number.isSafeInteger(limit) || limit <= 0) return null;
   return {
     used: Number(used),
     limit: Number(limit),
@@ -60,17 +57,22 @@ export default function AIUsage({
               <div>
                 <span>오늘 앱 AI 요청</span>
                 <strong>
-                  {usage.used} / {usage.limit}회
+                  {usage.limit === null
+                    ? `${usage.used}회`
+                    : `${usage.used} / ${usage.limit}회`}
                 </strong>
               </div>
-              <meter
-                aria-label="오늘 앱 AI 요청"
-                min={0}
-                max={usage.limit}
-                value={Math.min(usage.used, usage.limit)}
-                aria-valuetext={`${usage.used} / ${usage.limit}회`}
-              />
-              {usage.used >= usage.limit && (
+              {usage.limit !== null && (
+                <meter
+                  aria-label="오늘 앱 AI 요청"
+                  min={0}
+                  max={usage.limit}
+                  value={Math.min(usage.used, usage.limit)}
+                  aria-valuetext={`${usage.used} / ${usage.limit}회`}
+                />
+              )}
+              {usage.limit === null && <p>앱 자체 횟수 제한 없음</p>}
+              {usage.limit !== null && usage.used >= usage.limit && (
                 <p>오늘 앱 요청 제한에 도달했습니다.</p>
               )}
               <p className="muted">

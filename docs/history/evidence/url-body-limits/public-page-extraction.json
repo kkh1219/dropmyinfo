@@ -1,0 +1,24 @@
+[
+  {
+    "recipe_id": "6853868",
+    "method": "recipe",
+    "before_chars": 15048,
+    "after_chars": 1322,
+    "ingredients": 12,
+    "steps": 16,
+    "all_steps_preserved": true,
+    "comments_included": false,
+    "ai_requests": 0
+  },
+  {
+    "recipe_id": "6873683",
+    "method": "recipe",
+    "before_chars": 56755,
+    "after_chars": 875,
+    "ingredients": 7,
+    "steps": 11,
+    "all_steps_preserved": true,
+    "comments_included": false,
+    "ai_requests": 0
+  }
+]

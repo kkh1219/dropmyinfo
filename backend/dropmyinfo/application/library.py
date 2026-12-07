@@ -98,6 +98,34 @@ class LibraryService:
                 tx.insert('idempotency',{'id':request_key,'payload_hash':hashed,'result':result});tx.emit('document.revised',id,revision_id=revision);return result
         finally:temp.unlink(missing_ok=True)
 
+    def refresh_url_extraction(self,id,page,expected_version):
+        """Explicit local repair: keep the old extraction, use a new source revision.
+
+        The public URL is fetched by an adapter before this call; no external I/O
+        or inference is performed here. Reanalysis requires a separate request.
+        """
+        content=page.get('text','')
+        if not isinstance(content,str) or not content.strip() or len(content)>250000:raise AppError('NO_EVIDENCE','공개 본문을 확인하지 못했습니다.',422)
+        with self.repo.transaction() as tx:
+            d=tx.get('documents',id,lock=True)
+            if not d or d['deleted_at']:raise AppError('NOT_FOUND',status=404)
+            if type(expected_version) is not int or d['version']!=expected_version:raise AppError('VERSION_CONFLICT',status=409)
+            if d['source_type']!='url':raise AppError('NOT_A_URL',status=422)
+            if any(j['stage']=='SUMMARY' and j['state']=='RUNNING' for j in tx.list('jobs',document_id=id)):raise AppError('DOCUMENT_BUSY','진행 중인 분석이 끝난 뒤 다시 시도하세요.',409)
+            old_revision=d['revision_id'];revision=self.id_factory()
+            tx.kv_set('url-extraction-history:v1:'+old_revision,{'schema_version':1,'document_id':id,'revision_id':old_revision,'title':d['title'],'search_text':d['search_text'],'blocks':d['blocks'],'summary':d['summary'],'summary_kind':d['summary_kind'],'analysis':tx.kv_get('summary-report:v1:'+id)})
+            tx.insert('revisions',{'id':revision,'document_id':id,'sha256':d['sha256'],'size':d['size'],'file_name':d['file_name'],'mime':d['mime'],'file_type':d['file_type']})
+            title=safe_title(page.get('title') or d['title']) if d['title']==urlsplit(d['url']).hostname else d['title']
+            changes={'revision_id':revision,'title':title,'search_text':content,'blocks':text_blocks(content),'summary':content[:240],'summary_kind':'excerpt','extraction_state':'READY','search_state':'LEXICAL_READY','ai_state':'NOT_REQUESTED' if d['ai_allowed'] else 'SKIPPED_POLICY','warning':'댓글·메뉴를 제외해 수집한 공개 웹 본문입니다. 이전 AI 요약은 이전 원문 버전에 보관했습니다.'}
+            if not d['manual_topics']:changes['topic_ids']=self._topics(tx,classify_topics(title+' '+content[:5000]))
+            updated=tx.update('documents',id,changes,expected_version)
+            tx.kv_set('url-extractor:v1:'+revision,{'schema_version':1,'extractor_version':page.get('extractor_version',2),'method':page.get('extraction_method','article')})
+            for relation in tx.list('relations'):
+                if relation['kind']!='manual' and id in {relation['from_id'],relation['to_id']}:tx.remove('relations',relation['id'])
+            self.enqueue(tx,'INDEX',updated,{'skip_auto_ai':True})
+            tx.emit('document.revised',id,revision_id=revision,version=updated['version'])
+            return self.public_document(updated)
+
     def request_analysis(self,id,body):
         key=body.get('idempotency_key','')
         if not isinstance(key,str) or not key or len(key)>200:raise AppError('IDEMPOTENCY_REQUIRED',status=422)

@@ -145,3 +145,21 @@ it('외부 클릭으로 닫고 상한에 도달한 요청 수를 그대로 표�
   fireEvent.pointerDown(document.body);
   await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull());
 });
+it('횟수 제한이 없으면 실제 횟수만 표시하고 사용률 그래프를 만들지 않는다', async () => {
+  vi.mocked(api).mockImplementation(async (path) =>
+    path === '/ai/status'
+      ? {
+          ...status,
+          daily_requests_used: 901,
+          options: { daily_request_limit: null },
+        }
+      : { items: [] },
+  );
+  render(<WorkspaceHeader home={false} onLogout={() => {}} />);
+  fireEvent.click(
+    await screen.findByRole('button', { name: /오늘 앱 요청 901회/ }),
+  );
+  expect(await screen.findByText('901회')).toBeDefined();
+  expect(screen.getByText('앱 자체 횟수 제한 없음')).toBeDefined();
+  expect(screen.queryByRole('meter')).toBeNull();
+});

@@ -119,3 +119,15 @@ it('옵션 저장 실패시 서버 값을 유지하고 오류를 표시한다', 
     (screen.getByLabelText('요청당 최대 생성 토큰') as HTMLSelectElement).value,
   ).toBe('2048');
 });
+it('하루 요청 제한을 명시적으로 해제하되 비용 승인은 바꾸지 않는다', async () => {
+  render(<AISettings />);
+  fireEvent.change(await screen.findByLabelText('하루 AI 요청 제한'), {
+    target: { value: 'unlimited' },
+  });
+  await waitFor(() =>
+    expect(api).toHaveBeenCalledWith('/ai/options', 'PATCH', {
+      expected_version: 2,
+      daily_request_limit: null,
+    }),
+  );
+});

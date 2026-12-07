@@ -57,12 +57,8 @@ class PublicUrlCollector:
                 if len(raw)>5*1024**2:raise AppError('URL_TOO_LARGE',status=413)
                 charset=re.search(r'charset=([\w-]+)',mime)
                 content=raw.decode(charset.group(1) if charset else 'utf-8',errors='replace')
-                from bs4 import BeautifulSoup
-                soup=BeautifulSoup(content,'html.parser');title=soup.title.get_text(' ',strip=True) if soup.title else u.hostname
-                for tag in soup(['script','style','nav','footer','header','noscript','iframe','form']):tag.decompose()
-                body=soup.find('article') or soup.find('main') or soup.body or soup
-                text=body.get_text('\n',strip=True)[:250000]
-                return {'title':title,'text':text,'url':url,'snapshot':str(body).encode('utf-8')}
+                from dropmyinfo.adapters.web_content import extract_page
+                return extract_page(content,url,u.hostname,mime)
             finally:conn.close()
         raise AppError('TOO_MANY_REDIRECTS',status=422)
 

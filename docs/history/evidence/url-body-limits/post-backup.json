@@ -1,0 +1,12 @@
+{
+  "post_backup": {
+    "id": "78401cd8-cca3-410d-8a50-5d357380a521",
+    "state": "READY",
+    "document_count": 12,
+    "annotation_count": 0,
+    "size": 21125740
+  },
+  "url_histories_in_backup": 2,
+  "schema2_options_in_backup": true,
+  "ai_daily_requests": 46
+}

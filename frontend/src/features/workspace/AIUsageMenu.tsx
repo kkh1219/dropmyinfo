@@ -29,7 +29,9 @@ export default function AIUsageMenu() {
     : !data
       ? '확인 중'
       : usage
-        ? `오늘 앱 요청 ${usage.used}/${usage.limit}회`
+        ? usage.limit === null
+          ? `오늘 앱 요청 ${usage.used}회 · 횟수 제한 없음`
+          : `오늘 앱 요청 ${usage.used}/${usage.limit}회`
         : '앱 요청 수 미확인';
   return (
     <div
@@ -58,7 +60,7 @@ export default function AIUsageMenu() {
       >
         <svg className="ai-usage-ring" viewBox="0 0 32 32" aria-hidden="true">
           <circle className="ai-usage-track" cx="16" cy="16" r="12" />
-          {usage ? (
+          {usage?.fraction != null ? (
             <circle
               className="ai-usage-fill"
               cx="16"

@@ -1,0 +1,76 @@
+{
+  "documents": 12,
+  "original_files": 12,
+  "originals_and_annotations_preserved": true,
+  "unrelated_documents_preserved": true,
+  "repaired": [
+    {
+      "before_chars": 57029,
+      "after_chars": 875,
+      "new_source_revision": true,
+      "previous_extraction_and_summary_preserved": true,
+      "extra_ai_analysis": false,
+      "search_state": "HYBRID_READY"
+    },
+    {
+      "before_chars": 14790,
+      "after_chars": 1322,
+      "new_source_revision": true,
+      "previous_extraction_and_summary_preserved": true,
+      "extra_ai_analysis": false,
+      "search_state": "HYBRID_READY"
+    }
+  ],
+  "options": {
+    "version": 4,
+    "schema_version": 2,
+    "fallback_policy": "disabled",
+    "reasoning_effort": "medium",
+    "max_output_tokens": 2048,
+    "daily_request_limit": null
+  },
+  "daily_requests_before": 46,
+  "daily_requests_after": 46,
+  "new_actual_ai_requests": 0,
+  "cost_state": "VERIFIED_PLAN_ONLY",
+  "search": [
+    {
+      "query": "휘핑크림",
+      "source_url_found": true,
+      "result_count": 1
+    },
+    {
+      "query": "미역국",
+      "source_url_found": true,
+      "result_count": 1
+    }
+  ],
+  "https_verified": true,
+  "bundle": "/assets/index-B03WMiQb.js",
+  "services": [
+    {
+      "Service": "api",
+      "Image": "dropmyinfo-backend:0.1.0",
+      "State": "running",
+      "Health": "healthy"
+    },
+    {
+      "Service": "db",
+      "Image": "pgvector/pgvector:pg17@sha256:b513c48566e4777cd3370451400000c78eda6a08131d68f4c31d4a76f27bd8fd",
+      "State": "running",
+      "Health": "healthy"
+    },
+    {
+      "Service": "web",
+      "Image": "dropmyinfo-web",
+      "State": "running",
+      "Health": ""
+    },
+    {
+      "Service": "worker",
+      "Image": "dropmyinfo-backend:0.1.0",
+      "State": "running",
+      "Health": ""
+    }
+  ]
+}

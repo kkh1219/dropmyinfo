@@ -250,7 +250,7 @@ class PostgresRepository:
                 rows=c.execute(select(TABLES[name])).mappings()
                 result[name]=[serial({k:(v.tolist() if hasattr(v,'tolist') else v) for k,v in row.items()}) for row in rows]
         result['jobs']=[j for j in result['jobs'] if j['stage'] not in {'BACKUP','RESTORE'}]
-        result['settings_and_operations']=[row for row in result['settings_and_operations'] if row['id'] in {'settings','experiment-settings','calendar-state:v1','ai-options:v1'} or row['id'].startswith(('answer-result:','document-note:','summary-checkpoint:v1:','summary-report:v1:'))]
+        result['settings_and_operations']=[row for row in result['settings_and_operations'] if row['id'] in {'settings','experiment-settings','calendar-state:v1','ai-options:v1'} or row['id'].startswith(('answer-result:','document-note:','summary-checkpoint:v1:','summary-report:v1:','url-extraction-history:v1:','url-extractor:v1:'))]
         return result
 
     def validate_snapshot(self,snapshot):
