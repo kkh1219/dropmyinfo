@@ -1,0 +1,21 @@
+.............F                                                           [100%]
+=================================== FAILURES ===================================
+___ test_recipe_question_does_not_match_other_dishes_just_for_cooking_steps ____
+
+owner = <starlette.testclient.TestClient object at 0x114f5bfe0>
+
+    def test_recipe_question_does_not_match_other_dishes_just_for_cooking_steps(owner):
+        c=owner.app_container;c.library.embedding.ready=False
+        for title in ['낙지볶음','미역국','파스타']:
+            c.library.capture('text',f'{title}\n재료\n주재료\n조리 순서\n손질하고 익힌다.',title+' 레시피',idempotency_key=title,ai_allowed=False)
+        r=c.library.search('낙지볶음 조리 순서 알려줘')
+>       assert [d['title'] for d in r['items']]==['낙지볶음 레시피']
+E       AssertionError: assert ['낙지볶음 레시피', ...피', '미역국 레시피'] == ['낙지볶음 레시피']
+E         
+E         Left contains 2 more items, first extra item: '파스타 레시피'
+E         Use -v to get more diff
+
+tests/test_analysis_quality.py:143: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_analysis_quality.py::test_recipe_question_does_not_match_other_dishes_just_for_cooking_steps
+1 failed, 13 passed in 3.08s

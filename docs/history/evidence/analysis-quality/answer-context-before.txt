@@ -1,0 +1,20 @@
+............F                                                            [100%]
+=================================== FAILURES ===================================
+_________ test_recipe_question_keeps_all_steps_in_a_short_source_block _________
+
+owner = <starlette.testclient.TestClient object at 0x110a9b080>
+
+    def test_recipe_question_keeps_all_steps_in_a_short_source_block(owner):
+        c=owner.app_container
+        text='조리 순서\n1. 낙지를 30초 데친다. 2. 채소를 손질한다. 3. 양념을 볶는다. 4. 낙지를 넣고 1~2분 볶는다.'
+        d=c.library.capture('text',text,'낙지볶음 레시피',idempotency_key='recipe-answer-context',ai_allowed=True)
+        scope=c.library.scope({'document_ids':[d['id']]})
+        context=c.library.context(scope,'낙지볶음 조리 순서 알려줘')
+>       assert any('1~2분' in x['text'] and '30초' in x['text'] for x in context)
+E       assert False
+E        +  where False = any(<generator object test_recipe_question_keeps_all_steps_in_a_short_source_block.<locals>.<genexpr> at 0x10a36ab50>)
+
+tests/test_analysis_quality.py:135: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_analysis_quality.py::test_recipe_question_keeps_all_steps_in_a_short_source_block
+1 failed, 12 passed in 2.83s

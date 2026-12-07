@@ -9,7 +9,7 @@ import math
 import re
 from dropmyinfo.domain.rules import AppError,validate_capture,safe_title,classify_topics,query_terms,query_concepts,representative_topics,rrf
 from dropmyinfo.application.summarization import ALGORITHM
-from dropmyinfo.domain.retrieval import is_question,excerpt,document_excerpt,passage_score
+from dropmyinfo.domain.retrieval import evidence_excerpt,is_question,excerpt,document_excerpt,passage_score
 
 
 DEFAULT_SETTINGS={'version':1,'file_limit_mib':200,'paused':False,'allow_ai':True,'backup_hour':3,'backup_retention':7}
@@ -312,9 +312,9 @@ class LibraryService:
             self.enqueue(tx,'MAP',d)
             tx.emit('topics.changed',id);return self.public_document(d)
 
-    def regroup_auto_topics(self,apply=False):
-        """Explicit versioned derived-data migration; never invokes AI or changes manual topics."""
-        plan={'schema_version':1,'policy_version':1,'applied':False,'changes':[]}
+    def regroup_auto_topics(self,apply=False,expected_plan=None):
+        """Explicit versioned derived-data migration; manual topics are never changed."""
+        plan={'schema_version':1,'policy_version':2,'applied':False,'changes':[]}
         with self.repo.transaction() as tx:
             tx.advisory('regroup-auto-topics:v1')
             topics={t['id']:t['name'] for t in tx.list('topics')}
@@ -323,14 +323,16 @@ class LibraryService:
                 d=tx.get('documents',row['id'],lock=True)
                 if d['deleted_at'] or d['manual_topics']:continue
                 before=[topics[id] for id in d['topic_ids'] if id in topics]
-                after=representative_topics(before)
+                after=representative_topics(before,title=d['title'],text=d['search_text'])
                 if not after or before==after:continue
-                change={'id':d['id'],'before_ids':d['topic_ids'],'before_names':before,'after_names':after,'version_before':d['version']}
-                if apply:
-                    updated=tx.update('documents',d['id'],{'topic_ids':self._topics(tx,after)},d['version'])
+                plan['changes'].append({'id':d['id'],'before_ids':d['topic_ids'],'before_names':before,'after_names':after,'version_before':d['version']})
+            if expected_plan is not None and digest(expected_plan)!=digest(plan):
+                raise AppError('VERSION_CONFLICT','검토한 분류 계획 이후 자료가 바뀌었습니다. 변경 예정 목록을 다시 확인하세요.',409)
+            if apply:
+                for change in plan['changes']:
+                    updated=tx.update('documents',change['id'],{'topic_ids':self._topics(tx,change['after_names'])},change['version_before'])
                     self.enqueue(tx,'MAP',updated)
-                    tx.emit('topics.changed',d['id']);change['version_after']=updated['version']
-                plan['changes'].append(change)
+                    tx.emit('topics.changed',change['id']);change['version_after']=updated['version']
         plan['applied']=apply
         return plan
 
@@ -480,7 +482,7 @@ class LibraryService:
             if not d or d['deleted_at'] or not d['ai_allowed'] or d['revision_id']!=ref['revision_id']:continue
             for block in d['blocks']:
                 score=passage_score(block['text'],terms)
-                evidence=excerpt(block['text'],terms,4000)['text'] if score else block['text'][:4000]
+                evidence=evidence_excerpt(block['text'],terms) if score else block['text'][:4000]
                 allowed.append({'id':f"c{len(allowed)+1}",'document_id':d['id'],'revision_id':d['revision_id'],'block_id':block['id'],'locator':block['locator'],'title':d['title'],'text':evidence,'score':score})
         allowed.sort(key=lambda x:-x['score'])
         selected=[];budget=0

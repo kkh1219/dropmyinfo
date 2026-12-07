@@ -1,0 +1,51 @@
+.....F.F                                                                 [100%]
+=================================== FAILURES ===================================
+_ test_recipe_summary_excludes_promotion_but_keeps_quantities_branded_ingredients_and_timing _
+
+owner = <starlette.testclient.TestClient object at 0x10cdd03e0>
+
+    def test_recipe_summary_excludes_promotion_but_keeps_quantities_branded_ingredients_and_timing(owner):
+        c=owner.app_container
+        content='낙지볶음 레시피\n재료\n낙지 1마리, 오뚜기 간장 3큰술\n조리 순서\n낙지를 30초 데치고 채소와 1~2분 볶는다. 음식물처리기에 찌꺼기를 넣어 가루로 줄인다.'
+        d=c.library.capture('text',content,'낙지볶음 레시피',idempotency_key='recipe-focus',ai_allowed=True)
+        before=c.library.blobs.path(d['sha256']).read_bytes()
+        class AI(FakeReady):
+            instructions=''
+            def generate(self,instructions,context,*args):
+                self.instructions=instructions
+                return json.dumps({'summary':'낙지 1마리와 오뚜기 간장 3큰술을 사용한다. 낙지를 30초 데친 뒤 채소와 1~2분 볶는다. 음식물처리기에 찌꺼기를 넣어 가루로 줄인다.','topics':['레시피']},ensure_ascii=False)
+        fake=AI();c.maintenance.ai=fake
+        with c.repo.transaction() as tx:c.library.enqueue(tx,'SUMMARY',d)
+        c.maintenance.run_once();result=c.library.document(d['id'])
+        assert result['analysis']['state']=='READY'
+>       assert '음식물처리기' not in result['summary']
+E       AssertionError: assert '음식물처리기' not in '낙지 1마리와 오뚜기... 넣어 가루로 줄인다.'
+E         
+E         '음식물처리기' is contained here:
+E           1~2분 볶는다. 음식물처리기에 찌꺼기를 넣어 가루로 줄인다.
+E         ?           ++++++
+
+tests/test_analysis_quality.py:61: AssertionError
+________ test_recipe_only_promotion_response_cannot_be_marked_completed ________
+
+owner = <starlette.testclient.TestClient object at 0x113145cd0>
+
+    def test_recipe_only_promotion_response_cannot_be_marked_completed(owner):
+        c=owner.app_container
+        d=c.library.capture('text','재료\n옥수수 치즈\n조리 순서\n굽는다.','콘치즈 레시피',idempotency_key='bad-recipe',ai_allowed=True)
+        class AI(FakeReady):
+            def generate(self,*args):return json.dumps({'summary':'음식물처리기는 음식물을 가루로 줄여준다.','topics':['레시피']},ensure_ascii=False)
+        c.maintenance.ai=AI()
+        with c.repo.transaction() as tx:j=c.library.enqueue(tx,'SUMMARY',d)
+        c.maintenance.run_once()
+>       assert c.repo.get('jobs',j['id'])['state']=='FAILED'
+E       AssertionError: assert 'READY' == 'FAILED'
+E         
+E         - FAILED
+E         + READY
+
+tests/test_analysis_quality.py:87: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_analysis_quality.py::test_recipe_summary_excludes_promotion_but_keeps_quantities_branded_ingredients_and_timing
+FAILED tests/test_analysis_quality.py::test_recipe_only_promotion_response_cannot_be_marked_completed
+2 failed, 6 passed in 1.39s

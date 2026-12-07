@@ -108,7 +108,7 @@ def test_existing_auto_categories_can_be_consolidated_without_ai_or_manual_chang
     assert len(plan['changes'])==2 and not plan['applied']
     assert c.library.document(a['id'])['topic_ids']==old
     changed=c.library.regroup_auto_topics(apply=True)
-    assert changed['policy_version']==1 and changed['applied']
+    assert changed['policy_version']==2 and changed['applied']
     assert len(c.library.document(a['id'])['topic_ids'])==1
     assert c.repo.get('topics',c.library.document(b['id'])['topic_ids'][0])['name']=='레시피'
     assert c.library.document(manual['id'])['topic_ids']==old

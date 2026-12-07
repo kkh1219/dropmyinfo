@@ -1,6 +1,7 @@
 from urllib.parse import urlsplit
 import re
 import unicodedata
+from dropmyinfo.domain.content_quality import source_topic
 
 
 class AppError(Exception):
@@ -30,6 +31,7 @@ def safe_title(value):
 
 
 def classify_topics(text):
+    if topic:=source_topic(text[:200],text):return [topic]
     if re.search(r'레시피|조리법',text):return ['레시피']
     if re.search(r'정보\s*보안|기밀성|취약점|심층\s*방어',text):return ['정보보안']
     rules={'브랜딩':['브랜드','브랜딩','캠페인','마케팅','로고','팝업'], '회사':['회사','프로젝트','회의','제안서','견적','매출'], '학교':['학교','강의','논문','장학금','수업','과제'], '생활':['계약','전세','보증금','보험','여행','이사','영수증'], '아이디어':['아이디어','생각','메모','회고']}
@@ -61,19 +63,24 @@ def query_concepts(query):
         if word in stop or len(word)<2:continue
         group=next((list(g) for g in synonyms if word in g),[word])
         if group not in groups:groups.append(group)
-    return groups[:24]
+    # Keep the requested subject; format words must not retrieve every recipe.
+    request_groups={'조리','순서','방법','어떻게','만드는','만드','만들어','하는','뜻','무엇인지'}
+    substantive=[g for g in groups if not all(word in request_groups for word in g)]
+    return (substantive or groups)[:24]
 
 
 def query_terms(query):
     return list(dict.fromkeys(word for group in query_concepts(query) for word in group)) or [query.strip().casefold()]
 
 
-def representative_topics(names):
+def representative_topics(names,title='',text=''):
     """Automatic classification uses one reusable shelf; manual choices stay separate."""
+    if topic:=source_topic(title,text):return [topic]
     candidates=[]
     for name in names:
         name=safe_title(name)[:30]
         if re.search(r'레시피|조리법',name):return ['레시피']
         if re.search(r'정보\s*보안|보안\s*위험|기밀성|취약점|심층\s*방어',name):return ['정보보안']
+        if re.search(r'웹\s*(?:프로그래밍|개발)|자바\s*웹',name):return ['웹 프로그래밍']
         if name:candidates.append(name)
     return candidates[:1]

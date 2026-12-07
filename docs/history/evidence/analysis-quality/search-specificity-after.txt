@@ -1,0 +1,13 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/.venv/bin/python3
+cachedir: .pytest_cache
+hypothesis profile 'default'
+rootdir: /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo
+configfile: pyproject.toml
+plugins: cov-7.1.0, hypothesis-6.170.17, anyio-4.16.0
+collecting ... collected 2 items
+
+tests/test_analysis_quality.py::test_recipe_question_does_not_match_other_dishes_just_for_cooking_steps PASSED [ 50%]
+tests/test_analysis_quality.py::test_recipe_question_keeps_all_steps_in_a_short_source_block PASSED [100%]
+
+============================== 2 passed in 0.76s ===============================

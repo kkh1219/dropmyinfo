@@ -1,0 +1,457 @@
+{
+  "rows": [
+    {
+      "size": [
+        320,
+        568
+      ],
+      "state": "normal",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        320,
+        568
+      ],
+      "state": "empty",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        320,
+        568
+      ],
+      "state": "loading",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        320,
+        568
+      ],
+      "state": "error",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        320,
+        568
+      ],
+      "state": "long",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        375,
+        667
+      ],
+      "state": "normal",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        375,
+        667
+      ],
+      "state": "empty",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        375,
+        667
+      ],
+      "state": "loading",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        375,
+        667
+      ],
+      "state": "error",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        375,
+        667
+      ],
+      "state": "long",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        390,
+        844
+      ],
+      "state": "normal",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        390,
+        844
+      ],
+      "state": "empty",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        390,
+        844
+      ],
+      "state": "loading",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        390,
+        844
+      ],
+      "state": "error",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        390,
+        844
+      ],
+      "state": "long",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        768,
+        1024
+      ],
+      "state": "normal",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        768,
+        1024
+      ],
+      "state": "empty",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        768,
+        1024
+      ],
+      "state": "loading",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        768,
+        1024
+      ],
+      "state": "error",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        768,
+        1024
+      ],
+      "state": "long",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        1024,
+        768
+      ],
+      "state": "normal",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        1024,
+        768
+      ],
+      "state": "empty",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        1024,
+        768
+      ],
+      "state": "loading",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        1024,
+        768
+      ],
+      "state": "error",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        1024,
+        768
+      ],
+      "state": "long",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        1440,
+        900
+      ],
+      "state": "normal",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        1440,
+        900
+      ],
+      "state": "empty",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        1440,
+        900
+      ],
+      "state": "loading",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        1440,
+        900
+      ],
+      "state": "error",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        1440,
+        900
+      ],
+      "state": "long",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        1920,
+        1080
+      ],
+      "state": "normal",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        1920,
+        1080
+      ],
+      "state": "empty",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        1920,
+        1080
+      ],
+      "state": "loading",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        1920,
+        1080
+      ],
+      "state": "error",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        1920,
+        1080
+      ],
+      "state": "long",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        844,
+        390
+      ],
+      "state": "normal",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        844,
+        390
+      ],
+      "state": "empty",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        844,
+        390
+      ],
+      "state": "loading",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        844,
+        390
+      ],
+      "state": "error",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        844,
+        390
+      ],
+      "state": "long",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        667,
+        375
+      ],
+      "state": "normal",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        667,
+        375
+      ],
+      "state": "empty",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        667,
+        375
+      ],
+      "state": "loading",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        667,
+        375
+      ],
+      "state": "error",
+      "overflow": false,
+      "small": [],
+      "font": false
+    },
+    {
+      "size": [
+        667,
+        375
+      ],
+      "state": "long",
+      "overflow": false,
+      "small": [],
+      "font": false
+    }
+  ],
+  "errors": [],
+  "actual_ai_requests": 0,
+  "new_save_automatic_topic": true
+}

@@ -1,0 +1,21 @@
+...........F                                                             [100%]
+=================================== FAILURES ===================================
+_______ test_reviewed_regroup_plan_cannot_overwrite_a_new_manual_choice ________
+
+owner = <starlette.testclient.TestClient object at 0x10a789130>
+
+    def test_reviewed_regroup_plan_cannot_overwrite_a_new_manual_choice(owner):
+        from dropmyinfo.domain.rules import AppError
+        c=owner.app_container;t=c.library.create_topic('정보 시스템의 구성과 역할')
+        d=c.library.capture('text','HTML CSS JavaScript','웹 프로그래밍',idempotency_key='plan-conflict',ai_allowed=False)
+        c.repo.update('documents',d['id'],{'topic_ids':[t['id']]})
+        plan=c.library.regroup_auto_topics()
+        c.library.assign_topics(d['id'],{'expected_version':c.library.document(d['id'])['version'],'topic_ids':[t['id']]})
+>       with pytest.raises(AppError) as e:c.library.regroup_auto_topics(apply=True,expected_plan=plan)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: LibraryService.regroup_auto_topics() got an unexpected keyword argument 'expected_plan'
+
+tests/test_analysis_quality.py:124: TypeError
+=========================== short test summary info ============================
+FAILED tests/test_analysis_quality.py::test_reviewed_regroup_plan_cannot_overwrite_a_new_manual_choice
+1 failed, 11 passed in 2.54s

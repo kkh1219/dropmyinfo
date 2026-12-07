@@ -1,0 +1,29 @@
+{
+  "summary_algorithm": 4,
+  "classification_policy": 2,
+  "active_documents": 16,
+  "original_files_checked": 17,
+  "source_and_annotations_unchanged": true,
+  "auto_reclassified": 3,
+  "reanalyzed_documents": 3,
+  "real_grounded_questions": 2,
+  "real_ai_requests": 5,
+  "ai_daily_counter_before": 59,
+  "ai_daily_counter_after": 64,
+  "web_bundle_unchanged": "/assets/index-BjnAVvCZ.js",
+  "trusted_https": true,
+  "layout_states_passed": 324,
+  "analysis_entry_passed": 1,
+  "query_results": {
+    "웹 프로그래밍": 4,
+    "CSS는 뭐야?": 4,
+    "낙지볶음 조리 순서 알려줘": 1,
+    "파스타": 1,
+    "미역국": 1,
+    "SSL이 뭐야?": 2,
+    "unrelated_query_1": 0,
+    "unrelated_query_2": 0
+  },
+  "actual_source_and_answer_text_omitted": true,
+  "actual_calendar_quality": "no dated source; synthetic pipeline only"
+}

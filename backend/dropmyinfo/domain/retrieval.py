@@ -34,3 +34,12 @@ def document_excerpt(blocks,terms,fallback=''):
     ranked=[(excerpt(b['text'],terms),b) for b in blocks]
     if not ranked:return excerpt(fallback,terms),None
     return max(ranked,key=lambda item:item[0]['score'])
+
+
+def evidence_excerpt(text,terms,limit=4000):
+    """Keep complete short instructions; focus long sources around a real match."""
+    if len(text)<=limit:return text
+    best=excerpt(text,terms,limit)['text']
+    position=text.find(best) if best else 0
+    start=max(0,position-300)
+    return text[start:start+limit]

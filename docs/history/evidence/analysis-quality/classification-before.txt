@@ -1,0 +1,89 @@
+FFFFF                                                                    [100%]
+=================================== FAILURES ===================================
+_ test_web_source_overrides_a_generic_reused_ai_topic[\uc6f9 \ud504\ub85c\uadf8\ub798\ubc0d\uc758 \uae30\ucd08-HTML CSS \uc790\ubc14\uc2a4\ud06c\ub9bd\ud2b8 JSP \uc11c\ube14\ub9bf] _
+
+title = '웹 프로그래밍의 기초', text = 'HTML CSS 자바스크립트 JSP 서블릿'
+
+    @pytest.mark.parametrize('title,text',[('웹 프로그래밍의 기초','HTML CSS 자바스크립트 JSP 서블릿'),('자바 웹 개발 환경','JDK와 이클립스를 설치하고 Tomcat 서버에서 JSP를 실행한다.')])
+    def test_web_source_overrides_a_generic_reused_ai_topic(title,text):
+>       assert representative_topics(['정보 시스템의 구성과 역할'],title=title,text=text)==['웹 프로그래밍']
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: representative_topics() got an unexpected keyword argument 'title'
+
+tests/test_analysis_quality.py:8: TypeError
+_ test_web_source_overrides_a_generic_reused_ai_topic[\uc790\ubc14 \uc6f9 \uac1c\ubc1c \ud658\uacbd-JDK\uc640 \uc774\ud074\ub9bd\uc2a4\ub97c \uc124\uce58\ud558\uace0 Tomcat \uc11c\ubc84\uc5d0\uc11c JSP\ub97c \uc2e4\ud589\ud55c\ub2e4.] _
+
+title = '자바 웹 개발 환경', text = 'JDK와 이클립스를 설치하고 Tomcat 서버에서 JSP를 실행한다.'
+
+    @pytest.mark.parametrize('title,text',[('웹 프로그래밍의 기초','HTML CSS 자바스크립트 JSP 서블릿'),('자바 웹 개발 환경','JDK와 이클립스를 설치하고 Tomcat 서버에서 JSP를 실행한다.')])
+    def test_web_source_overrides_a_generic_reused_ai_topic(title,text):
+>       assert representative_topics(['정보 시스템의 구성과 역할'],title=title,text=text)==['웹 프로그래밍']
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: representative_topics() got an unexpected keyword argument 'title'
+
+tests/test_analysis_quality.py:8: TypeError
+______ test_new_capture_and_unknown_fields_do_not_collapse_into_one_class ______
+
+owner = <starlette.testclient.TestClient object at 0x10c1ba000>
+
+    def test_new_capture_and_unknown_fields_do_not_collapse_into_one_class(owner):
+        c=owner.app_container
+        d=c.library.capture('text','HTML CSS JavaScript의 역할을 배웁니다.','웹 프로그래밍 기초',idempotency_key='new-web',ai_allowed=False)
+>       assert [c.repo.get('topics',x)['name'] for x in d['topic_ids']]==['웹 프로그래밍']
+E       AssertionError: assert [] == ['웹 프로그래밍']
+E         
+E         Right contains one more item: '웹 프로그래밍'
+E         Use -v to get more diff
+
+tests/test_analysis_quality.py:13: AssertionError
+______ test_future_analysis_uses_source_evidence_not_old_topic_anchoring _______
+
+owner = <starlette.testclient.TestClient object at 0x10c407fe0>
+
+    def test_future_analysis_uses_source_evidence_not_old_topic_anchoring(owner):
+        c=owner.app_container
+        d=c.library.capture('text','HTML CSS JavaScript로 웹 화면을 구현한다. JSP와 Tomcat도 설명한다.','웹 프로그래밍 기초',idempotency_key='auto-web',ai_allowed=True)
+        old=c.library.create_topic('정보 시스템의 구성과 역할')
+        c.repo.update('documents',d['id'],{'topic_ids':[old['id']]})
+        class AI:
+            def generate(self,instructions,context,*args):
+                return json.dumps({'summary':'웹 화면과 서버 구현의 기본 개념이다.','topics':['정보 시스템의 구성과 역할']},ensure_ascii=False)
+        c.maintenance.ai=AI()
+        with c.repo.transaction() as tx:c.library.enqueue(tx,'SUMMARY',c.repo.get('documents',d['id']))
+>       c.maintenance.run_once()
+
+tests/test_analysis_quality.py:27: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <dropmyinfo.adapters.maintenance.MaintenanceRunner object at 0x10c407c20>
+
+    def run_once(self):
+        if self.repo.kv_get('maintenance',False) and not self.backups.recover_interrupted():return False
+>       if self.ai.status().get('state')=='READY':
+           ^^^^^^^^^^^^^^
+E       AttributeError: 'AI' object has no attribute 'status'
+
+backend/dropmyinfo/adapters/maintenance.py:181: AttributeError
+___ test_existing_auto_topics_are_source_checked_but_manual_choices_survive ____
+
+owner = <starlette.testclient.TestClient object at 0x10c4e2540>
+
+    def test_existing_auto_topics_are_source_checked_but_manual_choices_survive(owner):
+        c=owner.app_container
+        topic=c.library.create_topic('정보 시스템의 구성과 역할')
+        a=c.library.capture('text','HTML CSS JavaScript','웹 프로그래밍 기초',idempotency_key='auto',ai_allowed=False)
+        b=c.library.capture('text','HTML CSS JavaScript','웹 프로그래밍 기초',idempotency_key='manual',ai_allowed=False)
+        c.repo.update('documents',a['id'],{'topic_ids':[topic['id']]})
+        c.library.assign_topics(b['id'],{'expected_version':b['version'],'topic_ids':[topic['id']]})
+        plan=c.library.regroup_auto_topics()
+>       assert plan['policy_version']==2
+E       assert 1 == 2
+
+tests/test_analysis_quality.py:39: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_analysis_quality.py::test_web_source_overrides_a_generic_reused_ai_topic[\uc6f9 \ud504\ub85c\uadf8\ub798\ubc0d\uc758 \uae30\ucd08-HTML CSS \uc790\ubc14\uc2a4\ud06c\ub9bd\ud2b8 JSP \uc11c\ube14\ub9bf]
+FAILED tests/test_analysis_quality.py::test_web_source_overrides_a_generic_reused_ai_topic[\uc790\ubc14 \uc6f9 \uac1c\ubc1c \ud658\uacbd-JDK\uc640 \uc774\ud074\ub9bd\uc2a4\ub97c \uc124\uce58\ud558\uace0 Tomcat \uc11c\ubc84\uc5d0\uc11c JSP\ub97c \uc2e4\ud589\ud55c\ub2e4.]
+FAILED tests/test_analysis_quality.py::test_new_capture_and_unknown_fields_do_not_collapse_into_one_class
+FAILED tests/test_analysis_quality.py::test_future_analysis_uses_source_evidence_not_old_topic_anchoring
+FAILED tests/test_analysis_quality.py::test_existing_auto_topics_are_source_checked_but_manual_choices_survive
+5 failed in 1.11s
