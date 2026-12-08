@@ -1,0 +1,185 @@
+/* Approved seasonal pigments; layout and source documents remain unchanged. */
+body[data-season] .canvas-shell {
+  background: linear-gradient(
+    180deg,
+    var(--theme-sky-top),
+    var(--theme-sky-bottom) 78%
+  );
+}
+body[data-season] .canvas-header {
+  background: transparent;
+}
+body[data-season] .canvas-search-bar {
+  background: var(--theme-ground);
+  border-top-color: var(--line);
+}
+body[data-season] .btn.primary,
+body[data-season] .btn.green {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--theme-action-text);
+}
+body[data-season] .field,
+body[data-season] .form-field input,
+body[data-season] .form-field textarea,
+body[data-season] .form-field select,
+body[data-season] .chat-compose {
+  background: var(--surface);
+  color: var(--text);
+}
+body[data-season] .more-popover,
+body[data-season] .dialog,
+body[data-season] .read-only,
+body[data-season] .snapshot,
+body[data-season] .screen-picker button {
+  background: var(--surface);
+  color: var(--text);
+}
+body[data-season] .result-card .snippet {
+  color: var(--muted);
+}
+body[data-season] .btn:hover {
+  background: var(--soft);
+}
+body[data-season] .btn.primary:hover,
+body[data-season] .btn.green:hover {
+  background: var(--accent);
+  filter: brightness(0.96);
+}
+body[data-season] :is(button, a, input, textarea, select):focus-visible {
+  outline-color: var(--accent);
+}
+.theme-settings {
+  max-width: 920px;
+  margin: 0 auto;
+  width: 100%;
+  min-width: 0;
+}
+.theme-panel {
+  display: grid;
+  gap: 24px;
+  min-width: 0;
+}
+.season-options {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+.season-options button {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 132px;
+  min-width: 44px;
+  padding: 18px 10px;
+  border: 1px solid var(--muted);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--text);
+  white-space: normal;
+}
+.season-options button[aria-checked='true'] {
+  border: 2px solid var(--accent);
+  background: var(--soft);
+}
+.season-symbol {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--muted);
+}
+.season-spring {
+  background: #efc4af;
+}
+.season-summer {
+  background: #85cecd;
+}
+.season-autumn {
+  background: #e6d0ac;
+}
+.season-winter {
+  background: #b9c8ce;
+}
+.season-check {
+  font-size: 13px;
+  color: var(--muted);
+}
+.theme-mode-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 24px 0;
+  border-block: 1px solid var(--line);
+}
+.theme-mode-row h2 {
+  font-size: 18px;
+  margin: 0;
+}
+.theme-mode-row p {
+  margin: 6px 0 0;
+  color: var(--muted);
+}
+.theme-switch {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 100px;
+  min-height: 48px;
+  padding: 8px 12px;
+  border: 1px solid var(--muted);
+  border-radius: 24px;
+  color: var(--text);
+  background: var(--surface);
+  flex-shrink: 0;
+}
+.theme-switch > span:first-child {
+  display: block;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--muted);
+}
+.theme-switch[aria-checked='true'] {
+  background: var(--accent);
+  color: var(--theme-action-text);
+  border-color: var(--accent);
+}
+.theme-switch[aria-checked='true'] > span:first-child {
+  background: var(--theme-action-text);
+}
+.theme-selection {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.theme-selection > span {
+  display: block;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--muted);
+  margin-top: 6px;
+}
+@media (max-width: 600px) {
+  .season-options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .theme-mode-row {
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .theme-mode-row p {
+    font-size: 14px;
+  }
+  .theme-panel {
+    gap: 20px;
+  }
+  .theme-settings .page-heading h1 {
+    padding-right: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .theme-settings * {
+    transition: none !important;
+  }
+}

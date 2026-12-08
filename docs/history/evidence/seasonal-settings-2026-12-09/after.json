@@ -1,0 +1,24 @@
+{
+  "source_tables_unchanged": true,
+  "tables": {
+    "documents": {
+      "count": 45,
+      "sha256": "aee2a2101a9c9b85bc7366dce543fdb96d23644b938aa1a280f5c58651aee58c"
+    },
+    "revisions": {
+      "count": 48,
+      "sha256": "89f94710a83abb9155dce487936ab96c6b181ff4ea6041c4d9dcab22b49038ea"
+    },
+    "annotations": {
+      "count": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "blobs": {
+      "count": 45,
+      "sha256": "9d8add3d2f8828a22572cff8bb16e715e1d6fc247eda760752f6bcc7254033e2"
+    }
+  },
+  "ai_requests_before": 73,
+  "ai_requests_after": 73,
+  "checked_in_authenticated_ui": true
+}

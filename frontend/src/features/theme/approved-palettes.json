@@ -1,0 +1,138 @@
+{
+  "spring": {
+    "day": {
+      "id": "spring-day",
+      "name": "봄 · 낮",
+      "sky": ["#F5F3EF", "#FBEFE7"],
+      "body": "#EFC4AF",
+      "crest": "#F5E4B5",
+      "belly": "#FFF4E9",
+      "cheek": "#DFA29A",
+      "ground": "#F2E9E2",
+      "card": "#FFFBF7",
+      "line": "#B8A498",
+      "text": "#342D38",
+      "muted": "#6C5A68",
+      "action": "#875E4D",
+      "label": "피치 크림"
+    },
+    "night": {
+      "id": "spring-night",
+      "name": "봄 · 밤",
+      "sky": ["#292635", "#433A47"],
+      "body": "#BA8F9B",
+      "crest": "#DFC798",
+      "belly": "#EFE0DD",
+      "cheek": "#D9A1A5",
+      "ground": "#292530",
+      "card": "#38313F",
+      "line": "#8E7E91",
+      "text": "#F5EDF3",
+      "muted": "#C6B8CA",
+      "action": "#D6B9BD",
+      "label": "로즈 밀크티"
+    }
+  },
+  "summer": {
+    "day": {
+      "id": "summer-day",
+      "name": "여름 · 낮",
+      "sky": ["#E8F1F2", "#F4F7EF"],
+      "body": "#85CECD",
+      "crest": "#F1E0A2",
+      "belly": "#F1F7ED",
+      "cheek": "#E2AAA1",
+      "ground": "#E8F0E9",
+      "card": "#F9FCF8",
+      "line": "#99B4AA",
+      "text": "#203A40",
+      "muted": "#4E6B70",
+      "action": "#376D68",
+      "label": "세이지 민트"
+    },
+    "night": {
+      "id": "summer-night",
+      "name": "여름 · 밤",
+      "sky": ["#222F3C", "#344953"],
+      "body": "#48ADA5",
+      "crest": "#E4C98B",
+      "belly": "#DEECE2",
+      "cheek": "#D99C98",
+      "ground": "#202E34",
+      "card": "#2B4046",
+      "line": "#739494",
+      "text": "#EDF8F7",
+      "muted": "#B3CDD3",
+      "action": "#9BCDC3",
+      "label": "씨글라스"
+    }
+  },
+  "autumn": {
+    "day": {
+      "id": "autumn-day",
+      "name": "가을 · 낮",
+      "sky": ["#EDECE6", "#F7EFE3"],
+      "body": "#E6D0AC",
+      "crest": "#FAF0D9",
+      "belly": "#FFF7E8",
+      "cheek": "#DFA18F",
+      "ground": "#ECE2D2",
+      "card": "#FFFAF0",
+      "line": "#B4A18A",
+      "text": "#3D352D",
+      "muted": "#706154",
+      "action": "#7E5B43",
+      "label": "오트 비스킷"
+    },
+    "night": {
+      "id": "autumn-night",
+      "name": "가을 · 밤",
+      "sky": ["#2E2931", "#453A39"],
+      "body": "#C99977",
+      "crest": "#DFC598",
+      "belly": "#F2E4D3",
+      "cheek": "#D69C92",
+      "ground": "#2C2729",
+      "card": "#3D3335",
+      "line": "#9B8478",
+      "text": "#FBF0E3",
+      "muted": "#CEBBA9",
+      "action": "#DDBCA1",
+      "label": "캐러멜"
+    }
+  },
+  "winter": {
+    "day": {
+      "id": "winter-day",
+      "name": "겨울 · 낮",
+      "sky": ["#EAF0F1", "#F5F6F2"],
+      "body": "#B9C8CE",
+      "crest": "#EEF3EE",
+      "belly": "#F2F5EF",
+      "cheek": "#DFA8A8",
+      "ground": "#E4EBE8",
+      "card": "#FAFCF8",
+      "line": "#A0B2B3",
+      "text": "#2C394B",
+      "muted": "#536A74",
+      "action": "#4D6A76",
+      "label": "프로스트 세이지"
+    },
+    "night": {
+      "id": "winter-night",
+      "name": "겨울 · 밤",
+      "sky": ["#252738", "#3A3F52"],
+      "body": "#A0A7BF",
+      "crest": "#E3E5EF",
+      "belly": "#EBEDF5",
+      "cheek": "#D7A5B1",
+      "ground": "#232635",
+      "card": "#323649",
+      "line": "#8089A3",
+      "text": "#EFF4FA",
+      "muted": "#B9C7DA",
+      "action": "#C2C9E0",
+      "label": "문스톤"
+    }
+  }
+}

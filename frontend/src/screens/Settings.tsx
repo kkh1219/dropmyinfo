@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React from 'react';
 import { api, Row, key, go } from '../api';
 import { useData, Notice, Heading, Button, useAction } from '../ui';
 import { settingsNavigation } from '../screenRegistry';
@@ -6,14 +6,7 @@ export default function Settings() {
   const { data: s } = useData('/settings'),
     { data: health } = useData('/health'),
     { data: sessions } = useData('/sessions');
-  const [dark, setDark] = useState(
-    localStorage.getItem('dropmyinfo:dark') === 'true',
-  );
   const a = useAction();
-  useEffect(() => {
-    document.body.classList.toggle('dark', dark);
-    localStorage.setItem('dropmyinfo:dark', String(dark));
-  }, [dark]);
   const update = (body: Row) =>
     a.run(() =>
       api('/settings', 'PATCH', { ...body, expected_version: s?.version }),
@@ -86,14 +79,10 @@ export default function Settings() {
               ))}
             </select>
           </label>
-          <label className="setting-row">
-            <span>이 기기의 어두운 화면</span>
-            <input
-              type="checkbox"
-              checked={dark}
-              onChange={(e) => setDark(e.target.checked)}
-            />
-          </label>
+          <div className="setting-row">
+            <span>계절·다크모드</span>
+            <Button onClick={() => go('/theme')}>테마 설정</Button>
+          </div>
           <p className="micro muted">
             서버가 실행되어 있을 때 자동 백업합니다. Docker 볼륨과 같은 디스크의
             백업만으로는 디스크 고장에 대비할 수 없으므로 ZIP을 별도 기기로

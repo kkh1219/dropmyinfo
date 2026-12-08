@@ -1,6 +1,6 @@
 # dropmyinfo 계절·낮밤 테마 가이드 — 검토 시안
 
-2026-12-09. **운영 미적용 / 색상 결정 전 시안**.
+2026-12-09. **시안·색상 결정 과정 기록**. 최종 결정은 9절의 추천안 8종이며, 실제 사이트의 더보기 → 테마 설정에 연결했다. [실제 설정 기능](../features/seasonal-theme-settings.md)을 참조한다.
 
 출처: [사용자 Google 색상표](https://docs.google.com/spreadsheets/d/1mnjRqI4GOOE5NZG2oN7JpQuALBHx32EPCez35zd3WK0/edit?usp=sharing)의 A1:G9. 인증된 화면에서 C2:G9의 HEX·키워드를 직접 확인했다. 아래 하늘·몸·볏·배·볼은 표의 값이며, 지면·카드·선·문자·버튼과 재질 수치는 이번에 추가한 제안이다. 원본 표는 수정하지 않았다.
 

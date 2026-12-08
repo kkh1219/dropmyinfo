@@ -1,0 +1,15 @@
+{
+  "backup": {
+    "id": "40dc8660-dbd6-46ef-a600-4733461b7d26",
+    "state": "READY",
+    "created_at": "2026-12-08T18:06:22.657903+00:00",
+    "document_count": 45,
+    "annotation_count": 0,
+    "size": 134288252,
+    "verified_at": "2026-12-08T18:06:23.075149+00:00"
+  },
+  "rollback_image": "dropmyinfo-web:before-seasonal-20261209",
+  "previous_web_image": "sha256:4103a3639c59304a589a5dbdcbb07e836fb2be9d657ce66a3f51d7e26c02aacc",
+  "backend_restarted": false,
+  "ai_calls": 0
+}

@@ -17,6 +17,11 @@ export class GeckoRig {
   private idle: GeckoIdleArms;
   private faceHandoff: GeckoFaceHandoff;
   private ambient?: GeckoAmbientLife;
+  private skinColor?: THREE.ColorRepresentation;
+  setSkinColor(color: THREE.ColorRepresentation) {
+    this.skinColor = color;
+    this.ambient?.setSkinColor(color);
+  }
   private ambientClock = new AmbientClock();
   private ambientEnabled = false;
   private expression = new ExpressionMotion();
@@ -106,6 +111,8 @@ export class GeckoRig {
     this.ambientEnabled = enabled;
     if (enabled && !this.ambient)
       this.ambient = new GeckoAmbientLife(this.root, this.bones);
+    if (this.skinColor !== undefined)
+      this.ambient?.setSkinColor(this.skinColor);
     if (!enabled) {
       this.ambient?.restore();
       this.ambientClock.update(0, false);

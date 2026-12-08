@@ -144,6 +144,10 @@ export class GeckoAmbientLife {
     }
     this.applied = false;
   }
+  setSkinColor(color: THREE.ColorRepresentation) {
+    for (const lid of this.lids)
+      (lid.mesh.material as THREE.MeshStandardMaterial).color.set(color);
+  }
   update(breath: number, blink: number, face: FacePose = NEUTRAL_FACE) {
     if (this.spine) {
       this.authoredScale.copy(this.spine.scale);

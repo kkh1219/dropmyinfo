@@ -16,6 +16,8 @@ import { api } from './api';
 import { Ctx, Empty } from './ui';
 import Login from './screens/Login';
 import { renderScreen } from './screenRegistry';
+import { applyTheme, useThemeSettings } from './features/theme/settings';
+import './features/theme/theme.css';
 import WorkspaceHeader from './features/workspace/WorkspaceHeader';
 import HomeWorkspaceMemory from './features/home/HomeWorkspaceMemory';
 import { SearchAnswerMemory } from './features/library/SearchAnswer';
@@ -29,6 +31,8 @@ const ProductionMascot = lazy(
   () => import('./features/mascot/ProductionMascot'),
 );
 export default function App() {
+  const theme = useThemeSettings();
+  useEffect(() => applyTheme(theme), [theme]);
   const feedback = useContext(HomeFeedbackContext);
   const managedFeedback = useContext(HomeFeedbackManagedContext);
   const { state, offline, checking, tick, refresh, retry, signedOut } =

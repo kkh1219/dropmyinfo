@@ -84,6 +84,11 @@ it('눈꺼풀은 눈알 회전과 분리되어 머리에 붙고 닫힘 뒤 원�
   expect(layer.lidCount).toBe(2);
   layer.update(0, 1);
   const lids = head.getObjectByName('BlinkLidsL')!;
+  layer.setSkinColor('#85CECD');
+  for (const mesh of lids.children as THREE.Mesh[])
+    expect(
+      (mesh.material as THREE.MeshStandardMaterial).color.getHexString(),
+    ).toBe('85cecd');
   expect(lids.children.every((o) => o.visible)).toBe(true);
   const before = lids.getWorldPosition(new THREE.Vector3());
   eye.rotateY(0.4);

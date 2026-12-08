@@ -22,6 +22,7 @@ describe('화면 등록 규칙', () => {
       'organize',
       'trash',
       'settings',
+      'theme',
     ]);
     expect(settingsNavigation.map((s) => s.id)).toEqual([
       'processing',

@@ -8,6 +8,8 @@ import { createHomeCapture } from './home-capture';
 import { resolveExpressionMood } from './gecko-expression';
 import { createHomeWalk } from './home-walk';
 import { HomeSocialMotion } from './home-social';
+import { GeckoTheme } from './gecko-theme';
+import { paletteFor, readTheme, subscribeTheme } from '../theme/settings';
 
 export function createHomeViewer(
   host: HTMLElement,
@@ -20,7 +22,7 @@ export function createHomeViewer(
   renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5));
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
-  renderer.toneMappingExposure = 1.05;
+  renderer.toneMappingExposure = 1;
   renderer.domElement.setAttribute('aria-hidden', 'true');
   host.append(renderer.domElement);
   const scene = new THREE.Scene();
@@ -34,8 +36,8 @@ export function createHomeViewer(
   );
   camera.position.set(0, 0.867, 3.5);
   camera.lookAt(0, 0.867, 0);
-  scene.add(new THREE.HemisphereLight(0xf3f8ff, 0xd6c5a8, 2.1));
-  const key = new THREE.DirectionalLight(0xfff2de, 2.5);
+  scene.add(new THREE.HemisphereLight(0xffffff, 0xdde2ea, 2));
+  const key = new THREE.DirectionalLight(0xffffff, 2.2);
   key.position.set(-3, 5, 5);
   scene.add(key);
   const fill = new THREE.DirectionalLight(0xffffff, 1.1);
@@ -55,6 +57,14 @@ export function createHomeViewer(
     walk: ReturnType<typeof createHomeWalk> | undefined,
     mood: HomeMood = 'idle',
     source: 'save' | 'job' = 'save';
+  let pigment: GeckoTheme | undefined;
+  const updateTheme = () => {
+    const p = paletteFor(readTheme());
+    pigment?.set(p);
+    host.dataset.theme = p.id;
+    wake();
+  };
+  const unsubscribeTheme = subscribeTheme(updateTheme);
   const social = new HomeSocialMotion();
   let away = false,
     greetingPlaying = false;
@@ -356,6 +366,8 @@ export function createHomeViewer(
       root = gltf.scene;
       scene.add(root);
       rig = new GeckoRig(root, gltf);
+      pigment = new GeckoTheme(root, rig);
+      updateTheme();
       walk = createHomeWalk(root, rig, host);
       screenGaze = new GeckoScreenGaze(root, rig.bones, camera);
       if (overlayHost)
@@ -412,6 +424,7 @@ export function createHomeViewer(
     },
     dispose() {
       disposed = true;
+      unsubscribeTheme();
       cancelAnimationFrame(raf);
       clearTimeout(idleTimer);
       idleTimer = 0;

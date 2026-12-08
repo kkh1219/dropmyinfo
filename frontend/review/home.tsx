@@ -464,7 +464,13 @@ window.fetch = async (input, options) => {
       });
     }
     return response({
-      items,
+      items: path.includes('trash=true')
+        ? items.map((item) => ({
+            ...item,
+            deleted_at: '2026-12-08T00:00:00Z',
+            version: 1,
+          }))
+        : items,
       total: items.length,
       search_token: 'review-search',
       mode: 'hybrid',

@@ -13,6 +13,7 @@ import AISettings from './screens/AISettings';
 import Backups from './screens/Backups';
 import Settings from './screens/Settings';
 import Calendar from './screens/Calendar';
+import ThemeSettings from './features/theme/ThemeSettings';
 const MapPage = lazy(() => import('./screens/MapPage'));
 const Experiments = lazy(() => import('./features/experiments/Experiments'));
 export type ScreenContext = { id?: string; query: URLSearchParams };
@@ -137,6 +138,12 @@ export const screenRegistry: ScreenDefinition[] = [
     title: '설정',
     placement: 'more',
     render: () => <Settings />,
+  },
+  {
+    id: 'theme',
+    title: '테마 설정',
+    placement: 'more',
+    render: () => <ThemeSettings />,
   },
   {
     id: 'experiments',
