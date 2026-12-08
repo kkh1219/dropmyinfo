@@ -10,7 +10,9 @@ package=root/'backend/dropmyinfo';h=hashlib.sha256()
 for f in sorted(package.rglob('*.py')):h.update(str(f.relative_to(package)).encode());h.update(f.read_bytes())
 assert remote==h.hexdigest(),'Running API differs from the source tree'
 settings=dict(line.split('=',1) for line in (root/'.env').read_text().splitlines() if '=' in line and not line.startswith('#'))
-origin=settings['APP_ORIGIN'];ctx=ssl.create_default_context(cafile=str(root/'.runtime/dropmyinfo-root.crt'))
+tailscale='compose.tailscale.yaml' in settings.get('COMPOSE_FILE','').split(':')
+origin=settings['TAILSCALE_ORIGIN'] if tailscale else settings['APP_ORIGIN']
+ctx=ssl.create_default_context() if tailscale else ssl.create_default_context(cafile=str(root/'.runtime/dropmyinfo-root.crt'))
 with httpx.Client(verify=ctx,trust_env=False,timeout=6) as client:
     status={}
     for path,expected in [('/',200),('/api/v1/app-state',200),('/api/v1/documents',401),('/local/ai/start',403),('/auth/callback',403)]:

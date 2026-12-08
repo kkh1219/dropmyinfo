@@ -1,0 +1,4 @@
+ Container dropmyinfo-web-1 Recreate
+ Container dropmyinfo-web-1 Recreated
+ Container dropmyinfo-web-1 Starting
+ Container dropmyinfo-web-1 Started

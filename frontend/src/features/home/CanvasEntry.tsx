@@ -12,13 +12,18 @@ export default function CanvasEntry({
       const el = field.current;
       if (!el) return;
       el.style.height = 'auto';
-      const max = Math.max(64, Math.min(260, window.innerHeight * 0.28));
+      const height = window.visualViewport?.height || window.innerHeight;
+      const max = Math.max(64, Math.min(260, height * 0.28));
       el.style.height = Math.min(max, Math.max(44, el.scrollHeight)) + 'px';
       el.style.overflowY = el.scrollHeight > max ? 'auto' : 'hidden';
     };
     resize();
     window.addEventListener('resize', resize);
-    return () => window.removeEventListener('resize', resize);
+    window.visualViewport?.addEventListener('resize', resize);
+    return () => {
+      window.removeEventListener('resize', resize);
+      window.visualViewport?.removeEventListener('resize', resize);
+    };
   }, [w.text]);
   return (
     <section

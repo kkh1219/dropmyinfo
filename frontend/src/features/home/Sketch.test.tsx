@@ -137,6 +137,29 @@ it('메모 입력은 최대 높이 이후 내부 스크롤하고 하단 검색�
   ).not.toBeNull();
 });
 
+it('키보드로 보이는 높이만 줄어들어도 긴 메모 높이를 다시 제한한다', async () => {
+  let height = 600;
+  const viewport = new EventTarget();
+  Object.defineProperty(viewport, 'height', { get: () => height });
+  vi.stubGlobal('visualViewport', viewport);
+  const remove = vi.spyOn(viewport, 'removeEventListener');
+  const view = render(<Capture />);
+  const memo = screen.getByRole('textbox', {
+    name: '링크 또는 메모',
+  }) as HTMLTextAreaElement;
+  Object.defineProperty(memo, 'scrollHeight', {
+    configurable: true,
+    value: 2000,
+  });
+  fireEvent.change(memo, { target: { value: '긴 한글 메모\n'.repeat(100) } });
+  height = 280;
+  viewport.dispatchEvent(new Event('resize'));
+  await waitFor(() => expect(parseFloat(memo.style.height)).toBeLessThan(80));
+  expect(memo.style.overflowY).toBe('auto');
+  view.unmount();
+  expect(remove).toHaveBeenCalledWith('resize', expect.any(Function));
+});
+
 it('트리에서 실제 자료를 열면 사이드바를 닫는다', async () => {
   render(<App />);
   fireEvent.click(

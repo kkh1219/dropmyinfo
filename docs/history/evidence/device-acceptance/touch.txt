@@ -1,0 +1,1 @@
+66 touch/viewport checks passed; no provider calls

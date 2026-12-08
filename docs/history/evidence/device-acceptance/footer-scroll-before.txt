@@ -1,0 +1,9 @@
+file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/scripts/verify_touch_acceptance.mjs:8
+const check=(value,message)=>{if(!value)throw Error(message);};
+                                              ^
+
+Error: Search button cannot be reached by scrolling: {"visibleHeight":280,"saveTop":150.1875,"saveBottom":194.1875,"fieldHeight":78.390625,"searchBottom":287.1875,"documentOverflow":false}
+    at check (file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/scripts/verify_touch_acceptance.mjs:8:47)
+    at file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/scripts/verify_touch_acceptance.mjs:54:2
+
+Node.js v26.8.2

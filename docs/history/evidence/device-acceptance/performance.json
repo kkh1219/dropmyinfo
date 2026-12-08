@@ -1,0 +1,66 @@
+{
+  "rows": [
+    {
+      "size": [
+        390,
+        844
+      ],
+      "touchEmulated": true,
+      "cpuThrottle": 4,
+      "modelReadyMs": 1324,
+      "sampledAnimationFps": 28.571428571428573,
+      "inputMs": 159,
+      "renderer": {
+        "drawingWidth": 234,
+        "cssWidth": 156,
+        "driver": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)"
+      },
+      "manualPauseStatic": true,
+      "reducedMotionStatic": true,
+      "hiddenStatic": true,
+      "actual_ai_requests": 0
+    },
+    {
+      "size": [
+        768,
+        1024
+      ],
+      "touchEmulated": true,
+      "cpuThrottle": 4,
+      "modelReadyMs": 1047,
+      "sampledAnimationFps": 28.60944777112442,
+      "inputMs": 150,
+      "renderer": {
+        "drawingWidth": 276,
+        "cssWidth": 184,
+        "driver": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)"
+      },
+      "manualPauseStatic": true,
+      "reducedMotionStatic": true,
+      "hiddenStatic": true,
+      "actual_ai_requests": 0
+    },
+    {
+      "size": [
+        1440,
+        900
+      ],
+      "touchEmulated": false,
+      "cpuThrottle": 1,
+      "modelReadyMs": 663,
+      "sampledAnimationFps": 29.25531914893617,
+      "inputMs": 41,
+      "renderer": {
+        "drawingWidth": 320,
+        "cssWidth": 320,
+        "driver": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)"
+      },
+      "manualPauseStatic": true,
+      "reducedMotionStatic": true,
+      "hiddenStatic": true,
+      "actual_ai_requests": 0
+    }
+  ],
+  "errors": [],
+  "measurement": "Mac Chrome; mobile touch/size and CPU slowdown emulated; not phone GPU/battery/temperature"
+}

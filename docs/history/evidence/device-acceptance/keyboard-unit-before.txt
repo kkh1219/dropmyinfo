@@ -1,0 +1,476 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run src/features/home/Sketch.test.tsx
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/features/home/Sketch.test.tsx (8 tests | 1 failed) 1196ms
+   ✓ 스케치의 사이드바·캘린더·더보기 아이콘을 제공한다 69ms
+   ✓ 사이드바는 자료만 보여주고 AI 사용량은 독립 아이콘에서 확인한다 36ms
+   ✓ 텍스트 드롭도 저장 API로 전달하며 성공 응답까지 입력을 보존한다 8ms
+   ✓ 메모 입력은 최대 높이 이후 내부 스크롤하고 하단 검색창과 분리된다 7ms
+   × 키보드로 보이는 높이만 줄어들어도 긴 메모 높이를 다시 제한한다 1007ms
+     → expected 215.04000000000002 to be less than 80
+
+Ignored nodes: comments, script, style
+[36m<html>[39m
+  [36m<head />[39m
+  [36m<body>[39m
+    [36m<div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"capture-home home-hub capture-canvas"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33maria-label[39m=[32m"텍스트와 링크 넣기"[39m
+          [33mclass[39m=[32m"canvas-entry"[39m
+        [36m>[39m
+          [36m<textarea[39m
+            [33maria-label[39m=[32m"링크 또는 메모"[39m
+            [33mmaxlength[39m=[32m"250000"[39m
+            [33mplaceholder[39m=[32m"간직할 내용이나 링크를 여기에 적어보세요."[39m
+            [33mstyle[39m=[32m"height: 215.04000000000002px; overflow-y: auto;"[39m
+          [36m>[39m
+            [0m긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+[0m
+          [36m</textarea>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"canvas-entry-actions"[39m
+          [36m>[39m
+            [36m<label>[39m
+              [36m<input[39m
+                [33mchecked[39m=[32m""[39m
+                [33mtype[39m=[32m"checkbox"[39m
+              [36m/>[39m
+              [0mChatGPT로 요약·분류 허용[0m
+            [36m</label>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"자료 저장"[39m
+              [33mclass[39m=[32m"canvas-icon"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-check"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"20"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M20 6 9 17l-5-5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+        [36m<input[39m
+          [33maria-label[39m=[32m"보관할 파일 선택"[39m
+          [33mhidden[39m=[32m""[39m
+          [33mmultiple[39m=[32m""[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+        [36m<section[39m
+          [33maria-label[39m=[32m"자료 넣기"[39m
+          [33mclass[39m=[32m"canvas-drop-surface"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"빈 공간을 눌러 파일 추가"[39m
+            [33mclass[39m=[32m"canvas-drop-target"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m/>[39m
+        [36m</section>[39m
+        [36m<form[39m
+          [33mclass[39m=[32m"canvas-search-bar"[39m
+          [33mrole[39m=[32m"search"[39m
+        [36m>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"home-sr-only"[39m
+            [33mfor[39m=[32m"home-query"[39m
+          [36m>[39m
+            [0m내 저장 자료 검색[0m
+          [36m</label>[39m
+          [36m<input[39m
+            [33mautocomplete[39m=[32m"off"[39m
+            [33mid[39m=[32m"home-query"[39m
+            [33mmaxlength[39m=[32m"2000"[39m
+            [33mplaceholder[39m=[32m"기억나는 단어나 내용으로 내 자료를 찾아보세요."[39m
+            [33mtype[39m=[32m"search"[39m
+            [33mvalue[39m=[32m""[39m
+          [36m/>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"내 자료 찾기"[39m
+            [33mclass[39m=[32m"canvas-search-send"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"26"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"26"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m5 12 7-7 7 7"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 19V5"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+        [36m</form>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</body>[39m
+[36m</html>[39m
+   ✓ 트리에서 실제 자료를 열면 사이드바를 닫는다 39ms
+   ✓ hover 미리보기는 열기 아이콘을 덮는 고정 패널과 구별한다 14ms
+   ✓ AI 연결 설정으로 이동하면 사용량 팝업을 닫는다 15ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/home/Sketch.test.tsx > 키보드로 보이는 높이만 줄어들어도 긴 메모 높이를 다시 제한한다
+AssertionError: expected 215.04000000000002 to be less than 80
+
+Ignored nodes: comments, script, style
+[36m<html>[39m
+  [36m<head />[39m
+  [36m<body>[39m
+    [36m<div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"capture-home home-hub capture-canvas"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33maria-label[39m=[32m"텍스트와 링크 넣기"[39m
+          [33mclass[39m=[32m"canvas-entry"[39m
+        [36m>[39m
+          [36m<textarea[39m
+            [33maria-label[39m=[32m"링크 또는 메모"[39m
+            [33mmaxlength[39m=[32m"250000"[39m
+            [33mplaceholder[39m=[32m"간직할 내용이나 링크를 여기에 적어보세요."[39m
+            [33mstyle[39m=[32m"height: 215.04000000000002px; overflow-y: auto;"[39m
+          [36m>[39m
+            [0m긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+긴 한글 메모
+[0m
+          [36m</textarea>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"canvas-entry-actions"[39m
+          [36m>[39m
+            [36m<label>[39m
+              [36m<input[39m
+                [33mchecked[39m=[32m""[39m
+                [33mtype[39m=[32m"checkbox"[39m
+              [36m/>[39m
+              [0mChatGPT로 요약·분류 허용[0m
+            [36m</label>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"자료 저장"[39m
+              [33mclass[39m=[32m"canvas-icon"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-check"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"20"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M20 6 9 17l-5-5"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+        [36m<input[39m
+          [33maria-label[39m=[32m"보관할 파일 선택"[39m
+          [33mhidden[39m=[32m""[39m
+          [33mmultiple[39m=[32m""[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+        [36m<section[39m
+          [33maria-label[39m=[32m"자료 넣기"[39m
+          [33mclass[39m=[32m"canvas-drop-surface"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"빈 공간을 눌러 파일 추가"[39m
+            [33mclass[39m=[32m"canvas-drop-target"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m/>[39m
+        [36m</section>[39m
+        [36m<form[39m
+          [33mclass[39m=[32m"canvas-search-bar"[39m
+          [33mrole[39m=[32m"search"[39m
+        [36m>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"home-sr-only"[39m
+            [33mfor[39m=[32m"home-query"[39m
+          [36m>[39m
+            [0m내 저장 자료 검색[0m
+          [36m</label>[39m
+          [36m<input[39m
+            [33mautocomplete[39m=[32m"off"[39m
+            [33mid[39m=[32m"home-query"[39m
+            [33mmaxlength[39m=[32m"2000"[39m
+            [33mplaceholder[39m=[32m"기억나는 단어나 내용으로 내 자료를 찾아보세요."[39m
+            [33mtype[39m=[32m"search"[39m
+            [33mvalue[39m=[32m""[39m
+          [36m/>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"내 자료 찾기"[39m
+            [33mclass[39m=[32m"canvas-search-send"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-arrow-up"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"26"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"26"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m5 12 7-7 7 7"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 19V5"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+        [36m</form>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</body>[39m
+[36m</html>[39m
+ ❯ src/features/home/Sketch.test.tsx:157:61
+    155|   height = 280;
+    156|   viewport.dispatchEvent(new Event('resize'));
+    157|   await waitFor(() => expect(parseFloat(memo.style.height)).toBeLessTh…
+       |                                                             ^
+    158|   expect(memo.style.overflowY).toBe('auto');
+    159|   view.unmount();
+ ❯ runWithExpensiveErrorDiagnosticsDisabled node_modules/@testing-library/dom/dist/config.js:47:12
+ ❯ checkCallback node_modules/@testing-library/dom/dist/wait-for.js:124:77
+ ❯ Timeout.checkRealTimersCallback node_modules/@testing-library/dom/dist/wait-for.js:118:16
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 7 passed (8)
+   Start at  16:35:32
+   Duration  2.07s (transform 221ms, setup 0ms, collect 413ms, tests 1.20s, environment 251ms, prepare 46ms)

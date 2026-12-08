@@ -1,0 +1,37 @@
+{
+  "trusted_https": true,
+  "frontend_parity": true,
+  "source_parity": true,
+  "frontend_bundle": "/assets/index-iMWcd5tb.js",
+  "access_boundaries": {
+    "/": 200,
+    "/healthz": 200,
+    "/api/v1/app-state": 200,
+    "/api/v1/documents": 401,
+    "/local/ai/start": 403,
+    "/auth/callback": 403
+  },
+  "preservation": {
+    "documents": 18,
+    "topics": 14,
+    "annotations": 0,
+    "originals": 18
+  },
+  "originals_documents_notes_topics_calendar_unchanged": true,
+  "ai_requests_before": 7,
+  "ai_requests_after": 7,
+  "web_only_replaced": true,
+  "schema_migration": false,
+  "backup": {
+    "id": "e6dc9fb2-a98c-4a02-b4e1-65935ec8d236",
+    "size": 52148399,
+    "state": "READY",
+    "created_at": "2026-12-08T07:56:09.260099+00:00",
+    "verified_at": "2026-12-08T07:56:09.512537+00:00",
+    "document_count": 18,
+    "annotation_count": 0
+  },
+  "local_backup_archive_verified": true,
+  "rollback_image": "dropmyinfo-web:before-device-20261208",
+  "rollback_bundle": "/assets/index-DHocmrMm.js"
+}

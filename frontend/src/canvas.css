@@ -7,7 +7,7 @@
 .canvas-shell.is-authenticated {
   height: var(--app-vh, 100dvh);
   min-height: 0;
-  overflow: hidden;
+  overflow: auto;
 }
 .canvas-shell > .content {
   flex: 1;
@@ -17,6 +17,7 @@
 }
 .canvas-shell > .capture-content {
   display: flex;
+  min-height: 130px;
   overflow: hidden;
   padding: 0;
   max-width: none;

@@ -1,0 +1,9 @@
+file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/scripts/verify_touch_acceptance.mjs:8
+const check=(value,message)=>{if(!value)throw Error(message);};
+                                              ^
+
+Error: Long memo save button below visual viewport: {"visibleHeight":280,"saveTop":308.109375,"saveBottom":352.109375,"fieldHeight":236.3125,"documentOverflow":false}
+    at check (file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/scripts/verify_touch_acceptance.mjs:8:47)
+    at file:///Users/kimkyunghan/Documents/ChatGPT/class%20dropmyinfo/scripts/verify_touch_acceptance.mjs:46:2
+
+Node.js v26.8.2

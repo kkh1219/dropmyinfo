@@ -1,0 +1,18 @@
+{
+  "rows": [
+    {
+      "kind": "touch-save-newline-rotation-real-persistence",
+      "bytes": 101
+    },
+    {
+      "kind": "touch-picker-cancel-upload-extraction-search-original",
+      "uploads": 1,
+      "bytes": 81,
+      "sha256": "a9e77965eddb750ab86df202ead483f61d415764ebc5e998d9509a7ed4432ec1"
+    }
+  ],
+  "errors": [],
+  "real_api_and_worker": true,
+  "touch_emulation": true,
+  "actual_ai_requests": 0
+}
