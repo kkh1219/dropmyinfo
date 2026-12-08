@@ -31,7 +31,7 @@ class CalendarService:
             if result['version']!=version:raise AppError('SOURCE_CHANGED','일정이 바뀌었습니다. 다시 검색하세요.',409)
             for item in result['items']:
                 if not item['source_available'] or item['source_changed'] or not start.isoformat()<=item['date']<=end.isoformat():continue
-                text=(item['title']+' '+item['quote']).casefold()
+                text=(item['title']+' '+item['document_title']+' '+item['quote']).casefold()
                 if all(any(term in text for term in group) for group in groups):items.append(item)
         return {'items':items,'version':version,'start':start.isoformat(),'end':end.isoformat()}
 

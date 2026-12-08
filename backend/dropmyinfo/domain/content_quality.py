@@ -3,6 +3,28 @@ import re
 import unicodedata
 
 
+def notice_summary(summary,title,text):
+    """Preserve missing explicit notice facts verbatim; never invent a date."""
+    from dropmyinfo.domain.dates import DATE,notice_header
+    if not re.search(r'공지|안내|시험|(?:기말|중간)고사|일정',title):return summary,[]
+    if not notice_header(title) and not any(notice_header(line) for line in text.splitlines() if len(line)<120):return summary,[]
+    summary_dates={tuple(map(int,m.groups())) for m in DATE.finditer(summary)}
+    additions=[]
+    for raw in text.splitlines():
+        line=re.sub(r'^\s*[-*•▪]\s*','',raw).strip()
+        if not line or len(line)>240:continue
+        match=re.match(r'(일시|시험일|고사일|장소)\s*[:：]\s*(.+)',line)
+        missing=False
+        if match and match[1]!='장소':
+            dates={tuple(map(int,m.groups())) for m in DATE.finditer(match[2])}
+            missing=bool(dates-summary_dates)
+        elif match:missing=re.sub(r'\s+','',match[2]) not in re.sub(r'\s+','',summary)
+        elif '오픈북' in line:missing='오픈북' not in summary
+        if missing and line not in additions:additions.append(line)
+        if len(additions)>=4:break
+    return (' · '.join(additions)+'\n'+summary if additions else summary),additions
+
+
 def source_topic(title, text):
     title=unicodedata.normalize('NFKC',title).casefold()
     text=unicodedata.normalize('NFKC',text).casefold()

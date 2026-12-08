@@ -52,10 +52,11 @@ def rrf(rankings):
 
 def query_concepts(query):
     query=unicodedata.normalize('NFKC',query).casefold()
+    query=re.sub(r'\b(\d+)\s*[- ]?\s*(rtt|way)\b',r'\1-\2',query)
     stop={'찾아줘','찾아주세요','보여줘','보여주세요','알려줘','저장한','저장했던','관련','관련된','자료','내용','지난번','지난번에','했던','아까','내가','내','좀','대한','대해','뭐야','뭔가요','뭔지','무엇','무엇인가','무엇인가요','뜻','설명','설명해줘','설명해주세요','알려주세요','요약','요약해줘','정리해줘','근거','무슨','내용인가','what','why','how','is','are','the','explain','please','이','가','을','를','은','는','의','에','와','과','뭐','것','수','몇'}
-    synonyms=[('요리','레시피','조리법'),('브랜드','브랜딩','캠페인','마케팅'),('계약','전세','임대차','특약'),('회의','회의록'),('매출','판매','수익'),('정보보안','정보 보안'),('인젝션','sql 삽입','sql삽입','injection')]
+    synonyms=[('요리','레시피','조리법'),('브랜드','브랜딩','캠페인','마케팅'),('계약','전세','임대차','특약'),('회의','회의록'),('매출','판매','수익'),('정보보안','정보 보안'),('인젝션','sql 삽입','sql삽입','injection'),('시험','고사')]
     groups=[]
-    for word in re.findall(r'[\w가-힣]+',query):
+    for word in re.findall(r'\d+(?:\.\d+)+|\d+-(?:rtt|way)|[\w가-힣]+',query):
         if word in stop:continue
         # These nouns end in 의; it is part of the subject, not a particle.
         nouns={'회의','강의','정의','주의','동의','질의','건의','문의','합의','심의','항의'}
@@ -64,9 +65,11 @@ def query_concepts(query):
         word=stem if stem else word
         if word in stop or not word:continue
         group=next((list(g) for g in synonyms if word in g),[word])
+        if re.fullmatch(r'\d+-(?:rtt|way)',word):group=[word,word.replace('-',' '),word.replace('-','')]
         if group not in groups:groups.append(group)
     # Keep the requested subject; format words must not retrieve every recipe.
-    request_groups={'법','언제','어디','조리','순서','방법','어떻게','만드는','만드','만들어','하는','뜻','무엇인지'}
+    request_groups={'법','언제','언제야','어디','조리','순서','방법','어떻게','만드는','만드','만들어','하는','뜻','무엇인지','차이','차이점','비교'}
+    if any(re.search(r'시험|고사',word) for group in groups for word in group):request_groups.update({'일정','일시','날짜','시간','장소','범위'})
     substantive=[g for g in groups if not all(word in request_groups for word in g)]
     return (substantive or groups)[:24]
 

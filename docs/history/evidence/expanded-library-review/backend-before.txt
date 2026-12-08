@@ -1,0 +1,116 @@
+FFFF.FF....FF                                                            [100%]
+=================================== FAILURES ===================================
+______ test_versions_and_round_trip_tokens_do_not_become_unrelated_digits ______
+
+    def test_versions_and_round_trip_tokens_do_not_become_unrelated_digits():
+        groups = query_concepts('TLS 1.3 0 RTT')
+>       assert ['1.3'] in groups and not any(g in [['1'], ['3'], ['0']] for g in groups)
+E       AssertionError: assert (['1.3'] in [['tls'], ['1'], ['3'], ['0'], ['rtt']])
+
+tests/test_expanded_library.py:12: AssertionError
+_________ test_version_query_excludes_digit_only_and_wrong_rtt_matches _________
+
+owner = <starlette.testclient.TestClient object at 0x10ce20d70>
+
+    def test_version_query_excludes_digit_only_and_wrong_rtt_matches(owner):
+        c = owner.app_container
+        c.library.embedding.ready = False
+        good = c.library.capture('text', 'TLS 1.3은 세션 재개에 0-RTT를 지원한다.', '전송 보안', idempotency_key='version-good', ai_allowed=False)
+        c.library.capture('text', '단계 1과 3, 개수 0에 대해 설명한다.', '숫자 예제', idempotency_key='version-numbers', ai_allowed=False)
+        c.library.capture('text', 'TLS 1.3 연결은 1-RTT로 설정한다.', '다른 왕복 조건', idempotency_key='version-other', ai_allowed=False)
+>       assert [d['id'] for d in c.library.search('TLS 1.3 0 RTT')['items']] == [good['id']]
+E       AssertionError: assert ['9e4b8f82-e1...a26f237f6204'] == ['9e4b8f82-e1...e1e716eb0f56']
+E         
+E         Left contains 2 more items, first extra item: '90ba7f9f-07f2-4b51-92f9-d8a3d7bda26f'
+E         Use -v to get more diff
+
+tests/test_expanded_library.py:22: AssertionError
+_______ test_short_english_identifier_is_not_a_substring_of_another_word _______
+
+    def test_short_english_identifier_is_not_a_substring_of_another_word():
+>       assert passage_score('Database schema baseline', ['as']) == 0
+E       AssertionError: assert 12 == 0
+E        +  where 12 = passage_score('Database schema baseline', ['as'])
+
+tests/test_expanded_library.py:26: AssertionError
+__________ test_specific_relationship_beats_repeated_general_subject ___________
+
+    def test_specific_relationship_beats_repeated_general_subject():
+        blocks = [{'id': f'intro-{i}', 'text': 'UML은 객체지향 모델링의 표준 언어이다.', 'locator': {'page': i+1}} for i in range(8)]
+        blocks += [{'id': 'include', 'text': 'include 관계는 여러 유스케이스의 공통 필수 기능을 분리해 호출한다.', 'locator': {'page': 9}},
+                   {'id': 'extend', 'text': 'extend 관계는 특정 조건에서 추가 실행되는 선택 동작이다.', 'locator': {'page': 10}}]
+        result, block = document_excerpt(blocks, query_terms('UML include extend 차이'))
+>       assert block['id'] in {'include', 'extend'} and result['parts'][0]['strong']
+E       AssertionError: assert ('intro-0' in {'extend', 'include'})
+
+tests/test_expanded_library.py:35: AssertionError
+_ test_notice_header_supplies_context_to_explicit_datetime_line[\ucef4\ud4e8\ud130\ubcf4\uc548 \uae30\ub9d0\uace0\uc0ac \uacf5\uc9c0-- \uc77c\uc2dc: 2027\ub144 3\uc6d4 12\uc77c 09:00-09:50\n- \uc7a5\uc18c: \uac15\uc758\uc2e4 301\ud638] _
+
+title = '컴퓨터보안 기말고사 공지', text = '- 일시: 2027년 3월 12일 09:00-09:50\n- 장소: 강의실 301호'
+
+    @pytest.mark.parametrize('title,text', [
+        ('컴퓨터보안 기말고사 공지', '- 일시: 2027년 3월 12일 09:00-09:50\n- 장소: 강의실 301호'),
+        ('사진으로 저장한 안내', '[기말고사 안내]\n- 일시: 2027년 3월 12일 09:00-09:50\n- 장소: 강의실 301호'),
+    ])
+    def test_notice_header_supplies_context_to_explicit_datetime_line(title, text):
+        doc = {'id': 'notice', 'revision_id': 'r1', 'title': title, 'blocks': [{'id': 'image', 'text': text, 'locator': {'kind': 'image'}}]}
+        items = extract_dates(doc)
+>       assert len(items) == 1 and items[0]['date'] == '2027-03-12'
+E       assert (0 == 1)
+E        +  where 0 = len([])
+
+tests/test_expanded_library.py:52: AssertionError
+_ test_notice_header_supplies_context_to_explicit_datetime_line[\uc0ac\uc9c4\uc73c\ub85c \uc800\uc7a5\ud55c \uc548\ub0b4-[\uae30\ub9d0\uace0\uc0ac \uc548\ub0b4]\n- \uc77c\uc2dc: 2027\ub144 3\uc6d4 12\uc77c 09:00-09:50\n- \uc7a5\uc18c: \uac15\uc758\uc2e4 301\ud638] _
+
+title = '사진으로 저장한 안내'
+text = '[기말고사 안내]\n- 일시: 2027년 3월 12일 09:00-09:50\n- 장소: 강의실 301호'
+
+    @pytest.mark.parametrize('title,text', [
+        ('컴퓨터보안 기말고사 공지', '- 일시: 2027년 3월 12일 09:00-09:50\n- 장소: 강의실 301호'),
+        ('사진으로 저장한 안내', '[기말고사 안내]\n- 일시: 2027년 3월 12일 09:00-09:50\n- 장소: 강의실 301호'),
+    ])
+    def test_notice_header_supplies_context_to_explicit_datetime_line(title, text):
+        doc = {'id': 'notice', 'revision_id': 'r1', 'title': title, 'blocks': [{'id': 'image', 'text': text, 'locator': {'kind': 'image'}}]}
+        items = extract_dates(doc)
+>       assert len(items) == 1 and items[0]['date'] == '2027-03-12'
+E       assert (0 == 1)
+E        +  where 0 = len([])
+
+tests/test_expanded_library.py:52: AssertionError
+_______ test_exam_alias_and_relative_calendar_find_an_unconfirmed_notice _______
+
+owner = <starlette.testclient.TestClient object at 0x1131b03e0>
+
+    def test_exam_alias_and_relative_calendar_find_an_unconfirmed_notice(owner):
+        c = owner.app_container
+        c.library.embedding.ready = False
+        c.library.clock = lambda: datetime(2027, 3, 11, 9, tzinfo=timezone.utc)
+        d = c.library.capture('text', '[기말고사 안내]\n- 일시: 2027년 3월 12일 09:00-09:50', '보안 과목 기말고사 공지', idempotency_key='exam', ai_allowed=False)
+>       assert [x['id'] for x in c.library.search('기말고사 일정')['items']] == [d['id']]
+E       AssertionError: assert [] == ['c1dc452d-f5...fa6d93b4cb05']
+E         
+E         Right contains one more item: 'c1dc452d-f5a9-4ce8-ab21-fa6d93b4cb05'
+E         Use -v to get more diff
+
+tests/test_expanded_library.py:72: AssertionError
+_______ test_notice_summary_keeps_source_date_place_and_exam_conditions ________
+
+    def test_notice_summary_keeps_source_date_place_and_exam_conditions():
+        title = '보안 과목 기말고사 내용'
+        text = '[기말고사 안내]\n- 일시: 2027년 3월 12일 09:00-09:50\n- 장소: 강의실 301호\n* 오픈북 아니예요.\n준비 내용은 접근 제어와 감사이다.'
+        summary = '접근 제어와 감사의 시험 범위를 정리한다.'
+>       result, fields = content_quality.notice_summary(summary, title, text)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'dropmyinfo.domain.content_quality' has no attribute 'notice_summary'. Did you mean: 'recipe_summary'?
+
+tests/test_expanded_library.py:82: AttributeError
+=========================== short test summary info ============================
+FAILED tests/test_expanded_library.py::test_versions_and_round_trip_tokens_do_not_become_unrelated_digits
+FAILED tests/test_expanded_library.py::test_version_query_excludes_digit_only_and_wrong_rtt_matches
+FAILED tests/test_expanded_library.py::test_short_english_identifier_is_not_a_substring_of_another_word
+FAILED tests/test_expanded_library.py::test_specific_relationship_beats_repeated_general_subject
+FAILED tests/test_expanded_library.py::test_notice_header_supplies_context_to_explicit_datetime_line[\ucef4\ud4e8\ud130\ubcf4\uc548 \uae30\ub9d0\uace0\uc0ac \uacf5\uc9c0-- \uc77c\uc2dc: 2027\ub144 3\uc6d4 12\uc77c 09:00-09:50\n- \uc7a5\uc18c: \uac15\uc758\uc2e4 301\ud638]
+FAILED tests/test_expanded_library.py::test_notice_header_supplies_context_to_explicit_datetime_line[\uc0ac\uc9c4\uc73c\ub85c \uc800\uc7a5\ud55c \uc548\ub0b4-[\uae30\ub9d0\uace0\uc0ac \uc548\ub0b4]\n- \uc77c\uc2dc: 2027\ub144 3\uc6d4 12\uc77c 09:00-09:50\n- \uc7a5\uc18c: \uac15\uc758\uc2e4 301\ud638]
+FAILED tests/test_expanded_library.py::test_exam_alias_and_relative_calendar_find_an_unconfirmed_notice
+FAILED tests/test_expanded_library.py::test_notice_summary_keeps_source_date_place_and_exam_conditions
+8 failed, 5 passed in 1.01s

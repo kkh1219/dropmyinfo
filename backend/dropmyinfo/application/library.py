@@ -10,7 +10,7 @@ import re
 from dropmyinfo.domain.rules import AppError,validate_capture,safe_title,classify_topics,query_terms,query_concepts,representative_topics,rrf
 from dropmyinfo.application.summarization import ALGORITHM
 from dropmyinfo.domain.content_quality import source_topic,recipe_servings
-from dropmyinfo.domain.retrieval import coherent_literal,specific_category_match,interpretations,evidence_excerpt,is_question,excerpt,document_excerpt,passage_score
+from dropmyinfo.domain.retrieval import coherent_literal,specific_category_match,specific_identifier_match,interpretations,evidence_excerpt,is_question,excerpt,document_excerpt,passage_score,term_weights
 
 
 DEFAULT_SETTINGS={'version':1,'file_limit_mib':200,'paused':False,'allow_ai':True,'backup_hour':3,'backup_retention':7}
@@ -252,6 +252,12 @@ class LibraryService:
                 for document in self.repo.search_evidence(ids[start:start+200]):
                     if specific_category_match(document,concepts):valid.add(document['id'])
             ids=[id for id in ids if id in valid]
+        if any(re.fullmatch(r'\d+(?:\.\d+)+|\d+[- ]?(?:rtt|way)|[a-z][a-z0-9+#-]+',term) for group in concepts for term in group):
+            valid=set()
+            for start in range(0,len(ids),200):
+                for document in self.repo.search_evidence(ids[start:start+200]):
+                    if specific_identifier_match(document,concepts):valid.add(document['id'])
+            ids=[id for id in ids if id in valid]
         from zoneinfo import ZoneInfo
         from dropmyinfo.application.calendar import CalendarService
         calendar=CalendarService(self.repo,self.clock).search(query,self.clock().astimezone(ZoneInfo('Asia/Seoul')).date())
@@ -259,7 +265,7 @@ class LibraryService:
             calendar_ids=list(dict.fromkeys(x['document_id'] for x in sorted(calendar['items'],key=lambda x:(x['date'],x['id']))))
             ids=[id for id in calendar_ids if (f.get('document_ids') is None or id in f['document_ids']) and (d:=self.repo.get('documents',id)) and self.matches(d,f)]
         semantic_matches={d['id']:d for d in semantic}
-        if is_question(query):
+        if is_question(query) or re.search(r'차이|비교',query):
             for id in ids[:100]:
                 if d:=self.repo.get('documents',id):loaded[id]=d
             rank={id:i for i,id in enumerate(ids)}
@@ -292,12 +298,12 @@ class LibraryService:
         if len(concepts)==1 and len(concepts[0])==1 and re.fullmatch(r'[a-z]{2,8}',concepts[0][0]):
             for start in range(0,len(ids),200):meaning_docs.extend(self.repo.search_evidence(ids[start:start+200]))
         meanings=interpretations(query,meaning_docs)
-        snapshot={'schema_version':3,'ids':ids,'created_at':self.clock().isoformat(),'filters':f,'interpretations':meanings}
+        snapshot={'schema_version':4,'ids':ids,'created_at':self.clock().isoformat(),'filters':f,'interpretations':meanings}
         if calendar is not None:snapshot['calendar']=calendar
         token=self.id_factory();self.repo.kv_set('search:'+token,snapshot)
         cursor=max(0,int(cursor));limit=min(100,max(1,int(limit)))
         result_ids=set(ids)
-        return {'items':items,'total':len(ids),'next_cursor':cursor+limit if cursor+limit<len(ids) else None,'search_token':token,'mode':'calendar' if calendar is not None else 'hybrid' if semantic else 'lexical','query':query,'question_intent':is_question(query),'interpretations':meanings,'evidence_signature':digest([3,calendar,sorted((d['id'],d['revision_id'],d['ai_allowed']) for d in self.repo.document_metadata() if d['id'] in result_ids)])}
+        return {'items':items,'total':len(ids),'next_cursor':cursor+limit if cursor+limit<len(ids) else None,'search_token':token,'mode':'calendar' if calendar is not None else 'hybrid' if semantic else 'lexical','query':query,'question_intent':is_question(query),'interpretations':meanings,'evidence_signature':digest([4,calendar,sorted((d['id'],d['revision_id'],d['ai_allowed']) for d in self.repo.document_metadata() if d['id'] in result_ids)])}
 
     def patch_document(self,id,body):
         expected=body.get('expected_version')
@@ -536,10 +542,11 @@ class LibraryService:
             d=self.repo.get('documents',ref['document_id'])
             if not d or d['deleted_at'] or not d['ai_allowed'] or d['revision_id']!=ref['revision_id']:continue
             conflicts=recipe_servings('',d['search_text'])[1] if source_topic(d['title'],d['search_text'])=='레시피' else []
+            weights=term_weights(d['blocks'],terms)
             for block in d['blocks']:
                 if scope.get('block_refs') is not None and not any(r['document_id']==d['id'] and r['revision_id']==d['revision_id'] and r['block_id']==block['id'] for r in scope['block_refs']):continue
-                score=passage_score(block['text'],terms)
-                evidence=evidence_excerpt(block['text'],terms) if score else block['text'][:4000]
+                score=passage_score(block['text'],terms,weights)
+                evidence=evidence_excerpt(block['text'],terms,weights=weights) if score else block['text'][:4000]
                 if conflicts:evidence=conflicts[0]['message']+'\n원문: '+evidence
                 if calendar is not None:
                     events=[e for e in calendar['items'] if e['document_id']==d['id'] and e['block_id']==block['id']]

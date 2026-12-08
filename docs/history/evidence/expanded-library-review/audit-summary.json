@@ -1,0 +1,322 @@
+{
+  "review_date": "2026-12-08",
+  "active_documents": 44,
+  "total_documents": 45,
+  "new_documents": 27,
+  "new_types": {
+    "PDF": 25,
+    "PNG": 2
+  },
+  "new_analysis_ready": 27,
+  "partial_pdfs_cover_page_only": 4,
+  "original_files_preserved": 45,
+  "original_sha256_unchanged": true,
+  "topics_unchanged": true,
+  "notes_unchanged": true,
+  "manual_calendar_unchanged": true,
+  "document_changes": [
+    {
+      "fields": [
+        "version",
+        "summary"
+      ]
+    }
+  ],
+  "previous_summary_archived": true,
+  "calendar_unconfirmed_candidates": 2,
+  "calendar_confirmed_count": 0,
+  "search_queries": [
+    {
+      "query": "SOLID 다섯 가지 원칙",
+      "before_total": 1,
+      "after_total": 1,
+      "after_mode": "hybrid",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "단일 책임 원칙이 뭐야?",
+      "before_total": 4,
+      "after_total": 4,
+      "after_mode": "lexical",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "의존성 역전 원칙",
+      "before_total": 1,
+      "after_total": 1,
+      "after_mode": "lexical",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "응집도와 결합도 차이",
+      "before_total": 2,
+      "after_total": 2,
+      "after_mode": "lexical",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "스크럼 스프린트",
+      "before_total": 1,
+      "after_total": 1,
+      "after_mode": "hybrid",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "UML include extend 차이",
+      "before_total": 1,
+      "after_total": 1,
+      "after_mode": "lexical",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "임계 경로 계산",
+      "before_total": 1,
+      "after_total": 1,
+      "after_mode": "lexical",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "자바 상속 오버라이딩",
+      "before_total": 5,
+      "after_total": 5,
+      "after_mode": "hybrid",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "자바 추상 클래스와 인터페이스 차이",
+      "before_total": 8,
+      "after_total": 6,
+      "after_mode": "hybrid",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "Swing 배치 관리자",
+      "before_total": 1,
+      "after_total": 1,
+      "after_mode": "hybrid",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "자바 이벤트 리스너",
+      "before_total": 5,
+      "after_total": 5,
+      "after_mode": "hybrid",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "RSA 공개키 개인키",
+      "before_total": 8,
+      "after_total": 5,
+      "after_mode": "hybrid",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "Diffie Hellman 중간자 공격",
+      "before_total": 4,
+      "after_total": 4,
+      "after_mode": "lexical",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "대칭키와 공개키 차이",
+      "before_total": 7,
+      "after_total": 7,
+      "after_mode": "lexical",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "CBC CTR 차이",
+      "before_total": 2,
+      "after_total": 2,
+      "after_mode": "lexical",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "인증서 폐기 CRL OCSP",
+      "before_total": 1,
+      "after_total": 1,
+      "after_mode": "lexical",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "Kerberos AS TGS",
+      "before_total": 2,
+      "after_total": 1,
+      "after_mode": "lexical",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "OAuth 인증 인가 차이",
+      "before_total": 1,
+      "after_total": 2,
+      "after_mode": "hybrid",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "IPsec AH ESP 차이",
+      "before_total": 1,
+      "after_total": 1,
+      "after_mode": "hybrid",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "TLS 1.3 0 RTT",
+      "before_total": 41,
+      "after_total": 1,
+      "after_mode": "lexical",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "WPA3 SAE",
+      "before_total": 2,
+      "after_total": 2,
+      "after_mode": "lexical",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "WPA2 4 way handshake",
+      "before_total": 4,
+      "after_total": 2,
+      "after_mode": "lexical",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "네트워크보안 기말고사 언제야?",
+      "before_total": 1,
+      "after_total": 1,
+      "after_mode": "lexical",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "데이터베이스보안 기말고사 일시",
+      "before_total": 1,
+      "after_total": 1,
+      "after_mode": "lexical",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "데이터베이스보안 기말고사 범위",
+      "before_total": 2,
+      "after_total": 1,
+      "after_mode": "lexical",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "기말고사 일정",
+      "before_total": 0,
+      "after_total": 2,
+      "after_mode": "lexical",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "내일 시험 일정",
+      "before_total": 0,
+      "after_total": 1,
+      "after_mode": "calendar",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "이번 주 일정",
+      "before_total": 0,
+      "after_total": 2,
+      "after_mode": "calendar",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "투움바 파스타 레시피",
+      "before_total": 1,
+      "after_total": 1,
+      "after_mode": "hybrid",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "CSS가 뭐야?",
+      "before_total": 5,
+      "after_total": 5,
+      "after_mode": "hybrid",
+      "top_source_has_locator": true
+    },
+    {
+      "query": "우주선 연료 공급 장치",
+      "before_total": 0,
+      "after_total": 0,
+      "after_mode": "lexical",
+      "top_source_has_locator": false
+    },
+    {
+      "query": "고양이 건강검진",
+      "before_total": 0,
+      "after_total": 0,
+      "after_mode": "lexical",
+      "top_source_has_locator": false
+    }
+  ],
+  "actual_ai_calls": 3,
+  "ai_count_before": 68,
+  "ai_count_after": 71,
+  "actual_ai_answers": [
+    {
+      "case": "exam",
+      "state": "READY",
+      "evidence_status": "supported",
+      "citation_count": 1,
+      "source_revision_and_locators_verified": true,
+      "manually_compared_to_source": true
+    },
+    {
+      "case": "uml",
+      "state": "READY",
+      "evidence_status": "supported",
+      "citation_count": 2,
+      "source_revision_and_locators_verified": true,
+      "manually_compared_to_source": true
+    },
+    {
+      "case": "tls",
+      "state": "READY",
+      "evidence_status": "supported",
+      "citation_count": 2,
+      "source_revision_and_locators_verified": true,
+      "manually_compared_to_source": true
+    }
+  ],
+  "backend_tests_passed": 314,
+  "backend_host_converter_skips": 5,
+  "frontend_tests_passed": 215,
+  "rwd_states": 351,
+  "real_calendar_context_flows": 6,
+  "schema_versions": {
+    "sql": "unchanged",
+    "search_snapshot": 4,
+    "date_extractor": 4,
+    "summary_algorithm": 6
+  },
+  "raw_materials_in_git": false,
+  "backups": [
+    {
+      "stage": "before",
+      "id": "170bdfd6-8639-4684-9440-c13f8a368893",
+      "state": "READY",
+      "size": 134250292,
+      "document_count": 45,
+      "verified_at": "2026-12-08T10:07:51.801628+00:00"
+    },
+    {
+      "stage": "after",
+      "id": "073bb812-349e-4d6a-b9d7-7e01f835e0fe",
+      "state": "READY",
+      "size": 134267239,
+      "document_count": 45,
+      "verified_at": "2026-12-08T12:38:32.440823+00:00"
+    }
+  ],
+  "rollback_backend_image": "dropmyinfo-backend:before-expanded-review-20261208",
+  "web_bundle": "index-5XyEZ6Ik.js",
+  "web_image_changed": false,
+  "limits": [
+    "Four PDFs have unextracted title-cover pages; substantive pages extracted.",
+    "Some English text in image OCR remains imperfect; original not replaced.",
+    "32 searches and 3 source-scoped AI answers are samples, not a guarantee for every question.",
+    "No physical-device re-test or large-library performance claim."
+  ]
+}

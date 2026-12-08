@@ -1,0 +1,38 @@
+...FF...........                                                         [100%]
+=================================== FAILURES ===================================
+_______ test_named_technology_is_required_in_a_mixed_language_comparison _______
+
+owner = <starlette.testclient.TestClient object at 0x10ad90b30>
+
+    def test_named_technology_is_required_in_a_mixed_language_comparison(owner):
+        c=owner.app_container
+        c.library.embedding.ready=False
+        good=c.library.capture('text','OAuth의 인증과 인가를 비교한다. OAuth는 인가를 위한 프로토콜이다.','인가 프로토콜',idempotency_key='named-good',ai_allowed=False)
+        c.library.capture('text','인증 실패와 비인가된 로그인을 감사한다.','데이터베이스 감사',idempotency_key='named-other',ai_allowed=False)
+>       assert [d['id'] for d in c.library.search('OAuth 인증 인가 차이')['items']]==[good['id']]
+E       AssertionError: assert ['9391dcf1-02...ff060c88f4de'] == ['9391dcf1-02...a7a828797098']
+E         
+E         Left contains one more item: '7c5dd00e-79f8-40d7-a2b2-ff060c88f4de'
+E         Use -v to get more diff
+
+tests/test_expanded_library.py:35: AssertionError
+______ test_english_relationship_names_do_not_match_code_keyword_suffixes ______
+
+owner = <starlette.testclient.TestClient object at 0x10aedb320>
+
+    def test_english_relationship_names_do_not_match_code_keyword_suffixes(owner):
+        c=owner.app_container
+        c.library.embedding.ready=False
+        good=c.library.capture('text','UML include 관계는 공통 기능 호출이고 extend 관계는 선택 기능이다.','유스케이스',idempotency_key='relation-good',ai_allowed=False)
+        c.library.capture('text','UML 클래스 코드: class Child extends Parent {}','클래스 설계',idempotency_key='relation-other',ai_allowed=False)
+>       assert [d['id'] for d in c.library.search('UML include extend 차이')['items']]==[good['id']]
+E       AssertionError: assert ['e74980bb-d9...0adf137214a4'] == ['e74980bb-d9...8664a1657572']
+E         
+E         Left contains one more item: '6f7dcdf6-453f-4d7c-935e-0adf137214a4'
+E         Use -v to get more diff
+
+tests/test_expanded_library.py:43: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_expanded_library.py::test_named_technology_is_required_in_a_mixed_language_comparison
+FAILED tests/test_expanded_library.py::test_english_relationship_names_do_not_match_code_keyword_suffixes
+2 failed, 14 passed in 1.47s

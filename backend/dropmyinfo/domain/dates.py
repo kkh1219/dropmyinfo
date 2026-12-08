@@ -3,10 +3,28 @@ from datetime import date, timedelta
 import hashlib
 import re
 
-EXTRACTOR_VERSION = 3
+EXTRACTOR_VERSION = 4
 
 DATE = re.compile(r'(?<!\d)(20\d{2}|19\d{2})\s*(?:년\s*|[-./]\s*)(\d{1,2})\s*(?:월\s*|[-./]\s*)(\d{1,2})(?:\s*일)?(?!\d)')
-EVENT = re.compile(r'일정|마감|기한|행사|회의|발표|시험|면접|예약|모임|제출|개강|종강|세미나|기념일|만료|납부|공연|교육')
+EVENT = re.compile(r'일정|마감|기한|행사|회의|발표|시험|(?:기말|중간)고사|면접|예약|모임|제출|개강|종강|세미나|기념일|만료|납부|공연|교육')
+
+
+def notice_header(value):
+    value=value.strip(' \t[]【】').replace('_',' ')
+    if len(value)>120 or re.search(r'취소|철회|무산',value):return None
+    return value if EVENT.search(value) and re.search(r'공지|안내|시험|(?:기말|중간)고사',value) else None
+
+
+def notice_text(text,title):
+    """Only labelled date lines may inherit a short, explicit notice heading."""
+    header=notice_header(title);lines=[];context={}
+    for line in text.splitlines():
+        stripped=line.strip()
+        if len(stripped)<=120 and re.fullmatch(r'[\[【]?.*(?:공지|안내)[\]】]?',stripped):header=notice_header(stripped)
+        if header and DATE.search(line) and re.match(r'^\s*[-*•▪]?\s*(?:일시|일정|시험일|고사일|날짜|마감|기한)\s*[:：]',line):
+            line=header+' · '+line.strip();context[line]=header
+        lines.append(line)
+    return '\n'.join(lines),context
 
 
 def schedule_window(query,today):
@@ -41,7 +59,8 @@ def extract_dates(document):
     result = []
     blocks = document.get('blocks') or [{'id': 'b1', 'text': document.get('search_text', ''), 'locator': {}}]
     for block in calendar_blocks(blocks):
-        for sentence in sentences(block.get('text', '')[:1_000_000]):
+        text,notice_context=notice_text(block.get('text','')[:1_000_000],document['title'])
+        for sentence in sentences(text):
             for match in DATE.finditer(sentence):
                 quote = sentence[max(0, match.start()-100):match.end()+140].strip()
                 if not EVENT.search(quote) or cancelled_clause(sentence, match) or superseded(sentence,match):
@@ -51,12 +70,13 @@ def extract_dates(document):
                 except ValueError:
                     continue
                 identity = '|'.join([document['id'], document['revision_id'], block['id'], day, str(match.start()), sentence[:400]])
-                title = block.get('candidate_title') or event_title(sentence,match,document['title'])
+                title = notice_context.get(sentence) or block.get('candidate_title') or event_title(sentence,match,document['title'])
                 result.append({'id': hashlib.sha256(identity.encode()).hexdigest()[:32], 'date': day, 'title': title,
                                'document_id': document['id'], 'revision_id': document['revision_id'], 'document_title': document['title'],
                                'block_id': block['id'], 'locator': block.get('locator', {}), 'quote': quote,
                                'state': 'candidate', 'origin': 'explicit-source-date'})
                 if block.get('context_kind'):result[-1].update(context_kind=block['context_kind'],context_block_ids=block['context_block_ids'])
+                if sentence in notice_context:result[-1].update(context_kind='notice-header',context_block_ids=[block['id']])
                 if len(result) >= 200:
                     return result
     return result

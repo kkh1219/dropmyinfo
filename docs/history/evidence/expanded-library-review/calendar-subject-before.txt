@@ -1,0 +1,25 @@
+...........F..                                                           [100%]
+=================================== FAILURES ===================================
+_______ test_exam_alias_and_relative_calendar_find_an_unconfirmed_notice _______
+
+owner = <starlette.testclient.TestClient object at 0x110a7b2f0>
+
+    def test_exam_alias_and_relative_calendar_find_an_unconfirmed_notice(owner):
+        c = owner.app_container
+        c.library.embedding.ready = False
+        c.library.clock = lambda: datetime(2027, 3, 11, 9, tzinfo=timezone.utc)
+        d = c.library.capture('text', '[기말고사 안내]\n- 일시: 2027년 3월 12일 09:00-09:50', '보안 과목 기말고사 공지', idempotency_key='exam', ai_allowed=False)
+        assert [x['id'] for x in c.library.search('기말고사 일정')['items']] == [d['id']]
+        r = c.library.search('내일 시험 일정')
+        assert r['mode'] == 'calendar' and [x['id'] for x in r['items']] == [d['id']]
+        assert '원문 후보' in r['items'][0]['snippet'] and c.ai.request_count == 0
+>       assert [x['id'] for x in c.library.search('내일 보안 과목 시험 일정')['items']] == [d['id']]
+E       AssertionError: assert [] == ['c4517f81-7d...9e2287740813']
+E         
+E         Right contains one more item: 'c4517f81-7da1-419e-82c3-9e2287740813'
+E         Use -v to get more diff
+
+tests/test_expanded_library.py:76: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_expanded_library.py::test_exam_alias_and_relative_calendar_find_an_unconfirmed_notice
+1 failed, 13 passed in 1.00s

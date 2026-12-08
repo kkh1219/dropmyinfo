@@ -1,5 +1,6 @@
 """Pure source-passage selection; no inference, HTML or external I/O."""
 import re
+import math
 
 
 def is_question(query):
@@ -10,17 +11,29 @@ def passages(text):
     return [part.strip() for part in re.split(r'\n\s*[▪•●]\s*|(?<=[.!?。])\s+|\n\s*\n',text) if part.strip()]
 
 
-def passage_score(text,terms):
-    folded=text.casefold();found=[t for t in terms if t and t in folded]
+def term_pattern(term):
+    pattern=re.escape(term.casefold())
+    return r'(?<![a-z0-9])'+pattern+r'(?![a-z0-9])' if re.fullmatch(r'[a-z0-9 .+#-]+',term,re.I) else pattern
+
+
+def term_weights(blocks,terms):
+    """Repeated book/section names should not overwhelm the requested concept."""
+    return {t:1+math.log((len(blocks)+1)/(1+sum(bool(re.search(term_pattern(t),b['text'].casefold())) for b in blocks))) for t in terms if t}
+
+
+def passage_score(text,terms,weights=None):
+    folded=text.casefold();found=[t for t in terms if t and re.search(term_pattern(t),folded)]
     if not found:return 0
     definition=any(re.search(re.escape(t)+r'\s*(?:\([^)]{0,100}\))?\s*(?:은|는|이란|란|:|means|is\b)',folded) for t in found)
-    return 10*len(set(found))+min(5,sum(folded.count(t) for t in set(found)))+25*definition
+    score=100*sum((weights or {}).get(t,1) for t in set(found))+min(5,sum(len(re.findall(term_pattern(t),folded)) for t in set(found)))+25*definition
+    if re.search(r'학습\s*목표|목차|이해할\s*수|설명할\s*수|비교할\s*수|학습한다',text):score*=.2
+    return score
 
 
-def excerpt(text,terms,limit=600):
+def excerpt(text,terms,limit=600,weights=None):
     units=passages(text)
     if not units:return {'text':'','parts':[],'score':0}
-    scored=[(passage_score(unit,terms),-i,unit) for i,unit in enumerate(units)]
+    scored=[(passage_score(unit,terms,weights),-i,unit) for i,unit in enumerate(units)]
     score,_,best=max(scored)
     if score:
         positions=[best.casefold().find(t) for t in terms if t in best.casefold()]
@@ -31,18 +44,26 @@ def excerpt(text,terms,limit=600):
 
 
 def document_excerpt(blocks,terms,fallback=''):
-    ranked=[(excerpt(b['text'],terms),b) for b in blocks]
+    weights=term_weights(blocks,terms)
+    ranked=[(excerpt(b['text'],terms,weights=weights),b) for b in blocks]
     if not ranked:return excerpt(fallback,terms),None
     return max(ranked,key=lambda item:item[0]['score'])
 
 
-def evidence_excerpt(text,terms,limit=4000):
+def evidence_excerpt(text,terms,limit=4000,weights=None):
     """Keep complete short instructions; focus long sources around a real match."""
     if len(text)<=limit:return text
-    best=excerpt(text,terms,limit)['text']
+    best=excerpt(text,terms,limit,weights)['text']
     position=text.find(best) if best else 0
     start=max(0,position-300)
     return text[start:start+limit]
+
+
+def specific_identifier_match(document,groups):
+    """Named terms and explicit protocol versions must occur in the source."""
+    explicit=[g for g in groups if any(re.fullmatch(r'\d+(?:\.\d+)+|\d+[- ]?(?:rtt|way)|[a-z][a-z0-9+#-]+',t) and t not in {'and','or','vs','versus','of','in','for','with','from','to','does'} for t in g)]
+    text=(document['title']+' '+document.get('search_text','')).casefold()
+    return all(any(re.search(term_pattern(t),text) for t in group) for group in explicit)
 
 
 def coherent_literal(document,groups,topic_names=(),window=800):
@@ -53,7 +74,7 @@ def coherent_literal(document,groups,topic_names=(),window=800):
         hits=[]
         for i,group in enumerate(groups):
             for term in group:
-                hits.extend((m.start(),i) for m in re.finditer(re.escape(term.casefold()),text.casefold()))
+                hits.extend((m.start(),i) for m in re.finditer(term_pattern(term),text.casefold()))
         hits.sort();counts={};left=0
         for position,group in hits:
             counts[group]=counts.get(group,0)+1
