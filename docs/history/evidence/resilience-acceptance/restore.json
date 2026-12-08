@@ -1,0 +1,57 @@
+{
+  "actual_ai_requests": 0,
+  "production_restore": false,
+  "cases": [
+    {
+      "kind": "real-backup",
+      "tables": {
+        "blobs": 18,
+        "documents": 18,
+        "revisions": 20,
+        "annotations": 0,
+        "annotation_versions": 0,
+        "topics": 14,
+        "relations": 56,
+        "chunks": 889,
+        "jobs": 102,
+        "events": 311,
+        "idempotency": 22,
+        "settings_and_operations": 54
+      },
+      "files_verified": 45,
+      "sample_searches": 3,
+      "restore_seconds": 1.48,
+      "invalid_password_nonce_archive_rejected": true,
+      "sessions_revoked_and_single_use": true,
+      "rollback_backup_verified": true,
+      "all_snapshot_tables_equal": true,
+      "oauth_credentials_absent": true
+    },
+    {
+      "kind": "synthetic-notes-calendar",
+      "tables": {
+        "blobs": 2,
+        "documents": 2,
+        "revisions": 2,
+        "annotations": 1,
+        "annotation_versions": 2,
+        "topics": 2,
+        "relations": 0,
+        "chunks": 2,
+        "jobs": 5,
+        "events": 13,
+        "idempotency": 3,
+        "settings_and_operations": 2
+      },
+      "files_verified": 4,
+      "sample_searches": 1,
+      "restore_seconds": 0.158,
+      "invalid_password_nonce_archive_rejected": true,
+      "sessions_revoked_and_single_use": true,
+      "rollback_backup_verified": true,
+      "all_snapshot_tables_equal": true,
+      "oauth_credentials_absent": true
+    }
+  ],
+  "disposable_databases_removed": true
+}

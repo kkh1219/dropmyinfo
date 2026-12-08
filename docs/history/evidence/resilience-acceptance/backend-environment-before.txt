@@ -1,0 +1,63 @@
+........................................................................ [ 23%]
+.............sssss...................................................... [ 47%]
+.................................................................F...... [ 71%]
+.........................................F.............................. [ 95%]
+...............                                                          [100%]
+=================================== FAILURES ===================================
+__ test_xlsx_reads_extensionless_original_blob_and_retains_cell_values[True] ___
+
+tmp_path = PosixPath('/private/var/folders/4q/1x1xbt5512bdttrktctv_vyc0000gn/T/pytest-of-kimkyunghan/pytest-119/test_xlsx_reads_extensionless_1')
+isolated = True
+
+    @pytest.mark.parametrize('isolated',[False,True])
+    def test_xlsx_reads_extensionless_original_blob_and_retains_cell_values(tmp_path,isolated):
+        import openpyxl
+        from dropmyinfo.adapters.artifacts import IsolatedParser
+        w=openpyxl.Workbook();w.active['A1']='원문 값';w.active['B2']=480000;w.active['C3']='=SUM(B2:B2)'
+        source=tmp_path/'source.xlsx';w.save(source)
+        blob=tmp_path/('a'*64);blob.write_bytes(source.read_bytes())
+        parser=IsolatedParser() if isolated else DocumentParser()
+        result=parser.extract(blob,'XLSX')
+>       assert result['state']=='READY',result
+E       AssertionError: {'state': 'FAILED', 'blocks': [], 'warning': '추출 프로세스가 중단되었습니다. 원문은 보관했습니다.', 'error_code': 'PARSER_STOPPED'}
+E       assert 'FAILED' == 'READY'
+E
+E         - READY
+E         + FAILED
+
+tests/test_parsers.py:63: AssertionError
+____________ test_killed_backup_process_releases_lock_and_recovers _____________
+
+owner = <starlette.testclient.TestClient object at 0x12ab4b680>
+
+    def test_killed_backup_process_releases_lock_and_recovers(owner):
+        import dataclasses,json,selectors,subprocess,sys,time
+        c=owner.app_container
+        backup=c.backups.create()
+        script='''import json,signal,sys
+    from datetime import datetime,timedelta,timezone
+    from dropmyinfo.bootstrap.api import create_app
+    from dropmyinfo.bootstrap.config import Config
+    c=create_app(Config(**json.loads(sys.stdin.readline()))).state.container
+    job=c.repo.claim(['BACKUP'],'crash-regression-child')
+    c.repo.update('jobs',job['id'],{'lease_until':datetime.now(timezone.utc)-timedelta(seconds=1)})
+    with c.backups.exclusive():
+        print('LOCKED',flush=True)
+        signal.pause()
+    '''
+        process=subprocess.Popen([sys.executable,'-c',script],stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True)
+        try:
+            process.stdin.write(json.dumps(dataclasses.asdict(c.cfg),default=str)+'\n');process.stdin.flush()
+            with selectors.DefaultSelector() as selector:
+                selector.register(process.stdout,selectors.EVENT_READ)
+                assert selector.select(timeout=10),'Child did not reach protected backup phase'
+>           assert process.stdout.readline().strip()=='LOCKED'
+E           AssertionError: assert '' == 'LOCKED'
+E
+E             - LOCKED
+
+tests/test_review_regressions.py:115: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_parsers.py::test_xlsx_reads_extensionless_original_blob_and_retains_cell_values[True]
+FAILED tests/test_review_regressions.py::test_killed_backup_process_releases_lock_and_recovers
+2 failed, 296 passed, 5 skipped in 42.97s

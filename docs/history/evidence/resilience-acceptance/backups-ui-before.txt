@@ -1,0 +1,489 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run src/screens/Backups.test.tsx
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/screens/Backups.test.tsx (3 tests | 3 failed) 1046ms
+   × 목록을 읽는 중에는 백업 없음으로 표시하지 않는다 19ms
+     → expected <p></p> to be null
+   × 목록 조회 실패를 빈 백업으로 표시하지 않는다 1007ms
+     → Unable to find an element with the text: 합성 백업 목록 오류. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m백업과 복원[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0m원본·메모·검색 데이터·관계를 하나의 검증된 ZIP으로 보관합니다.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn primary"[39m
+      [36m>[39m
+        [0m전체 백업 만들기[0m
+      [36m</button>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"settings-grid"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<h3>[39m
+          [0m전체 백업[0m
+        [36m</h3>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"btn"[39m
+          [33mhref[39m=[32m"/api/v1/exports/metadata"[39m
+        [36m>[39m
+          [0m메타데이터 JSON 내보내기 · 원본 제외[0m
+        [36m</a>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"empty-state"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33mclass[39m=[32m"lucide lucide-database"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"30"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"30"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<ellipse[39m
+              [33mcx[39m=[32m"12"[39m
+              [33mcy[39m=[32m"5"[39m
+              [33mrx[39m=[32m"9"[39m
+              [33mry[39m=[32m"3"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M3 5V19A9 3 0 0 0 21 19V5"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M3 12A9 3 0 0 0 21 12"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+          [36m<p>[39m
+            [0m아직 생성된 백업이 없습니다.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<h3>[39m
+          [0m백업에서 복원[0m
+        [36m</h3>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"muted"[39m
+        [36m>[39m
+          [0m전체 ZIP 파일의 해시·원본·참조 관계를 검사한 뒤 복원합니다. 현재 자료함의 복구용 백업을 먼저 생성합니다. 복원 완료 후 모든 기기에서 다시 로그인합니다.[0m
+        [36m</p>[39m
+        [36m<input[39m
+          [33maccept[39m=[32m".zip"[39m
+          [33maria-label[39m=[32m"전체 백업 파일"[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"micro muted"[39m
+        [36m>[39m
+          [0m계정 비밀번호·세션·ChatGPT 인증 정보는 백업에 포함하지 않습니다.[0m
+        [36m</p>[39m
+      [36m</section>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m백업과 복원[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0m원본·메모·검색 데이터·관계를 하나의 검증된 ZIP으로 보관합니다.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn primary"[39m
+      [36m>[39m
+        [0m전체 백업 만들기[0m
+      [36m</button>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"settings-grid"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<h3>[39m
+          [0m전체 백업[0m
+        [36m</h3>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"btn"[39m
+          [33mhref[39m=[32m"/api/v1/exports/metadata"[39m
+        [36m>[39m
+          [0m메타데이터 JSON 내보내기 · 원본 제외[0m
+        [36m</a>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"empty-state"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33mclass[39m=[32m"lucide lucide-database"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"30"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"30"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<ellipse[39m
+              [33mcx[39m=[32m"12"[39m
+              [33mcy[39m=[32m"5"[39m
+              [33mrx[39m=[32m"9"[39m
+              [33mry[39m=[32m"3"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M3 5V19A9 3 0 0 0 21 19V5"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M3 12A9 3 0 0 0 21 12"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+          [36m<p>[39m
+            [0m아직 생성된 백업이 없습니다.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<h3>[39m
+          [0m백업에서 복원[0m
+        [36m</h3>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"muted"[39m
+        [36m>[39m
+          [0m전체 ZIP 파일의 해시·원본·참조 관계를 검사한 뒤 복원합니다. 현재 자료함의 복구용 백업을 먼저 생성합니다. 복원 완료 후 모든 기기에서 다시 로그인합니다.[0m
+        [36m</p>[39m
+        [36m<input[39m
+          [33maccept[39m=[32m".zip"[39m
+          [33maria-label[39m=[32m"전체 백업 파일"[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"micro muted"[39m
+        [36m>[39m
+          [0m계정 비밀번호·세션·ChatGPT 인증 정보는 백업에 포함하지 않습니다.[0m
+        [36m</p>[39m
+      [36m</section>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+   × 다른 복원 파일을 검사하면 이전 검사 결과와 비밀번호를 제거한다 20ms
+     → expected <div class="notice"></div> to be null
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 3 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/screens/Backups.test.tsx > 목록을 읽는 중에는 백업 없음으로 표시하지 않는다
+AssertionError: expected <p></p> to be null
+
+- Expected:
+null
+
++ Received:
+<p>
+  아직 생성된 백업이 없습니다.
+</p>
+
+ ❯ src/screens/Backups.test.tsx:18:50
+     16|   vi.mocked(api).mockImplementation(() => new Promise(() => {}));
+     17|   render(<Backups />);
+     18|   expect(screen.queryByText('아직 생성된 백업이 없습니다.')).toBeNull();
+       |                                                  ^
+     19|   expect(screen.getByRole('status')).toHaveTextContent('백업 목록을 불러오고 있습…
+     20| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/3]⎯
+
+ FAIL  src/screens/Backups.test.tsx > 목록 조회 실패를 빈 백업으로 표시하지 않는다
+TestingLibraryElementError: Unable to find an element with the text: 합성 백업 목록 오류. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m백업과 복원[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0m원본·메모·검색 데이터·관계를 하나의 검증된 ZIP으로 보관합니다.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn primary"[39m
+      [36m>[39m
+        [0m전체 백업 만들기[0m
+      [36m</button>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"settings-grid"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<h3>[39m
+          [0m전체 백업[0m
+        [36m</h3>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"btn"[39m
+          [33mhref[39m=[32m"/api/v1/exports/metadata"[39m
+        [36m>[39m
+          [0m메타데이터 JSON 내보내기 · 원본 제외[0m
+        [36m</a>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"empty-state"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33mclass[39m=[32m"lucide lucide-database"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"30"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"30"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<ellipse[39m
+              [33mcx[39m=[32m"12"[39m
+              [33mcy[39m=[32m"5"[39m
+              [33mrx[39m=[32m"9"[39m
+              [33mry[39m=[32m"3"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M3 5V19A9 3 0 0 0 21 19V5"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M3 12A9 3 0 0 0 21 12"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+          [36m<p>[39m
+            [0m아직 생성된 백업이 없습니다.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<h3>[39m
+          [0m백업에서 복원[0m
+        [36m</h3>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"muted"[39m
+        [36m>[39m
+          [0m전체 ZIP 파일의 해시·원본·참조 관계를 검사한 뒤 복원합니다. 현재 자료함의 복구용 백업을 먼저 생성합니다. 복원 완료 후 모든 기기에서 다시 로그인합니다.[0m
+        [36m</p>[39m
+        [36m<input[39m
+          [33maccept[39m=[32m".zip"[39m
+          [33maria-label[39m=[32m"전체 백업 파일"[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"micro muted"[39m
+        [36m>[39m
+          [0m계정 비밀번호·세션·ChatGPT 인증 정보는 백업에 포함하지 않습니다.[0m
+        [36m</p>[39m
+      [36m</section>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page-heading"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"eyebrow"[39m
+        [36m>[39m
+          [0mYOUR PERSONAL MEMORY[0m
+        [36m</div>[39m
+        [36m<h1>[39m
+          [0m백업과 복원[0m
+        [36m</h1>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"page-description"[39m
+        [36m>[39m
+          [0m원본·메모·검색 데이터·관계를 하나의 검증된 ZIP으로 보관합니다.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"btn primary"[39m
+      [36m>[39m
+        [0m전체 백업 만들기[0m
+      [36m</button>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"settings-grid"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<h3>[39m
+          [0m전체 백업[0m
+        [36m</h3>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"btn"[39m
+          [33mhref[39m=[32m"/api/v1/exports/metadata"[39m
+        [36m>[39m
+          [0m메타데이터 JSON 내보내기 · 원본 제외[0m
+        [36m</a>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"empty-state"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33mclass[39m=[32m"lucide lucide-database"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"30"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"30"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<ellipse[39m
+              [33mcx[39m=[32m"12"[39m
+              [33mcy[39m=[32m"5"[39m
+              [33mrx[39m=[32m"9"[39m
+              [33mry[39m=[32m"3"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M3 5V19A9 3 0 0 0 21 19V5"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M3 12A9 3 0 0 0 21 12"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+          [36m<p>[39m
+            [0m아직 생성된 백업이 없습니다.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel stack"[39m
+      [36m>[39m
+        [36m<h3>[39m
+          [0m백업에서 복원[0m
+        [36m</h3>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"muted"[39m
+        [36m>[39m
+          [0m전체 ZIP 파일의 해시·원본·참조 관계를 검사한 뒤 복원합니다. 현재 자료함의 복구용 백업을 먼저 생성합니다. 복원 완료 후 모든 기기에서 다시 로그인합니다.[0m
+        [36m</p>[39m
+        [36m<input[39m
+          [33maccept[39m=[32m".zip"[39m
+          [33maria-label[39m=[32m"전체 백업 파일"[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"micro muted"[39m
+        [36m>[39m
+          [0m계정 비밀번호·세션·ChatGPT 인증 정보는 백업에 포함하지 않습니다.[0m
+        [36m</p>[39m
+      [36m</section>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ waitForWrapper node_modules/@testing-library/dom/dist/wait-for.js:163:27
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:86:33
+ ❯ src/screens/Backups.test.tsx:25:23
+     23|   vi.mocked(api).mockRejectedValue(new Error('합성 백업 목록 오류'));
+     24|   render(<Backups />);
+     25|   expect(await screen.findByText('합성 백업 목록 오류')).toBeInTheDocument();
+       |                       ^
+     26|   expect(screen.queryByText('아직 생성된 백업이 없습니다.')).toBeNull();
+     27| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/3]⎯
+
+ FAIL  src/screens/Backups.test.tsx > 다른 복원 파일을 검사하면 이전 검사 결과와 비밀번호를 제거한다
+AssertionError: expected <div class="notice"></div> to be null
+
+- Expected:
+null
+
++ Received:
+<div
+  class="notice"
+>
+  검증 완료 · 자료
+  2
+  개 · 메모
+
+  1
+  개
+</div>
+
+ ❯ src/screens/Backups.test.tsx:44:47
+     42|   fireEvent.change(screen.getByLabelText('현재 비밀번호'), { target: { value…
+     43|   fireEvent.change(file, { target: { files: [new File(['broken'], 'bro…
+     44|   expect(screen.queryByText(/검증 완료 · 자료 2개/)).toBeNull();
+       |                                               ^
+     45|   expect(screen.queryByLabelText('현재 비밀번호')).toBeNull();
+     46|   expect(screen.queryByRole('button', { name: '맥북에서 복원 최종 확인' })).toBe…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/3]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  3 failed (3)
+   Start at  17:12:52
+   Duration  1.40s (transform 30ms, setup 0ms, collect 108ms, tests 1.05s, environment 115ms, prepare 26ms)

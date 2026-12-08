@@ -1,0 +1,1105 @@
+{
+  "rows": [
+    {
+      "kind": "lost-committed-response-reload-keyboard-retry",
+      "same_id": true,
+      "same_key": true,
+      "documents": 1,
+      "new_draft_preserved": true
+    },
+    {
+      "kind": "confirmed-identical-content-is-a-new-intent"
+    },
+    {
+      "kind": "not-committed-before-send-route-return-safe-retry"
+    },
+    {
+      "kind": "committed-malformed-json-response-safe-retry"
+    },
+    {
+      "kind": "dropped-url-retry-retains-unrelated-draft"
+    },
+    {
+      "kind": "partial-file-batch-reload-reselect-skips-confirmed",
+      "posts": 3,
+      "documents": 2,
+      "original_hashes": [
+        "26f7b314b7aa24b863068e2a1f1f0493c516a2fad30ed275d603027bfba714b0",
+        "4f135ddb415f1a678cba02ff6162ca9e1d0f24e474c9dcd48229b7489ab7aa0d"
+      ]
+    },
+    {
+      "kind": "same-name-size-changed-bytes-blocked-then-correct-file-recovered"
+    },
+    {
+      "kind": "storage-denied-same-tab-retry-safe"
+    },
+    {
+      "kind": "RWD-001",
+      "state": "empty",
+      "size": [
+        320,
+        568
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "normal",
+      "size": [
+        320,
+        568
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "long",
+      "size": [
+        320,
+        568
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "unknown-response",
+      "size": [
+        320,
+        568
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "mixed-long-file-name",
+      "size": [
+        320,
+        568
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "retry-loading",
+      "size": [
+        320,
+        568
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "storage-denied",
+      "size": [
+        320,
+        568
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "empty",
+      "size": [
+        375,
+        667
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "normal",
+      "size": [
+        375,
+        667
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "long",
+      "size": [
+        375,
+        667
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "unknown-response",
+      "size": [
+        375,
+        667
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "mixed-long-file-name",
+      "size": [
+        375,
+        667
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "retry-loading",
+      "size": [
+        375,
+        667
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "storage-denied",
+      "size": [
+        375,
+        667
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "empty",
+      "size": [
+        390,
+        844
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "normal",
+      "size": [
+        390,
+        844
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "long",
+      "size": [
+        390,
+        844
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "unknown-response",
+      "size": [
+        390,
+        844
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "mixed-long-file-name",
+      "size": [
+        390,
+        844
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "retry-loading",
+      "size": [
+        390,
+        844
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "storage-denied",
+      "size": [
+        390,
+        844
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "empty",
+      "size": [
+        768,
+        1024
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "normal",
+      "size": [
+        768,
+        1024
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "long",
+      "size": [
+        768,
+        1024
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "unknown-response",
+      "size": [
+        768,
+        1024
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "mixed-long-file-name",
+      "size": [
+        768,
+        1024
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "retry-loading",
+      "size": [
+        768,
+        1024
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "storage-denied",
+      "size": [
+        768,
+        1024
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "empty",
+      "size": [
+        1024,
+        768
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "normal",
+      "size": [
+        1024,
+        768
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "long",
+      "size": [
+        1024,
+        768
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "unknown-response",
+      "size": [
+        1024,
+        768
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "mixed-long-file-name",
+      "size": [
+        1024,
+        768
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "retry-loading",
+      "size": [
+        1024,
+        768
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "storage-denied",
+      "size": [
+        1024,
+        768
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "empty",
+      "size": [
+        1440,
+        900
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "normal",
+      "size": [
+        1440,
+        900
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "long",
+      "size": [
+        1440,
+        900
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "unknown-response",
+      "size": [
+        1440,
+        900
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "mixed-long-file-name",
+      "size": [
+        1440,
+        900
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "retry-loading",
+      "size": [
+        1440,
+        900
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "storage-denied",
+      "size": [
+        1440,
+        900
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "empty",
+      "size": [
+        1920,
+        1080
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "normal",
+      "size": [
+        1920,
+        1080
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "long",
+      "size": [
+        1920,
+        1080
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "unknown-response",
+      "size": [
+        1920,
+        1080
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "mixed-long-file-name",
+      "size": [
+        1920,
+        1080
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "retry-loading",
+      "size": [
+        1920,
+        1080
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "storage-denied",
+      "size": [
+        1920,
+        1080
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "empty",
+      "size": [
+        844,
+        390
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "normal",
+      "size": [
+        844,
+        390
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "long",
+      "size": [
+        844,
+        390
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "unknown-response",
+      "size": [
+        844,
+        390
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "mixed-long-file-name",
+      "size": [
+        844,
+        390
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "retry-loading",
+      "size": [
+        844,
+        390
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "storage-denied",
+      "size": [
+        844,
+        390
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "empty",
+      "size": [
+        667,
+        375
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "normal",
+      "size": [
+        667,
+        375
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "long",
+      "size": [
+        667,
+        375
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "unknown-response",
+      "size": [
+        667,
+        375
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "mixed-long-file-name",
+      "size": [
+        667,
+        375
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "retry-loading",
+      "size": [
+        667,
+        375
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "RWD-001",
+      "state": "storage-denied",
+      "size": [
+        667,
+        375
+      ],
+      "recovery_uncovered": true,
+      "overflow": false,
+      "small": [],
+      "fonts": [
+        16,
+        16
+      ]
+    },
+    {
+      "kind": "final-real-retry-restores-uncovered-character-and-idle",
+      "same_key": true,
+      "same_id": true
+    }
+  ],
+  "captures": [
+    {
+      "key": "c70f9f11-f50d-4cd6-abef-5871f075cf81",
+      "content": "실제 중복 방지 검증 mxefdlg2",
+      "allowed": false,
+      "fault": "after",
+      "id": "1637ef85-a9d9-492d-bc6a-0694da2101b0"
+    },
+    {
+      "key": "c70f9f11-f50d-4cd6-abef-5871f075cf81",
+      "content": "실제 중복 방지 검증 mxefdlg2",
+      "allowed": false,
+      "fault": "",
+      "id": "1637ef85-a9d9-492d-bc6a-0694da2101b0"
+    },
+    {
+      "key": "8892f403-db74-4a5b-a167-aaa7d3925a6b",
+      "content": "실제 중복 방지 검증 mxefdlg2",
+      "allowed": false,
+      "fault": "",
+      "id": "9d274112-416d-4876-9ff3-514d16ffdfff"
+    },
+    {
+      "key": "9b9ff660-1a5f-42fe-9b6a-786a4caab500",
+      "content": "전송 전 단절 mxefdlg2",
+      "allowed": false,
+      "fault": "before"
+    },
+    {
+      "key": "9b9ff660-1a5f-42fe-9b6a-786a4caab500",
+      "content": "전송 전 단절 mxefdlg2",
+      "allowed": false,
+      "fault": "",
+      "id": "0259da46-7502-4557-b8be-614ebc9a4d8c"
+    },
+    {
+      "key": "60732cff-3561-4ca3-adbf-9e5cf5d461ff",
+      "content": "완료 본문 손상 mxefdlg2",
+      "allowed": false,
+      "fault": "json",
+      "id": "16b42074-59e3-48fe-aa59-cb63794c7229"
+    },
+    {
+      "key": "60732cff-3561-4ca3-adbf-9e5cf5d461ff",
+      "content": "완료 본문 손상 mxefdlg2",
+      "allowed": false,
+      "fault": "",
+      "id": "16b42074-59e3-48fe-aa59-cb63794c7229"
+    },
+    {
+      "key": "8c0fe517-54a8-406c-9df7-f554d068d016",
+      "content": "http://127.0.0.1:1/recovery-mxefdlg2",
+      "allowed": false,
+      "fault": "after",
+      "id": "3670c5be-077d-4b8c-a8c2-d0bca802628b"
+    },
+    {
+      "key": "8c0fe517-54a8-406c-9df7-f554d068d016",
+      "content": "http://127.0.0.1:1/recovery-mxefdlg2",
+      "allowed": false,
+      "fault": "",
+      "id": "3670c5be-077d-4b8c-a8c2-d0bca802628b"
+    },
+    {
+      "key": "efea0f42-03a8-4edc-8c7d-b995f466b2ed",
+      "content": "보관 차단 중 검증 mxefdlg2",
+      "allowed": false,
+      "fault": "after",
+      "id": "5b72c808-ec61-4305-8b5d-73270ac16bfe"
+    },
+    {
+      "key": "efea0f42-03a8-4edc-8c7d-b995f466b2ed",
+      "content": "보관 차단 중 검증 mxefdlg2",
+      "allowed": false,
+      "fault": "",
+      "id": "5b72c808-ec61-4305-8b5d-73270ac16bfe"
+    }
+  ],
+  "uploads": [
+    {
+      "name": "first.txt",
+      "key": "bda8897f-0f50-4ecc-9175-b75aa9771032",
+      "allowed": "false",
+      "fault": false,
+      "id": "ad44d510-fc7e-4212-9d4d-4d266b5ee96a"
+    },
+    {
+      "name": "second.txt",
+      "key": "6e1ac4ae-1049-4d34-91c3-64e00a404589",
+      "allowed": "false",
+      "fault": true,
+      "id": "99967201-9f9b-46d1-b2d9-4176bd5af483"
+    },
+    {
+      "name": "second.txt",
+      "key": "6e1ac4ae-1049-4d34-91c3-64e00a404589",
+      "allowed": "false",
+      "fault": false,
+      "id": "99967201-9f9b-46d1-b2d9-4176bd5af483"
+    },
+    {
+      "name": "same-metadata.txt",
+      "key": "3e88b415-8884-4ce1-a40b-b30875fe6ca3",
+      "allowed": "false",
+      "fault": true,
+      "id": "196364a8-05bc-4be4-9d74-8b5ce9810a52"
+    },
+    {
+      "name": "same-metadata.txt",
+      "key": "3e88b415-8884-4ce1-a40b-b30875fe6ca3",
+      "allowed": "false",
+      "fault": false,
+      "id": "196364a8-05bc-4be4-9d74-8b5ce9810a52"
+    }
+  ],
+  "errors": [],
+  "real_ai_requests": 0
+}

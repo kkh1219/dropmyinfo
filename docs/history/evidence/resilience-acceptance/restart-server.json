@@ -1,0 +1,10 @@
+{
+  "actual_ai_requests": 0,
+  "production_data_accessed": false,
+  "abrupt_process_loss": true,
+  "different_api_process": true,
+  "document_count": 1,
+  "ai_state": "WAITING_AUTH",
+  "all_sources_ai_excluded": true,
+  "disposable_database_removed": true
+}

@@ -1,0 +1,19 @@
+{
+  "rows": [
+    {
+      "kind": "real-api-process-restart-two-independent-clients",
+      "same_sessions": true,
+      "desktop_draft_preserved": true,
+      "mobile_draft_preserved": true,
+      "search_context_preserved_until_reload": true,
+      "automatic_save": false,
+      "retry_same_key_and_document": true,
+      "document_count": 1,
+      "original_bytes_equal": true,
+      "mobile_search_after_restart": true
+    }
+  ],
+  "errors": [],
+  "client_profiles": "Mac Chromium desktop and touch emulation; not physical phones",
+  "actual_ai_requests": 0
+}

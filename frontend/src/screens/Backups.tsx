@@ -3,7 +3,7 @@ import { Download } from 'lucide-react';
 import { api, Row, key } from '../api';
 import { useData, Notice, Empty, Heading, Button, useAction } from '../ui';
 export default function Backups() {
-  const { data } = useData('/backups');
+  const { data, error } = useData('/backups');
   const [restore, setRestore] = useState<Row | null>(null),
     [password, setPassword] = useState('');
   const a = useAction();
@@ -33,6 +33,12 @@ export default function Backups() {
           <a className="btn" href="/api/v1/exports/metadata">
             메타데이터 JSON 내보내기 · 원본 제외
           </a>
+          {!data && !error && (
+            <Notice>
+              <span role="status">백업 목록을 불러오고 있습니다.</span>
+            </Notice>
+          )}
+          {error && <Notice error>{error}</Notice>}
           {data?.items.map((b: Row) => (
             <div className="setting-row" key={b.id}>
               <div>
@@ -55,7 +61,9 @@ export default function Backups() {
               )}
             </div>
           ))}
-          {!data?.items.length && <Empty>아직 생성된 백업이 없습니다.</Empty>}
+          {data && !error && !data.items.length && (
+            <Empty>아직 생성된 백업이 없습니다.</Empty>
+          )}
         </section>
         <section className="panel stack">
           <h3>백업에서 복원</h3>
@@ -72,6 +80,8 @@ export default function Backups() {
             onChange={(e) => {
               const f = e.target.files?.[0];
               if (f) {
+                setRestore(null);
+                setPassword('');
                 const fd = new FormData();
                 fd.set('file', f);
                 a.run(() => api('/restores/validate', 'POST', fd)).then((r) => {

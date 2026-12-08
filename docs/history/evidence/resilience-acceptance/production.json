@@ -1,0 +1,67 @@
+{
+  "production_restored": false,
+  "backup": {
+    "id": "35628b20-c819-42d6-a7d3-b3073be0e510",
+    "size": 52148570,
+    "state": "READY",
+    "created_at": "2026-12-08T08:10:03.651754+00:00",
+    "verified_at": "2026-12-08T08:10:03.802482+00:00",
+    "document_count": 18,
+    "annotation_count": 0
+  },
+  "restart": {
+    "services_ready_seconds": 7.18
+  },
+  "services_restarted": [
+    "db",
+    "api",
+    "worker",
+    "web"
+  ],
+  "backend_and_database_images_unchanged": true,
+  "frontend_bundle": "/assets/index-5XyEZ6Ik.js",
+  "frontend_parity": true,
+  "before_after_content_equal": true,
+  "counts": {
+    "documents": 18,
+    "revisions": 20,
+    "originals": 18,
+    "topics": 14,
+    "annotations": 0,
+    "annotation_versions": 0,
+    "relations": 56,
+    "sessions": 9
+  },
+  "document_notes_and_calendar_equal": true,
+  "existing_session_ids_preserved": true,
+  "actual_ai_requests": 0,
+  "ai_before": {
+    "daily_requests_used": 7,
+    "active_requests": 0
+  },
+  "ai_after": {
+    "daily_requests_used": 7,
+    "active_requests": 0
+  },
+  "same_address_client_profiles": [
+    {
+      "profile": "desktop",
+      "trusted_https": true,
+      "frontend_equal": true,
+      "owner_configured": true,
+      "unauthenticated_data_denied": true
+    },
+    {
+      "profile": "phone",
+      "trusted_https": true,
+      "frontend_equal": true,
+      "owner_configured": true,
+      "unauthenticated_data_denied": true
+    }
+  ],
+  "profiles_are_header_checks_not_physical_devices": true,
+  "all_disposable_databases_removed": true,
+  "rollback_web": "dropmyinfo-web:before-resilience-20261208",
+  "schema_migration": false,
+  "restore_over_tailnet_denied": true
+}
