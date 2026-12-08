@@ -1,0 +1,10 @@
+{
+  "baseline": "8517e5d4d9a13c6649089b47aa1cbc1ffb64f4e5",
+  "included_changes": {
+    "backend/dropmyinfo/domain/dates.py": "d9d142cce748f3f03169ad69182e1a80fc47c7053922e8c5d421ca1ff4f05070",
+    "frontend/src/screens/Calendar.tsx": "017e9e7cd7f37c5f1c4eebbe81c07c00d3ad9e554aa2311ee7f80b186c52af2a",
+    "frontend/src/screens/Calendar.test.tsx": "8bd8c452af8870998a1d9adf2874f51706bba98c6b43555457d7afc3c39d436c",
+    "tests/test_calendar_personal_dates.py": "11750673cc02ee783342bde621e39cb8b446cc5be57d1b90e7aee675df7bc0df"
+  },
+  "cancelled_youtube_changes_included": false
+}

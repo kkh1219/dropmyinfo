@@ -1,0 +1,26 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run --reporter=dot
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/.runtime/calendar-personal-fix-20261209/frontend
+
+·············(node:61801) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+····(node:61807) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:61803) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:61802) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+··(node:61800) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+···(node:61805) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+········································································································································································································
+
+ Test Files  38 passed (38)
+      Tests  222 passed (222)
+   Start at  06:13:16
+   Duration  2.94s (transform 1.27s, setup 0ms, collect 6.75s, tests 9.51s, environment 6.87s, prepare 1.68s)
+

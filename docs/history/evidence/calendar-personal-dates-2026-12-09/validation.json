@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-09",
+  "backend": {
+    "passed": 334,
+    "skipped": 7
+  },
+  "frontend": {
+    "files": 38,
+    "passed": 222
+  },
+  "responsive_states": 90,
+  "synthetic_ai_calls": 0,
+  "expected_calendar_dates": [
+    "2026-12-10",
+    "2026-12-20"
+  ],
+  "backup_state": "READY",
+  "backup_verified": true,
+  "sql_schema_changed": false,
+  "production_documents_modified": false,
+  "confirmed_calendar_modified": false,
+  "production_deployment": "awaiting_explicit_approval_after_automatic_review_rejection",
+  "cancelled_youtube_changes_included": false
+}

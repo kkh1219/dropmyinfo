@@ -3,10 +3,17 @@ from datetime import date, timedelta
 import hashlib
 import re
 
-EXTRACTOR_VERSION = 4
+EXTRACTOR_VERSION = 5
 
 DATE = re.compile(r'(?<!\d)(20\d{2}|19\d{2})\s*(?:년\s*|[-./]\s*)(\d{1,2})\s*(?:월\s*|[-./]\s*)(\d{1,2})(?:\s*일)?(?!\d)')
-EVENT = re.compile(r'일정|마감|기한|행사|회의|발표|시험|(?:기말|중간)고사|면접|예약|모임|제출|개강|종강|세미나|기념일|만료|납부|공연|교육')
+EVENT = re.compile(r'일정|마감|기한|행사|회의|발표|시험|(?:기말|중간)고사|면접|예약|모임|제출|개강|종강|세미나|기념일|만료|납부|공연|교육|알바|아르바이트|대타|근무|출근|퇴근|약속|생일|진료|검진')
+MONTH_DAY = re.compile(r'(?<![\d.])(\d{1,2})\s*(?:월\s*|[./-]\s*)(\d{1,2})(?:\s*일)?(?!\d)')
+DATE_LABEL = re.compile(r'^\s*[-*•▪]?\s*(?:일시|일정|시험일|고사일|날짜|마감|기한)\s*[:：]')
+
+
+def explicit_title_year(title):
+    years=set(re.findall(r'(?<!\d)((?:19|20)\d{2})\s*년',title))
+    return int(next(iter(years))) if len(years)==1 else None
 
 
 def notice_header(value):
@@ -21,7 +28,7 @@ def notice_text(text,title):
     for line in text.splitlines():
         stripped=line.strip()
         if len(stripped)<=120 and re.fullmatch(r'[\[【]?.*(?:공지|안내)[\]】]?',stripped):header=notice_header(stripped)
-        if header and DATE.search(line) and re.match(r'^\s*[-*•▪]?\s*(?:일시|일정|시험일|고사일|날짜|마감|기한)\s*[:：]',line):
+        if header and (DATE.search(line) or explicit_title_year(title) and MONTH_DAY.search(line)) and DATE_LABEL.match(line):
             line=header+' · '+line.strip();context[line]=header
         lines.append(line)
     return '\n'.join(lines),context
@@ -61,22 +68,29 @@ def extract_dates(document):
     for block in calendar_blocks(blocks):
         text,notice_context=notice_text(block.get('text','')[:1_000_000],document['title'])
         for sentence in sentences(text):
-            for match in DATE.finditer(sentence):
+            matches=[(m,tuple(map(int,m.groups())),False) for m in DATE.finditer(sentence)]
+            year=explicit_title_year(document['title']) if sentence in notice_context else None
+            if year:
+                matches.extend((m,(year,*map(int,m.groups())),True) for m in MONTH_DAY.finditer(sentence) if not any(m.start()<full.end() and full.start()<m.end() for full,_,_ in matches))
+            matches.sort(key=lambda row:row[0].start())
+            for index,(match,parts,title_year) in enumerate(matches):
                 quote = sentence[max(0, match.start()-100):match.end()+140].strip()
-                if not EVENT.search(quote) or cancelled_clause(sentence, match) or superseded(sentence,match):
+                later=matches[index+1][0] if index+1<len(matches) else None
+                if not EVENT.search(quote) or cancelled_clause(sentence, match) or superseded(sentence,match,later):
                     continue
                 try:
-                    day = date(*map(int, match.groups())).isoformat()
+                    day = date(*parts).isoformat()
                 except ValueError:
                     continue
                 identity = '|'.join([document['id'], document['revision_id'], block['id'], day, str(match.start()), sentence[:400]])
-                title = notice_context.get(sentence) or block.get('candidate_title') or event_title(sentence,match,document['title'])
+                title = document['title'] if title_year else notice_context.get(sentence) or block.get('candidate_title') or event_title(sentence,match,document['title'])
                 result.append({'id': hashlib.sha256(identity.encode()).hexdigest()[:32], 'date': day, 'title': title,
                                'document_id': document['id'], 'revision_id': document['revision_id'], 'document_title': document['title'],
                                'block_id': block['id'], 'locator': block.get('locator', {}), 'quote': quote,
                                'state': 'candidate', 'origin': 'explicit-source-date'})
                 if block.get('context_kind'):result[-1].update(context_kind=block['context_kind'],context_block_ids=block['context_block_ids'])
                 if sentence in notice_context:result[-1].update(context_kind='notice-header',context_block_ids=[block['id']])
+                if title_year:result[-1].update(year_basis='document-title',year_evidence=document['title'])
                 if len(result) >= 200:
                     return result
     return result
@@ -85,7 +99,7 @@ def extract_dates(document):
 def sentences(text):
     # A dot followed by a space can be part of a Korean date, not a sentence end.
     protected=[]
-    for match in DATE.finditer(text):
+    for match in sorted([*DATE.finditer(text),*MONTH_DAY.finditer(text)],key=lambda m:m.start()):
         end=match.end()
         if '.' in match[0] and text[end:end+1]=='.':end+=1
         protected.append((match.start(),end))
@@ -99,9 +113,9 @@ def sentences(text):
     yield text[cursor:]
 
 
-def superseded(sentence,match):
+def superseded(sentence,match,later=None):
     """Only an explicit old-date → new-date change supersedes the old date."""
-    later=DATE.search(sentence,match.end())
+    later=later or DATE.search(sentence,match.end())
     if not later:return False
     between=sentence[match.end():later.start()]
     after=sentence[later.end():later.end()+35]

@@ -30,6 +30,8 @@ beforeEach(() => {
                 title: '발표 일정',
                 document_title: '학교 메모',
                 quote: '2026-12-18 발표',
+                year_basis: 'document-title',
+                year_evidence: '2026년 학교 공지',
                 state: 'candidate',
                 source_available: true,
               },
@@ -46,6 +48,11 @@ it('일정 후보를 열면 확인 영역에 초점을 옮기고 확정시 버�
   );
   const detail = screen.getByRole('region', { name: '일정 확인' });
   expect(document.activeElement).toBe(detail);
+  expect(
+    screen.getByText(
+      '연도는 자료 제목을 기준으로 보완한 후보입니다. 날짜를 확인한 뒤 저장하세요.',
+    ),
+  ).toBeDefined();
   fireEvent.change(screen.getByLabelText('일정 이름'), {
     target: { value: '최종 발표' },
   });

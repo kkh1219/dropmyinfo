@@ -226,6 +226,12 @@ export default function Calendar() {
             />
           </label>
           <blockquote>{selected.quote}</blockquote>
+          {selected.year_basis === 'document-title' && (
+            <p className="field-help">
+              연도는 자료 제목을 기준으로 보완한 후보입니다. 날짜를 확인한 뒤
+              저장하세요.
+            </p>
+          )}
           <p className="muted">
             {selected.document_title}
             {selected.source_changed
