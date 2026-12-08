@@ -3,7 +3,7 @@ from datetime import date, timedelta
 import hashlib
 import re
 
-EXTRACTOR_VERSION = 5
+EXTRACTOR_VERSION = 6
 
 DATE = re.compile(r'(?<!\d)(20\d{2}|19\d{2})\s*(?:년\s*|[-./]\s*)(\d{1,2})\s*(?:월\s*|[-./]\s*)(\d{1,2})(?:\s*일)?(?!\d)')
 EVENT = re.compile(r'일정|마감|기한|행사|회의|발표|시험|(?:기말|중간)고사|면접|예약|모임|제출|개강|종강|세미나|기념일|만료|납부|공연|교육|알바|아르바이트|대타|근무|출근|퇴근|약속|생일|진료|검진')
@@ -62,6 +62,18 @@ def cancelled_clause(sentence, match):
     return bool(CANCELLED.search(sentence[start:end].strip()))
 
 
+def personal_date_note(document,sentence):
+    """A short user-entered date note can be a candidate without a keyword.
+
+    Keep this separate from extracted articles/slides and obvious dated facts.
+    It creates an unconfirmed candidate, never an inferred date or saved event.
+    """
+    if document.get('source_type')!='text' or len(sentence.strip())>200 or len(document.get('search_text',''))>2000:return False
+    description=DATE.sub('',sentence).strip(' \t.-:;·•')
+    if re.search(r'작성일|수정일|발행일|발급일|기준일|매출|통계|측정|버전|데이터|로그|예시|예제',description):return False
+    return bool(re.search(r'[가-힣A-Za-z]{2}',description))
+
+
 def extract_dates(document):
     result = []
     blocks = document.get('blocks') or [{'id': 'b1', 'text': document.get('search_text', ''), 'locator': {}}]
@@ -76,7 +88,8 @@ def extract_dates(document):
             for index,(match,parts,title_year) in enumerate(matches):
                 quote = sentence[max(0, match.start()-100):match.end()+140].strip()
                 later=matches[index+1][0] if index+1<len(matches) else None
-                if not EVENT.search(quote) or cancelled_clause(sentence, match) or superseded(sentence,match,later):
+                personal=not EVENT.search(quote) and personal_date_note(document,sentence)
+                if not (EVENT.search(quote) or personal) or cancelled_clause(sentence, match) or superseded(sentence,match,later):
                     continue
                 try:
                     day = date(*parts).isoformat()
@@ -91,6 +104,7 @@ def extract_dates(document):
                 if block.get('context_kind'):result[-1].update(context_kind=block['context_kind'],context_block_ids=block['context_block_ids'])
                 if sentence in notice_context:result[-1].update(context_kind='notice-header',context_block_ids=[block['id']])
                 if title_year:result[-1].update(year_basis='document-title',year_evidence=document['title'])
+                if personal:result[-1].update(context_kind='personal-date-note',context_block_ids=[block['id']])
                 if len(result) >= 200:
                     return result
     return result

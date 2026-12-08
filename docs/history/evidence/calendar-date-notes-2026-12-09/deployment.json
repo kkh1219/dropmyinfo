@@ -1,0 +1,31 @@
+{
+  "deployed": true,
+  "extractor_version": 6,
+  "expected_candidates": [
+    {
+      "date": "2026-12-10",
+      "state": "candidate",
+      "year_basis": "document-title"
+    },
+    {
+      "date": "2026-12-20",
+      "state": "candidate",
+      "year_basis": "source-date"
+    },
+    {
+      "date": "2026-12-22",
+      "state": "candidate",
+      "year_basis": "source-date"
+    }
+  ],
+  "preexisting_documents_unchanged": true,
+  "preexisting_revisions_unchanged": true,
+  "preexisting_annotations_unchanged": true,
+  "preexisting_document_count": 48,
+  "new_documents_during_check": 2,
+  "confirmed_calendar_unchanged": true,
+  "backend_release_parity": true,
+  "ai_requests_triggered_by_checks": 0,
+  "cancelled_youtube_changes_included": false,
+  "web_unchanged": true
+}

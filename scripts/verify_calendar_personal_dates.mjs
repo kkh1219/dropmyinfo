@@ -16,8 +16,8 @@ await page.route('**/api/v1/**',async route=>{
  else if(p==='/calendar'){
   if(state==='loading')await new Promise(resolve=>{release=resolve;});
   if(state==='error')return route.fulfill({status:503,json:{message:'검증용 일정 조회 오류',code:'TEST_ERROR'}});
-  const title=state==='long'?'아주긴개인일정과기말고사공지'.repeat(14):state==='normal'?'알바 대타 예정':'2026년 기계학습 기말고사 공지';
-  data={month,version:1,pending_count:0,items:state==='empty'?[]:[{id:'c',document_id:'d',revision_id:'r',block_id:'b1',locator:{kind:'image'},date:month+'-10',title,document_title:state==='long'?title:'2026년 기계학습 기말고사 공지',quote:state==='long'?'일시: 12. 10(목) 오후 6시 '.repeat(70):'일시: 12. 10(목) 오후 6시',state:state==='saved'?'saved':'candidate',source_available:true,year_basis:state==='normal'?undefined:'document-title',year_evidence:'2026년 기계학습 기말고사 공지'}]};
+  const title=state==='long'?'아주긴개인일정과기말고사공지'.repeat(14):state==='normal'?'여행':'2026년 기계학습 기말고사 공지';
+  data={month,version:1,pending_count:0,items:state==='empty'?[]:[{id:'c',document_id:'d',revision_id:'r',block_id:'b1',locator:{kind:'image'},date:month+(state==='normal'?'-22':'-10'),title,document_title:state==='long'?title:state==='normal'?'2026년 12월 22일 여행':'2026년 기계학습 기말고사 공지',quote:state==='long'?'일시: 12. 10(목) 오후 6시 '.repeat(70):state==='normal'?'2026년 12월 22일 여행':'일시: 12. 10(목) 오후 6시',state:state==='saved'?'saved':'candidate',source_available:true,year_basis:state==='normal'?undefined:'document-title',year_evidence:'2026년 기계학습 기말고사 공지'}]};
  }
  return route.fulfill({status:200,json:data});
 });

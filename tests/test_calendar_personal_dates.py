@@ -8,6 +8,42 @@ def document(text,title='개인 메모'):
 
 
 @pytest.mark.parametrize('text',[
+    '2026년 12월 22일 여행',
+    '2026-12-22 엄마랑 저녁',
+    '2026-12-22 제주도 가기',
+    '친구랑 점심 2026-12-22',
+    '2026-12-22 카페 들르기',
+])
+def test_short_entered_date_notes_do_not_require_a_known_event_word(text):
+    rows=extract_dates({**document(text),'source_type':'text'})
+    assert len(rows)==1 and rows[0]['date']=='2026-12-22'
+
+
+@pytest.mark.parametrize('text',[
+    '2026-12-22',
+    '2026-12-22 매출 120000원',
+    '작성일: 2026-12-22',
+    '2026-12-22 버전 2.0',
+])
+def test_short_date_facts_are_not_personal_schedule_candidates(text):
+    assert extract_dates({**document(text),'source_type':'text'})==[]
+
+
+def test_non_schedule_files_and_missing_year_are_not_promoted_by_personal_note_rule():
+    assert extract_dates({**document('2026-12-22 단순 데이터'),'source_type':'file'})==[]
+    assert extract_dates({**document('12월 22일 제주도 가기'),'source_type':'text'})==[]
+    assert extract_dates({**document('2026-12-22 카페 들르기는 취소되었습니다.'),'source_type':'text'})==[]
+
+
+def test_new_travel_note_is_visible_in_calendar_without_ai(owner):
+    c=owner.app_container
+    d=c.library.capture('text','2026년 12월 22일 여행',idempotency_key='new-trip-note',ai_allowed=False)
+    rows=owner.get('/api/v1/calendar?month=2026-12').json()['items']
+    assert any(x['document_id']==d['id'] and x['date']=='2026-12-22' and x['state']=='candidate' for x in rows)
+    assert c.ai.request_count==0
+
+
+@pytest.mark.parametrize('text',[
     '2026년 12월 20일 알바 대타 예정',
     '2026-12-20 아르바이트 근무',
     '2026. 12. 20. 친구와 약속',
