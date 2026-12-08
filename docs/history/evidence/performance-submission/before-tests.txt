@@ -1,0 +1,40 @@
+FF                                                                       [100%]
+=================================== FAILURES ===================================
+____________ test_warm_calendar_does_not_query_each_document_cache _____________
+
+owner = <starlette.testclient.TestClient object at 0x10ead8890>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10eb6a240>
+
+    def test_warm_calendar_does_not_query_each_document_cache(owner,monkeypatch):
+        c=owner.app_container
+        for i in range(20):c.library.capture('text',f'가상 회의 일정 2027-03-12. 항목{i}',idempotency_key=f'calendar-cache-{i}',ai_allowed=False)
+        service=CalendarService(c.repo);first=service.month('2027-03')
+        original=c.repo.kv_get;calls=[]
+        def counted(key,default=None):
+            if key.startswith('calendar-index:v1:'):calls.append(key)
+            return original(key,default)
+        monkeypatch.setattr(c.repo,'kv_get',counted)
+        second=service.month('2027-03')
+        assert second==first and len(second['items'])==20
+>       assert len(calls)<=1,'Warm calendar still reads every document cache separately'
+E       AssertionError: Warm calendar still reads every document cache separately
+E       assert 20 <= 1
+E        +  where 20 = len(['calendar-index:v1:6c7448cb-7b73-4eb6-9c05-9e9cdd411453', 'calendar-index:v1:b2678245-80f4-43a0-a440-98709f0cb41f', '...calendar-index:v1:7d40e21e-fe1d-48cf-81bd-04bd4703e8c2', 'calendar-index:v1:cffcaa9a-e18a-45bf-b80a-73b428e283d4', ...])
+
+tests/test_library_performance.py:16: AssertionError
+__________ test_batch_cache_read_returns_only_requested_existing_keys __________
+
+owner = <starlette.testclient.TestClient object at 0x10ec46540>
+
+    def test_batch_cache_read_returns_only_requested_existing_keys(owner):
+        repo=owner.app_container.repo
+        repo.kv_set('check:a',{'x':1});repo.kv_set('check:b',{'x':2})
+>       assert repo.kv_get_many([])=={}
+               ^^^^^^^^^^^^^^^^
+E       AttributeError: 'PostgresRepository' object has no attribute 'kv_get_many'
+
+tests/test_library_performance.py:23: AttributeError
+=========================== short test summary info ============================
+FAILED tests/test_library_performance.py::test_warm_calendar_does_not_query_each_document_cache
+FAILED tests/test_library_performance.py::test_batch_cache_read_returns_only_requested_existing_keys
+2 failed in 1.02s

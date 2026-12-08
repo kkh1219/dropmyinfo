@@ -27,7 +27,17 @@ try{
  const stale=await ctx.request.post(origin+'/api/v1/calendar/entries',{headers,data:{document_id:saved.document_id,candidate_id:saved.id,state:'saved',expected_version:1}});check(stale.status()===409,'Stale calendar write not rejected');rows.push({kind:'calendar-search-and-stale-version'});
  const make=async(title,content,key)=>api('/captures','POST',{kind:'text',title,content,idempotency_key:key,ai_allowed:false});
  const web=await make('웹 스타일 수업','CSS는 HTML 웹 문서의 디자인 요소와 스타일을 지정한다.','sense-web');const db=await make('클러스터 관리','Cluster Synchronization Service (CSS)는 클러스터 노드 구성을 관리한다.','sense-db');
- for(const d of [web,db]){let current=await api('/documents/'+d.id);await api('/documents/'+d.id,'PATCH',{expected_version:current.version,ai_allowed:true});}
+ for(const d of [web,db]){
+  let patched=false;
+  for(let attempt=0;attempt<3;attempt++){
+   const current=await api('/documents/'+d.id);
+   const response=await ctx.request.patch(origin+'/api/v1/documents/'+d.id,{headers,data:{expected_version:current.version,ai_allowed:true}});
+   if(response.status()===409)continue; // The real index worker may have advanced the version.
+   if(!response.ok())throw Error('Synthetic policy setup failed '+response.status());
+   patched=true;break;
+  }
+  check(patched,'Synthetic policy setup kept changing');
+ }
  const meaning=await api('/search','POST',{query:'CSS는 뭐야?'});check(meaning.interpretations.length===2,'Source meanings not detected');const beforeChoice=await ctx.request.post(origin+'/api/v1/scope-snapshots',{headers,data:{search_token:meaning.search_token}});check(beforeChoice.status()===409,'Meaning choice bypassed');
  let state='choice',answerPosts=0,selectedScope,calendarMode='normal';
  await page.route('**/api/v1/ai/status',r=>r.fulfill({json:{state:state==='blocked'?'COST_UNVERIFIED':'READY'}}));

@@ -56,6 +56,7 @@ class CalendarService:
             raise AppError('INVALID_MONTH', '월은 YYYY-MM 형식으로 선택하세요.', 422)
         state = self._state()
         metadata = self.repo.document_metadata()
+        indexes = self.repo.kv_get_many(['calendar-index:v1:' + m['id'] for m in metadata if m.get('search_text')])
         sources = {m['id']: m for m in metadata}
         candidates = []
         pending = 0
@@ -64,7 +65,7 @@ class CalendarService:
             if not meta.get('search_text'):
                 pending += 1
                 continue
-            cached = self.repo.kv_get('calendar-index:v1:' + meta['id'], {})
+            cached = indexes.get('calendar-index:v1:' + meta['id'], {})
             changed = cached.get('extractor_version') != EXTRACTOR_VERSION or cached.get('revision_id') != meta['revision_id'] or cached.get('document_version') != meta['version']
             if changed and new_indexes >= 200:
                 pending += 1

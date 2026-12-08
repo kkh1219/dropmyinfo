@@ -1,0 +1,18 @@
+{
+  "isolated_database": "flow_review_9dc41c7ddc9346cd9ec7f1cc7e31286a",
+  "production_data_accessed": false,
+  "real_api_and_worker": true,
+  "embedding": "disabled-lexical-search",
+  "document_count": 4,
+  "document_types": [
+    "TXT",
+    "TXT",
+    "CSV",
+    "TXT"
+  ],
+  "all_documents_external_ai_disabled": false,
+  "ai_request_count": 0,
+  "ai_state": "WAITING_AUTH",
+  "cost_policy": "UNVERIFIED",
+  "worker_errors": []
+}

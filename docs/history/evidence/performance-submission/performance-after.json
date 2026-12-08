@@ -1,0 +1,196 @@
+{
+  "synthetic_only": true,
+  "shared_originals": 100,
+  "embedding": "disabled; lexical API and calendar benchmark",
+  "production_data_accessed": false,
+  "actual_ai_calls": 0,
+  "rows": [
+    {
+      "synthetic_documents": 1000,
+      "seed_seconds": 0.123,
+      "measurements": [
+        {
+          "operation": "list",
+          "median_ms": 9.97,
+          "max_ms": 12.92,
+          "sql_statements": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "operation": "specific-search",
+          "median_ms": 38.64,
+          "max_ms": 42.06,
+          "sql_statements": [
+            17,
+            17,
+            17
+          ]
+        },
+        {
+          "operation": "broad-search",
+          "median_ms": 115.43,
+          "max_ms": 128.09,
+          "sql_statements": [
+            33,
+            33,
+            33
+          ]
+        },
+        {
+          "operation": "no-match",
+          "median_ms": 53.4,
+          "max_ms": 57.19,
+          "sql_statements": [
+            8,
+            8,
+            8
+          ]
+        },
+        {
+          "operation": "calendar-warm",
+          "median_ms": 19.47,
+          "max_ms": 22.54,
+          "sql_statements": [
+            5,
+            5,
+            5
+          ]
+        }
+      ],
+      "save_ms": 16.42,
+      "backup_seconds": 0.111,
+      "backup_bytes": 4503992,
+      "backup_documents": 1001,
+      "peak_process_rss_mib": 194.88,
+      "database_bytes": 12375731
+    },
+    {
+      "synthetic_documents": 10000,
+      "seed_seconds": 1.009,
+      "measurements": [
+        {
+          "operation": "list",
+          "median_ms": 27.33,
+          "max_ms": 30.58,
+          "sql_statements": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "operation": "specific-search",
+          "median_ms": 169.65,
+          "max_ms": 182.45,
+          "sql_statements": [
+            37,
+            37,
+            37
+          ]
+        },
+        {
+          "operation": "broad-search",
+          "median_ms": 832.08,
+          "max_ms": 858.6,
+          "sql_statements": [
+            61,
+            61,
+            61
+          ]
+        },
+        {
+          "operation": "no-match",
+          "median_ms": 654.1,
+          "max_ms": 668.58,
+          "sql_statements": [
+            8,
+            8,
+            8
+          ]
+        },
+        {
+          "operation": "calendar-warm",
+          "median_ms": 136.15,
+          "max_ms": 144.35,
+          "sql_statements": [
+            9,
+            5,
+            5
+          ]
+        }
+      ],
+      "save_ms": 15.61,
+      "backup_seconds": 0.76,
+      "backup_bytes": 43359361,
+      "backup_documents": 10002,
+      "peak_process_rss_mib": 409.8,
+      "database_bytes": 37790223
+    },
+    {
+      "synthetic_documents": 50000,
+      "seed_seconds": 4.665,
+      "measurements": [
+        {
+          "operation": "list",
+          "median_ms": 64.92,
+          "max_ms": 68.87,
+          "sql_statements": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "operation": "specific-search",
+          "median_ms": 776.6,
+          "max_ms": 783.36,
+          "sql_statements": [
+            37,
+            37,
+            37
+          ]
+        },
+        {
+          "operation": "broad-search",
+          "median_ms": 4247.79,
+          "max_ms": 4585.11,
+          "sql_statements": [
+            284,
+            284,
+            284
+          ]
+        },
+        {
+          "operation": "no-match",
+          "median_ms": 1858.89,
+          "max_ms": 1881.36,
+          "sql_statements": [
+            8,
+            8,
+            8
+          ]
+        },
+        {
+          "operation": "calendar-warm",
+          "median_ms": 614.2,
+          "max_ms": 619.5,
+          "sql_statements": [
+            9,
+            5,
+            5
+          ]
+        }
+      ],
+      "save_ms": 14.82,
+      "backup_seconds": 3.803,
+      "backup_bytes": 216121729,
+      "backup_documents": 50003,
+      "peak_process_rss_mib": 1347.72,
+      "database_bytes": 136263347
+    }
+  ],
+  "disposable_database_removed": true
+}

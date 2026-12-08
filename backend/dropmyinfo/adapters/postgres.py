@@ -141,6 +141,12 @@ class PostgresRepository:
     def kv_get(self,key,default=None):
         row=self.get('kv',key);return row['value'] if row else default
 
+    def kv_get_many(self,keys):
+        if not keys:return {}
+        with self.connection() as c:
+            rows=c.execute(select(KV).where(KV.c.id==any_(cast(list(dict.fromkeys(keys)),ARRAY(String))))).mappings()
+            return {row['id']:row['value'] for row in rows}
+
     def kv_set(self,key,value):
         with self.transaction() as tx:
             tx.conn.execute(pg_insert(KV).values(id=key,value=serial(value)).on_conflict_do_update(index_elements=[KV.c.id],set_={'value':serial(value)}))

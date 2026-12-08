@@ -1,0 +1,70 @@
+{
+  "synthetic_only": true,
+  "shared_originals": 100,
+  "embedding": "disabled; lexical API and calendar benchmark",
+  "production_data_accessed": false,
+  "actual_ai_calls": 0,
+  "rows": [
+    {
+      "synthetic_documents": 1000,
+      "seed_seconds": 0.126,
+      "measurements": [
+        {
+          "operation": "list",
+          "median_ms": 10.1,
+          "max_ms": 12.9,
+          "sql_statements": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "operation": "specific-search",
+          "median_ms": 34.09,
+          "max_ms": 39.76,
+          "sql_statements": [
+            17,
+            17,
+            17
+          ]
+        },
+        {
+          "operation": "broad-search",
+          "median_ms": 114.53,
+          "max_ms": 118.16,
+          "sql_statements": [
+            33,
+            33,
+            33
+          ]
+        },
+        {
+          "operation": "no-match",
+          "median_ms": 40.08,
+          "max_ms": 40.18,
+          "sql_statements": [
+            8,
+            8,
+            8
+          ]
+        },
+        {
+          "operation": "calendar-warm",
+          "median_ms": 949.28,
+          "max_ms": 960.32,
+          "sql_statements": [
+            1004,
+            1004,
+            1004
+          ]
+        }
+      ],
+      "save_ms": 15.05,
+      "backup_seconds": 0.101,
+      "backup_bytes": 4503992,
+      "backup_documents": 1001
+    }
+  ],
+  "disposable_database_removed": true
+}
