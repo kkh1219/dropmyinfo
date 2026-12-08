@@ -3,6 +3,7 @@
   "compilerOptions": { "types": ["vite/client"] },
   "include": [
     "review/home.tsx",
+    "review/seasonal/**/*.tsx",
     "review/mascot/**/*.ts",
     "review/mascot/**/*.tsx",
     "src/features/mascot/gecko-*.ts"

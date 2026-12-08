@@ -19,3 +19,7 @@
 ## 최신 캐릭터 웹 검토
 
 `/review/mascot-model.html?asset=gecko`에서 승인한 22번 GLB를 확인한다. 시선 따라가기·클릭/탭/방향키·Enter의 혀 조준, 꼬리 반복·동시 재생과 정지 자세/동작 줄이기를 지원한다. 기존 모델 선택은 유지한다. 운영/실제 저장·AI와 연결하지 않는다. 기능 정의는 docs/features/gecko-web-interaction.md, 80개 반응형 조합과 11개 동작 검증은 docs/reviews/2026-12-06/gecko-web-interaction.md다.
+
+## 계절·낮밤 색상 시안 — THEME-001
+
+`/review/seasonal-theme.html`에서 색상표의 봄·여름·가을·겨울 낮/밤 8조합을 비교한다. `?palette=summer-night`, `?state=empty/loading/error/long`을 지원한다. 기존 GLB의 정지 자세를 임시 색상 마스크로 표시하며, 정밀 재질 경계·볼터치·자동 전환·설정 저장은 아직 구현하지 않았다. 입력 내용은 실제 저장하지 않는다. 운영 빌드/메뉴에 추가하지 않는다. 상세 가이드와 이미지/3D 프롬프트는 `docs/design/seasonal-theme-guide.md`에 있다.

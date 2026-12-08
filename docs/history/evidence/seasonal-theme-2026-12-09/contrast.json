@@ -1,0 +1,205 @@
+{
+  "checks": [
+    {
+      "theme": "spring-day",
+      "pair": "text/card",
+      "ratio": 12.96
+    },
+    {
+      "theme": "spring-day",
+      "pair": "text/ground",
+      "ratio": 11.557
+    },
+    {
+      "theme": "spring-day",
+      "pair": "muted/card",
+      "ratio": 6.199
+    },
+    {
+      "theme": "spring-day",
+      "pair": "muted/ground",
+      "ratio": 5.528
+    },
+    {
+      "theme": "spring-day",
+      "pair": "button-label/action",
+      "ratio": 5.252
+    },
+    {
+      "theme": "spring-night",
+      "pair": "text/card",
+      "ratio": 11.122
+    },
+    {
+      "theme": "spring-night",
+      "pair": "text/ground",
+      "ratio": 13.451
+    },
+    {
+      "theme": "spring-night",
+      "pair": "muted/card",
+      "ratio": 6.756
+    },
+    {
+      "theme": "spring-night",
+      "pair": "muted/ground",
+      "ratio": 8.171
+    },
+    {
+      "theme": "spring-night",
+      "pair": "button-label/action",
+      "ratio": 8.665
+    },
+    {
+      "theme": "summer-day",
+      "pair": "text/card",
+      "ratio": 11.775
+    },
+    {
+      "theme": "summer-day",
+      "pair": "text/ground",
+      "ratio": 10.692
+    },
+    {
+      "theme": "summer-day",
+      "pair": "muted/card",
+      "ratio": 5.599
+    },
+    {
+      "theme": "summer-day",
+      "pair": "muted/ground",
+      "ratio": 5.084
+    },
+    {
+      "theme": "summer-day",
+      "pair": "button-label/action",
+      "ratio": 5.153
+    },
+    {
+      "theme": "summer-night",
+      "pair": "text/card",
+      "ratio": 10.522
+    },
+    {
+      "theme": "summer-night",
+      "pair": "text/ground",
+      "ratio": 13.51
+    },
+    {
+      "theme": "summer-night",
+      "pair": "muted/card",
+      "ratio": 6.839
+    },
+    {
+      "theme": "summer-night",
+      "pair": "muted/ground",
+      "ratio": 8.781
+    },
+    {
+      "theme": "summer-night",
+      "pair": "button-label/action",
+      "ratio": 9.17
+    },
+    {
+      "theme": "autumn-day",
+      "pair": "text/card",
+      "ratio": 11.741
+    },
+    {
+      "theme": "autumn-day",
+      "pair": "text/ground",
+      "ratio": 10.048
+    },
+    {
+      "theme": "autumn-day",
+      "pair": "muted/card",
+      "ratio": 5.811
+    },
+    {
+      "theme": "autumn-day",
+      "pair": "muted/ground",
+      "ratio": 4.973
+    },
+    {
+      "theme": "autumn-day",
+      "pair": "button-label/action",
+      "ratio": 5.081
+    },
+    {
+      "theme": "autumn-night",
+      "pair": "text/card",
+      "ratio": 10.93
+    },
+    {
+      "theme": "autumn-night",
+      "pair": "text/ground",
+      "ratio": 13.44
+    },
+    {
+      "theme": "autumn-night",
+      "pair": "muted/card",
+      "ratio": 6.617
+    },
+    {
+      "theme": "autumn-night",
+      "pair": "muted/ground",
+      "ratio": 8.136
+    },
+    {
+      "theme": "autumn-night",
+      "pair": "button-label/action",
+      "ratio": 8.232
+    },
+    {
+      "theme": "winter-day",
+      "pair": "text/card",
+      "ratio": 11.383
+    },
+    {
+      "theme": "winter-day",
+      "pair": "text/ground",
+      "ratio": 9.848
+    },
+    {
+      "theme": "winter-day",
+      "pair": "muted/card",
+      "ratio": 5.45
+    },
+    {
+      "theme": "winter-day",
+      "pair": "muted/ground",
+      "ratio": 4.715
+    },
+    {
+      "theme": "winter-day",
+      "pair": "button-label/action",
+      "ratio": 5.017
+    },
+    {
+      "theme": "winter-night",
+      "pair": "text/card",
+      "ratio": 11.459
+    },
+    {
+      "theme": "winter-night",
+      "pair": "text/ground",
+      "ratio": 14.222
+    },
+    {
+      "theme": "winter-night",
+      "pair": "muted/card",
+      "ratio": 7.388
+    },
+    {
+      "theme": "winter-night",
+      "pair": "muted/ground",
+      "ratio": 9.17
+    },
+    {
+      "theme": "winter-night",
+      "pair": "button-label/action",
+      "ratio": 9.228
+    }
+  ],
+  "minRatio": 4.715
+}
