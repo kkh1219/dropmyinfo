@@ -128,6 +128,33 @@ class LibraryService:
             tx.emit('document.revised',id,revision_id=revision,version=updated['version'])
             return self.public_document(updated)
 
+    def refresh_ocr_extraction(self,id,result,expected_version):
+        """Owner-reviewed OCR repair; preserve bytes, old extraction and AI summary.
+
+        No public auto-repair endpoint: the caller must compare against the image.
+        Existing source citations remain available through the archived revision.
+        """
+        blocks=result.get('blocks',[])
+        if result.get('state') not in {'READY','PARTIAL'} or not blocks or len(blocks)>10000 or any(not isinstance(b.get('text'),str) or not b.get('id') or not isinstance(b.get('locator'),dict) for b in blocks):raise AppError('NO_EVIDENCE',status=422)
+        content='\n\n'.join(b['text'] for b in blocks)
+        if not content.strip() or len(content)>4_000_000:raise AppError('NO_EVIDENCE',status=422)
+        with self.repo.transaction() as tx:
+            d=tx.get('documents',id,lock=True)
+            if not d or d['deleted_at']:raise AppError('NOT_FOUND',status=404)
+            if type(expected_version) is not int or d['version']!=expected_version:raise AppError('VERSION_CONFLICT',status=409)
+            if d['file_type'] not in {'PNG','JPG','JPEG','WEBP','GIF','TIFF','BMP','HEIC','PDF'}:raise AppError('NOT_AN_IMAGE',status=422)
+            if any(j['stage'] in {'EXTRACT','INDEX','SUMMARY'} and j['state'] in {'PENDING','RUNNING'} for j in tx.list('jobs',document_id=id)):raise AppError('DOCUMENT_BUSY',status=409)
+            previous=d['revision_id'];revision=self.id_factory()
+            archive='summary-report:v1:'+id+':review:ocr:'+previous
+            tx.kv_set(archive,{'schema_version':1,'ocr_policy_version':2,'document_id':id,'revision_id':previous,'search_text':d['search_text'],'blocks':d['blocks'],'summary':d['summary'],'summary_kind':d['summary_kind'],'analysis':tx.kv_get('summary-report:v1:'+id),'reviewed_at':self.clock().isoformat()})
+            tx.insert('revisions',{'id':revision,'document_id':id,'sha256':d['sha256'],'size':d['size'],'file_name':d['file_name'],'mime':d['mime'],'file_type':d['file_type']})
+            updated=tx.update('documents',id,{'revision_id':revision,'blocks':blocks,'search_text':content,'extraction_state':result['state'],'search_state':'LEXICAL_READY','ai_state':'NOT_REQUESTED' if d['ai_allowed'] else 'SKIPPED_POLICY','warning':result.get('warning','')+' 원본과 대조해 교정한 본문입니다. 기존 AI 요약은 이전 추출 기준으로 보관했습니다.'},expected_version)
+            for relation in tx.list('relations'):
+                if relation['kind']!='manual' and id in {relation['from_id'],relation['to_id']}:tx.remove('relations',relation['id'])
+            self.enqueue(tx,'INDEX',updated,{'skip_auto_ai':True})
+            tx.emit('document.revised',id,revision_id=revision,version=updated['version'])
+            return self.public_document(updated)
+
     def request_analysis(self,id,body):
         key=body.get('idempotency_key','')
         if not isinstance(key,str) or not key or len(key)>200:raise AppError('IDEMPOTENCY_REQUIRED',status=422)

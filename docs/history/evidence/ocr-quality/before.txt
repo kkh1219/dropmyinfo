@@ -1,0 +1,70 @@
+FFFF                                                                     [100%]
+=================================== FAILURES ===================================
+___________ test_ocr_timeout_preserves_original_and_reports_partial ____________
+
+tmp_path = PosixPath('/private/var/folders/4q/1x1xbt5512bdttrktctv_vyc0000gn/T/pytest-of-kimkyunghan/pytest-131/test_ocr_timeout_preserves_ori0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1072aac90>
+
+    def test_ocr_timeout_preserves_original_and_reports_partial(tmp_path,monkeypatch):
+        source=tmp_path/'notice.png';Image.new('RGB',(100,80),'white').save(source)
+        before=source.read_bytes()
+        monkeypatch.setattr('shutil.which',lambda _: '/usr/bin/tesseract')
+        def timeout(*a,**kw):raise subprocess.TimeoutExpired('tesseract',60)
+        monkeypatch.setattr('subprocess.run',timeout)
+        result=DocumentParser().extract(source,'PNG')
+>       assert result['state']=='PARTIAL' and result['blocks']==[] and 'OCR' in result['warning']
+E       AssertionError: assert ('FAILED' == 'PARTIAL'
+E         
+E         - PARTIAL
+E         + FAILED)
+
+tests/test_ocr_quality.py:16: AssertionError
+___________ test_image_ocr_warns_and_keeps_locator_and_verbatim_text ___________
+
+tmp_path = PosixPath('/private/var/folders/4q/1x1xbt5512bdttrktctv_vyc0000gn/T/pytest-of-kimkyunghan/pytest-131/test_image_ocr_warns_and_keeps0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10731d7f0>
+
+    def test_image_ocr_warns_and_keeps_locator_and_verbatim_text(tmp_path,monkeypatch):
+        source=tmp_path/'notice.png';Image.new('RGB',(120,90),'white').save(source)
+        monkeypatch.setattr(DocumentParser,'_ocr',lambda *a:'SQL Server 2027년 3월 12일 09:00 오픈북 아님')
+        result=DocumentParser().extract(source,'PNG')
+>       assert result['state']=='READY' and '원본' in result['warning'] and 'OCR' in result['warning']
+E       AssertionError: assert ('READY' == 'READY'
+E         
+E           READY and '원본' in '')
+
+tests/test_ocr_quality.py:24: AssertionError
+_________ test_available_pinned_models_are_used_without_a_network_call _________
+
+tmp_path = PosixPath('/private/var/folders/4q/1x1xbt5512bdttrktctv_vyc0000gn/T/pytest-of-kimkyunghan/pytest-131/test_available_pinned_models_a0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10731e360>
+
+    def test_available_pinned_models_are_used_without_a_network_call(tmp_path,monkeypatch):
+        for lang in ['kor','eng']:(tmp_path/(lang+'.traineddata')).write_bytes(b'test-model')
+        seen=[]
+        monkeypatch.setattr('shutil.which',lambda _: '/usr/bin/tesseract')
+        def run(command,**kwargs):
+            seen.append(command);assert kwargs['timeout']==60
+            return SimpleNamespace(returncode=0,stdout='원문 SQL Server'.encode())
+        monkeypatch.setattr('subprocess.run',run)
+>       assert DocumentParser(ocr_model_dir=tmp_path)._ocr(tmp_path/'input.png')=='원문 SQL Server'
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: DocumentParser.__init__() got an unexpected keyword argument 'ocr_model_dir'
+
+tests/test_ocr_quality.py:38: TypeError
+______ test_ocr_model_download_rejects_wrong_hash_and_keeps_previous_file ______
+
+tmp_path = PosixPath('/private/var/folders/4q/1x1xbt5512bdttrktctv_vyc0000gn/T/pytest-of-kimkyunghan/pytest-131/test_ocr_model_download_reject0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10731ea20>
+
+    def test_ocr_model_download_rejects_wrong_hash_and_keeps_previous_file(tmp_path,monkeypatch):
+>       from scripts import download_ocr_models as models
+E       ImportError: cannot import name 'download_ocr_models' from 'scripts' (unknown location)
+
+tests/test_ocr_quality.py:43: ImportError
+=========================== short test summary info ============================
+FAILED tests/test_ocr_quality.py::test_ocr_timeout_preserves_original_and_reports_partial
+FAILED tests/test_ocr_quality.py::test_image_ocr_warns_and_keeps_locator_and_verbatim_text
+FAILED tests/test_ocr_quality.py::test_available_pinned_models_are_used_without_a_network_call
+FAILED tests/test_ocr_quality.py::test_ocr_model_download_rejects_wrong_hash_and_keeps_previous_file
+4 failed in 0.27s

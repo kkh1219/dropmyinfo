@@ -1,0 +1,503 @@
+{
+  "rows": [
+    {
+      "screen": "reader",
+      "state": "normal",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "empty",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "loading",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "error",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "long",
+      "size": [
+        320,
+        568
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "normal",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "empty",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "loading",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "error",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "long",
+      "size": [
+        375,
+        667
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "normal",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "empty",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "loading",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "error",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "long",
+      "size": [
+        390,
+        844
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "normal",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "empty",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "loading",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "error",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "long",
+      "size": [
+        768,
+        1024
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "normal",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "empty",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "loading",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "error",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "long",
+      "size": [
+        1024,
+        768
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "normal",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "empty",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "loading",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "error",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "long",
+      "size": [
+        1440,
+        900
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "normal",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "empty",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "loading",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "error",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "long",
+      "size": [
+        1920,
+        1080
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "normal",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "empty",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "loading",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "error",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "long",
+      "size": [
+        844,
+        390
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "normal",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "empty",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "loading",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "error",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    },
+    {
+      "screen": "reader",
+      "state": "long",
+      "size": [
+        667,
+        375
+      ],
+      "overflow": false,
+      "small": [],
+      "smallFont": false
+    }
+  ],
+  "errors": [],
+  "ai_posts": 0,
+  "actual_ai_requests": 0,
+  "synthetic_notice_only": true
+}

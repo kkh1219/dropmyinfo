@@ -1,0 +1,24 @@
+....F                                                                    [100%]
+=================================== FAILURES ===================================
+_______________ test_scanned_page_timeout_keeps_other_pdf_pages ________________
+
+tmp_path = PosixPath('/private/var/folders/4q/1x1xbt5512bdttrktctv_vyc0000gn/T/pytest-of-kimkyunghan/pytest-133/test_scanned_page_timeout_keep0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10b664bc0>
+
+    def test_scanned_page_timeout_keeps_other_pdf_pages(tmp_path,monkeypatch):
+        import pypdf
+        monkeypatch.setattr(pypdf,'PdfReader',lambda _:SimpleNamespace(is_encrypted=False,pages=[SimpleNamespace(extract_text=lambda:'Original PDF text stays searchable.'),SimpleNamespace(extract_text=lambda:'')]))
+        monkeypatch.setattr('shutil.which',lambda _: '/usr/bin/pdftoppm')
+        def timeout(*a,**kw):raise subprocess.TimeoutExpired('pdftoppm',60)
+        monkeypatch.setattr('subprocess.run',timeout)
+        result=DocumentParser().extract(tmp_path/'scan.pdf','PDF')
+>       assert result['state']=='PARTIAL' and len(result['blocks'])==1
+E       AssertionError: assert ('FAILED' == 'PARTIAL'
+E         
+E         - PARTIAL
+E         + FAILED)
+
+tests/test_ocr_quality.py:59: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_ocr_quality.py::test_scanned_page_timeout_keeps_other_pdf_pages
+1 failed, 4 passed in 0.35s

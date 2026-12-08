@@ -2,7 +2,8 @@
 import { createRequire } from 'node:module';
 import { mkdir, writeFile } from 'node:fs/promises';
 const { chromium } = createRequire('/Users/kimkyunghan/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/package.json')('playwright');
-const origin = 'http://127.0.0.1:18769', out = 'test-results/expanded-library-review';
+const ocrReview = process.env.DMI_REVIEW_OCR === '1';
+const origin = 'http://127.0.0.1:18769', out = ocrReview ? 'test-results/ocr-quality' : 'test-results/expanded-library-review';
 await mkdir(out, { recursive: true });
 const browser = await chromium.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: true });
 const ctx = await browser.newContext({ reducedMotion: 'reduce' });
@@ -28,7 +29,7 @@ await page.route('**/api/v1/documents/' + doc.id, async route => {
   if (state === 'loading') await new Promise(r => release = r);
   if (state === 'error') return route.fulfill({ status: 503, json: { code: 'QA_ONLY', message: '검증용 자료 읽기 오류' } });
   const summary = state === 'empty' ? '' : '일시: 2026년 12월 9일 10:00 - 10:50 · 장소: 가상 강의실 · 오픈북 아니예요.\n' + (state === 'long' ? '출제 범위와 예외 조건을 보존하는 긴 공지 설명 '.repeat(250) : '가상 시험의 출제 범위를 안내합니다.');
-  return route.fulfill({ json: { ...original, summary, summary_kind: 'chatgpt', analysis: { state: 'READY', extraction_state: 'READY', completed_parts: 1, total_parts: 1, sections: [] } } });
+  return route.fulfill({ json: { ...original, warning: ocrReview ? 'OCR로 추출한 본문입니다. 숫자·영문 용어는 원본과 대조하세요. 원본과 대조해 교정한 본문입니다. 기존 AI 요약은 이전 추출 기준으로 보관했습니다.' : original.warning, summary, summary_kind: 'chatgpt', analysis: { state: 'READY', extraction_state: 'READY', completed_parts: 1, total_parts: 1, sections: [] } } });
 });
 try {
   for (const size of [[320,568],[375,667],[390,844],[768,1024],[1024,768],[1440,900],[1920,1080],[844,390],[667,375]]) {

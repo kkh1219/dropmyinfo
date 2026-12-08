@@ -64,8 +64,11 @@ class PublicUrlCollector:
 
 
 class DocumentParser:
-    def __init__(self,max_unpacked=256*1024**2,max_chars=4_000_000):
-        self.max_unpacked=max_unpacked;self.max_chars=max_chars
+    def __init__(self,max_unpacked=256*1024**2,max_chars=4_000_000,ocr_model_dir='/opt/dropmyinfo-ocr'):
+        self.max_unpacked=max_unpacked;self.max_chars=max_chars;self.ocr_model_dir=Path(ocr_model_dir)
+
+    def _ocr_metadata(self):
+        return {'ocr_policy_version':2,'ocr_model':'tessdata_best@e12c65a' if all((self.ocr_model_dir/(lang+'.traineddata')).is_file() for lang in ['kor','eng']) else 'system'}
 
     def extract(self,path,file_type,password=None):
         path=Path(path);file_type=file_type.upper();blocks=[];warnings=[];partial=False;used_chars=0
@@ -172,11 +175,13 @@ class DocumentParser:
                 reader=PdfReader(path)
                 if reader.is_encrypted and (not password or not reader.decrypt(password)):return {'state':'LOCKED','blocks':[],'warning':'암호가 설정된 PDF입니다.','error_code':'LOCKED'}
                 for i,page in enumerate(reader.pages[:10000],1):
-                    content=page.extract_text() or ''
+                    content=page.extract_text() or '';ocr=False
                     if len(content.strip())<15:
+                        ocr=True
                         content=self._ocr_pdf(path,i,password)
                         if not content:partial=True;warnings.append(f'{i}쪽 OCR 미완료')
-                    add(content,{'kind':'page','page':i},'page')
+                        else:warnings.append('OCR로 추출한 본문이 있습니다. 숫자·영문 용어는 원본과 대조하세요.')
+                    add(content,{'kind':'page','page':i},'page',**(self._ocr_metadata() if ocr else {}))
                 if len(reader.pages)>10000:partial=True;warnings.append('1만 쪽 초과 범위 미추출')
             elif file_type in {'PNG','JPG','JPEG','WEBP','GIF','TIFF','BMP','HEIC'}:
                 from PIL import Image,ImageOps
@@ -184,8 +189,9 @@ class DocumentParser:
                     if image.width*image.height>60_000_000:raise AppError('IMAGE_LIMIT')
                     with tempfile.TemporaryDirectory() as tmp:
                         clean=Path(tmp)/'page.png';ImageOps.exif_transpose(image).convert('RGB').save(clean)
-                        content=self._ocr(clean);add(content,{'kind':'image','bbox':[0,0,image.width,image.height]},'ocr')
+                        content=self._ocr(clean);add(content,{'kind':'image','bbox':[0,0,image.width,image.height]},'ocr',**self._ocr_metadata())
                         if not content:partial=True;warnings.append('OCR 결과가 없습니다. 원문 이미지는 보관했습니다.')
+                        else:warnings.append('OCR로 추출한 본문입니다. 숫자·영문 용어는 원본과 대조하세요.')
             elif file_type in {'DOC','XLS','PPT','ODT','ODS','ODP','RTF'}:
                 convert={'DOC':'docx','RTF':'docx','ODT':'docx','XLS':'xlsx','ODS':'xlsx','PPT':'pptx','ODP':'pptx'}[file_type]
                 with tempfile.TemporaryDirectory() as tmp:
@@ -201,7 +207,10 @@ class DocumentParser:
 
     def _ocr(self,path):
         if not shutil.which('tesseract'):return ''
-        result=subprocess.run(['tesseract',str(path),'stdout','-l','kor+eng'],capture_output=True,timeout=60)
+        command=['tesseract',str(path),'stdout','-l','kor+eng']
+        if self._ocr_metadata()['ocr_model']!='system':command+=['--tessdata-dir',str(self.ocr_model_dir)]
+        try:result=subprocess.run(command,capture_output=True,timeout=60)
+        except subprocess.TimeoutExpired:return ''
         return result.stdout.decode('utf-8',errors='replace').strip() if result.returncode==0 else ''
 
     def _ocr_pdf(self,path,page,password):
@@ -216,7 +225,8 @@ class DocumentParser:
                 decrypted.chmod(0o600);path=decrypted
                 command=['pdftoppm','-f','1','-l','1','-r','130','-singlefile','-png']
             command +=[str(path),str(Path(tmp)/'page')]
-            result=subprocess.run(command,capture_output=True,timeout=60)
+            try:result=subprocess.run(command,capture_output=True,timeout=60)
+            except subprocess.TimeoutExpired:return ''
             return self._ocr(Path(tmp)/'page.png') if result.returncode==0 else ''
 
     @staticmethod

@@ -25,6 +25,22 @@ def test_image_ocr_with_real_tesseract(tmp_path):
     assert 'kor' in subprocess.check_output(['tesseract','--list-langs'],text=True)
 
 
+@pytest.mark.parametrize('kind',['PNG','PDF'])
+def test_mixed_language_notice_and_scanned_page_keep_facts(tmp_path,kind):
+    from PIL import Image,ImageDraw,ImageFont
+    import re
+    font=ImageFont.truetype('/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc',24)
+    image=Image.new('RGB',(1400,300),'white');draw=ImageDraw.Draw(image)
+    for i,line in enumerate(['가상 시험 공지','일시: 2027년 3월 12일 09:00 - 09:50','장소: 가상 강의실 301호','SQL Server Oracle CONNECT RESOURCE','오픈북 아님']):draw.text((30,20+48*i),line,font=font,fill='#34556a')
+    source=tmp_path/('notice.'+kind.lower());image.save(source,format=kind)
+    before=source.read_bytes();result=DocumentParser().extract(source,kind)
+    text=' '.join(b['text'] for b in result['blocks']);flat=re.sub(r'\s+','',text)
+    assert all(term in flat for term in ['2027','09:00','09:50','301','SQLServer','Oracle']),result
+    assert 'OCR' in result['warning'] and result['blocks'][0]['ocr_policy_version']==2
+    assert source.read_bytes()==before
+    if kind=='PDF':assert result['blocks'][0]['locator']=={'kind':'page','page':1}
+
+
 def test_presentation_slide_locator(tmp_path):
     from pptx import Presentation
     from pptx.util import Inches

@@ -1,0 +1,30 @@
+.....F                                                                   [100%]
+=================================== FAILURES ===================================
+________ test_reviewed_ocr_refresh_archives_old_text_and_never_calls_ai ________
+
+owner = <starlette.testclient.TestClient object at 0x10ae93c20>
+
+    def test_reviewed_ocr_refresh_archives_old_text_and_never_calls_ai(owner):
+        from io import BytesIO
+        from dropmyinfo.domain.rules import AppError
+        c=owner.app_container
+        image=BytesIO();Image.new('RGB',(120,90),'white').save(image,format='PNG');raw=image.getvalue()
+        d=c.library.ingest(BytesIO(raw),'가상 공지.png','image/png','ocr-review',ai_allowed=True)
+        # Finish extraction/index without enabling an external provider.
+        for _ in range(12):
+            if not c.worker.run_once():break
+        d=c.repo.get('documents',d['id'])
+        c.repo.update('documents',d['id'],{'search_text':'50ㄴServer 안내','blocks':[{'id':'b1','text':'50ㄴServer 안내','kind':'ocr','locator':{'kind':'image','bbox':[0,0,120,90]}}],'summary':'이전 요약','summary_kind':'chatgpt'})
+        d=c.repo.get('documents',d['id'])
+        # A pending old analysis must not race a reviewed replacement.
+        for job in c.repo.list('jobs',document_id=d['id']):
+            if job['stage']=='SUMMARY':c.repo.update('jobs',job['id'],{'state':'CANCELLED'})
+        result={'state':'READY','blocks':[{'id':'b1','text':'SQL Server 안내','kind':'ocr','locator':{'kind':'image','bbox':[0,0,120,90]},'ocr_policy_version':2}],'warning':'OCR 원본 대조'}
+>       updated=c.library.refresh_ocr_extraction(d['id'],result,d['version'])
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: 'LibraryService' object has no attribute 'refresh_ocr_extraction'. Did you mean: 'refresh_url_extraction'?
+
+tests/test_ocr_quality.py:81: AttributeError
+=========================== short test summary info ============================
+FAILED tests/test_ocr_quality.py::test_reviewed_ocr_refresh_archives_old_text_and_never_calls_ai
+1 failed, 5 passed in 0.54s

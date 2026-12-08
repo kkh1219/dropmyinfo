@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-08",
+  "model_repository": "tesseract-ocr/tessdata_best",
+  "model_revision": "e12c65a915945e4c28e237a9b52bc4a8f39a0cec",
+  "model_total_bytes": 27928729,
+  "ocr_policy_version": 2,
+  "single_notice_comparison": {
+    "normalization": "NFKC and whitespace removed",
+    "characters": 534,
+    "system_errors": 54,
+    "best_unscaled_errors": 42,
+    "general_accuracy_claim": false
+  },
+  "production_ocr": [
+    {
+      "seconds": 1.48,
+      "state": "READY",
+      "model": "tessdata_best@e12c65a",
+      "original_unchanged": true
+    },
+    {
+      "seconds": 0.38,
+      "state": "READY",
+      "model": "tessdata_best@e12c65a",
+      "original_unchanged": true
+    }
+  ],
+  "documents_preserved": 45,
+  "original_files_unchanged": 45,
+  "notes_unchanged": true,
+  "topics_unchanged": true,
+  "manual_calendar_unchanged": true,
+  "reviewed_document_count": 1,
+  "old_extraction_and_summary_in_backup": true,
+  "summary_unchanged": true,
+  "new_revision_index_ready": true,
+  "automatic_reanalysis": false,
+  "ai_requests_before": 71,
+  "ai_requests_after": 71,
+  "actual_ai_requests": 0,
+  "backend_tests_passed": 320,
+  "host_converter_skips": 7,
+  "actual_linux_tests_passed": 7,
+  "rwd_states": 261,
+  "real_context_flows": 6,
+  "frontend_source_changed": false,
+  "search_checks": [
+    {
+      "query": "SQL Server 파일 권한",
+      "total": 7,
+      "corrected_notice_found": true
+    },
+    {
+      "query": "리스너 하이재킹",
+      "total": 2,
+      "corrected_notice_found": true
+    },
+    {
+      "query": "Oracle FGAC",
+      "total": 2,
+      "corrected_notice_found": true
+    },
+    {
+      "query": "rollback 적용 범위",
+      "total": 3,
+      "corrected_notice_found": true
+    },
+    {
+      "query": "데이터베이스보안 기말고사",
+      "total": 2,
+      "corrected_notice_found": true
+    },
+    {
+      "query": "내일 시험 일정",
+      "total": 1,
+      "corrected_notice_found": true
+    },
+    {
+      "query": "TLS 1.3 0 RTT",
+      "total": 1,
+      "corrected_notice_found": false
+    },
+    {
+      "query": "투움바 파스타 레시피",
+      "total": 1,
+      "corrected_notice_found": false
+    }
+  ],
+  "verified_backup_files": 101,
+  "backups": [
+    {
+      "stage": "before",
+      "id": "276cee0e-212f-4018-9ba4-3a56f67dacdb",
+      "state": "READY",
+      "size": 134267410,
+      "verified_at": "2026-12-08T13:00:04.509960+00:00"
+    },
+    {
+      "stage": "after",
+      "id": "5c209450-b852-4717-8ba2-174d58de2f48",
+      "state": "READY",
+      "size": 134279081,
+      "verified_at": "2026-12-08T13:03:13.981138+00:00"
+    }
+  ],
+  "runtime_weights_and_original_materials_in_git": false
+}
