@@ -12,6 +12,10 @@
 
 Git은2026-12-06 첫 실제 커밋부터입니다. 이전 활동은 설계서/시험을 근거로 회고 정리했으며 과거 커밋을 꾸미지 않았습니다. 운영 DB·개인 자료·인증 정보는 Git에 포함하지 않습니다. [실행·시연·Git 제출 안내](docs/submission-guide.md), [사용 안내](docs/user-guide.md), [구현 결과 보고서](docs/final-report.md), [5분 시연 대본](docs/demo-script.md), [개발 이력](docs/history/README.md).
 
+## 웹사이트 기능 발표
+
+실제 시연 중심의 [발표 준비 안내](docs/presentation-guide.md), [5분 대본](docs/demo-script.md), [화면 옆 큐카드](docs/presentation-cue-card.md)를 제공합니다. 캐릭터 수거·분류/검색 근거·계절 개인화를 중심으로 설명하고 공간3D/일정을 보충합니다. [가상 시연 자료](docs/presentation-materials/)는 파일만 준비했으며 운영 DB에 자동 입력하지 않습니다.
+
 ## 실행
 
 Docker Desktop이 실행 중이어야 합니다.

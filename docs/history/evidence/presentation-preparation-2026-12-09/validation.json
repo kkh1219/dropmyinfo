@@ -1,0 +1,15 @@
+{
+  "checked_documents": 3,
+  "local_links_verified": 13,
+  "sample_files": [
+    "03_발표용_가상일정.txt",
+    "02_입력할_짧은메모.txt",
+    "01_발표용_토마토파스타.txt"
+  ],
+  "calendar_dates": [
+    "2026-12-18"
+  ],
+  "product_changes": false,
+  "production_data_inserted": false,
+  "ai_calls": 0
+}

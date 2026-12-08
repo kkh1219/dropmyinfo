@@ -2,7 +2,7 @@
 
 2026-12-09 기준. 계절·다크모드 8종까지 포함한 본인 전용 맥북 웹사이트의 실행·시연·제출 안내다. 과제의 별도 지정 서식과 제출 용량/열람 권한은 최종 제출 시 대조한다.
 
-빠른 문서: [사용 안내](user-guide.md) · [구현 결과 보고서](final-report.md) · [5분 시연 대본](demo-script.md).
+빠른 문서: [사용 안내](user-guide.md) · [구현 결과 보고서](final-report.md) · [추가 기능 중심 발표 준비](presentation-guide.md) · [5분 시연 대본](demo-script.md) · [큐카드](presentation-cue-card.md).
 
 ## 제출할 것
 
@@ -86,3 +86,6 @@ python3 scripts/prepare_submission.py --out .runtime/submission-20261209-final
 - `verification.json`은 ZIP 무결성/경로, 파일 해시, 오프라인 bundle 복제·Git 객체 검사 결과를 기록한다. `SHA256SUMS.txt`로 파일 전송 후 무결성을 확인할 수 있다.
 - ZIP에는 `.git`이 없고 bundle에는 Git 이력이 있다. 둘을 서로 대체했다고 설명하지 않는다. `git-log.txt`는 커밋별 기록, `git-log-stat.txt`는 파일 변경 집계다.
 - 최신 폴더의 `START-HERE.txt`를 먼저 읽는다. 원본 ZIP과 bundle은 용량이 크므로 지정된 학교 제출 경로/용량 조건에 맞춰 전달한다. GitHub 저장소는 현재 비공개 상태를 유지한다. 교수/조교가 열람 가능한지는 제출자가 확인한다.
+
+
+2026-12-09 발표 우선 요청에 따라 대본·큐카드·가상 시연 파일을 별도로 보완했다. 기존 제출 폴더는 manifest의34f5537 시점 스냅샷으로 보존하며, 이후 발표 문서 변경을 자동으로 포함하지 않는다. 최종 과제 제출 시 필요하면 위 내보내기 명령으로 새 폴더를 지정해 다시 만든다.
