@@ -1,7 +1,7 @@
 import React, { useState, type CSSProperties } from 'react';
 import { createRoot } from 'react-dom/client';
 import Character from './Character';
-import palettes from './palettes.json';
+import { palettes, originalPalettes, recommendedPalettes } from './catalog';
 import './theme.css';
 const params = new URLSearchParams(location.search);
 const scenario = params.get('state') || 'normal';
@@ -15,6 +15,10 @@ function App() {
   );
   const [state, setState] = useState(scenario);
   const palette = palettes.find((p) => p.id === id)!;
+  const counterpart =
+    palette.family === 'original'
+      ? recommendedPalettes.find((p) => p.sourceId === id)!
+      : originalPalettes.find((p) => p.id === palette.sourceId)!;
   const vars = Object.fromEntries(
     Object.entries(palette)
       .filter(([, v]) => typeof v === 'string' && v.startsWith('#'))
@@ -43,20 +47,31 @@ function App() {
           <strong>dropmyinfo</strong>
           <span className="badge">테마 시안 · 운영 미적용</span>
         </div>
-        <fieldset>
-          <legend>계절과 시간대</legend>
-          <div className="theme-options">
-            {palettes.map((p) => (
-              <button
-                key={p.id}
-                aria-pressed={p.id === id}
-                onClick={() => setId(p.id)}
-              >
-                {p.name}
-              </button>
-            ))}
-          </div>
-        </fieldset>
+        <div className="theme-picker">
+          {[
+            { legend: '원안 · 기존 8조합', options: originalPalettes },
+            { legend: '추천안 · 추가 8조합', options: recommendedPalettes },
+          ].map((group) => (
+            <fieldset key={group.legend}>
+              <legend>{group.legend}</legend>
+              <div className="theme-options">
+                {group.options.map((p) => (
+                  <button
+                    key={p.id}
+                    aria-label={p.name}
+                    aria-pressed={p.id === id}
+                    onClick={() => setId(p.id)}
+                  >
+                    {
+                      originalPalettes.find((base) => base.id === p.sourceId)!
+                        .name
+                    }
+                  </button>
+                ))}
+              </div>
+            </fieldset>
+          ))}
+        </div>
       </header>
       <section className="scene" aria-label="홈 색상 배치 시안">
         <nav className="site-nav" aria-label="사이트 메뉴 배치 예시">
@@ -119,7 +134,20 @@ function App() {
       <section className="palette-details" aria-label="선택한 테마의 색상">
         <div>
           <h2>{palette.name}</h2>
+          <p className="selection-label" role="status">
+            {palette.family === 'original'
+              ? '원안'
+              : `추천안 · ${palette.label}`}
+          </p>
           <p>{palette.mood}</p>
+          <button
+            className="compare-button"
+            onClick={() => setId(counterpart.id)}
+          >
+            {palette.family === 'original'
+              ? '이 조합 추천안 보기'
+              : '이 조합 원안 보기'}
+          </button>
         </div>
         <dl className="swatches">
           {keys.map((key, i) => (

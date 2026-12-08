@@ -23,3 +23,5 @@
 ## 계절·낮밤 색상 시안 — THEME-001
 
 `/review/seasonal-theme.html`에서 색상표의 봄·여름·가을·겨울 낮/밤 8조합을 비교한다. `?palette=summer-night`, `?state=empty/loading/error/long`을 지원한다. 기존 GLB의 정지 자세를 임시 색상 마스크로 표시하며, 정밀 재질 경계·볼터치·자동 전환·설정 저장은 아직 구현하지 않았다. 입력 내용은 실제 저장하지 않는다. 운영 빌드/메뉴에 추가하지 않는다. 상세 가이드와 이미지/3D 프롬프트는 `docs/design/seasonal-theme-guide.md`에 있다.
+
+원안 8조합은 보존하고 추천안 8조합을 별도 추가했다. 두 그룹에서 선택하거나 같은 계절·시간대 비교 버튼으로 왕복한다. 예: `?palette=summer-night-soft`. 추천안의 HEX/이유/추가 생성 프롬프트는 위 가이드 9절에서 확인한다.

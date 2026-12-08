@@ -3,8 +3,7 @@ import * as THREE from 'three';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import modelUrl from '../../../assets/mascot/export/gecko-22-web.glb?url';
 import { GeckoRig } from '../../src/features/mascot/gecko-rig';
-import palettes from './palettes.json';
-type Palette = (typeof palettes)[number];
+import type { Palette } from './catalog';
 
 /** Review-only pigment approximation; the original GLB and texture stay intact. */
 export default function Character({

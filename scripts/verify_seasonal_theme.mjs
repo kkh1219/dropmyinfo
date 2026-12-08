@@ -1,5 +1,6 @@
 // Review-only page. No auth, API, DB, or AI usage.
 import { createRequire } from "node:module";
+import { createHash } from "node:crypto";
 import { readFile, mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -7,13 +8,30 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const { chromium } = createRequire(
   "/Users/kimkyunghan/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/package.json",
 )("playwright");
-const palettes = JSON.parse(
+const originalBytes = await readFile(
+  path.join(root, "frontend/review/seasonal/palettes.json"),
+);
+if (
+  createHash("sha256").update(originalBytes).digest("hex") !==
+  "178f148cb46433ff388afe551031aa0c6f4972abfd91831fbbeeff84c4f38ce8"
+)
+  throw Error("Original eight palettes changed");
+const originals = JSON.parse(originalBytes);
+const alternatives = JSON.parse(
   await readFile(
-    path.join(root, "frontend/review/seasonal/palettes.json"),
+    path.join(root, "frontend/review/seasonal/alternatives.json"),
     "utf8",
   ),
 );
-const out = path.join(root, "test-results/seasonal-theme-2026-12-09");
+const palettes = [
+  ...originals,
+  ...alternatives.map((a) => ({
+    ...originals.find((p) => p.id === a.sourceId),
+    ...a,
+    name: originals.find((p) => p.id === a.sourceId).name + " 추천",
+  })),
+];
+const out = path.join(root, "test-results/seasonal-alternatives-2026-12-09");
 await mkdir(out, { recursive: true });
 const browser = await chromium.launch({
   executablePath:
@@ -60,6 +78,10 @@ try {
     await route.continue();
   });
   await page.goto("http://127.0.0.1:8767/review/seasonal-theme.html");
+  check(
+    (await page.locator(".theme-options button").count()) === 16,
+    "Expected eight original and eight recommended palettes",
+  );
   await page.getByRole("button", { name: "겨울 · 밤", exact: true }).click();
   releaseModel();
   await page.waitForFunction(
@@ -73,6 +95,38 @@ try {
     "Loading theme selection was overwritten by initial palette",
   );
   await page.unroute("**/*.glb*");
+  await page
+    .getByRole("textbox", { name: "링크 또는 메모" })
+    .fill("비교 중 보존할 입력");
+  const canvas = await page.locator(".character canvas").elementHandle();
+  for (const p of originals) {
+    await page.getByRole("button", { name: p.name, exact: true }).click();
+    await page
+      .getByRole("button", { name: "이 조합 추천안 보기", exact: true })
+      .click();
+    const alt = alternatives.find((a) => a.sourceId === p.id);
+    check(
+      (await page.locator("main").getAttribute("data-theme")) === alt.id,
+      "Recommended counterpart mismatch",
+    );
+    await page
+      .getByRole("button", { name: "이 조합 원안 보기", exact: true })
+      .click();
+    check(
+      (await page.locator("main").getAttribute("data-theme")) === p.id,
+      "Original counterpart mismatch",
+    );
+  }
+  check(
+    (await page
+      .getByRole("textbox", { name: "링크 또는 메모" })
+      .inputValue()) === "비교 중 보존할 입력",
+    "Comparison cleared draft",
+  );
+  check(
+    await canvas.evaluate((e) => e.isConnected),
+    "Comparison reloaded the model",
+  );
   for (const p of palettes) {
     await page.getByRole("button", { name: p.name, exact: true }).click();
     await page.waitForFunction(
@@ -90,7 +144,7 @@ try {
     });
     results.push({ type: "palette-model", palette: p.id, ...m });
   }
-  // Real model in eight themes already rendered. State/layout matrix avoids repeated GLB loads.
+  // All 16 themes rendered above. State/layout matrix avoids repeated GLB loads.
   for (const state of ["normal", "empty", "loading", "error", "long"]) {
     await page.goto(
       "http://127.0.0.1:8767/review/seasonal-theme.html?state=" + state,
@@ -162,6 +216,34 @@ try {
   );
   await page.emulateMedia({ reducedMotion: "reduce" });
   check(!(await metrics()).overflow, "reduced motion");
+  await page.goto(
+    "http://127.0.0.1:8767/review/seasonal-theme.html?palette=summer-night-soft&state=empty",
+  );
+  check(
+    (await page.locator("main").getAttribute("data-theme")) ===
+      "summer-night-soft",
+    "Alternative deep link",
+  );
+  const lum = (hex) => {
+    const rgb = [1, 3, 5]
+      .map((i) => parseInt(hex.slice(i, i + 2), 16) / 255)
+      .map((x) => (x <= 0.04045 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4));
+    return rgb.reduce((s, x, i) => s + x * [0.2126, 0.7152, 0.0722][i], 0);
+  };
+  const contrasts = [];
+  for (const p of palettes)
+    for (const [fg, bg] of [
+      ["text", "card"],
+      ["text", "ground"],
+      ["muted", "card"],
+      ["muted", "ground"],
+      ["ground", "action"],
+    ]) {
+      const [low, high] = [lum(p[fg]), lum(p[bg])].sort((a, b) => a - b),
+        ratio = (high + 0.05) / (low + 0.05);
+      check(ratio >= 4.5, `Text contrast failed: ${p.id} ${fg}/${bg} ${ratio}`);
+      contrasts.push({ palette: p.id, pair: fg + "/" + bg, ratio });
+    }
   check(!errors.length && !api.length, JSON.stringify({ errors, api }));
   await writeFile(
     path.join(out, "verification.json"),
@@ -172,6 +254,9 @@ try {
         apiRequests: api,
         keyboard: true,
         reducedMotion: true,
+        originalsUnchanged: true,
+        comparisonRoundTrips: originals.length,
+        contrasts,
       },
       null,
       2,
