@@ -1,5 +1,5 @@
 """Explicit source dates only. No year, time or intent is invented."""
-from datetime import date
+from datetime import date, timedelta
 import hashlib
 import re
 
@@ -7,6 +7,20 @@ EXTRACTOR_VERSION = 3
 
 DATE = re.compile(r'(?<!\d)(20\d{2}|19\d{2})\s*(?:년\s*|[-./]\s*)(\d{1,2})\s*(?:월\s*|[-./]\s*)(\d{1,2})(?:\s*일)?(?!\d)')
 EVENT = re.compile(r'일정|마감|기한|행사|회의|발표|시험|면접|예약|모임|제출|개강|종강|세미나|기념일|만료|납부|공연|교육')
+
+
+def schedule_window(query,today):
+    """Explicit relative calendar requests, resolved against the caller's local date."""
+    if not EVENT.search(query):return None
+    q=re.sub(r'\s+','',query)
+    for word,offset in [('오늘',0),('내일',1),('모레',2)]:
+        if word in q:
+            day=today+timedelta(days=offset);return day,day
+    monday=today-timedelta(days=today.weekday())
+    for word,offset in [('이번주',0),('다음주',7),('지난주',-7)]:
+        if word in q:
+            start=monday+timedelta(days=offset);return start,start+timedelta(days=6)
+    return None
 
 
 # Only explicit cancellation assertions, not possibility, requests or negation.

@@ -1,0 +1,112 @@
+FFFFFFF.                                                                 [100%]
+=================================== FAILURES ===================================
+_ test_subjects_survive_korean_particle_normalization[\ud68c\uc758-\ud68c\uc758] _
+
+query = '회의', term = '회의'
+
+    @pytest.mark.parametrize('query,term',[('회의','회의'),('강의','강의'),('MVC 패턴이 뭐야?','패턴'),('서블릿과 JSP 차이','서블릿')])
+    def test_subjects_survive_korean_particle_normalization(query,term):
+>       assert term in query_terms(query)
+E       AssertionError: assert '회의' in ['회']
+E        +  where ['회'] = query_terms('회의')
+
+tests/test_real_library_review.py:9: AssertionError
+_ test_subjects_survive_korean_particle_normalization[\uac15\uc758-\uac15\uc758] _
+
+query = '강의', term = '강의'
+
+    @pytest.mark.parametrize('query,term',[('회의','회의'),('강의','강의'),('MVC 패턴이 뭐야?','패턴'),('서블릿과 JSP 차이','서블릿')])
+    def test_subjects_survive_korean_particle_normalization(query,term):
+>       assert term in query_terms(query)
+E       AssertionError: assert '강의' in ['강']
+E        +  where ['강'] = query_terms('강의')
+
+tests/test_real_library_review.py:9: AssertionError
+_ test_subjects_survive_korean_particle_normalization[MVC \ud328\ud134\uc774 \ubb50\uc57c?-\ud328\ud134] _
+
+query = 'MVC 패턴이 뭐야?', term = '패턴'
+
+    @pytest.mark.parametrize('query,term',[('회의','회의'),('강의','강의'),('MVC 패턴이 뭐야?','패턴'),('서블릿과 JSP 차이','서블릿')])
+    def test_subjects_survive_korean_particle_normalization(query,term):
+>       assert term in query_terms(query)
+E       AssertionError: assert '패턴' in ['mvc', '패턴이']
+E        +  where ['mvc', '패턴이'] = query_terms('MVC 패턴이 뭐야?')
+
+tests/test_real_library_review.py:9: AssertionError
+_ test_subjects_survive_korean_particle_normalization[\uc11c\ube14\ub9bf\uacfc JSP \ucc28\uc774-\uc11c\ube14\ub9bf] _
+
+query = '서블릿과 JSP 차이', term = '서블릿'
+
+    @pytest.mark.parametrize('query,term',[('회의','회의'),('강의','강의'),('MVC 패턴이 뭐야?','패턴'),('서블릿과 JSP 차이','서블릿')])
+    def test_subjects_survive_korean_particle_normalization(query,term):
+>       assert term in query_terms(query)
+E       AssertionError: assert '서블릿' in ['서블릿과', 'jsp', '차이']
+E        +  where ['서블릿과', 'jsp', '차이'] = query_terms('서블릿과 JSP 차이')
+
+tests/test_real_library_review.py:9: AssertionError
+_ test_specific_subject_with_category_cannot_admit_other_recipes_even_semantically _
+
+owner = <starlette.testclient.TestClient object at 0x10bfd7860>
+
+    def test_specific_subject_with_category_cannot_admit_other_recipes_even_semantically(owner):
+        from test_retrieval_quality import QueryEmbedding,chunk
+        c=owner.app_container;c.library.embedding=QueryEmbedding()
+        good=capture(c,'크림 파스타 레시피','크림 파스타 재료와 조리 순서.','good')
+        bad=capture(c,'볶음 레시피','채소를 볶는 레시피. 파스타와 함께 곁들여도 좋다.','bad')
+        c.repo.replace_chunks(bad['id'],[chunk(c,bad,'bad-recipe',bad['search_text'],.95)])
+        r=c.library.search('크림 파스타 레시피')
+>       assert [d['id'] for d in r['items']]==[good['id']]
+E       AssertionError: assert ['09db622b-54...69f93a6f7825'] == ['d44820f5-e4...69f93a6f7825']
+E         
+E         At index 0 diff: '09db622b-5455-4e9a-8c6f-78eeb80fbccf' != 'd44820f5-e43a-4b5d-8b21-69f93a6f7825'
+E         Left contains one more item: 'd44820f5-e43a-4b5d-8b21-69f93a6f7825'
+E         Use -v to get more diff
+
+tests/test_real_library_review.py:23: AssertionError
+__ test_relative_schedule_search_uses_korean_calendar_dates_not_lecture_words __
+
+owner = <starlette.testclient.TestClient object at 0x1122b0bf0>
+
+    def test_relative_schedule_search_uses_korean_calendar_dates_not_lecture_words(owner):
+        c=owner.app_container;c.library.embedding.ready=False
+        # UTC Monday night is already Tuesday in Korea.
+        c.library.clock=lambda:datetime(2026,12,7,23,30,tzinfo=timezone.utc)
+        good=capture(c,'발표 기록','팀 발표 일정은 2026-12-09 오후 2시다.','schedule')
+        capture(c,'보안 수업','이번 주 주석 처리와 일정 비용에 관해 설명한다.','lecture')
+        capture(c,'이전 회의','회의 일정은 2026-12-06이다.','past')
+        other=capture(c,'다음 주 모임','모임 일정은 2026-12-15이다.','next')
+>       assert [d['id'] for d in c.library.search('이번 주 일정')['items']]==[good['id']]
+E       AssertionError: assert ['8a229439-63...cc73b601eb27'] == ['b77ec436-a3...4ec64a5f9f50']
+E         
+E         At index 0 diff: '8a229439-631e-449d-af4e-cc73b601eb27' != 'b77ec436-a366-4456-97fc-4ec64a5f9f50'
+E         Use -v to get more diff
+
+tests/test_real_library_review.py:35: AssertionError
+_____ test_schedule_search_scope_preserves_confirmed_date_and_exact_source _____
+
+owner = <starlette.testclient.TestClient object at 0x1123db020>
+
+    def test_schedule_search_scope_preserves_confirmed_date_and_exact_source(owner):
+        from dropmyinfo.application.calendar import CalendarService
+        c=owner.app_container;c.library.embedding.ready=False
+        c.library.clock=lambda:datetime(2026,12,8,tzinfo=timezone.utc)
+        d=capture(c,'일정 모음','회의 일정은 2026-12-09이다.\n\n회의 일정은 2026-12-21이다.','mixed')
+        cal=CalendarService(c.repo);r=cal.month('2026-12')
+        e=next(x for x in r['items'] if x['date']=='2026-12-21')
+        cal.save({'candidate_id':e['id'],'document_id':d['id'],'state':'saved','date':'2026-12-10','title':'확정 회의','expected_version':r['version']})
+        search=c.library.search('이번 주 일정');scope=c.library.scope({'search_token':search['search_token']})
+        context=c.library.context(scope,'이번 주 일정')
+>       assert len(context)==2
+E       assert 0 == 2
+E        +  where 0 = len([])
+
+tests/test_real_library_review.py:52: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_real_library_review.py::test_subjects_survive_korean_particle_normalization[\ud68c\uc758-\ud68c\uc758]
+FAILED tests/test_real_library_review.py::test_subjects_survive_korean_particle_normalization[\uac15\uc758-\uac15\uc758]
+FAILED tests/test_real_library_review.py::test_subjects_survive_korean_particle_normalization[MVC \ud328\ud134\uc774 \ubb50\uc57c?-\ud328\ud134]
+FAILED tests/test_real_library_review.py::test_subjects_survive_korean_particle_normalization[\uc11c\ube14\ub9bf\uacfc JSP \ucc28\uc774-\uc11c\ube14\ub9bf]
+FAILED tests/test_real_library_review.py::test_specific_subject_with_category_cannot_admit_other_recipes_even_semantically
+FAILED tests/test_real_library_review.py::test_relative_schedule_search_uses_korean_calendar_dates_not_lecture_words
+FAILED tests/test_real_library_review.py::test_schedule_search_scope_preserves_confirmed_date_and_exact_source
+7 failed, 1 passed in 1.27s

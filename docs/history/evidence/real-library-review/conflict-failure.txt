@@ -1,0 +1,23 @@
+...........F                                                             [100%]
+=================================== FAILURES ===================================
+_ test_recipe_summary_flags_conflicting_serving_counts_without_inventing_a_conversion _
+
+owner = <starlette.testclient.TestClient object at 0x1109a7c50>
+
+    def test_recipe_summary_flags_conflicting_serving_counts_without_inventing_a_conversion(owner):
+        import json
+        c=owner.app_container
+        d=capture(c,'크림 파스타 레시피','크림 파스타\n1인분, 60분\n\n재료\n크림 250ml\n\n조리 순서\n양은 2인분 기준입니다. 크림을 넣고 5분 끓인다.','servings')
+        class AI:
+            def status(self):return {'state':'READY','granted':True,'cost_policy':'VERIFIED_PLAN_ONLY'}
+            def generate(self,*args):return json.dumps({'summary':'크림 파스타를 1인분 기준 약 60분에 만든다. 크림 250ml를 넣고 5분 끓인다.','topics':['레시피']},ensure_ascii=False)
+        c.maintenance.ai=AI()
+        with c.repo.transaction() as tx:c.library.enqueue(tx,'SUMMARY',d)
+        c.maintenance.run_once();result=c.library.document(d['id'])
+>       assert '분량 확인 필요' in result['summary']
+E       AssertionError: assert '분량 확인 필요' in '크림 파스타를 1인분 기준 약 60분에 만든다. 크림 250ml를 넣고 5분 끓인다.'
+
+tests/test_real_library_review.py:112: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_real_library_review.py::test_recipe_summary_flags_conflicting_serving_counts_without_inventing_a_conversion
+1 failed, 11 passed in 1.79s

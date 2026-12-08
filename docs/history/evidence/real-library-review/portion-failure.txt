@@ -1,0 +1,14 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_ test_summary_portion_typo_is_corrected_only_when_source_has_one_explicit_count _
+
+    def test_summary_portion_typo_is_corrected_only_when_source_has_one_explicit_count():
+        from dropmyinfo.domain.content_quality import recipe_servings
+        summary,review=recipe_servings('파스타를 1인분 기준 만든다. 크림 250ml를 5분 졸인다.','양은 2인분 기준입니다. 크림 250ml를 넣는다.')
+>       assert '2인분 기준' in summary and '1인분' not in summary
+E       AssertionError: assert ('2인분 기준' in '파스타를 1인분 기준 만든다. 크림 250ml를 5분 졸인다.')
+
+tests/test_real_library_review.py:75: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_real_library_review.py::test_summary_portion_typo_is_corrected_only_when_source_has_one_explicit_count
+1 failed in 0.10s

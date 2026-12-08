@@ -1,0 +1,19 @@
+{
+  "trusted_https": true,
+  "source_parity": true,
+  "frontend_parity": true,
+  "frontend_bundle": "/assets/index-DHocmrMm.js",
+  "access_boundaries": {
+    "/healthz": 200,
+    "/api/v1/app-state": 200,
+    "/api/v1/documents": 401,
+    "/local/ai/start": 403,
+    "/auth/callback": 403
+  },
+  "schema_migration": false,
+  "before_backup_id": "25f482cc-e53b-4545-b4d3-fe2412556e34",
+  "after_backup_id": "05cecc69-e878-43bb-99b6-4d2f62bc38f9",
+  "rollback_backend": "dropmyinfo-backend:before-real-review-20261208",
+  "rollback_web": "dropmyinfo-web:before-real-review-20261208",
+  "rollback_web_previous_bundle_verified": true
+}

@@ -64,7 +64,11 @@ export function HomeSearchResults({
           </h2>
           <p>
             {result.submitted_query} ·{' '}
-            {result.mode === 'hybrid' ? '의미·본문 검색' : '본문 검색'}
+            {result.mode === 'calendar'
+              ? '일정 날짜 검색'
+              : result.mode === 'hybrid'
+                ? '의미·본문 검색'
+                : '본문 검색'}
           </p>
         </div>
         {result.total > 0 && !ambiguous && (

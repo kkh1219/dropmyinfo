@@ -9,7 +9,8 @@ import math
 import re
 from dropmyinfo.domain.rules import AppError,validate_capture,safe_title,classify_topics,query_terms,query_concepts,representative_topics,rrf
 from dropmyinfo.application.summarization import ALGORITHM
-from dropmyinfo.domain.retrieval import coherent_literal,interpretations,evidence_excerpt,is_question,excerpt,document_excerpt,passage_score
+from dropmyinfo.domain.content_quality import source_topic,recipe_servings
+from dropmyinfo.domain.retrieval import coherent_literal,specific_category_match,interpretations,evidence_excerpt,is_question,excerpt,document_excerpt,passage_score
 
 
 DEFAULT_SETTINGS={'version':1,'file_limit_mib':200,'paused':False,'allow_ai':True,'backup_hour':3,'backup_retention':7}
@@ -245,6 +246,18 @@ class LibraryService:
             try:semantic=self.repo.vector_search(self.embedding.encode([query],query=True)[0],{**f,'_model_revision':self.embedding.revision})
             except (ValueError,RuntimeError):pass
         ids=rrf([lexical,[d['id'] for d in semantic]])
+        if any(set(g).intersection({'요리','레시피','조리법'}) for g in concepts) and len(concepts)>1:
+            valid=set()
+            for start in range(0,len(ids),200):
+                for document in self.repo.search_evidence(ids[start:start+200]):
+                    if specific_category_match(document,concepts):valid.add(document['id'])
+            ids=[id for id in ids if id in valid]
+        from zoneinfo import ZoneInfo
+        from dropmyinfo.application.calendar import CalendarService
+        calendar=CalendarService(self.repo,self.clock).search(query,self.clock().astimezone(ZoneInfo('Asia/Seoul')).date())
+        if calendar is not None:
+            calendar_ids=list(dict.fromkeys(x['document_id'] for x in sorted(calendar['items'],key=lambda x:(x['date'],x['id']))))
+            ids=[id for id in calendar_ids if (f.get('document_ids') is None or id in f['document_ids']) and (d:=self.repo.get('documents',id)) and self.matches(d,f)]
         semantic_matches={d['id']:d for d in semantic}
         if is_question(query):
             for id in ids[:100]:
@@ -269,15 +282,22 @@ class LibraryService:
                 result['locator']=block['locator'] if block else None
                 result['block_id']=block['id'] if block else None
             result['snippet']=passage['text'];result['snippet_parts']=passage['parts']
+            if calendar is not None:
+                events=[e for e in calendar['items'] if e['document_id']==id]
+                first=events[0];result['locator']=first['locator'];result['block_id']=first['block_id']
+                result['snippet']='\n'.join(e['date']+' · '+e['title']+(' (확정)' if e['state']=='saved' else ' (원문 후보)') for e in events)
+                result['snippet_parts']=[{'text':result['snippet'],'strong':True}]
             items.append(result)
         meaning_docs=[]
         if len(concepts)==1 and len(concepts[0])==1 and re.fullmatch(r'[a-z]{2,8}',concepts[0][0]):
             for start in range(0,len(ids),200):meaning_docs.extend(self.repo.search_evidence(ids[start:start+200]))
         meanings=interpretations(query,meaning_docs)
-        token=self.id_factory();self.repo.kv_set('search:'+token,{'schema_version':2,'ids':ids,'created_at':self.clock().isoformat(),'filters':f,'interpretations':meanings})
+        snapshot={'schema_version':3,'ids':ids,'created_at':self.clock().isoformat(),'filters':f,'interpretations':meanings}
+        if calendar is not None:snapshot['calendar']=calendar
+        token=self.id_factory();self.repo.kv_set('search:'+token,snapshot)
         cursor=max(0,int(cursor));limit=min(100,max(1,int(limit)))
         result_ids=set(ids)
-        return {'items':items,'total':len(ids),'next_cursor':cursor+limit if cursor+limit<len(ids) else None,'search_token':token,'mode':'hybrid' if semantic else 'lexical','query':query,'question_intent':is_question(query),'interpretations':meanings,'evidence_signature':digest([2,sorted((d['id'],d['revision_id'],d['ai_allowed']) for d in self.repo.document_metadata() if d['id'] in result_ids)])}
+        return {'items':items,'total':len(ids),'next_cursor':cursor+limit if cursor+limit<len(ids) else None,'search_token':token,'mode':'calendar' if calendar is not None else 'hybrid' if semantic else 'lexical','query':query,'question_intent':is_question(query),'interpretations':meanings,'evidence_signature':digest([3,calendar,sorted((d['id'],d['revision_id'],d['ai_allowed']) for d in self.repo.document_metadata() if d['id'] in result_ids)])}
 
     def patch_document(self,id,body):
         expected=body.get('expected_version')
@@ -385,7 +405,7 @@ class LibraryService:
             tx.emit('annotation.changed',version=a['version'],annotation_id=a['id']);return a
 
     def scope(self,body):
-        meaning=None
+        meaning=None;calendar=None
         if body.get('search_token'):
             search=self.repo.kv_get('search:'+body['search_token'])
             if not search or self.clock()-datetime.fromisoformat(search['created_at'])>timedelta(minutes=30):raise AppError('SCOPE_EXPIRED','검색 범위를 다시 확인하세요.',409)
@@ -395,6 +415,8 @@ class LibraryService:
                 if not meaning:raise AppError('MEANING_REQUIRED','약어의 문맥을 먼저 선택하세요.',409)
             elif body.get('interpretation_id'):raise AppError('INVALID_MEANING',status=422)
             ids=meaning['document_ids'] if meaning else search['ids']
+            calendar=search.get('calendar')
+            if calendar is not None and self.repo.kv_get('calendar-state:v1',{'version':1})['version']!=calendar['version']:raise AppError('SOURCE_CHANGED','일정이 바뀌었습니다. 다시 검색하세요.',409)
         else:
             if body.get('interpretation_id'):raise AppError('INVALID_MEANING',status=422)
             ids=body.get('document_ids')
@@ -410,6 +432,8 @@ class LibraryService:
         if meaning and any(metadata.get(r['document_id'],{}).get('revision_id')!=r['revision_id'] for r in meaning['block_refs']):raise AppError('SOURCE_CHANGED','원문이 바뀌었습니다. 다시 검색해 주세요.',409)
         result={'id':self.id_factory(),'refs':refs,'total':len(refs),'eligible_count':len(refs)-sum(x['reason']!='DELETED' for x in excluded),'excluded':excluded,'expires_at':(self.clock()+timedelta(minutes=30)).isoformat()}
         if meaning:result.update(interpretation={'id':meaning['id'],'label':meaning['label']},block_refs=meaning['block_refs'])
+        if calendar is not None:
+            result.update(calendar=calendar,block_refs=[{k:e[k] for k in ['document_id','revision_id','block_id']} for e in calendar['items'] if e['document_id'] in ids])
         self.repo.kv_set('scope:'+result['id'],result);return result
 
     def answer(self,body):
@@ -499,6 +523,8 @@ class LibraryService:
 
     def context(self,scope,question=''):
         allowed=[];terms=query_terms(question) if question else [];refs=scope['refs']
+        calendar=scope.get('calendar')
+        if calendar is not None and self.repo.kv_get('calendar-state:v1',{'version':1})['version']!=calendar['version']:raise AppError('SOURCE_CHANGED','일정이 바뀌었습니다. 다시 검색하세요.',409)
         if question and len(refs)>12:
             scope_ids=[ref['document_id'] for ref in refs];filters={'document_ids':scope_ids,'_query_concepts':query_concepts(question)}
             ranked=self.repo.lexical(terms,filters,100);semantic=[]
@@ -509,10 +535,15 @@ class LibraryService:
         for ref in refs:
             d=self.repo.get('documents',ref['document_id'])
             if not d or d['deleted_at'] or not d['ai_allowed'] or d['revision_id']!=ref['revision_id']:continue
+            conflicts=recipe_servings('',d['search_text'])[1] if source_topic(d['title'],d['search_text'])=='레시피' else []
             for block in d['blocks']:
                 if scope.get('block_refs') is not None and not any(r['document_id']==d['id'] and r['revision_id']==d['revision_id'] and r['block_id']==block['id'] for r in scope['block_refs']):continue
                 score=passage_score(block['text'],terms)
                 evidence=evidence_excerpt(block['text'],terms) if score else block['text'][:4000]
+                if conflicts:evidence=conflicts[0]['message']+'\n원문: '+evidence
+                if calendar is not None:
+                    events=[e for e in calendar['items'] if e['document_id']==d['id'] and e['block_id']==block['id']]
+                    evidence='검색 기간: '+calendar['start']+' ~ '+calendar['end']+'\n'+'\n'.join(('소유자 확정 일정: ' if e['state']=='saved' else '원문 일정 후보: ')+e['date']+' · '+e['title'] for e in events)+'\n원문: '+evidence
                 allowed.append({'id':f"c{len(allowed)+1}",'document_id':d['id'],'revision_id':d['revision_id'],'block_id':block['id'],'locator':block['locator'],'title':d['title'],'text':evidence,'score':score})
         allowed.sort(key=lambda x:-x['score'])
         selected=[];budget=0

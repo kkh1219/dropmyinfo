@@ -1,7 +1,7 @@
 from datetime import datetime, timezone
 import re
 from dropmyinfo.domain.rules import AppError
-from dropmyinfo.domain.dates import extract_dates, EXTRACTOR_VERSION
+from dropmyinfo.domain.dates import extract_dates, schedule_window, EXTRACTOR_VERSION
 from dropmyinfo.ports.contracts import Repository
 
 KEY = 'calendar-state:v1'
@@ -17,6 +17,23 @@ class CalendarService:
         if value.get('schema_version') != 1:
             raise AppError('CALENDAR_VERSION', '지원하지 않는 일정 데이터 버전입니다.', 409)
         return value
+
+    def search(self,query,today):
+        window=schedule_window(query,today)
+        if not window:return None
+        start,end=window
+        months=list(dict.fromkeys([start.strftime('%Y-%m'),end.strftime('%Y-%m')]))
+        from dropmyinfo.domain.rules import query_concepts
+        groups=[g for g in query_concepts(query) if not set(g).intersection({'오늘','내일','모레','이번','다음','지난','주','이번주','다음주','지난주','일정'})]
+        items=[];version=self._state()['version']
+        for month in months:
+            result=self.month(month)
+            if result['version']!=version:raise AppError('SOURCE_CHANGED','일정이 바뀌었습니다. 다시 검색하세요.',409)
+            for item in result['items']:
+                if not item['source_available'] or item['source_changed'] or not start.isoformat()<=item['date']<=end.isoformat():continue
+                text=(item['title']+' '+item['quote']).casefold()
+                if all(any(term in text for term in group) for group in groups):items.append(item)
+        return {'items':items,'version':version,'start':start.isoformat(),'end':end.isoformat()}
 
     def _index(self, meta):
         key = 'calendar-index:v1:' + meta['id']

@@ -29,3 +29,22 @@ def recipe_summary(summary):
         if commercial or waste:omitted+=1
         else:kept.append(sentence)
     return ' '.join(kept),omitted
+
+
+def recipe_servings(summary,text):
+    """Check explicit portions against the source; never rescale ingredients."""
+    pattern=r'(?<![\d~～–-])(\d{1,3})\s*인분(?!\s*(?:당|에))'
+    counts=sorted(set(re.findall(pattern,text)),key=int)
+    if len(counts)==1:
+        wrong=sorted(set(re.findall(pattern,summary))-set(counts),key=int)
+        if wrong:
+            corrected=re.sub(pattern,lambda m:counts[0]+'인분' if m[1] in wrong else m[0],summary)
+            return corrected,[{'kind':'serving-count-correction','values':counts,'previous_values':wrong,'message':'원문에 명시된 '+counts[0]+'인분으로 요약 표기를 보정했습니다. 재료의 양은 환산하지 않았습니다.'}]
+    if len(counts)<2:return summary,[]
+    warning='[분량 확인 필요] 원문에 '+'·'.join(n+'인분' for n in counts)+' 표기가 함께 있습니다. 기준 인분은 원문을 확인하세요.'
+    conflicts=[{'kind':'serving-count','values':counts,'message':warning}]
+    if summary.startswith(warning):return summary,conflicts
+    # Remove only an asserted portion count from the derived summary. Ingredient
+    # amounts and timing stay exactly as generated; there is no conversion.
+    cleaned=re.sub(r'(?<!\d)(?:'+'|'.join(map(re.escape,counts))+r')\s*인분(?:\s*기준)?\s*','',summary)
+    return warning+' '+cleaned,conflicts

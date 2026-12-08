@@ -1,0 +1,36 @@
+....F.....F                                                              [100%]
+=================================== FAILURES ===================================
+___ test_sql_injection_question_finds_korean_source_term_and_bold_definition ___
+
+owner = <starlette.testclient.TestClient object at 0x10ec3c080>
+
+    def test_sql_injection_question_finds_korean_source_term_and_bold_definition(owner):
+        c=owner.app_container;c.library.embedding.ready=False
+        good=capture(c,'보안 설명','SQL은 데이터베이스 언어다.\n\nSQL 삽입은 입력값이 SQL로 실행되는 공격이다. 매개변수화로 방어한다.','sql')
+        r=c.library.search('SQL 인젝션 방어 방법')
+>       assert r['items'][0]['id']==good['id'] and '삽입은' in r['items'][0]['snippet']
+E       AssertionError: assert ('65ae5eee-d8b...-2866cbfd9e4d' == '65ae5eee-d8b...-2866cbfd9e4d'
+E         
+E           65ae5eee-d8b5-426c-8fbf-2866cbfd9e4d and '삽입은' in 'SQL은 데이터베이스 언어다.')
+
+tests/test_real_library_review.py:16: AssertionError
+_____ test_schedule_source_policy_filters_and_precise_block_are_preserved ______
+
+owner = <starlette.testclient.TestClient object at 0x1155fa2a0>
+
+    def test_schedule_source_policy_filters_and_precise_block_are_preserved(owner):
+        c=owner.app_container;c.library.embedding.ready=False
+        c.library.clock=lambda:datetime(2026,12,8,tzinfo=timezone.utc)
+        d=capture(c,'회의 모음','회의는 2026-12-09이다.\n\n회의는 2026-12-21이다.','policy')
+        r=c.library.search('이번 주 일정');scope=c.library.scope({'search_token':r['search_token']})
+        assert [b['block_id'] for b in c.library.context(scope,'이번 주 일정')]==['b1']
+        c.library.patch_document(d['id'],{'expected_version':d['version'],'ai_allowed':False})
+        assert c.library.context(scope,'이번 주 일정')==[]
+>       assert c.library.search('이번 주 일정',{'document_ids':['missing']})['total']==0
+E       assert 1 == 0
+
+tests/test_real_library_review.py:99: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_real_library_review.py::test_sql_injection_question_finds_korean_source_term_and_bold_definition
+FAILED tests/test_real_library_review.py::test_schedule_source_policy_filters_and_precise_block_are_preserved
+2 failed, 9 passed in 1.83s

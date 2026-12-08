@@ -1,0 +1,21 @@
+// Existing reader states with deterministic derived-summary data; no actual AI.
+import {createRequire} from 'node:module';
+import {mkdir,writeFile} from 'node:fs/promises';
+const {chromium}=createRequire('/Users/kimkyunghan/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/package.json')('playwright');
+const origin='http://127.0.0.1:18769',out='test-results/real-library-review';await mkdir(out,{recursive:true});
+const browser=await chromium.launch({executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',headless:true,args:['--enable-unsafe-swiftshader']});
+const ctx=await browser.newContext({reducedMotion:'reduce'});const r=await ctx.request.post(origin+'/api/v1/session/login',{headers:{Origin:origin},data:{password:'isolated-flow-password'}});if(!r.ok())throw Error('Disposable login failed');const headers={Origin:origin,'X-CSRF-Token':(await r.json()).csrf_token};
+const cap=await ctx.request.post(origin+'/api/v1/captures',{headers,data:{kind:'text',title:'가상 파스타 분량 검증',content:'1인분\n\n재료\n크림 250ml\n\n조리 순서\n2인분 기준으로 5분 끓인다.',idempotency_key:'recipe-conflict-rwd',ai_allowed:false}});if(!cap.ok())throw Error('Fixture failed');const d=await cap.json();const page=await ctx.newPage(),rows=[],errors=[];page.on('pageerror',e=>errors.push(e.message));let state='normal',release,posts=0;page.on('request',r=>{if(r.method()==='POST'&&/\/analyze$|\/answers$/.test(r.url()))posts++;});
+const warning='[분량 확인 필요] 원문에 1인분·2인분 표기가 함께 있습니다. 기준 인분은 원문을 확인하세요.';
+await page.route(new RegExp('/api/v1/documents/'+d.id+'$'),async route=>{if(state==='loading')await new Promise(r=>release=r);if(state==='error')return route.fulfill({status:503,json:{code:'QA_ONLY',message:'검증용 자료 조회 오류'}});const document={...d,summary_kind:state==='empty'?'excerpt':'chatgpt',summary:state==='empty'?'':warning+' 크림 250ml를 넣고 5분 끓인다.'+(state==='long'?' 아주 긴 조리법 설명과 주의사항.'.repeat(160):''),analysis:state==='empty'?null:{state:'READY',algorithm_version:5,total_parts:1,completed_parts:1,extraction_state:'READY',source_conflicts:[{kind:'serving-count',message:warning}],sections:[]}};return route.fulfill({json:document});});
+try{
+ for(const size of [[320,568],[375,667],[390,844],[768,1024],[1024,768],[1440,900],[1920,1080],[844,390],[667,375]])for(const next of ['normal','empty','loading','error','long']){
+  state=next;await page.setViewportSize({width:size[0],height:size[1]});await page.goto('about:blank');await page.goto(origin+'/#/reader/'+d.id+'?analysis=1');
+  if(state==='loading')await page.getByText('자료를 불러오고 있습니다.',{exact:true}).waitFor();else if(state==='error')await page.getByText('검증용 자료 조회 오류',{exact:true}).waitFor();else await page.locator('#document-analysis').waitFor();
+  const m=await page.evaluate(()=>{const visible=e=>!!e.getClientRects().length&&getComputedStyle(e).visibility!=='hidden';const controls=[...document.querySelectorAll('button.btn,a.btn,input:not([type=checkbox]):not([type=file]),select,textarea')].filter(visible);return{overflow:document.documentElement.scrollWidth>innerWidth+1||[...document.querySelectorAll('main.content,.reader-summary')].some(e=>e.scrollWidth>e.clientWidth+1),small:controls.filter(e=>{const r=e.getBoundingClientRect();return r.width<43.5||r.height<43.5;}).map(e=>e.textContent?.slice(0,25)),smallFont:controls.filter(e=>e.matches('input,select,textarea')).some(e=>parseFloat(getComputedStyle(e).fontSize)<16)};});
+  if(m.overflow||m.small.length||m.smallFont)throw Error(JSON.stringify({state,size,...m}));rows.push({screen:'reader',state,size,...m});
+  if(state==='normal'&&size[0]===320)await page.screenshot({path:out+'/reader-conflict-320.png',fullPage:true});
+  if(release){release();release=undefined;await page.locator('#document-analysis').waitFor();}
+ }
+ if(errors.length||posts)throw Error(JSON.stringify({errors,posts}));await writeFile(out+'/recipe-conflict-rwd.json',JSON.stringify({rows,errors,actual_ai_requests:0,summary_transport:'deterministic conflict/empty/loading/error/long display states'},null,2)+'\n');console.log(rows.length+' recipe conflict reader RWD states passed; actual AI 0');
+}finally{if(release)release();await page.unrouteAll({behavior:'ignoreErrors'});await browser.close();}

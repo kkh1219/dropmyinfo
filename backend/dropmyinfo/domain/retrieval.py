@@ -66,6 +66,15 @@ def coherent_literal(document,groups,topic_names=(),window=800):
     return any(fits(text) for text in [document['title'],*topic_names,'\n\n'.join(b['text'] for b in document['blocks'])])
 
 
+def specific_category_match(document,groups):
+    """A broad shelf term must not replace a named subject, including vector hits."""
+    category={'요리','레시피','조리법'}
+    if not any(category.intersection(group) for group in groups):return True
+    subjects=[group for group in groups if not category.intersection(group) and not set(group).issubset({'재료','분량','조리','순서','시간','비율','양념장'})]
+    text=(document['title']+' '+document.get('search_text','')).casefold()
+    return all(any(term in text for term in group) for group in subjects)
+
+
 def interpretations(query,documents):
     """Source-supported senses only; no invented glossary or inference request."""
     import hashlib

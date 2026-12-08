@@ -1,0 +1,21 @@
+{
+  "active_documents": 17,
+  "total_documents": 18,
+  "original_files": 18,
+  "originals_unchanged": true,
+  "notes_unchanged": true,
+  "topics_unchanged": true,
+  "manual_calendar_unchanged": true,
+  "production_test_events": 0,
+  "corrected_derived_summaries": 1,
+  "previous_summary_archived": true,
+  "actual_ai_requests": 3,
+  "daily_requests_before": 4,
+  "daily_requests_after": 7,
+  "cost_policy": "VERIFIED_PLAN_ONLY",
+  "frontend_bundle": "/assets/index-DHocmrMm.js",
+  "backend_tests": 298,
+  "backend_skipped_host_only": 5,
+  "frontend_tests": 211,
+  "rwd_states": 351
+}

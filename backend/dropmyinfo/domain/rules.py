@@ -53,12 +53,14 @@ def rrf(rankings):
 def query_concepts(query):
     query=unicodedata.normalize('NFKC',query).casefold()
     stop={'찾아줘','찾아주세요','보여줘','보여주세요','알려줘','저장한','저장했던','관련','관련된','자료','내용','지난번','지난번에','했던','아까','내가','내','좀','대한','대해','뭐야','뭔가요','뭔지','무엇','무엇인가','무엇인가요','뜻','설명','설명해줘','설명해주세요','알려주세요','요약','요약해줘','정리해줘','근거','무슨','내용인가','what','why','how','is','are','the','explain','please','이','가','을','를','은','는','의','에','와','과','뭐','것','수','몇'}
-    synonyms=[('요리','레시피','조리법'),('브랜드','브랜딩','캠페인','마케팅'),('계약','전세','임대차','특약'),('회의','회의록'),('매출','판매','수익'),('정보보안','정보 보안')]
+    synonyms=[('요리','레시피','조리법'),('브랜드','브랜딩','캠페인','마케팅'),('계약','전세','임대차','특약'),('회의','회의록'),('매출','판매','수익'),('정보보안','정보 보안'),('인젝션','sql 삽입','sql삽입','injection')]
     groups=[]
     for word in re.findall(r'[\w가-힣]+',query):
         if word in stop:continue
-        stem=re.sub(r'(에서는|으로는|에서|으로|이란|란|의|를|을|은|는)$','',word)
-        if re.fullmatch(r'[a-z0-9]+[이가]',stem):stem=stem[:-1]
+        # These nouns end in 의; it is part of the subject, not a particle.
+        nouns={'회의','강의','정의','주의','동의','질의','건의','문의','합의','심의','항의'}
+        stem=word if word in nouns else re.sub(r'(에서는|으로는|에서|으로|이란|란|의|를|을|은|는)$','',word)
+        if re.fullmatch(r'[a-z0-9]+[이가과와]',stem) or (len(stem)>2 and stem[-1:] in '이가과와'):stem=stem[:-1]
         word=stem if stem else word
         if word in stop or not word:continue
         group=next((list(g) for g in synonyms if word in g),[word])
