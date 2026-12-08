@@ -1,0 +1,21 @@
+......F                                                                  [100%]
+=================================== FAILURES ===================================
+_____ test_manual_whole_library_scope_cannot_bypass_an_ambiguous_question ______
+
+owner = <starlette.testclient.TestClient object at 0x110f44710>
+
+    def test_manual_whole_library_scope_cannot_bypass_an_ambiguous_question(owner):
+        from dropmyinfo.domain.rules import AppError
+        c=owner.app_container;web,db=css(c)
+        scope=c.library.scope({'document_ids':[web['id'],db['id']]})
+        with pytest.raises(AppError) as e:c.library.answer({'question':'CSS는 뭐야?','scope_id':scope['id'],'client_request_id':'manual-ambiguous'})
+>       assert e.value.code=='MEANING_REQUIRED' and c.ai.request_count==0
+E       AssertionError: assert ('WAITING_AUTH' == 'MEANING_REQUIRED'
+E         
+E         - MEANING_REQUIRED
+E         + WAITING_AUTH)
+
+tests/test_search_context.py:80: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_search_context.py::test_manual_whole_library_scope_cannot_bypass_an_ambiguous_question
+1 failed, 6 passed in 1.37s

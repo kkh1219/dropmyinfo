@@ -1,0 +1,143 @@
+..E...FE.EF..........EFFF                                                [100%]
+==================================== ERRORS ====================================
+_ ERROR at setup of test_calendar_does_not_invent_years_or_accept_invalid_dates _
+
+client = <starlette.testclient.TestClient object at 0x10a44db20>
+
+    @pytest.fixture
+    def owner(client):
+        r=client.post('/api/v1/owner/setup',json={'password':'test-owner-password','confirmation':'test-owner-password','bootstrap':'test-bootstrap'},headers={'Origin':'http://testserver'})
+>       assert r.status_code==201,r.text
+E       AssertionError: {"code":"OWNER_EXISTS","message":"이미 설정된 자료함입니다. 로그인하세요.","details":{}}
+E       assert 409 == 201
+E        +  where 409 = <Response [409 Conflict]>.status_code
+
+tests/conftest.py:21: AssertionError
+_________ ERROR at setup of test_calendar_dismiss_hides_only_candidate _________
+
+client = <starlette.testclient.TestClient object at 0x110a04ce0>
+
+    @pytest.fixture
+    def owner(client):
+        r=client.post('/api/v1/owner/setup',json={'password':'test-owner-password','confirmation':'test-owner-password','bootstrap':'test-bootstrap'},headers={'Origin':'http://testserver'})
+>       assert r.status_code==201,r.text
+E       AssertionError: {"code":"OWNER_EXISTS","message":"이미 설정된 자료함입니다. 로그인하세요.","details":{}}
+E       assert 409 == 201
+E        +  where 409 = <Response [409 Conflict]>.status_code
+
+tests/conftest.py:21: AssertionError
+_ ERROR at setup of test_navigation_tree_contains_real_group_and_format_without_body _
+
+client = <starlette.testclient.TestClient object at 0x10a6c1fd0>
+
+    @pytest.fixture
+    def owner(client):
+        r=client.post('/api/v1/owner/setup',json={'password':'test-owner-password','confirmation':'test-owner-password','bootstrap':'test-bootstrap'},headers={'Origin':'http://testserver'})
+>       assert r.status_code==201,r.text
+E       AssertionError: {"code":"OWNER_EXISTS","message":"이미 설정된 자료함입니다. 로그인하세요.","details":{}}
+E       assert 409 == 201
+E        +  where 409 = <Response [409 Conflict]>.status_code
+
+tests/conftest.py:21: AssertionError
+_ ERROR at setup of test_calendar_rebuilds_old_extractor_cache_without_modifying_saved_entries _
+
+client = <starlette.testclient.TestClient object at 0x10a296db0>
+
+    @pytest.fixture
+    def owner(client):
+        r=client.post('/api/v1/owner/setup',json={'password':'test-owner-password','confirmation':'test-owner-password','bootstrap':'test-bootstrap'},headers={'Origin':'http://testserver'})
+>       assert r.status_code==201,r.text
+E       AssertionError: {"code":"OWNER_EXISTS","message":"이미 설정된 자료함입니다. 로그인하세요.","details":{}}
+E       assert 409 == 201
+E        +  where 409 = <Response [409 Conflict]>.status_code
+
+tests/conftest.py:21: AssertionError
+=================================== FAILURES ===================================
+__________ test_calendar_confirm_is_versioned_and_preserves_original ___________
+
+owner = <starlette.testclient.TestClient object at 0x1108be540>
+
+    def test_calendar_confirm_is_versioned_and_preserves_original(owner):
+        d = capture(owner, '회의 일정 2026-12-18')
+        before = owner.app_container.library.blobs.path(d['sha256']).read_bytes()
+        view = owner.get('/api/v1/calendar?month=2026-12').json()
+        item = view['items'][0]
+        payload = {'document_id': d['id'], 'candidate_id': item['id'], 'state': 'saved', 'date': '2026-12-19', 'title': '확인한 회의', 'expected_version': view['version']}
+        r = owner.post('/api/v1/calendar/entries', json=payload)
+>       assert r.status_code == 200
+E       assert 401 == 200
+E        +  where 401 = <Response [401 Unauthorized]>.status_code
+
+tests/test_calendar.py:39: AssertionError
+___________ test_confirmed_calendar_survives_full_backup_and_restore ___________
+
+owner = <starlette.testclient.TestClient object at 0x10a4b8380>
+
+    def test_confirmed_calendar_survives_full_backup_and_restore(owner):
+        from dropmyinfo.application.calendar import CalendarService
+        d = capture(owner, '회의 일정 2026-12-18')
+        view = owner.get('/api/v1/calendar?month=2026-12').json()
+>       assert owner.post('/api/v1/calendar/entries', json={'document_id': d['id'], 'candidate_id': view['items'][0]['id'], 'state':'saved', 'title':'내가 확인한 회의', 'date':'2026-12-19', 'expected_version':view['version']}).status_code == 200
+E       AssertionError: assert 404 == 200
+E        +  where 404 = <Response [404 Not Found]>.status_code
+E        +    where <Response [404 Not Found]> = post('/api/v1/calendar/entries', json={'document_id': '088be025-55df-476a-a086-b842c94cd1c1', 'candidate_id': 'ee1bd9436f9d32f58f80e691017759db', 'state': 'saved', 'title': '내가 확인한 회의', ...})
+E        +      where post = <starlette.testclient.TestClient object at 0x10a4b8380>.post
+
+tests/test_calendar.py:80: AssertionError
+______________ test_realistic_spaced_korean_dot_date_is_one_date _______________
+
+    def test_realistic_spaced_korean_dot_date_is_one_date():
+        from dropmyinfo.domain.dates import extract_dates
+        d={'id':'spaced','revision_id':'r1','title':'수업 공지','search_text':'발표 일정은 2026. 12. 14. 오후 2시입니다.'}
+>       assert [x['date'] for x in extract_dates(d)]==['2026-12-14']
+E       AssertionError: assert [] == ['2026-12-14']
+E         
+E         Right contains one more item: '2026-12-14'
+E         Use -v to get more diff
+
+tests/test_calendar.py:142: AssertionError
+__________ test_explicit_reschedule_keeps_new_day_not_superseded_day ___________
+
+    def test_explicit_reschedule_keeps_new_day_not_superseded_day():
+        from dropmyinfo.domain.dates import extract_dates
+        d={'id':'moved','revision_id':'r1','title':'회의 변경 공지','search_text':'회의 일정은 2026-12-15에서 2026-12-17로 변경되었습니다.'}
+>       assert [x['date'] for x in extract_dates(d)]==['2026-12-17']
+E       AssertionError: assert ['2026-12-15', '2026-12-17'] == ['2026-12-17']
+E         
+E         At index 0 diff: '2026-12-15' != '2026-12-17'
+E         Left contains one more item: '2026-12-17'
+E         Use -v to get more diff
+
+tests/test_calendar.py:148: AssertionError
+__ test_schedule_file_capture_confirm_edit_dismiss_and_search_preserve_source __
+
+owner = <starlette.testclient.TestClient object at 0x110bce6f0>
+
+    def test_schedule_file_capture_confirm_edit_dismiss_and_search_preserve_source(owner):
+        import io
+        c=owner.app_container
+        text='[검증용 가상 일정]\n발표 일정은 2026. 12. 14. 오후 2시입니다.\n제출 마감은 2026-12-16 오후 6시입니다.\n회의 일정은 2026-12-15에서 2026-12-17로 변경되었습니다.\n행사 2026-12-18은 취소되었습니다.\n회의 2026-02-30\n발표 12월 20일'
+        d=c.library.ingest(io.BytesIO(text.encode()),'검증용-일정.txt','text/plain','calendar-file',ai_allowed=False)
+        for _ in range(10):c.worker.run_once()
+        view=owner.get('/api/v1/calendar?month=2026-12').json()
+>       assert {x['date'] for x in view['items']}=={'2026-12-14','2026-12-16','2026-12-17'}
+E       AssertionError: assert {'2026-12-15'... '2026-12-17'} == {'2026-12-14'... '2026-12-17'}
+E         
+E         Extra items in the left set:
+E         '2026-12-15'
+E         Extra items in the right set:
+E         '2026-12-14'
+E         Use -v to get more diff
+
+tests/test_calendar.py:158: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_calendar.py::test_calendar_confirm_is_versioned_and_preserves_original
+FAILED tests/test_calendar.py::test_confirmed_calendar_survives_full_backup_and_restore
+FAILED tests/test_calendar.py::test_realistic_spaced_korean_dot_date_is_one_date
+FAILED tests/test_calendar.py::test_explicit_reschedule_keeps_new_day_not_superseded_day
+FAILED tests/test_calendar.py::test_schedule_file_capture_confirm_edit_dismiss_and_search_preserve_source
+ERROR tests/test_calendar.py::test_calendar_does_not_invent_years_or_accept_invalid_dates
+ERROR tests/test_calendar.py::test_calendar_dismiss_hides_only_candidate - As...
+ERROR tests/test_calendar.py::test_navigation_tree_contains_real_group_and_format_without_body
+ERROR tests/test_calendar.py::test_calendar_rebuilds_old_extractor_cache_without_modifying_saved_entries
+5 failed, 16 passed, 4 errors in 3.41s

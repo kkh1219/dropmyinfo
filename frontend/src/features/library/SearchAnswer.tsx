@@ -16,6 +16,7 @@ type Entry = {
   answer?: Row;
   error?: string;
   listeners: Set<() => void>;
+  selection?: string;
 };
 const Memory = createContext<Map<string, Entry> | null>(null);
 export function SearchAnswerMemory({
@@ -42,6 +43,7 @@ export function AnswerText({ text }: { text: string }) {
   );
 }
 export function SearchAnswer({ result }: { result: Row }) {
+  const [, choose] = useState(0);
   const shared = useContext(Memory),
     local = useRef(new Map<string, Entry>()),
     cache = shared ?? local.current;
@@ -61,13 +63,86 @@ export function SearchAnswer({ result }: { result: Row }) {
     };
     cache.set(signature, entry);
   }
+  const meanings: Row[] = result.interpretations ?? [];
+  const selected = meanings.find((m) => m.id === entry.selection);
+  if (meanings.length > 1 && !selected)
+    return (
+      <section className="search-answer panel" aria-label="검색 문맥 선택">
+        <h3>어떤 문맥을 찾고 있나요?</h3>
+        <p className="muted">
+          저장된 자료에서 서로 다른 쓰임을 찾았어요. 답변할 문맥을 골라주세요.
+        </p>
+        <div className="search-meanings">
+          {meanings.map((m) => (
+            <button
+              className="search-meaning"
+              key={m.id}
+              onClick={() => {
+                entry.selection = m.id;
+                choose((n) => n + 1);
+              }}
+            >
+              <strong>{m.label}</strong>
+              <span>
+                {m.document_ids.length}개 자료 · 외부 AI 허용{' '}
+                {m.eligible_count ?? 0}개
+              </span>
+              <small>{m.snippet}</small>
+            </button>
+          ))}
+        </div>
+        <p className="muted micro">
+          선택하기 전에는 AI에 보내지 않습니다. 아래 발췌와 원문은 바로 확인할
+          수 있어요.
+        </p>
+      </section>
+    );
+  const answerKey = signature + ':' + (selected?.id ?? '');
+  let answerEntry = selected ? cache.get(answerKey) : entry;
+  if (!answerEntry) {
+    answerEntry = {
+      requestId: key(),
+      started: false,
+      busy: false,
+      listeners: new Set(),
+    };
+    cache.set(answerKey, answerEntry);
+  }
+  const scoped = selected
+    ? {
+        ...result,
+        interpretation_id: selected.id,
+        interpretation_label: selected.label,
+        selected_eligible_count: selected.eligible_count,
+        items: result.items.filter((d: Row) =>
+          selected.document_ids.includes(d.id),
+        ),
+      }
+    : result;
   return (
-    <AnswerPanel
-      key={signature}
-      result={result}
-      question={query}
-      entry={entry}
-    />
+    <>
+      {selected && (
+        <div className="search-selected">
+          <span>
+            선택한 문맥 · <strong>{selected.label}</strong>
+          </span>
+          <Button
+            onClick={() => {
+              entry.selection = undefined;
+              choose((n) => n + 1);
+            }}
+          >
+            문맥 다시 선택
+          </Button>
+        </div>
+      )}
+      <AnswerPanel
+        key={answerKey}
+        result={scoped}
+        question={query}
+        entry={answerEntry}
+      />
+    </>
   );
 }
 function AnswerPanel({
@@ -81,7 +156,10 @@ function AnswerPanel({
 }) {
   const { data: ai, error: statusError } = useData('/ai/status');
   const [, refresh] = useState(0);
-  const allowed = result.items.some((d: Row) => d.ai_allowed);
+  const allowed =
+    result.selected_eligible_count != null
+      ? result.selected_eligible_count > 0
+      : result.items.some((d: Row) => d.ai_allowed);
   const emit = () => entry.listeners.forEach((fn) => fn());
   const start = async () => {
     if (entry.busy || !allowed || ai?.state !== 'READY' || !result.search_token)
@@ -97,6 +175,9 @@ function AnswerPanel({
         if (!entry.scope) {
           const scope = await api('/scope-snapshots', 'POST', {
             search_token: result.search_token,
+            ...(result.interpretation_id
+              ? { interpretation_id: result.interpretation_id }
+              : {}),
           });
           if (!scope.eligible_count)
             throw Error('답변할 수 있는 근거가 없습니다.');
@@ -195,7 +276,10 @@ function AnswerPanel({
       ) : (
         <>
           {entry.error && <Notice error>{entry.error}</Notice>}
-          {answer?.text && (
+          {answer?.evidence_status === 'insufficient' && (
+            <Notice>근거가 부족해요. {answer.text}</Notice>
+          )}
+          {answer?.text && answer.evidence_status !== 'insufficient' && (
             <p className="preserve search-answer-text">
               <AnswerText text={answer.text} />
             </p>

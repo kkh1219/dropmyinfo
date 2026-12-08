@@ -3,7 +3,7 @@ from datetime import date
 import hashlib
 import re
 
-EXTRACTOR_VERSION = 2
+EXTRACTOR_VERSION = 3
 
 DATE = re.compile(r'(?<!\d)(20\d{2}|19\d{2})\s*(?:년\s*|[-./]\s*)(\d{1,2})\s*(?:월\s*|[-./]\s*)(\d{1,2})(?:\s*일)?(?!\d)')
 EVENT = re.compile(r'일정|마감|기한|행사|회의|발표|시험|면접|예약|모임|제출|개강|종강|세미나|기념일|만료|납부|공연|교육')
@@ -26,22 +26,84 @@ def cancelled_clause(sentence, match):
 def extract_dates(document):
     result = []
     blocks = document.get('blocks') or [{'id': 'b1', 'text': document.get('search_text', ''), 'locator': {}}]
-    for block in blocks:
-        for sentence in re.split(r'(?<=[.!?。])\s+|\n', block.get('text', '')[:1_000_000]):
+    for block in calendar_blocks(blocks):
+        for sentence in sentences(block.get('text', '')[:1_000_000]):
             for match in DATE.finditer(sentence):
                 quote = sentence[max(0, match.start()-100):match.end()+140].strip()
-                if not EVENT.search(quote) or cancelled_clause(sentence, match):
+                if not EVENT.search(quote) or cancelled_clause(sentence, match) or superseded(sentence,match):
                     continue
                 try:
                     day = date(*map(int, match.groups())).isoformat()
                 except ValueError:
                     continue
                 identity = '|'.join([document['id'], document['revision_id'], block['id'], day, str(match.start()), sentence[:400]])
-                title = (sentence[:match.start()] + sentence[match.end():]).strip(' .,:;-')[:120] or document['title']
+                title = block.get('candidate_title') or event_title(sentence,match,document['title'])
                 result.append({'id': hashlib.sha256(identity.encode()).hexdigest()[:32], 'date': day, 'title': title,
                                'document_id': document['id'], 'revision_id': document['revision_id'], 'document_title': document['title'],
                                'block_id': block['id'], 'locator': block.get('locator', {}), 'quote': quote,
                                'state': 'candidate', 'origin': 'explicit-source-date'})
+                if block.get('context_kind'):result[-1].update(context_kind=block['context_kind'],context_block_ids=block['context_block_ids'])
                 if len(result) >= 200:
                     return result
     return result
+
+
+def sentences(text):
+    # A dot followed by a space can be part of a Korean date, not a sentence end.
+    protected=[]
+    for match in DATE.finditer(text):
+        end=match.end()
+        if '.' in match[0] and text[end:end+1]=='.':end+=1
+        protected.append((match.start(),end))
+    cursor=0;index=0
+    for boundary in re.finditer(r'(?<=[.!?。])\s+|\n',text):
+        position=boundary.start() if '\n' in boundary[0] else boundary.start()-1
+        while index<len(protected) and protected[index][1]<=position:index+=1
+        if index<len(protected) and protected[index][0]<=position<protected[index][1]:continue
+        yield text[cursor:boundary.start()]
+        cursor=boundary.end()
+    yield text[cursor:]
+
+
+def superseded(sentence,match):
+    """Only an explicit old-date → new-date change supersedes the old date."""
+    later=DATE.search(sentence,match.end())
+    if not later:return False
+    between=sentence[match.end():later.start()]
+    after=sentence[later.end():later.end()+35]
+    return not re.search(r'[,;，]',between) and bool(re.search(r'에서|→|->',between)) and bool(re.search(r'(?:로|으로)?\s*(?:변경|연기|조정)',after))
+
+
+def calendar_blocks(blocks):
+    """Table date cells may use event context from their own row, never another row."""
+    rows={};positions={}
+    for block in blocks:
+        loc=block.get('locator',{});cell=re.fullmatch(r'([A-Z]+)([1-9]\d*)',loc.get('cell_range',''))
+        if not loc.get('sheet') or not cell:continue
+        key=(loc['sheet'],int(cell[2]));rows.setdefault(key,[]).append(block);positions[block['id']]=(key,cell[1])
+    labels={}
+    for (sheet,row),cells in rows.items():
+        if row!=1:continue
+        recognised=sum(bool(re.fullmatch(r'일정명?|날짜|일자|마감|기한|시간|시각|장소|상태|제목|내용|이름|이벤트',c['text'].strip())) for c in cells)
+        if recognised>=2:
+            for cell in cells:
+                col=positions[cell['id']][1];labels[(sheet,col)]=cell['text'].strip()[:30]
+    for block in blocks:
+        if block['id'] not in positions or not DATE.search(block['text']):yield block;continue
+        key,_=positions[block['id']];others=[];refs=[block['id']]
+        for cell in rows[key][:50]:
+            if cell['id']==block['id'] or DATE.search(cell['text']):continue
+            label=labels.get((key[0],positions[cell['id']][1]),'')
+            others.append((label+': ' if label else '')+cell['text']);refs.append(cell['id'])
+        names=[cell['text'].strip() for cell in rows[key] if labels.get((key[0],positions[cell['id']][1])) in {'일정명','일정','제목','이벤트'} and not DATE.search(cell['text'])]
+        if others:yield {**block,'text':block['text']+' · '+' · '.join(others),'context_kind':'table-row','context_block_ids':refs,**({'candidate_title':names[0][:120]} if names else {})}
+        else:yield block
+
+
+def event_title(sentence,match,fallback):
+    prefix=sentence[:match.start()]
+    previous=DATE.search(prefix)
+    if previous and superseded(sentence,previous):prefix=prefix[:previous.start()]
+    prefix=re.split(r'[,;，]',prefix)[-1].strip(' .,:;-')
+    if EVENT.search(prefix):return re.sub(r'(?:은|는|이|가)$','',prefix).strip()[:120] or fallback
+    return (sentence[:match.start()]+sentence[match.end():]).strip(' .,:;-')[:120] or fallback

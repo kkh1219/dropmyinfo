@@ -1,0 +1,51 @@
+{
+  "retrieval_policy": 2,
+  "date_extractor_version": 3,
+  "backend_passed": 283,
+  "host_only_skipped": 5,
+  "frontend_passed": 211,
+  "rwd_states": 324,
+  "real_calendar_context_flows": 6,
+  "test_initial_calendar_candidates": 5,
+  "test_invalid_cancelled_superseded_and_missing_year_excluded": true,
+  "real_ai_requests": 3,
+  "real_calendar_ai_requests": 0,
+  "real_answer_checks": [
+    {
+      "context": "cluster",
+      "state": "READY",
+      "evidence_status": "supported",
+      "locations": [
+        {
+          "kind": "page",
+          "page": 37
+        }
+      ]
+    },
+    {
+      "context": "web",
+      "state": "READY",
+      "evidence_status": "supported",
+      "locations": [
+        {
+          "kind": "slide",
+          "slide": 22
+        }
+      ]
+    },
+    {
+      "context": "insufficient",
+      "state": "READY",
+      "evidence_status": "insufficient",
+      "locations": []
+    }
+  ],
+  "immediate_ai_counter_before": 64,
+  "immediate_ai_counter_after": 67,
+  "audit_daily_counter_after_utc_rollover": 0,
+  "originals_annotations_and_manual_calendar_unchanged": true,
+  "production_test_calendar_entries": 0,
+  "production_bundle": "/assets/index-CoiWNIbW.js",
+  "trusted_https": true,
+  "source_and_answer_text_omitted": true
+}

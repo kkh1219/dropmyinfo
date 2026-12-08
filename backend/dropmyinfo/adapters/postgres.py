@@ -205,6 +205,10 @@ class PostgresRepository:
         # Complete ordered IDs only; full bodies are loaded for the visible page.
         with self.connection() as c:return list(c.execute(self._lexical_query(terms,filters,[DOCS.c.id])).scalars())
 
+    def search_evidence(self,ids):
+        if not ids:return []
+        with self.connection() as c:return [serial(dict(r)) for r in c.execute(select(DOCS).where(DOCS.c.id.in_(ids),DOCS.c.deleted_at.is_(None))).mappings()]
+
     def lexical(self,terms,filters,limit=100):
         q=self._lexical_query(terms,filters,self.document_projection()).limit(limit)
         with self.connection() as c:return [serial(dict(r)) for r in c.execute(q).mappings()]

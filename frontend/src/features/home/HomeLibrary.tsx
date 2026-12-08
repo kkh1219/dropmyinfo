@@ -43,6 +43,7 @@ export function HomeSearchResults({
   workspace: HomeWorkspace;
 }) {
   const result = w.result;
+  const ambiguous = (result?.interpretations?.length ?? 0) > 1;
   if (w.searching)
     return (
       <div className="home-search-status" role="status">
@@ -66,16 +67,21 @@ export function HomeSearchResults({
             {result.mode === 'hybrid' ? '의미·본문 검색' : '본문 검색'}
           </p>
         </div>
-        {result.total > 0 && (
+        {result.total > 0 && !ambiguous && (
           <Button
-            disabled={!w.aiReady || w.question.busy || !result.search_token}
+            disabled={
+              !w.aiReady ||
+              w.question.busy ||
+              !result.search_token ||
+              result.interpretations?.length > 1
+            }
             onClick={w.ask}
           >
             <Sparkles size={16} />이 결과로 AI에게 질문
           </Button>
         )}
       </div>
-      {result.total > 0 && (
+      {result.total > 0 && !ambiguous && (
         <p className="home-ai-status">
           {w.aiReady
             ? '질문으로 검색하면 허용한 자료를 읽고 아래에 답합니다. 자료별 굵은 문장과 원문도 확인해 보세요.'

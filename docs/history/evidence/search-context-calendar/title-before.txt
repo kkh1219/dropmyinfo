@@ -1,0 +1,18 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_______ test_plain_schedule_title_does_not_keep_a_stranded_date_particle _______
+
+    def test_plain_schedule_title_does_not_keep_a_stranded_date_particle():
+        from dropmyinfo.domain.dates import extract_dates
+        d={'id':'title','revision_id':'r','title':'학교 공지','search_text':'팀 발표 일정은 2026. 12. 14. 오후 2시이며 장소는 B101입니다.'}
+        result=extract_dates(d)
+>       assert result[0]['title']=='팀 발표 일정'
+E       AssertionError: assert '팀 발표 일정은 . 오...며 장소는 B101입니다' == '팀 발표 일정'
+E         
+E         - 팀 발표 일정
+E         + 팀 발표 일정은 . 오후 2시이며 장소는 B101입니다
+
+tests/test_calendar.py:197: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_calendar.py::test_plain_schedule_title_does_not_keep_a_stranded_date_particle
+1 failed in 0.11s

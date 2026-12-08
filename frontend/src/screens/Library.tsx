@@ -193,7 +193,12 @@ function LibraryView({
             </span>
             <div className="grow" />
             <Button
-              disabled={!result?.total || busy || !!view.error}
+              disabled={
+                !result?.total ||
+                busy ||
+                !!view.error ||
+                (!selected.length && result?.interpretations?.length > 1)
+              }
               onClick={ask}
             >
               이 범위에 질문

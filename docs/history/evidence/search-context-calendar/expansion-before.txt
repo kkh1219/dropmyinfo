@@ -1,0 +1,15 @@
+........F.                                                               [100%]
+=================================== FAILURES ===================================
+__ test_only_real_acronym_expansions_not_arbitrary_parentheses_create_choices __
+
+    def test_only_real_acronym_expansions_not_arbitrary_parentheses_create_choices():
+        from dropmyinfo.domain.retrieval import interpretations
+        def record(id,text):return {'id':id,'revision_id':'r','ai_allowed':True,'blocks':[{'id':'b1','text':text}]}
+>       assert not interpretations('API는 뭐야?',[record('a','API (contact support)'),record('b','API (details omitted)')])
+E       AssertionError: assert not [{'id': 'a196aa9ecac0d112', 'label': 'details omitted', 'document_ids': ['b'], 'block_refs': [{'document_id': 'b', 're...tact support', 'document_ids': ['a'], 'block_refs': [{'document_id': 'a', 'revision_id': 'r', 'block_id': 'b1'}], ...}]
+E        +  where [{'id': 'a196aa9ecac0d112', 'label': 'details omitted', 'document_ids': ['b'], 'block_refs': [{'document_id': 'b', 're...tact support', 'document_ids': ['a'], 'block_refs': [{'document_id': 'a', 'revision_id': 'r', 'block_id': 'b1'}], ...}] = <function interpretations at 0x10c546de0>('API는 뭐야?', [{'id': 'a', 'revision_id': 'r', 'ai_allowed': True, 'blocks': [{'id': 'b1', 'text': 'API (contact support)'}]}, {'id': 'b', 'revision_id': 'r', 'ai_allowed': True, 'blocks': [{'id': 'b1', 'text': 'API (details omitted)'}]}])
+
+tests/test_search_context.py:95: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_search_context.py::test_only_real_acronym_expansions_not_arbitrary_parentheses_create_choices
+1 failed, 9 passed in 1.59s

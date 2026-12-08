@@ -1,0 +1,18 @@
+.......F                                                                 [100%]
+=================================== FAILURES ===================================
+_ test_minor_expansion_spelling_variants_do_not_create_a_false_meaning_choice __
+
+owner = <starlette.testclient.TestClient object at 0x110f59f10>
+
+    def test_minor_expansion_spelling_variants_do_not_create_a_false_meaning_choice(owner):
+        c=owner.app_container;c.library.embedding.ready=False
+        add(c,'SSL(Security Socket Layer)은 TCP/IP 보안 연결 프로토콜이다.','암호화','ssl-a')
+        add(c,'TCPS uses SSL (Secure Sockets Layer) for secure connections.','연결 보안','ssl-b')
+        r=c.library.search('SSL이 뭐야?')
+>       assert not r['interpretations']
+E       AssertionError: assert not [{'id': '229b13c666540534', 'label': 'Secure Sockets Layer', 'document_ids': ['4c03faff-2bc6-4e27-b248-2dc45db5727e'],...4cf06510-9c18-47f3-a443-a873727af0e7', 'revision_id': '7cc78adc-3172-4cd7-bb2a-540a11f1a780', 'block_id': 'b1'}], ...}]
+
+tests/test_search_context.py:88: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_search_context.py::test_minor_expansion_spelling_variants_do_not_create_a_false_meaning_choice
+1 failed, 7 passed in 1.56s

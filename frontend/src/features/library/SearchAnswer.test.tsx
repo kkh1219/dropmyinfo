@@ -189,3 +189,59 @@ it('화면에서 나갔다 돌아와도 새 AI 요청 없이 같은 답변을 �
     vi.mocked(api).mock.calls.filter(([p]) => p === '/answers'),
   ).toHaveLength(1);
 });
+it('약어 문맥을 선택하기 전에는 AI를 요청하지 않고 선택한 문맥만 전송한다', async () => {
+  ready();
+  const senses = [
+    {
+      id: 'web',
+      label: '웹 문서 디자인',
+      document_ids: ['d'],
+      eligible_count: 1,
+      snippet: 'CSS는 웹 문서의 디자인에 쓰인다.',
+    },
+    {
+      id: 'db',
+      label: '데이터베이스 클러스터 관리',
+      document_ids: ['db'],
+      eligible_count: 1,
+      snippet: 'CSS는 클러스터 노드 구성을 관리한다.',
+    },
+  ];
+  render(
+    <SearchAnswerMemory>
+      <SearchAnswer result={{ ...result, interpretations: senses }} />
+    </SearchAnswerMemory>,
+  );
+  const choice = await screen.findByRole('button', { name: /웹 문서 디자인/ });
+  expect(vi.mocked(api).mock.calls.some(([p]) => p === '/answers')).toBe(false);
+  choice.click();
+  await screen.findByText(/저장한 자료에서/);
+  expect(vi.mocked(api)).toHaveBeenCalledWith('/scope-snapshots', 'POST', {
+    search_token: 't1',
+    interpretation_id: 'web',
+  });
+});
+it('근거가 부족한 답변은 명확히 표시하고 새 추론을 자동 반복하지 않는다', async () => {
+  vi.mocked(api).mockImplementation(async (p) =>
+    p === '/ai/status'
+      ? { state: 'READY' }
+      : p === '/scope-snapshots'
+        ? { id: 's', eligible_count: 1 }
+        : {
+            id: 'a',
+            state: 'READY',
+            evidence_status: 'insufficient',
+            text: '저장된 자료에서 근거를 찾지 못했습니다.',
+            citations: [],
+          },
+  );
+  render(
+    <SearchAnswerMemory>
+      <SearchAnswer result={result} />
+    </SearchAnswerMemory>,
+  );
+  await screen.findByText(/근거가 부족해요/);
+  expect(
+    vi.mocked(api).mock.calls.filter(([p]) => p === '/answers'),
+  ).toHaveLength(1);
+});

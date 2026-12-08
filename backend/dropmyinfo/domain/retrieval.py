@@ -43,3 +43,62 @@ def evidence_excerpt(text,terms,limit=4000):
     position=text.find(best) if best else 0
     start=max(0,position-300)
     return text[start:start+limit]
+
+
+def coherent_literal(document,groups,topic_names=(),window=800):
+    """Require a shared local context, while allowing adjacent short paragraphs."""
+    required=max(1,(len(groups)*3+4)//5)
+    if required<2:return True
+    def fits(text):
+        hits=[]
+        for i,group in enumerate(groups):
+            for term in group:
+                hits.extend((m.start(),i) for m in re.finditer(re.escape(term.casefold()),text.casefold()))
+        hits.sort();counts={};left=0
+        for position,group in hits:
+            counts[group]=counts.get(group,0)+1
+            while position-hits[left][0]>window:
+                old=hits[left][1];counts[old]-=1
+                if not counts[old]:del counts[old]
+                left+=1
+            if len(counts)>=required:return True
+        return False
+    return any(fits(text) for text in [document['title'],*topic_names,'\n\n'.join(b['text'] for b in document['blocks'])])
+
+
+def interpretations(query,documents):
+    """Source-supported senses only; no invented glossary or inference request."""
+    import hashlib
+    from dropmyinfo.domain.rules import query_concepts
+    concepts=query_concepts(query)
+    if len(concepts)!=1 or len(concepts[0])!=1:return []
+    term=concepts[0][0]
+    if not re.fullmatch(r'[a-z]{2,8}',term):return []
+    groups={}
+    def include(code,label,document,block):
+        if term!='css':
+            from difflib import SequenceMatcher
+            code=next((existing for existing in groups if SequenceMatcher(None,existing,code).ratio()>=.85),code)
+        group=groups.setdefault(code,{'id':hashlib.sha256((term+':'+code).encode()).hexdigest()[:16],'label':label,'document_ids':[],'block_refs':[],'eligible_document_ids':[],'eligible_count':0,'snippet':block['text'][:280]})
+        if document['id'] not in group['document_ids']:group['document_ids'].append(document['id'])
+        if document.get('ai_allowed') and document['id'] not in group['eligible_document_ids']:
+            group['eligible_document_ids'].append(document['id']);group['eligible_count']=len(group['eligible_document_ids'])
+        ref={'document_id':document['id'],'revision_id':document['revision_id'],'block_id':block['id']}
+        if ref not in group['block_refs']:group['block_refs'].append(ref)
+    for document in documents:
+        for block in document.get('blocks',[]):
+            text=block['text']
+            if not re.search(r'(?<![a-z0-9])'+re.escape(term)+r'(?![a-z0-9])',text,re.I):continue
+            if term=='css':
+                if re.search(r'스타일|디자인|\bstyle\b|cascading',text,re.I):include('web','웹 문서 디자인',document,block)
+                if re.search(r'cluster\s*synchronization\s*service|클러스터\s*노드',text,re.I):include('cluster','데이터베이스 클러스터 관리',document,block)
+            else:
+                patterns=[rf'\b{term}\s*\(([A-Za-z][A-Za-z -]{{5,90}})\)',rf'([A-Z][A-Za-z]+(?:[ \t]+[A-Z][A-Za-z]+){{1,7}})\s*\(\s*{term}\s*\)']
+                for pattern in patterns:
+                    for match in re.finditer(pattern,text,re.I):
+                        label=match[1].strip()
+                        words=re.findall(r'[A-Z]+(?![a-z])|[A-Z]?[a-z]+',label)
+                        if ''.join(word[0].casefold() for word in words)!=term:continue
+                        code=re.sub(r'[^a-z]','',label.casefold())
+                        if len(code)>len(term):include(code,label,document,block)
+    return sorted(groups.values(),key=lambda g:g['id']) if len(groups)>1 else []

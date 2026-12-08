@@ -1,0 +1,70 @@
+F.FFF                                                                    [100%]
+=================================== FAILURES ===================================
+_____________ test_far_apart_words_are_not_a_combined_topic_match ______________
+
+owner = <starlette.testclient.TestClient object at 0x10a350b00>
+
+    def test_far_apart_words_are_not_a_combined_topic_match(owner):
+        c=owner.app_container;c.library.embedding.ready=False
+        good=add(c,'웹 프로그래밍은 HTML과 CSS로 화면을 만드는 과정이다.','웹 수업','good')
+        bad=add(c,'메모리의 다중 프로그래밍 환경.\n\n'+'별개의 메모리 설명. '*160+'\n\n웹 환경의 데이터베이스 포트.','환경 보안','far')
+        r=c.library.search('웹 프로그래밍')
+>       assert [x['id'] for x in r['items']]==[good['id']]
+E       AssertionError: assert ['3a3663cb-2e...33969a93941a'] == ['fdba065e-80...33969a93941a']
+E         
+E         At index 0 diff: '3a3663cb-2e68-4e55-af78-9f27384560a0' != 'fdba065e-80a7-40ca-af8c-33969a93941a'
+E         Left contains one more item: 'fdba065e-80a7-40ca-af8c-33969a93941a'
+E         Use -v to get more diff
+
+tests/test_search_context.py:13: AssertionError
+____ test_css_ambiguity_requires_a_source_context_and_limits_answer_blocks _____
+
+owner = <starlette.testclient.TestClient object at 0x1108c4b00>
+
+    def test_css_ambiguity_requires_a_source_context_and_limits_answer_blocks(owner):
+        from dropmyinfo.domain.rules import AppError
+        c=owner.app_container;c.library.embedding.ready=False;web,db=css(c)
+        r=c.library.search('CSS는 뭐야?')
+>       assert len(r['interpretations'])==2
+                   ^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'interpretations'
+
+tests/test_search_context.py:35: KeyError
+_ test_selected_context_rechecks_permission_and_unknown_selection_is_rejected __
+
+owner = <starlette.testclient.TestClient object at 0x1109ecf20>
+
+    def test_selected_context_rechecks_permission_and_unknown_selection_is_rejected(owner):
+        from dropmyinfo.domain.rules import AppError
+        c=owner.app_container;web,db=css(c);r=c.library.search('CSS는 뭐야?')
+>       with pytest.raises(AppError):c.library.scope({'search_token':r['search_token'],'interpretation_id':'forged'})
+             ^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE AppError
+
+tests/test_search_context.py:48: Failed
+_ test_insufficient_evidence_is_an_explicit_safe_result_not_a_fabricated_answer _
+
+owner = <starlette.testclient.TestClient object at 0x1109ed670>
+
+    def test_insufficient_evidence_is_an_explicit_safe_result_not_a_fabricated_answer(owner):
+        c=owner.app_container;d=add(c,'CSS는 웹 디자인에 쓰인다.','웹 수업','source')
+        class AI:
+            def status(self):return {'state':'READY','granted':True,'cost_policy':'VERIFIED_PLAN_ONLY'}
+            def generate(self,*args):return '[[INSUFFICIENT_EVIDENCE]] 근거 없는 추측이나 금액 999원을 넣어서는 안 된다.'
+        c.library.ai=c.maintenance.ai=AI()
+        scope=c.library.scope({'document_ids':[d['id']]})
+        a=c.library.answer({'question':'저장하지 않은 계정의 가입 날짜는?','scope_id':scope['id'],'client_request_id':'insufficient'})
+        c.maintenance.run_once();r=c.repo.kv_get('answer-result:'+a['id'])
+>       assert r['state']=='READY' and r['evidence_status']=='insufficient'
+E       AssertionError: assert ('FAILED' == 'READY'
+E         
+E         - READY
+E         + FAILED)
+
+tests/test_search_context.py:64: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_search_context.py::test_far_apart_words_are_not_a_combined_topic_match
+FAILED tests/test_search_context.py::test_css_ambiguity_requires_a_source_context_and_limits_answer_blocks
+FAILED tests/test_search_context.py::test_selected_context_rechecks_permission_and_unknown_selection_is_rejected
+FAILED tests/test_search_context.py::test_insufficient_evidence_is_an_explicit_safe_result_not_a_fabricated_answer
+4 failed, 1 passed in 1.27s

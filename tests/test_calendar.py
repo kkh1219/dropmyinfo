@@ -134,3 +134,65 @@ def test_calendar_rebuilds_old_extractor_cache_without_modifying_saved_entries(o
     assert [x['id'] for x in result['items']]==['saved-manual']
     assert c.repo.kv_get('calendar-state:v1')==state
     assert c.repo.get('documents',d['id'])['search_text']==d['search_text']
+
+
+def test_realistic_spaced_korean_dot_date_is_one_date():
+    from dropmyinfo.domain.dates import extract_dates
+    d={'id':'spaced','revision_id':'r1','title':'수업 공지','search_text':'발표 일정은 2026. 12. 14. 오후 2시입니다.'}
+    assert [x['date'] for x in extract_dates(d)]==['2026-12-14']
+
+
+def test_explicit_reschedule_keeps_new_day_not_superseded_day():
+    from dropmyinfo.domain.dates import extract_dates
+    d={'id':'moved','revision_id':'r1','title':'회의 변경 공지','search_text':'회의 일정은 2026-12-15에서 2026-12-17로 변경되었습니다.'}
+    assert [x['date'] for x in extract_dates(d)]==['2026-12-17']
+
+
+def test_schedule_file_capture_confirm_edit_dismiss_and_search_preserve_source(owner):
+    import io
+    c=owner.app_container
+    text='[검증용 가상 일정]\n발표 일정은 2026. 12. 14. 오후 2시입니다.\n제출 마감은 2026-12-16 오후 6시입니다.\n회의 일정은 2026-12-15에서 2026-12-17로 변경되었습니다.\n행사 2026-12-18은 취소되었습니다.\n회의 2026-02-30\n발표 12월 20일'
+    d=c.library.ingest(io.BytesIO(text.encode()),'검증용-일정.txt','text/plain','calendar-file',ai_allowed=False)
+    for _ in range(10):c.worker.run_once()
+    view=owner.get('/api/v1/calendar?month=2026-12').json()
+    assert {x['date'] for x in view['items']}=={'2026-12-14','2026-12-16','2026-12-17'}
+    item=next(x for x in view['items'] if x['date']=='2026-12-14')
+    response=owner.post('/api/v1/calendar/entries',json={'document_id':d['id'],'candidate_id':item['id'],'expected_version':view['version'],'state':'saved','title':'확인한 발표','date':'2026-12-13'})
+    assert response.status_code==200
+    view=owner.get('/api/v1/calendar?month=2026-12').json();assert any(x['date']=='2026-12-13' and x['state']=='saved' for x in view['items'])
+    other=next(x for x in view['items'] if x['date']=='2026-12-16')
+    assert owner.post('/api/v1/calendar/entries',json={'document_id':d['id'],'candidate_id':other['id'],'expected_version':view['version'],'state':'dismissed'}).status_code==200
+    assert len(owner.get('/api/v1/calendar?month=2026-12').json()['items'])==2
+    assert len(owner.get('/api/v1/calendar?month=2026-12&include_hidden=true').json()['items'])==3
+    found=c.library.search('회의 일정')
+    assert d['id'] in [x['id'] for x in found['items']]
+    assert c.library.blobs.path(d['sha256']).read_bytes()==text.encode()
+    assert c.ai.request_count==0
+
+
+def test_csv_schedule_uses_cells_from_same_row_and_preserves_date_cell_location(owner):
+    import io
+    c=owner.app_container
+    text='일정명,날짜,시간,장소,상태\n발표,2026-12-14,14:30,B101,예정\n회의,2026-12-20,10:00,B102,취소\n제출 마감,2026-12-22,18:00,온라인,예정\n'
+    d=c.library.ingest(io.BytesIO(text.encode()),'검증용-표일정.csv','text/csv','calendar-csv',ai_allowed=False)
+    for _ in range(10):c.worker.run_once()
+    view=owner.get('/api/v1/calendar?month=2026-12').json()
+    assert {x['date'] for x in view['items']}=={'2026-12-14','2026-12-22'}
+    first=next(x for x in view['items'] if x['date']=='2026-12-14')
+    assert first['locator']['cell_range']=='B2' and '14:30' in first['quote'] and 'B101' in first['quote']
+    assert first['context_kind']=='table-row'
+    assert c.library.blobs.path(d['sha256']).read_bytes()==text.encode()
+
+
+def test_unrelated_table_rows_do_not_supply_event_context():
+    from dropmyinfo.domain.dates import extract_dates
+    d={'id':'rows','revision_id':'r','title':'서로 다른 행','blocks':[{'id':'b1','text':'회의 일정','locator':{'sheet':'표','cell_range':'A1'}},{'id':'b2','text':'2026-12-14','locator':{'sheet':'표','cell_range':'B2'}}]}
+    assert extract_dates(d)==[]
+
+
+def test_plain_schedule_title_does_not_keep_a_stranded_date_particle():
+    from dropmyinfo.domain.dates import extract_dates
+    d={'id':'title','revision_id':'r','title':'학교 공지','search_text':'팀 발표 일정은 2026. 12. 14. 오후 2시이며 장소는 B101입니다.'}
+    result=extract_dates(d)
+    assert result[0]['title']=='팀 발표 일정'
+    assert '오후 2시' in result[0]['quote']

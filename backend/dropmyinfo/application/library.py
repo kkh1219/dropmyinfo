@@ -9,7 +9,7 @@ import math
 import re
 from dropmyinfo.domain.rules import AppError,validate_capture,safe_title,classify_topics,query_terms,query_concepts,representative_topics,rrf
 from dropmyinfo.application.summarization import ALGORITHM
-from dropmyinfo.domain.retrieval import evidence_excerpt,is_question,excerpt,document_excerpt,passage_score
+from dropmyinfo.domain.retrieval import coherent_literal,interpretations,evidence_excerpt,is_question,excerpt,document_excerpt,passage_score
 
 
 DEFAULT_SETTINGS={'version':1,'file_limit_mib':200,'paused':False,'allow_ai':True,'backup_hour':3,'backup_retention':7}
@@ -230,15 +230,22 @@ class LibraryService:
                     datetime.strptime(f[name],'%Y-%m-%d')
                 except (ValueError,TypeError):raise AppError('INVALID_DATE_RANGE','날짜는 YYYY-MM-DD 형식으로 입력하세요.',422)
         if f.get('dateFrom') and f.get('dateTo') and f['dateFrom']>f['dateTo']:raise AppError('INVALID_DATE_RANGE','시작일이 종료일보다 늦습니다.',422)
-        terms=query_terms(query)
+        terms=query_terms(query);concepts=query_concepts(query)
         lexical=self.repo.lexical_ids(terms,{**f,'_query_concepts':query_concepts(query)})
+        loaded={}
+        if len(concepts)>1:
+            topics={t['id']:t['name'] for t in self.repo.list('topics')};valid=set()
+            for start in range(0,len(lexical),200):
+                for document in self.repo.search_evidence(lexical[start:start+200]):
+                    if coherent_literal(document,concepts,[topics[id] for id in document['topic_ids'] if id in topics]):valid.add(document['id'])
+                    if len(loaded)<100:loaded[document['id']]=document
+            lexical=[id for id in lexical if id in valid]
         semantic=[]
         if self.embedding.ready:
             try:semantic=self.repo.vector_search(self.embedding.encode([query],query=True)[0],{**f,'_model_revision':self.embedding.revision})
             except (ValueError,RuntimeError):pass
         ids=rrf([lexical,[d['id'] for d in semantic]])
         semantic_matches={d['id']:d for d in semantic}
-        loaded={}
         if is_question(query):
             for id in ids[:100]:
                 if d:=self.repo.get('documents',id):loaded[id]=d
@@ -263,10 +270,14 @@ class LibraryService:
                 result['block_id']=block['id'] if block else None
             result['snippet']=passage['text'];result['snippet_parts']=passage['parts']
             items.append(result)
-        token=self.id_factory();self.repo.kv_set('search:'+token,{'ids':ids,'created_at':self.clock().isoformat(),'filters':f})
+        meaning_docs=[]
+        if len(concepts)==1 and len(concepts[0])==1 and re.fullmatch(r'[a-z]{2,8}',concepts[0][0]):
+            for start in range(0,len(ids),200):meaning_docs.extend(self.repo.search_evidence(ids[start:start+200]))
+        meanings=interpretations(query,meaning_docs)
+        token=self.id_factory();self.repo.kv_set('search:'+token,{'schema_version':2,'ids':ids,'created_at':self.clock().isoformat(),'filters':f,'interpretations':meanings})
         cursor=max(0,int(cursor));limit=min(100,max(1,int(limit)))
         result_ids=set(ids)
-        return {'items':items,'total':len(ids),'next_cursor':cursor+limit if cursor+limit<len(ids) else None,'search_token':token,'mode':'hybrid' if semantic else 'lexical','query':query,'question_intent':is_question(query),'evidence_signature':digest(sorted((d['id'],d['revision_id'],d['ai_allowed']) for d in self.repo.document_metadata() if d['id'] in result_ids))}
+        return {'items':items,'total':len(ids),'next_cursor':cursor+limit if cursor+limit<len(ids) else None,'search_token':token,'mode':'hybrid' if semantic else 'lexical','query':query,'question_intent':is_question(query),'interpretations':meanings,'evidence_signature':digest([2,sorted((d['id'],d['revision_id'],d['ai_allowed']) for d in self.repo.document_metadata() if d['id'] in result_ids)])}
 
     def patch_document(self,id,body):
         expected=body.get('expected_version')
@@ -374,11 +385,19 @@ class LibraryService:
             tx.emit('annotation.changed',version=a['version'],annotation_id=a['id']);return a
 
     def scope(self,body):
+        meaning=None
         if body.get('search_token'):
             search=self.repo.kv_get('search:'+body['search_token'])
             if not search or self.clock()-datetime.fromisoformat(search['created_at'])>timedelta(minutes=30):raise AppError('SCOPE_EXPIRED','검색 범위를 다시 확인하세요.',409)
-            ids=search['ids']
-        else:ids=body.get('document_ids')
+            meanings=search.get('interpretations',[])
+            if meanings:
+                meaning=next((m for m in meanings if m['id']==body.get('interpretation_id')),None)
+                if not meaning:raise AppError('MEANING_REQUIRED','약어의 문맥을 먼저 선택하세요.',409)
+            elif body.get('interpretation_id'):raise AppError('INVALID_MEANING',status=422)
+            ids=meaning['document_ids'] if meaning else search['ids']
+        else:
+            if body.get('interpretation_id'):raise AppError('INVALID_MEANING',status=422)
+            ids=body.get('document_ids')
         metadata={d['id']:d for d in self.repo.document_metadata(include_deleted=True)}
         if ids is None:ids=[d['id'] for d in metadata.values() if not d['deleted_at']]
         if not isinstance(ids,list) or len(ids)>50000 or not all(isinstance(id,str) for id in ids):raise AppError('INVALID_SCOPE',status=422)
@@ -388,7 +407,9 @@ class LibraryService:
             if not d or d['deleted_at']:excluded.append({'id':id,'reason':'DELETED'});continue
             refs.append({'document_id':id,'revision_id':d['revision_id']})
             if not d['ai_allowed'] or not d['search_text']:excluded.append({'id':id,'reason':'POLICY' if not d['ai_allowed'] else 'NO_CONTENT'})
+        if meaning and any(metadata.get(r['document_id'],{}).get('revision_id')!=r['revision_id'] for r in meaning['block_refs']):raise AppError('SOURCE_CHANGED','원문이 바뀌었습니다. 다시 검색해 주세요.',409)
         result={'id':self.id_factory(),'refs':refs,'total':len(refs),'eligible_count':len(refs)-sum(x['reason']!='DELETED' for x in excluded),'excluded':excluded,'expires_at':(self.clock()+timedelta(minutes=30)).isoformat()}
+        if meaning:result.update(interpretation={'id':meaning['id'],'label':meaning['label']},block_refs=meaning['block_refs'])
         self.repo.kv_set('scope:'+result['id'],result);return result
 
     def answer(self,body):
@@ -396,6 +417,14 @@ class LibraryService:
         if not question or len(question)>4000:raise AppError('INVALID_QUESTION',status=422)
         scope=self.repo.kv_get('scope:'+body.get('scope_id',''))
         if not scope or datetime.fromisoformat(scope['expires_at'])<self.clock():raise AppError('SCOPE_EXPIRED','질문 범위를 다시 확인하세요.',409)
+        if not scope.get('interpretation'):
+            concepts=query_concepts(question)
+            if len(concepts)==1 and len(concepts[0])==1 and re.fullmatch(r'[a-z]{2,8}',concepts[0][0]):
+                refs={r['document_id']:r['revision_id'] for r in scope['refs']};candidates=[]
+                ids=list(refs)
+                for start in range(0,len(ids),200):
+                    candidates.extend(d for d in self.repo.search_evidence(ids[start:start+200]) if d['ai_allowed'] and d['revision_id']==refs[d['id']])
+                if interpretations(question,candidates):raise AppError('MEANING_REQUIRED','찾기에서 약어의 문맥을 먼저 선택하세요.',409)
         context=self.context(scope,question)
         if not context:raise AppError('NO_EVIDENCE','질문할 수 있는 근거가 없습니다. 범위를 확인하세요.',409)
         status=self.ai.status()
@@ -481,6 +510,7 @@ class LibraryService:
             d=self.repo.get('documents',ref['document_id'])
             if not d or d['deleted_at'] or not d['ai_allowed'] or d['revision_id']!=ref['revision_id']:continue
             for block in d['blocks']:
+                if scope.get('block_refs') is not None and not any(r['document_id']==d['id'] and r['revision_id']==d['revision_id'] and r['block_id']==block['id'] for r in scope['block_refs']):continue
                 score=passage_score(block['text'],terms)
                 evidence=evidence_excerpt(block['text'],terms) if score else block['text'][:4000]
                 allowed.append({'id':f"c{len(allowed)+1}",'document_id':d['id'],'revision_id':d['revision_id'],'block_id':block['id'],'locator':block['locator'],'title':d['title'],'text':evidence,'score':score})

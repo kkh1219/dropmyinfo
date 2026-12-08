@@ -1,0 +1,297 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run --run src/features/library/SearchAnswer.test.tsx
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/features/library/SearchAnswer.test.tsx (8 tests | 2 failed) 2593ms
+   ✓ 설명 문장 전체를 굵게 보여주고 해당 원문 위치를 연다 41ms
+   ✓ 질문 제출은 같은 근거의 새 검색 토큰·StrictMode에도 한 번만 요청한다 11ms
+   ✓ 키워드 검색·허용 안 된 자료·비용 상태 미확인에서는 자동 AI 요청을 하지 않는다 10ms
+   ✓ 실패한 요청은 자동 반복하지 않고 다른 질문에 이전 답을 섞지 않는다 9ms
+   ✓ 답변 상태 조회 오류를 화면에 표시하고 자동 재요청하지 않는다  507ms
+   ✓ 화면에서 나갔다 돌아와도 새 AI 요청 없이 같은 답변을 다시 표시한다 6ms
+   × 약어 문맥을 선택하기 전에는 AI를 요청하지 않고 선택한 문맥만 전송한다 1004ms
+     → Unable to find role="button" and name `/웹 문서 디자인/`
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33maria-label[39m=[32m"내 자료 답변"[39m
+      [33mclass[39m=[32m"search-answer panel"[39m
+    [36m>[39m
+      [36m<h3>[39m
+        [0m내 자료 답변[0m
+      [36m</h3>[39m
+      [36m<p[39m
+        [33mclass[39m=[32m"muted micro"[39m
+      [36m>[39m
+        [0m저장한 근거로 답하고, 출처에서 직접 확인할 수 있어요.[0m
+      [36m</p>[39m
+      [36m<p[39m
+        [33mclass[39m=[32m"preserve search-answer-text"[39m
+      [36m>[39m
+        [0m저장한 자료에서 [0m
+        [36m<strong>[39m
+          [0m보안 연결[0m
+        [36m</strong>[39m
+        [0m을 설명합니다. [c1][0m
+      [36m</p>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"citation"[39m
+      [36m>[39m
+        [0m[[0m
+        [0mc1[0m
+        [0m] [0m
+        [0m암호화[0m
+        [0m · [0m
+        [0m11쪽[0m
+        [0m 원문[0m
+      [36m</button>[39m
+    [36m</section>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33maria-label[39m=[32m"내 자료 답변"[39m
+      [33mclass[39m=[32m"search-answer panel"[39m
+    [36m>[39m
+      [36m<h3>[39m
+        [0m내 자료 답변[0m
+      [36m</h3>[39m
+      [36m<p[39m
+        [33mclass[39m=[32m"muted micro"[39m
+      [36m>[39m
+        [0m저장한 근거로 답하고, 출처에서 직접 확인할 수 있어요.[0m
+      [36m</p>[39m
+      [36m<p[39m
+        [33mclass[39m=[32m"preserve search-answer-text"[39m
+      [36m>[39m
+        [0m저장한 자료에서 [0m
+        [36m<strong>[39m
+          [0m보안 연결[0m
+        [36m</strong>[39m
+        [0m을 설명합니다. [c1][0m
+      [36m</p>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"citation"[39m
+      [36m>[39m
+        [0m[[0m
+        [0mc1[0m
+        [0m] [0m
+        [0m암호화[0m
+        [0m · [0m
+        [0m11쪽[0m
+        [0m 원문[0m
+      [36m</button>[39m
+    [36m</section>[39m
+  [36m</div>[39m
+[36m</body>[39m
+   × 근거가 부족한 답변은 명확히 표시하고 새 추론을 자동 반복하지 않는다 1004ms
+     → Unable to find an element with the text: /근거가 부족해요/. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33maria-label[39m=[32m"내 자료 답변"[39m
+      [33mclass[39m=[32m"search-answer panel"[39m
+    [36m>[39m
+      [36m<h3>[39m
+        [0m내 자료 답변[0m
+      [36m</h3>[39m
+      [36m<p[39m
+        [33mclass[39m=[32m"muted micro"[39m
+      [36m>[39m
+        [0m저장한 근거로 답하고, 출처에서 직접 확인할 수 있어요.[0m
+      [36m</p>[39m
+      [36m<p[39m
+        [33mclass[39m=[32m"preserve search-answer-text"[39m
+      [36m>[39m
+        [0m저장된 자료에서 근거를 찾지 못했습니다.[0m
+      [36m</p>[39m
+    [36m</section>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33maria-label[39m=[32m"내 자료 답변"[39m
+      [33mclass[39m=[32m"search-answer panel"[39m
+    [36m>[39m
+      [36m<h3>[39m
+        [0m내 자료 답변[0m
+      [36m</h3>[39m
+      [36m<p[39m
+        [33mclass[39m=[32m"muted micro"[39m
+      [36m>[39m
+        [0m저장한 근거로 답하고, 출처에서 직접 확인할 수 있어요.[0m
+      [36m</p>[39m
+      [36m<p[39m
+        [33mclass[39m=[32m"preserve search-answer-text"[39m
+      [36m>[39m
+        [0m저장된 자료에서 근거를 찾지 못했습니다.[0m
+      [36m</p>[39m
+    [36m</section>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/library/SearchAnswer.test.tsx > 약어 문맥을 선택하기 전에는 AI를 요청하지 않고 선택한 문맥만 전송한다
+TestingLibraryElementError: Unable to find role="button" and name `/웹 문서 디자인/`
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33maria-label[39m=[32m"내 자료 답변"[39m
+      [33mclass[39m=[32m"search-answer panel"[39m
+    [36m>[39m
+      [36m<h3>[39m
+        [0m내 자료 답변[0m
+      [36m</h3>[39m
+      [36m<p[39m
+        [33mclass[39m=[32m"muted micro"[39m
+      [36m>[39m
+        [0m저장한 근거로 답하고, 출처에서 직접 확인할 수 있어요.[0m
+      [36m</p>[39m
+      [36m<p[39m
+        [33mclass[39m=[32m"preserve search-answer-text"[39m
+      [36m>[39m
+        [0m저장한 자료에서 [0m
+        [36m<strong>[39m
+          [0m보안 연결[0m
+        [36m</strong>[39m
+        [0m을 설명합니다. [c1][0m
+      [36m</p>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"citation"[39m
+      [36m>[39m
+        [0m[[0m
+        [0mc1[0m
+        [0m] [0m
+        [0m암호화[0m
+        [0m · [0m
+        [0m11쪽[0m
+        [0m 원문[0m
+      [36m</button>[39m
+    [36m</section>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33maria-label[39m=[32m"내 자료 답변"[39m
+      [33mclass[39m=[32m"search-answer panel"[39m
+    [36m>[39m
+      [36m<h3>[39m
+        [0m내 자료 답변[0m
+      [36m</h3>[39m
+      [36m<p[39m
+        [33mclass[39m=[32m"muted micro"[39m
+      [36m>[39m
+        [0m저장한 근거로 답하고, 출처에서 직접 확인할 수 있어요.[0m
+      [36m</p>[39m
+      [36m<p[39m
+        [33mclass[39m=[32m"preserve search-answer-text"[39m
+      [36m>[39m
+        [0m저장한 자료에서 [0m
+        [36m<strong>[39m
+          [0m보안 연결[0m
+        [36m</strong>[39m
+        [0m을 설명합니다. [c1][0m
+      [36m</p>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"citation"[39m
+      [36m>[39m
+        [0m[[0m
+        [0mc1[0m
+        [0m] [0m
+        [0m암호화[0m
+        [0m · [0m
+        [0m11쪽[0m
+        [0m 원문[0m
+      [36m</button>[39m
+    [36m</section>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ waitForWrapper node_modules/@testing-library/dom/dist/wait-for.js:163:27
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:86:33
+ ❯ src/features/library/SearchAnswer.test.tsx:195:29
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  src/features/library/SearchAnswer.test.tsx > 근거가 부족한 답변은 명확히 표시하고 새 추론을 자동 반복하지 않는다
+TestingLibraryElementError: Unable to find an element with the text: /근거가 부족해요/. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33maria-label[39m=[32m"내 자료 답변"[39m
+      [33mclass[39m=[32m"search-answer panel"[39m
+    [36m>[39m
+      [36m<h3>[39m
+        [0m내 자료 답변[0m
+      [36m</h3>[39m
+      [36m<p[39m
+        [33mclass[39m=[32m"muted micro"[39m
+      [36m>[39m
+        [0m저장한 근거로 답하고, 출처에서 직접 확인할 수 있어요.[0m
+      [36m</p>[39m
+      [36m<p[39m
+        [33mclass[39m=[32m"preserve search-answer-text"[39m
+      [36m>[39m
+        [0m저장된 자료에서 근거를 찾지 못했습니다.[0m
+      [36m</p>[39m
+    [36m</section>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33maria-label[39m=[32m"내 자료 답변"[39m
+      [33mclass[39m=[32m"search-answer panel"[39m
+    [36m>[39m
+      [36m<h3>[39m
+        [0m내 자료 답변[0m
+      [36m</h3>[39m
+      [36m<p[39m
+        [33mclass[39m=[32m"muted micro"[39m
+      [36m>[39m
+        [0m저장한 근거로 답하고, 출처에서 직접 확인할 수 있어요.[0m
+      [36m</p>[39m
+      [36m<p[39m
+        [33mclass[39m=[32m"preserve search-answer-text"[39m
+      [36m>[39m
+        [0m저장된 자료에서 근거를 찾지 못했습니다.[0m
+      [36m</p>[39m
+    [36m</section>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ waitForWrapper node_modules/@testing-library/dom/dist/wait-for.js:163:27
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:86:33
+ ❯ src/features/library/SearchAnswer.test.tsx:203:16
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 6 passed (8)
+   Start at  08:11:51
+   Duration  3.19s (transform 51ms, setup 0ms, collect 163ms, tests 2.59s, environment 247ms, prepare 45ms)
+

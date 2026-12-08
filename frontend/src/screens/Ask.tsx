@@ -72,6 +72,11 @@ export default function Ask({
               <>
                 <div className="message user">{answer.question}</div>
                 <div className="message answer">
+                  {answer.evidence_status === 'insufficient' && (
+                    <Notice>
+                      근거가 부족해요. 저장된 자료만으로 답할 수 없습니다.
+                    </Notice>
+                  )}
                   <p className="preserve">
                     {answer.text || '근거를 읽고 있습니다…'}
                   </p>

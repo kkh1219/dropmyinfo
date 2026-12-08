@@ -1,0 +1,53 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ✓ src/features/mascot/LiveHomeMascot.test.tsx (5 tests) 303ms
+ ✓ src/screens/ReaderPreview.test.tsx (7 tests) 270ms
+ ✓ src/features/home/Sketch.test.tsx (7 tests) 314ms
+ ✓ src/screens/Home.test.tsx (19 tests) 442ms
+ ✓ src/features/home/QuietCanvas.test.tsx (10 tests) 367ms
+ ✓ src/features/library/SearchAnswer.test.tsx (8 tests) 633ms
+   ✓ 답변 상태 조회 오류를 화면에 표시하고 자동 재요청하지 않는다  507ms
+ ✓ src/features/home/HomeReturn.test.tsx (3 tests) 674ms
+   ✓ 서버 세션이 바뀌면 이전 세션의 홈 초안과 검색 맥락을 폐기한다  380ms
+ ✓ src/features/home/SaveRecovery.test.tsx (12 tests) 709ms
+ ✓ src/screens/ReviewRegressions.test.tsx (7 tests) 243ms
+ ✓ src/features/workspace/Navigation.test.tsx (8 tests) 211ms
+ ✓ src/features/home/ConnectionRecovery.test.tsx (9 tests) 831ms
+   ✓ 확인된 로그아웃 응답 뒤에는 늦은 이전 세션 응답이 화면을 되살리지 않는다  383ms
+ ✓ src/screens/AISettings.test.tsx (6 tests) 193ms
+ ✓ src/screens/Calendar.test.tsx (2 tests) 166ms
+ ✓ src/features/experiments/Experiments.test.tsx (4 tests) 176ms
+ ✓ src/screens/AnalysisPanel.test.tsx (4 tests) 129ms
+ ✓ src/features/home/HomeSaveLifecycle.test.tsx (4 tests) 1057ms
+   ✓ 세션이 교체된 뒤 늦은 저장 완료가 새 세션의 캐릭터 반응을 만들지 않는다  405ms
+   ✓ 세션 교체 후에는 이전 일괄 업로드의 남은 파일을 보내지 않는다  388ms
+ ✓ src/features/mascot/gecko-walk.test.ts (8 tests) 52ms
+ ✓ src/features/mascot/gecko-idle-pose.test.ts (4 tests) 4ms
+ ✓ src/features/mascot/gecko-ambient.test.ts (4 tests) 7ms
+ ✓ src/features/mascot/motion.test.ts (2 tests) 1ms
+ ✓ src/features/mascot/gecko-rig.test.ts (9 tests) 8ms
+ ✓ src/ResponsiveControls.test.tsx (3 tests) 69ms
+ ✓ src/features/mascot/gecko-motion.test.ts (4 tests) 2ms
+ ✓ src/features/mascot/MascotPlacement.test.tsx (3 tests) 45ms
+ ✓ src/screens/RetrievalQuality.test.tsx (2 tests) 65ms
+ ✓ src/features/mascot/MascotBoundary.test.tsx (1 test) 37ms
+ ✓ src/features/mascot/gecko-expression.test.ts (6 tests) 3ms
+ ✓ src/api.test.ts (9 tests) 3ms
+ ✓ src/features/mascot/gecko-screen-gaze.test.ts (5 tests) 7ms
+ ✓ src/features/mascot/home-feedback.test.ts (4 tests) 2ms
+ ✓ src/features/mascot/capture-motion.test.ts (7 tests) 3ms
+ ✓ src/features/mascot/home-social.test.ts (4 tests) 2ms
+ ✓ src/features/mascot/job-feedback.test.ts (3 tests) 2ms
+ ✓ src/features/library/LibraryReturn.test.tsx (15 tests) 1475ms
+ ✓ src/screenRegistry.test.ts (3 tests) 1ms
+
+ Test Files  35 passed (35)
+      Tests  211 passed (211)
+   Start at  08:30:32
+   Duration  2.74s (transform 1.28s, setup 0ms, collect 6.60s, tests 8.51s, environment 6.52s, prepare 1.56s)
+

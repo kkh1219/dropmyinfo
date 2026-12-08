@@ -1,0 +1,25 @@
+.........................F.                                              [100%]
+=================================== FAILURES ===================================
+_ test_csv_schedule_uses_cells_from_same_row_and_preserves_date_cell_location __
+
+owner = <starlette.testclient.TestClient object at 0x110e4b080>
+
+    def test_csv_schedule_uses_cells_from_same_row_and_preserves_date_cell_location(owner):
+        import io
+        c=owner.app_container
+        text='일정명,날짜,시간,장소,상태\n발표,2026-12-14,14:30,B101,예정\n회의,2026-12-20,10:00,B102,취소\n제출 마감,2026-12-22,18:00,온라인,예정\n'
+        d=c.library.ingest(io.BytesIO(text.encode()),'검증용-표일정.csv','text/csv','calendar-csv',ai_allowed=False)
+        for _ in range(10):c.worker.run_once()
+        view=owner.get('/api/v1/calendar?month=2026-12').json()
+>       assert {x['date'] for x in view['items']}=={'2026-12-14','2026-12-22'}
+E       AssertionError: assert set() == {'2026-12-14', '2026-12-22'}
+E         
+E         Extra items in the right set:
+E         '2026-12-22'
+E         '2026-12-14'
+E         Use -v to get more diff
+
+tests/test_calendar.py:180: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_calendar.py::test_csv_schedule_uses_cells_from_same_row_and_preserves_date_cell_location
+1 failed, 26 passed in 2.74s
