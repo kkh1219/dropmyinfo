@@ -1,0 +1,26 @@
+{
+  "deployed": true,
+  "extractor_version": 5,
+  "expected_candidates": [
+    {
+      "date": "2026-12-10",
+      "state": "candidate",
+      "year_basis": "document-title"
+    },
+    {
+      "date": "2026-12-20",
+      "state": "candidate",
+      "year_basis": "source-date"
+    }
+  ],
+  "source_documents_unchanged": true,
+  "revisions_unchanged": true,
+  "annotations_unchanged": true,
+  "confirmed_calendar_unchanged": true,
+  "backend_release_parity": true,
+  "frontend_release_parity": true,
+  "tls_verified": true,
+  "private_api_requires_login": true,
+  "cancelled_youtube_changes_included": false,
+  "ai_requests_triggered_by_this_check": 0
+}

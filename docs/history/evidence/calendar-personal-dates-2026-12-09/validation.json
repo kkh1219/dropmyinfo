@@ -19,6 +19,7 @@
   "sql_schema_changed": false,
   "production_documents_modified": false,
   "confirmed_calendar_modified": false,
-  "production_deployment": "awaiting_explicit_approval_after_automatic_review_rejection",
-  "cancelled_youtube_changes_included": false
+  "production_deployment": "deployed_after_explicit_user_approval",
+  "cancelled_youtube_changes_included": false,
+  "actual_candidates_verified_in_production": true
 }
