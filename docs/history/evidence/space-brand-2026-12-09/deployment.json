@@ -1,0 +1,15 @@
+{
+  "deployed": true,
+  "web_release_parity": true,
+  "brand_title": "꿀꺽 · 나의 자료함",
+  "space_chunk_verified": true,
+  "tls_verified": true,
+  "private_api_requires_login": true,
+  "originals_notes_topics_relations_preserved": true,
+  "confirmed_calendar_unchanged": true,
+  "preserved_documents": 55,
+  "current_documents": 55,
+  "backend_replaced": false,
+  "new_ai_requests_triggered": 0,
+  "cancelled_youtube_changes_included": false
+}

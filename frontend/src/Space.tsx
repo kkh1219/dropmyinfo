@@ -3,17 +3,23 @@ import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import type { Row } from './api';
 import { go } from './api';
+import { layoutLabels } from './features/space/labels';
+import './features/space/space.css';
 
 export default function Space({
   data,
   onSelect,
+  selectedId = '',
 }: {
   data: Row;
   onSelect: (id: string) => void;
+  selectedId?: string;
 }) {
   const host = useRef<HTMLDivElement>(null),
     select = useRef(onSelect);
   select.current = onSelect;
+  const selected = useRef(selectedId);
+  selected.current = selectedId;
   const [fallback, setFallback] = useState(false),
     [flat, setFlat] = useState(false),
     [reset, setReset] = useState(0);
@@ -32,7 +38,6 @@ export default function Space({
     renderer.setClearColor('#14202a');
     el.appendChild(renderer.domElement);
     const scene = new THREE.Scene();
-    scene.fog = new THREE.FogExp2('#14202a', 0.00085);
     const camera = new THREE.PerspectiveCamera(48, 1, 1, 5000);
     camera.position.set(flat ? 0 : 180, flat ? 0 : 130, 800);
     const controls = new OrbitControls(camera, renderer.domElement);
@@ -43,12 +48,13 @@ export default function Space({
     controls.enablePan = true;
     controls.target.set(0, 0, 0);
     const meshes: THREE.Mesh[] = [];
-    const geometry = new THREE.SphereGeometry(4, 12, 10);
+    const geometry = new THREE.SphereGeometry(5.2, 12, 10);
     const materials: THREE.Material[] = [];
     const labels: {
       dom: HTMLButtonElement;
       position: THREE.Vector3;
       group: boolean;
+      id: string;
     }[] = [];
     const label = (
       name: string,
@@ -56,14 +62,17 @@ export default function Space({
       color: string,
       group: boolean,
       click: () => void,
+      id: string,
     ) => {
       const dom = document.createElement('button');
       dom.className = group ? 'space-label group' : 'space-label';
       dom.textContent = name;
-      dom.style.color = color;
+      dom.title = name;
+      dom.style.setProperty('--node-color', color);
+      dom.setAttribute('aria-label', (group ? '주제: ' : '자료: ') + name);
       dom.onclick = click;
       el.appendChild(dom);
-      labels.push({ dom, position: pos, group });
+      labels.push({ dom, position: pos, group, id });
     };
     const positions = new Map<string, THREE.Vector3>();
     for (const node of data.nodes || []) {
@@ -72,14 +81,24 @@ export default function Space({
       );
       if (flat) p.z = 0;
       positions.set(node.id, p);
-      const mat = new THREE.MeshBasicMaterial({ color: node.color });
+      const mat = new THREE.MeshBasicMaterial({
+        color: node.color,
+        transparent: true,
+      });
       materials.push(mat);
       const m = new THREE.Mesh(geometry, mat);
       m.position.copy(p);
       m.userData.id = node.id;
       scene.add(m);
       meshes.push(m);
-      label(node.title, p, '#d4dfe4', false, () => select.current(node.id));
+      label(
+        node.title,
+        p,
+        node.color,
+        false,
+        () => select.current(node.id),
+        node.id,
+      );
     }
     for (const topic of data.topics || []) {
       if (!topic.count) continue;
@@ -87,16 +106,35 @@ export default function Space({
         ...(topic.position as [number, number, number]),
       );
       if (flat) p.z = 0;
-      label(`${topic.name} · ${topic.count}`, p, topic.color, true, () => {
-        controls.target.copy(p);
-        camera.position.copy(p).add(new THREE.Vector3(0, 20, 240));
-      });
+      label(
+        `${topic.name} · ${topic.count}`,
+        p,
+        topic.color,
+        true,
+        () => {
+          controls.target.copy(p);
+          camera.position.copy(p).add(new THREE.Vector3(0, 20, 240));
+        },
+        'topic:' + topic.id,
+      );
     }
     const lines: number[] = [];
+    const edges: {
+      from: string;
+      to: string;
+      a: THREE.Vector3;
+      b: THREE.Vector3;
+    }[] = [];
+    const seen = new Set<string>();
     for (const edge of data.relations || []) {
       const a = positions.get(edge.from_id),
         b = positions.get(edge.to_id);
-      if (a && b) lines.push(...a.toArray(), ...b.toArray());
+      const key = [edge.from_id, edge.to_id].sort().join(':');
+      if (a && b && !seen.has(key)) {
+        seen.add(key);
+        lines.push(...a.toArray(), ...b.toArray());
+        edges.push({ from: edge.from_id, to: edge.to_id, a, b });
+      }
     }
     const lineGeometry = new THREE.BufferGeometry();
     lineGeometry.setAttribute(
@@ -104,39 +142,66 @@ export default function Space({
       new THREE.Float32BufferAttribute(lines, 3),
     );
     const lineMaterial = new THREE.LineBasicMaterial({
-      color: '#547f79',
-      opacity: 0.3,
+      color: '#78918f',
+      opacity: 0.16,
       transparent: true,
     });
     scene.add(new THREE.LineSegments(lineGeometry, lineMaterial));
-    const stars = new Float32Array(1800);
-    let seed = 42;
-    for (let i = 0; i < stars.length; i++) {
-      seed = (seed * 1664525 + 1013904223) >>> 0;
-      stars[i] = (seed / 4294967296 - 0.5) * 2200;
-    }
-    const starGeometry = new THREE.BufferGeometry();
-    starGeometry.setAttribute('position', new THREE.BufferAttribute(stars, 3));
-    const starMaterial = new THREE.PointsMaterial({
-      size: 1,
-      color: '#5d7684',
-      opacity: 0.55,
+    const activeGeometry = new THREE.BufferGeometry();
+    const activeVertices = new Float32Array(lines.length);
+    activeGeometry.setAttribute(
+      'position',
+      new THREE.BufferAttribute(activeVertices, 3),
+    );
+    activeGeometry.setDrawRange(0, 0);
+    const activeMaterial = new THREE.LineBasicMaterial({
+      color: '#c4eee1',
       transparent: true,
+      opacity: 0.85,
     });
-    scene.add(new THREE.Points(starGeometry, starMaterial));
-    const observer = new ResizeObserver(() => {
+    scene.add(new THREE.LineSegments(activeGeometry, activeMaterial));
+    let lastSelected: string | undefined,
+      neighbors = new Set<string>();
+    const bounds = new THREE.Box3();
+    positions.forEach((p) => bounds.expandByPoint(p));
+    let fitted = false;
+    const resize = () => {
       camera.aspect = el.clientWidth / el.clientHeight;
       camera.updateProjectionMatrix();
       renderer.setSize(el.clientWidth, el.clientHeight);
-    });
+      if (!fitted && !bounds.isEmpty()) {
+        const center = bounds.getCenter(new THREE.Vector3()),
+          size = bounds.getSize(new THREE.Vector3());
+        const distance = Math.max(
+          280,
+          (Math.max(size.y, size.x / Math.max(0.2, camera.aspect)) /
+            (2 * Math.tan(THREE.MathUtils.degToRad(24)))) *
+            1.35 +
+            size.z,
+        );
+        controls.target.copy(center);
+        camera.position
+          .copy(center)
+          .add(
+            new THREE.Vector3(
+              flat ? 0 : distance * 0.12,
+              flat ? 0 : distance * 0.08,
+              distance,
+            ),
+          );
+        controls.maxDistance = Math.max(1800, distance * 3);
+        fitted = true;
+      }
+    };
+    const observer = new ResizeObserver(resize);
     observer.observe(el);
+    resize();
     let frame = 0;
     const vector = new THREE.Vector3();
     const animate = () => {
       frame = requestAnimationFrame(animate);
       controls.update();
       renderer.render(scene, camera);
-      const occupied: { x: number; y: number; w: number; h: number }[] = [];
       const top =
         el.parentElement
           ?.querySelector('.space-toolbar')
@@ -144,32 +209,66 @@ export default function Space({
       const bottom =
         el.parentElement?.querySelector('.space-help')?.getBoundingClientRect()
           .height || 35;
-      for (const l of [...labels].sort(
-        (a, b) => Number(b.group) - Number(a.group),
-      )) {
-        vector.copy(l.position).project(camera);
-        const x = ((vector.x + 1) * el.clientWidth) / 2,
-          y = ((1 - vector.y) * el.clientHeight) / 2;
-        const w = l.group ? 140 : 150,
-          h = 44;
-        const visible =
-          vector.z < 1 &&
-          vector.z > -1 &&
-          x > w / 2 + 8 &&
-          x < el.clientWidth - w / 2 - 8 &&
-          y > top + h / 2 + 8 &&
-          y < el.clientHeight - bottom - h / 2 - 20 &&
-          !occupied.some(
-            (r) =>
-              Math.abs(x - r.x) < (w + r.w) / 2 &&
-              Math.abs(y - r.y) < (h + r.h) / 2,
+      if (lastSelected !== selected.current) {
+        lastSelected = selected.current;
+        neighbors = new Set<string>();
+        let offset = 0;
+        for (const edge of edges)
+          if (edge.from === lastSelected || edge.to === lastSelected) {
+            neighbors.add(edge.from);
+            neighbors.add(edge.to);
+            activeVertices.set(
+              [...edge.a.toArray(), ...edge.b.toArray()],
+              offset,
+            );
+            offset += 6;
+          }
+        activeGeometry.setDrawRange(0, offset / 3);
+        activeGeometry.attributes.position.needsUpdate = true;
+        lineMaterial.opacity = lastSelected ? 0.07 : 0.16;
+        for (const mesh of meshes) {
+          const related =
+            neighbors.has(mesh.userData.id) ||
+            mesh.userData.id === lastSelected;
+          mesh.scale.setScalar(
+            mesh.userData.id === lastSelected ? 1.65 : related ? 1.15 : 1,
           );
-        l.dom.hidden = !visible;
-        if (visible) {
-          l.dom.style.transform = `translate(${x - w / 2}px,${y - h / 2}px)`;
-          occupied.push({ x, y, w, h });
+          (mesh.material as THREE.MeshBasicMaterial).opacity =
+            !lastSelected || related ? 1 : 0.4;
         }
       }
+      const projected = labels.map((l) => {
+        vector.copy(l.position).project(camera);
+        return {
+          id: l.id,
+          group: l.group,
+          x: ((vector.x + 1) * el.clientWidth) / 2,
+          y: ((1 - vector.y) * el.clientHeight) / 2,
+          z: vector.z,
+        };
+      });
+      const slots = new Map(
+        layoutLabels(
+          projected,
+          { width: el.clientWidth, height: el.clientHeight, top, bottom },
+          selected.current,
+          neighbors,
+        ).map((slot) => [slot.id, slot]),
+      );
+      for (const l of labels) {
+        const slot = slots.get(l.id);
+        l.dom.hidden = !slot;
+        l.dom.classList.toggle('is-selected', l.id === selected.current);
+        l.dom.classList.toggle('is-related', neighbors.has(l.id));
+        l.dom.setAttribute('aria-pressed', String(l.id === selected.current));
+        if (slot) {
+          l.dom.style.width = slot.w + 'px';
+          l.dom.style.height = slot.h + 'px';
+          l.dom.style.transform = `translate(${slot.x}px,${slot.y}px)`;
+        }
+      }
+      el.dataset.visibleLabels = String(slots.size);
+      el.dataset.selectedId = selected.current;
     };
     animate();
     const ray = new THREE.Raycaster(),
@@ -197,8 +296,8 @@ export default function Space({
       materials.forEach((m) => m.dispose());
       lineGeometry.dispose();
       lineMaterial.dispose();
-      starGeometry.dispose();
-      starMaterial.dispose();
+      activeGeometry.dispose();
+      activeMaterial.dispose();
       renderer.dispose();
       el.replaceChildren();
     };
@@ -208,6 +307,11 @@ export default function Space({
       <div className="space-toolbar">
         <span>
           나의 자료 공간 <small>· {data.scope_total || 0}개</small>
+          <small className="space-selection-help">
+            {selectedId
+              ? '선택한 자료의 연결을 강조했어요'
+              : '주제별로 모인 자료를 선택해 보세요'}
+          </small>
         </span>
         <div className="row">
           <button onClick={() => setFlat(!flat)}>

@@ -28,7 +28,7 @@ export default function WorkspaceHeader({
         <div id="canvas-entry-host" className="canvas-entry-host" />
       ) : (
         <a href="#/capture" className="canvas-brand">
-          dropmyinfo
+          꿀꺽
         </a>
       )}
       <div className="canvas-header-actions">

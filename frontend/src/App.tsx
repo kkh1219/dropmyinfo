@@ -147,7 +147,7 @@ export default function App() {
           />
         ) : (
           <header className="canvas-login-header">
-            <a href="#/capture">dropmyinfo</a>
+            <a href="#/capture">꿀꺽</a>
           </header>
         )}
         <main

@@ -1,0 +1,16 @@
+{
+  "baseline": "43722c110881c8cea05327f1c8e807ebb87d7f8e",
+  "files": {
+    "frontend/index.html": "fdf22637ad6b2b476986b8ad24d261049674734e3e04f1b1b3e6ce1b17002303",
+    "frontend/src/App.tsx": "e926fbf52c9156b30f746d3f6b67f493cec09d7e1e9f2036012a37991c63d037",
+    "frontend/src/features/workspace/Sidebar.tsx": "f6ef9bb76cf0b8646f98dae502ab35af5241339ef99fc774693ae3aad3214731",
+    "frontend/src/features/workspace/WorkspaceHeader.tsx": "963b37be3c4333693640a58d03ed41631477760fda39ed58ae510b7e86a1042a",
+    "frontend/src/features/workspace/Navigation.test.tsx": "294049c0779bd5933d205abf637e696b4e66cc980f015f52764e1c8e6e6931d8",
+    "frontend/src/Space.tsx": "6179735e75ca0bcffb26a400ab567206e630c381401190822e8b5fc67547e88b",
+    "frontend/src/screens/MapPage.tsx": "5f94f24d366cda44c0fda374148c5ab11dd5672f9925cf36eb8763b36b97525f",
+    "frontend/src/features/space/labels.ts": "70565fc9b9a2ea54ff686a8f636ea5086f893ef0d264f862998981c1afa5372d",
+    "frontend/src/features/space/labels.test.ts": "6975bc9b27b5f1df1ee7a3b57d3f7817d9d2be9905cc2935e09f48e6a419bbc5",
+    "frontend/src/features/space/space.css": "d3da03b5b16b1d7995c623b5452c6920feb33bb68c10973f41d2f69c5bd31884"
+  },
+  "cancelled_youtube_changes_included": false
+}

@@ -1,0 +1,42 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run --run src/features/space/labels.test.ts
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/features/space/labels.test.ts (3 tests | 1 failed) 4ms
+   × 좁은 화면 가장자리에서 선택한 제목을 화면 안에 유지한다 3ms
+     → expected [] to deeply equal [ 'edge' ]
+   ✓ 겹치는 자료에서는 선택한 제목을 우선하고 툴바와 화면 밖을 피한다 0ms
+   ✓ 카메라 뒤의 제목을 숨기고 긴 제목도 선택 영역을 확보한다 0ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/space/labels.test.ts > 좁은 화면 가장자리에서 선택한 제목을 화면 안에 유지한다
+AssertionError: expected [] to deeply equal [ 'edge' ]
+
+- Expected
++ Received
+
+- [
+-   "edge",
+- ]
++ []
+
+ ❯ src/features/space/labels.test.ts:5:31
+      3| it('좁은 화면 가장자리에서 선택한 제목을 화면 안에 유지한다', () => {
+      4|   const rows = layoutLabels([{ id: 'edge', x: 50, y: 210, z: 0, group:…
+      5|   expect(rows.map(r => r.id)).toEqual(['edge']);
+       |                               ^
+      6| });
+      7| it('겹치는 자료에서는 선택한 제목을 우선하고 툴바와 화면 밖을 피한다', () => {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 2 passed (3)
+   Start at  12:16:21
+   Duration  154ms (transform 16ms, setup 0ms, collect 15ms, tests 4ms, environment 0ms, prepare 27ms)
+

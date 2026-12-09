@@ -35,6 +35,11 @@ afterEach(() => {
   cleanup();
   vi.unstubAllGlobals();
 });
+it('서비스 이름을 꿀꺽으로 표시한다', () => {
+  render(<WorkspaceHeader home={false} onLogout={() => {}} />);
+  expect(screen.getByRole('link', { name: /^꿀꺽$/ })).toBeDefined();
+  expect(screen.queryByText('dropmyinfo', { exact: true })).toBeNull();
+});
 
 it('더보기는 질문·처리·백업·실험실·AI 연결을 나열하지 않는다', () => {
   render(<WorkspaceHeader home={false} onLogout={() => {}} />);

@@ -1,0 +1,83 @@
+.memory-app .space-label {
+  color: #edf5f7;
+  background: #182d39f5;
+  border: 1px solid #617784;
+  border-left: 3px solid var(--node-color, #9fcfc0);
+  border-radius: 9px;
+  box-shadow: 0 3px 12px #0003;
+  font-size: 14px;
+  line-height: 1.2;
+  font-weight: 500;
+  padding: 6px 10px;
+  text-align: left;
+  white-space: normal;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  min-height: 44px;
+}
+.memory-app .space-label[hidden] {
+  display: none;
+}
+.memory-app .space-label.group {
+  color: #fff;
+  font-weight: 700;
+  background: #254339fa;
+  border-color: #9abeb0;
+  border-left-color: var(--node-color, #b8dbcc);
+  z-index: 3;
+}
+.memory-app .space-label.is-selected {
+  background: #296257;
+  border: 2px solid #e5fff3;
+  color: #fff;
+  z-index: 5;
+}
+.memory-app .space-label:focus-visible {
+  outline: 3px solid #e5fff3;
+  outline-offset: 3px;
+}
+.space-toolbar {
+  background: linear-gradient(#14202afa 75%, #14202a00);
+  color: #f0f6f7;
+}
+.space-toolbar .space-selection-help {
+  display: block;
+  color: #bdcfd5;
+  font-weight: 400;
+  margin-top: 5px;
+  font-size: 13px;
+  white-space: normal;
+}
+.space-help {
+  color: #c5d5da;
+  background: #14202ae6;
+  border-radius: 8px;
+  padding: 8px 10px;
+  line-height: 1.5;
+}
+.space-detail-summary {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 6;
+  overflow: hidden;
+  line-height: 1.65;
+}
+.space-layout > aside h2 {
+  font-size: 20px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 600px) {
+  .space-toolbar {
+    gap: 12px;
+    padding: 14px;
+  }
+  .space-help {
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    font-size: 12px;
+  }
+}

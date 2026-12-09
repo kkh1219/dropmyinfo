@@ -86,7 +86,7 @@ export default function Sidebar() {
                 close();
               }}
             >
-              dropmyinfo
+              꿀꺽
             </button>
             <button
               className="canvas-icon"

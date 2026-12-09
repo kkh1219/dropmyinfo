@@ -1,6 +1,6 @@
 import React, { useState, Suspense, lazy } from 'react';
 import { FileText, Orbit } from 'lucide-react';
-import { Row, key, go } from '../api';
+import { Row, go } from '../api';
 import { useData, Notice, Empty, Heading, Button } from '../ui';
 const Space = lazy(() => import('../Space'));
 export default function MapPage() {
@@ -15,7 +15,7 @@ export default function MapPage() {
           ? '?search_token=' + params.get('search')
           : ''),
   );
-  const { data: doc } = useData(
+  const { data: doc, error: docError } = useData(
     selected ? '/documents/' + selected : '/topics',
   );
   return (
@@ -45,13 +45,18 @@ export default function MapPage() {
         <Button onClick={() => go('/library')}>모든 기록 보기</Button>
       </div>
       {error && <Notice error>{error}</Notice>}
+      {!data && !error && <Empty>자료 연결 지도를 불러오고 있습니다.</Empty>}
       {data && (
         <div className="space-layout">
           <Suspense fallback={<Empty>3D 공간을 불러오고 있습니다.</Empty>}>
-            <Space data={data} onSelect={setSelected} />
+            <Space data={data} onSelect={setSelected} selectedId={selected} />
           </Suspense>
           <aside className="panel stack">
-            {selected && doc?.title ? (
+            {selected && docError ? (
+              <Notice error>{docError}</Notice>
+            ) : selected && !doc?.title ? (
+              <p role="status">선택한 자료를 불러오고 있습니다.</p>
+            ) : selected && doc?.title ? (
               <>
                 <span className="eyebrow">선택한 자료</span>
                 <FileText size={38} color="var(--accent)" />
@@ -59,7 +64,7 @@ export default function MapPage() {
                 <p className="muted">
                   {doc.file_type} · {doc.date}
                 </p>
-                <p>
+                <p className="space-detail-summary">
                   {doc.summary || doc.warning || '원본으로 보관된 자료입니다.'}
                 </p>
                 <Button primary onClick={() => go('/reader/' + selected)}>
@@ -72,10 +77,10 @@ export default function MapPage() {
             ) : (
               <>
                 <Orbit size={36} color="var(--accent)" />
-                <h2>기억 사이를 탐색하세요.</h2>
+                <h2>자료를 선택해 보세요.</h2>
                 <p className="muted">
-                  점을 선택하면 자료를 확인할 수 있어요. 주제 이름을 누르면 해당
-                  공간으로 가까이 들어갑니다.
+                  제목이나 점을 누르면 연결된 자료가 강조됩니다. 주제 이름을
+                  누르면 가까이 볼 수 있어요.
                 </p>
                 <p className="micro muted">
                   선은 주제 공유 또는 원문에 나타난 제목 참조를 뜻합니다. 사실
