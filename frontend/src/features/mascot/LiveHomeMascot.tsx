@@ -3,6 +3,7 @@ import { createPortal } from 'react-dom';
 import type { FeedbackState } from './home-feedback';
 import type { createHomeViewer } from './home-viewer';
 import type { CaptureSignal } from './capture-motion';
+import { useMotionEnabled } from './motion-settings';
 
 export default function LiveHomeMascot({
   url,
@@ -24,7 +25,9 @@ export default function LiveHomeMascot({
   latest.current = feedback;
   const [state, setState] = useState('loading'),
     [attempt, retry] = useState(0),
-    [paused, setPaused] = useState(false);
+    [reviewPaused, setPaused] = useState(false);
+  const motionEnabled = useMotionEnabled();
+  const paused = production ? !motionEnabled : reviewPaused;
   const pauseRef = useRef(paused);
   pauseRef.current = paused;
   const deliverCapture = (signal?: CaptureSignal) => {
@@ -148,9 +151,11 @@ export default function LiveHomeMascot({
         >
           {messages[feedback.mood]}
         </span>
-        <button aria-pressed={paused} onClick={() => setPaused(!paused)}>
-          {paused ? '캐릭터 동작 켜기' : '캐릭터 동작 멈추기'}
-        </button>
+        {!production && (
+          <button aria-pressed={paused} onClick={() => setPaused(!paused)}>
+            {paused ? '캐릭터 동작 켜기' : '캐릭터 동작 멈추기'}
+          </button>
+        )}
         {!production && (
           <a
             href="/review/mascot-model.html?asset=gecko"

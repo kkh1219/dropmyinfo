@@ -136,6 +136,7 @@ export const screenRegistry: ScreenDefinition[] = [
   {
     id: 'settings',
     title: '설정',
+    description: '테마·캐릭터 동작과 자료함 운영 설정을 관리합니다.',
     placement: 'more',
     render: () => <Settings />,
   },

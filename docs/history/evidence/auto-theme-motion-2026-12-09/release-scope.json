@@ -1,0 +1,18 @@
+{
+  "baseline": "24ab4d005081350415269b6e87e85a74e298aa01",
+  "files": {
+    "frontend/src/features/theme/settings.ts": "dd5d20a911315f88c0e838201ac82f6bf9807760a9e902834818f38f723a1078",
+    "frontend/src/features/theme/ThemeSettings.tsx": "6c081199d6cd4cb62ad74d18b986aefa26853a5b2ad120ff364a033cedcda5ee",
+    "frontend/src/features/theme/theme.css": "2e8a0f3eea76f1beff9b7ef32d8229ab0899719a8d9b41f9a05a65a592e6de99",
+    "frontend/src/features/theme/theme.test.tsx": "6c958fac5d7e3baaa1f8f416f04993b5e5b8685252597854ae67be1360c0a032",
+    "frontend/src/features/theme/automatic.test.tsx": "bcbcfac2d49a4b801b928b56db1201278481150ed3ccd621174df2663c7f0b7b",
+    "frontend/src/features/mascot/motion-settings.ts": "ceb2dc37fada717918f64943b6a367624f115b82048d13842ca25e75a65db139",
+    "frontend/src/features/mascot/motion-settings.test.tsx": "87566da7aaf202008dd4311de5860b409bc275ef53f7862e71bca602c100ecde",
+    "frontend/src/features/mascot/MascotMotionSettings.tsx": "59fd72e17c9dc1ac456ee7faff76f67201020989c7c370fdf83fa33090980139",
+    "frontend/src/features/mascot/LiveHomeMascot.tsx": "b1988f7da74dca11bb919d5c593e54db1724ac42cf7df173118f4b8fafbbf839",
+    "frontend/src/features/mascot/LiveHomeMascot.test.tsx": "fd684e71e9bf625c7ccfc1625fe70b57d0b77a05597242360b7f2fd3fa7ef640",
+    "frontend/src/screens/Settings.tsx": "f50560dfcd355c39f3cb3a6b6a97147848f4a4a3a50cc5937b7f0a4352105f44",
+    "frontend/src/screenRegistry.tsx": "550d5fccdceb33491d864c5af9e630f20c9178ce49fce3fe309ac4a7d9fe4ffe"
+  },
+  "cancelled_youtube_changes_included": false
+}

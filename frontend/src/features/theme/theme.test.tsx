@@ -36,7 +36,12 @@ it('계절 선택과 다크모드는 독립적으로 저장되고 다시 열어�
   const view = render(<ThemeSettings />);
   fireEvent.click(screen.getByRole('radio', { name: '여름' }));
   fireEvent.click(screen.getByRole('switch', { name: '다크모드' }));
-  expect(readTheme()).toEqual({ version: 1, season: 'summer', dark: true });
+  expect(readTheme()).toEqual({
+    version: 2,
+    mode: 'manual',
+    season: 'summer',
+    dark: true,
+  });
   fireEvent.click(screen.getByRole('radio', { name: '가을' }));
   expect(readTheme().dark).toBe(true);
   view.unmount();

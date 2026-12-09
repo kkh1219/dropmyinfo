@@ -2,6 +2,7 @@ import React from 'react';
 import { api, Row, key, go } from '../api';
 import { useData, Notice, Heading, Button, useAction } from '../ui';
 import { settingsNavigation } from '../screenRegistry';
+import MascotMotionSettings from '../features/mascot/MascotMotionSettings';
 export default function Settings() {
   const { data: s } = useData('/settings'),
     { data: health } = useData('/health'),
@@ -89,6 +90,7 @@ export default function Settings() {
             복사하세요.
           </p>
         </section>
+        <MascotMotionSettings />
         <section className="panel stack">
           <h3>서버 상태</h3>
           <a className="btn" href="/api/v1/exports/diagnostics">

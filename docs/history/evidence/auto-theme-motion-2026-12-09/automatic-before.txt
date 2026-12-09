@@ -1,0 +1,1315 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run --run src/features/theme/automatic.test.tsx
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/features/theme/automatic.test.tsx (21 tests | 16 failed) 76ms
+   × 기기 날짜의 0월은 winter 계절이다 4ms
+     → expected 'spring' to be 'winter' // Object.is equality
+   × 기기 날짜의 1월은 winter 계절이다 0ms
+     → expected 'spring' to be 'winter' // Object.is equality
+   ✓ 기기 날짜의 2월은 spring 계절이다 0ms
+   ✓ 기기 날짜의 3월은 spring 계절이다 0ms
+   ✓ 기기 날짜의 4월은 spring 계절이다 0ms
+   × 기기 날짜의 5월은 summer 계절이다 0ms
+     → expected 'spring' to be 'summer' // Object.is equality
+   × 기기 날짜의 6월은 summer 계절이다 0ms
+     → expected 'spring' to be 'summer' // Object.is equality
+   × 기기 날짜의 7월은 summer 계절이다 0ms
+     → expected 'spring' to be 'summer' // Object.is equality
+   × 기기 날짜의 8월은 autumn 계절이다 0ms
+     → expected 'spring' to be 'autumn' // Object.is equality
+   × 기기 날짜의 9월은 autumn 계절이다 0ms
+     → expected 'spring' to be 'autumn' // Object.is equality
+   × 기기 날짜의 10월은 autumn 계절이다 0ms
+     → expected 'spring' to be 'autumn' // Object.is equality
+   × 기기 날짜의 11월은 winter 계절이다 0ms
+     → expected 'spring' to be 'winter' // Object.is equality
+   × 자동은 6:59 경계에서 다크=true 1ms
+     → expected false to be true // Object.is equality
+   ✓ 자동은 7:0 경계에서 다크=false 0ms
+   ✓ 자동은 18:59 경계에서 다크=false 0ms
+   × 자동은 19:0 경계에서 다크=true 0ms
+     → expected false to be true // Object.is equality
+   × 자동은 0:0 경계에서 다크=true 0ms
+     → expected false to be true // Object.is equality
+   × 자동은 명시적으로 선택하고 수동 계절로 돌아오면 시간에 따라 변하지 않는다 47ms
+     → Unable to find an accessible element with the role "radio" and name "자동"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "테마 설정":
+  [36m<h1 />[39m
+
+  Name "다크모드":
+  [36m<h2 />[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"page-description"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"muted"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  radiogroup:
+
+  Name "계절":
+  [36m<div[39m
+    [33maria-label[39m=[32m"계절"[39m
+    [33mclass[39m=[32m"season-options"[39m
+    [33mrole[39m=[32m"radiogroup"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  radio:
+
+  Name "봄":
+  [36m<button[39m
+    [33maria-checked[39m=[32m"false"[39m
+    [33maria-label[39m=[32m"봄"[39m
+    [33mrole[39m=[32m"radio"[39m
+    [33mtabindex[39m=[32m"-1"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "여름":
+  [36m<button[39m
+    [33maria-checked[39m=[32m"true"[39m
+    [33maria-label[39m=[32m"여름"[39m
+    [33mrole[39m=[32m"radio"[39m
+    [33mtabindex[39m=[32m"0"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "가을":
+  [36m<button[39m
+    [33maria-checked[39m=[32m"false"[39m
+    [33maria-label[39m=[32m"가을"[39m
+    [33mrole[39m=[32m"radio"[39m
+    [33mtabindex[39m=[32m"-1"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "겨울":
+  [36m<button[39m
+    [33maria-checked[39m=[32m"false"[39m
+    [33maria-label[39m=[32m"겨울"[39m
+    [33mrole[39m=[32m"radio"[39m
+    [33mtabindex[39m=[32m"-1"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  strong:
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  --------------------------------------------------
+  switch:
+
+  Name "다크모드":
+  [36m<button[39m
+    [33maria-checked[39m=[32m"true"[39m
+    [33maria-label[39m=[32m"다크모드"[39m
+    [33mclass[39m=[32m"theme-switch"[39m
+    [33mrole[39m=[32m"switch"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  status:
+
+  Name "":
+  [36m<div[39m
+    [33mclass[39m=[32m"theme-selection"[39m
+    [33mrole[39m=[32m"status"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33mclass[39m=[32m"theme-settings"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"page-heading"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"eyebrow"[39m
+          [36m>[39m
+            [0mYOUR PERSONAL MEMORY[0m
+          [36m</div>[39m
+          [36m<h1>[39m
+            [0m테마 설정[0m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"page-description"[39m
+          [36m>[39m
+            [0m계절과 다크모드를 조합해 나만의 분위기를 골라 보세요.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"panel theme-panel"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33maria-label[39m=[32m"계절"[39m
+          [33mclass[39m=[32m"season-options"[39m
+          [33mrole[39m=[32m"radiogroup"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33maria-checked[39m=[32m"false"[39m
+            [33maria-label[39m=[32m"봄"[39m
+            [33mrole[39m=[32m"radio"[39m
+            [33mtabindex[39m=[32m"-1"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-symbol season-spring"[39m
+            [36m/>[39m
+            [36m<strong>[39m
+              [0m봄[0m
+            [36m</strong>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-check"[39m
+            [36m>[39m
+              [0m선택[0m
+            [36m</span>[39m
+          [36m</button>[39m
+          [36m<button[39m
+            [33maria-checked[39m=[32m"true"[39m
+            [33maria-label[39m=[32m"여름"[39m
+            [33mrole[39m=[32m"radio"[39m
+            [33mtabindex[39m=[32m"0"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-symbol season-summer"[39m
+            [36m/>[39m
+            [36m<strong>[39m
+              [0m여름[0m
+            [36m</strong>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-check"[39m
+            [36m>[39m
+              [0m선택됨[0m
+            [36m</span>[39m
+          [36m</button>[39m
+          [36m<button[39m
+            [33maria-checked[39m=[32m"false"[39m
+            [33maria-label[39m=[32m"가을"[39m
+            [33mrole[39m=[32m"radio"[39m
+            [33mtabindex[39m=[32m"-1"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-symbol season-autumn"[39m
+            [36m/>[39m
+            [36m<strong>[39m
+              [0m가을[0m
+            [36m</strong>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-check"[39m
+            [36m>[39m
+              [0m선택[0m
+            [36m</span>[39m
+          [36m</button>[39m
+          [36m<button[39m
+            [33maria-checked[39m=[32m"false"[39m
+            [33maria-label[39m=[32m"겨울"[39m
+            [33mrole[39m=[32m"radio"[39m
+            [33mtabindex[39m=[32m"-1"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-symbol season-winter"[39m
+            [36m/>[39m
+            [36m<strong>[39m
+              [0m겨울[0m
+            [36m</strong>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-check"[39m
+            [36m>[39m
+              [0m선택[0m
+            [36m</span>[39m
+          [36m</button>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"theme-mode-row"[39m
+        [36m>[39m
+          [36m<div>[39m
+            [36m<h2>[39m
+              [0m다크모드[0m
+            [36m</h2>[39m
+            [36m<p>[39m
+              [0m선택한 계절의 밤 색상으로 바꿉니다.[0m
+            [36m</p>[39m
+          [36m</div>[39m
+          [36m<button[39m
+            [33maria-checked[39m=[32m"true"[39m
+            [33maria-label[39m=[32m"다크모드"[39m
+            [33mclass[39m=[32m"theme-switch"[39m
+            [33mrole[39m=[32m"switch"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+            [36m/>[39m
+            [36m<span>[39m
+              [0m켜짐[0m
+            [36m</span>[39m
+          [36m</button>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"theme-selection"[39m
+          [33mrole[39m=[32m"status"[39m
+        [36m>[39m
+          [0m현재 테마: [0m
+          [0m여름[0m
+          [0m ·[0m
+          [0m [0m
+          [0m다크모드[0m
+          [36m<span>[39m
+            [0m씨글라스[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"muted"[39m
+        [36m>[39m
+          [0m이 브라우저에 저장되며 다음에 접속해도 유지됩니다.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</section>[39m
+  [36m</div>[39m
+[36m</body>[39m
+   × 계속 열린 화면과 캐릭터 구독에 07시·19시 경계를 전달한다 3ms
+     → expected "spy" to return with: ObjectContaining {"id": "winter-day"} at least once
+
+Number of calls: 0
+
+   × 계절 경계의 자정과 절전 후 창 복귀에도 현재 날짜로 갱신한다 3ms
+     → expected '현재 테마: 봄 · 밝은 모드피치 크림' to contain '여름'
+   × 자동 저장 실패는 기존 수동 선택을 유지한다 14ms
+     → Unable to find an accessible element with the role "radio" and name "자동"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "테마 설정":
+  [36m<h1 />[39m
+
+  Name "다크모드":
+  [36m<h2 />[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"page-description"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"muted"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  radiogroup:
+
+  Name "계절":
+  [36m<div[39m
+    [33maria-label[39m=[32m"계절"[39m
+    [33mclass[39m=[32m"season-options"[39m
+    [33mrole[39m=[32m"radiogroup"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  radio:
+
+  Name "봄":
+  [36m<button[39m
+    [33maria-checked[39m=[32m"true"[39m
+    [33maria-label[39m=[32m"봄"[39m
+    [33mrole[39m=[32m"radio"[39m
+    [33mtabindex[39m=[32m"0"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "여름":
+  [36m<button[39m
+    [33maria-checked[39m=[32m"false"[39m
+    [33maria-label[39m=[32m"여름"[39m
+    [33mrole[39m=[32m"radio"[39m
+    [33mtabindex[39m=[32m"-1"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "가을":
+  [36m<button[39m
+    [33maria-checked[39m=[32m"false"[39m
+    [33maria-label[39m=[32m"가을"[39m
+    [33mrole[39m=[32m"radio"[39m
+    [33mtabindex[39m=[32m"-1"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "겨울":
+  [36m<button[39m
+    [33maria-checked[39m=[32m"false"[39m
+    [33maria-label[39m=[32m"겨울"[39m
+    [33mrole[39m=[32m"radio"[39m
+    [33mtabindex[39m=[32m"-1"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  strong:
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  --------------------------------------------------
+  switch:
+
+  Name "다크모드":
+  [36m<button[39m
+    [33maria-checked[39m=[32m"false"[39m
+    [33maria-label[39m=[32m"다크모드"[39m
+    [33mclass[39m=[32m"theme-switch"[39m
+    [33mrole[39m=[32m"switch"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  status:
+
+  Name "":
+  [36m<div[39m
+    [33mclass[39m=[32m"theme-selection"[39m
+    [33mrole[39m=[32m"status"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33mclass[39m=[32m"theme-settings"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"page-heading"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"eyebrow"[39m
+          [36m>[39m
+            [0mYOUR PERSONAL MEMORY[0m
+          [36m</div>[39m
+          [36m<h1>[39m
+            [0m테마 설정[0m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"page-description"[39m
+          [36m>[39m
+            [0m계절과 다크모드를 조합해 나만의 분위기를 골라 보세요.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"panel theme-panel"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33maria-label[39m=[32m"계절"[39m
+          [33mclass[39m=[32m"season-options"[39m
+          [33mrole[39m=[32m"radiogroup"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33maria-checked[39m=[32m"true"[39m
+            [33maria-label[39m=[32m"봄"[39m
+            [33mrole[39m=[32m"radio"[39m
+            [33mtabindex[39m=[32m"0"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-symbol season-spring"[39m
+            [36m/>[39m
+            [36m<strong>[39m
+              [0m봄[0m
+            [36m</strong>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-check"[39m
+            [36m>[39m
+              [0m선택됨[0m
+            [36m</span>[39m
+          [36m</button>[39m
+          [36m<button[39m
+            [33maria-checked[39m=[32m"false"[39m
+            [33maria-label[39m=[32m"여름"[39m
+            [33mrole[39m=[32m"radio"[39m
+            [33mtabindex[39m=[32m"-1"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-symbol season-summer"[39m
+            [36m/>[39m
+            [36m<strong>[39m
+              [0m여름[0m
+            [36m</strong>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-check"[39m
+            [36m>[39m
+              [0m선택[0m
+            [36m</span>[39m
+          [36m</button>[39m
+          [36m<button[39m
+            [33maria-checked[39m=[32m"false"[39m
+            [33maria-label[39m=[32m"가을"[39m
+            [33mrole[39m=[32m"radio"[39m
+            [33mtabindex[39m=[32m"-1"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-symbol season-autumn"[39m
+            [36m/>[39m
+            [36m<strong>[39m
+              [0m가을[0m
+            [36m</strong>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-check"[39m
+            [36m>[39m
+              [0m선택[0m
+            [36m</span>[39m
+          [36m</button>[39m
+          [36m<button[39m
+            [33maria-checked[39m=[32m"false"[39m
+            [33maria-label[39m=[32m"겨울"[39m
+            [33mrole[39m=[32m"radio"[39m
+            [33mtabindex[39m=[32m"-1"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-symbol season-winter"[39m
+            [36m/>[39m
+            [36m<strong>[39m
+              [0m겨울[0m
+            [36m</strong>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-check"[39m
+            [36m>[39m
+              [0m선택[0m
+            [36m</span>[39m
+          [36m</button>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"theme-mode-row"[39m
+        [36m>[39m
+          [36m<div>[39m
+            [36m<h2>[39m
+              [0m다크모드[0m
+            [36m</h2>[39m
+            [36m<p>[39m
+              [0m선택한 계절의 밤 색상으로 바꿉니다.[0m
+            [36m</p>[39m
+          [36m</div>[39m
+          [36m<button[39m
+            [33maria-checked[39m=[32m"false"[39m
+            [33maria-label[39m=[32m"다크모드"[39m
+            [33mclass[39m=[32m"theme-switch"[39m
+            [33mrole[39m=[32m"switch"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+            [36m/>[39m
+            [36m<span>[39m
+              [0m꺼짐[0m
+            [36m</span>[39m
+          [36m</button>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"theme-selection"[39m
+          [33mrole[39m=[32m"status"[39m
+        [36m>[39m
+          [0m현재 테마: [0m
+          [0m봄[0m
+          [0m ·[0m
+          [0m [0m
+          [0m밝은 모드[0m
+          [36m<span>[39m
+            [0m피치 크림[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"muted"[39m
+        [36m>[39m
+          [0m이 브라우저에 저장되며 다음에 접속해도 유지됩니다.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</section>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+⎯⎯⎯⎯⎯⎯ Failed Tests 16 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/theme/automatic.test.tsx > 기기 날짜의 0월은 winter 계절이다
+ FAIL  src/features/theme/automatic.test.tsx > 기기 날짜의 1월은 winter 계절이다
+ FAIL  src/features/theme/automatic.test.tsx > 기기 날짜의 11월은 winter 계절이다
+AssertionError: expected 'spring' to be 'winter' // Object.is equality
+
+Expected: "winter"
+Received: "spring"
+
+ ❯ src/features/theme/automatic.test.tsx:20:29
+     18| ])('기기 날짜의 %i월은 %s 계절이다',(month,season)=>{
+     19|  auto();vi.setSystemTime(new Date(2026,Number(month),15,12));
+     20|  expect(readTheme().season).toBe(season);
+       |                             ^
+     21| });
+     22| it.each([[6,59,true],[7,0,false],[18,59,false],[19,0,true],[0,0,true]]…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/16]⎯
+
+ FAIL  src/features/theme/automatic.test.tsx > 기기 날짜의 5월은 summer 계절이다
+ FAIL  src/features/theme/automatic.test.tsx > 기기 날짜의 6월은 summer 계절이다
+ FAIL  src/features/theme/automatic.test.tsx > 기기 날짜의 7월은 summer 계절이다
+AssertionError: expected 'spring' to be 'summer' // Object.is equality
+
+Expected: "summer"
+Received: "spring"
+
+ ❯ src/features/theme/automatic.test.tsx:20:29
+     18| ])('기기 날짜의 %i월은 %s 계절이다',(month,season)=>{
+     19|  auto();vi.setSystemTime(new Date(2026,Number(month),15,12));
+     20|  expect(readTheme().season).toBe(season);
+       |                             ^
+     21| });
+     22| it.each([[6,59,true],[7,0,false],[18,59,false],[19,0,true],[0,0,true]]…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/16]⎯
+
+ FAIL  src/features/theme/automatic.test.tsx > 기기 날짜의 8월은 autumn 계절이다
+ FAIL  src/features/theme/automatic.test.tsx > 기기 날짜의 9월은 autumn 계절이다
+ FAIL  src/features/theme/automatic.test.tsx > 기기 날짜의 10월은 autumn 계절이다
+AssertionError: expected 'spring' to be 'autumn' // Object.is equality
+
+Expected: "autumn"
+Received: "spring"
+
+ ❯ src/features/theme/automatic.test.tsx:20:29
+     18| ])('기기 날짜의 %i월은 %s 계절이다',(month,season)=>{
+     19|  auto();vi.setSystemTime(new Date(2026,Number(month),15,12));
+     20|  expect(readTheme().season).toBe(season);
+       |                             ^
+     21| });
+     22| it.each([[6,59,true],[7,0,false],[18,59,false],[19,0,true],[0,0,true]]…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/16]⎯
+
+ FAIL  src/features/theme/automatic.test.tsx > 자동은 6:59 경계에서 다크=true
+ FAIL  src/features/theme/automatic.test.tsx > 자동은 19:0 경계에서 다크=true
+ FAIL  src/features/theme/automatic.test.tsx > 자동은 0:0 경계에서 다크=true
+AssertionError: expected false to be true // Object.is equality
+
+- Expected
++ Received
+
+- true
++ false
+
+ ❯ src/features/theme/automatic.test.tsx:24:27
+     22| it.each([[6,59,true],[7,0,false],[18,59,false],[19,0,true],[0,0,true]]…
+     23|  auto();vi.setSystemTime(new Date(2026,11,9,Number(hour),Number(minute…
+     24|  expect(readTheme().dark).toBe(dark);
+       |                           ^
+     25| });
+     26| it('자동은 명시적으로 선택하고 수동 계절로 돌아오면 시간에 따라 변하지 않는다',()=>{
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/16]⎯
+
+ FAIL  src/features/theme/automatic.test.tsx > 자동은 명시적으로 선택하고 수동 계절로 돌아오면 시간에 따라 변하지 않는다
+TestingLibraryElementError: Unable to find an accessible element with the role "radio" and name "자동"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "테마 설정":
+  [36m<h1 />[39m
+
+  Name "다크모드":
+  [36m<h2 />[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"page-description"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"muted"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  radiogroup:
+
+  Name "계절":
+  [36m<div[39m
+    [33maria-label[39m=[32m"계절"[39m
+    [33mclass[39m=[32m"season-options"[39m
+    [33mrole[39m=[32m"radiogroup"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  radio:
+
+  Name "봄":
+  [36m<button[39m
+    [33maria-checked[39m=[32m"false"[39m
+    [33maria-label[39m=[32m"봄"[39m
+    [33mrole[39m=[32m"radio"[39m
+    [33mtabindex[39m=[32m"-1"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "여름":
+  [36m<button[39m
+    [33maria-checked[39m=[32m"true"[39m
+    [33maria-label[39m=[32m"여름"[39m
+    [33mrole[39m=[32m"radio"[39m
+    [33mtabindex[39m=[32m"0"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "가을":
+  [36m<button[39m
+    [33maria-checked[39m=[32m"false"[39m
+    [33maria-label[39m=[32m"가을"[39m
+    [33mrole[39m=[32m"radio"[39m
+    [33mtabindex[39m=[32m"-1"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "겨울":
+  [36m<button[39m
+    [33maria-checked[39m=[32m"false"[39m
+    [33maria-label[39m=[32m"겨울"[39m
+    [33mrole[39m=[32m"radio"[39m
+    [33mtabindex[39m=[32m"-1"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  strong:
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  --------------------------------------------------
+  switch:
+
+  Name "다크모드":
+  [36m<button[39m
+    [33maria-checked[39m=[32m"true"[39m
+    [33maria-label[39m=[32m"다크모드"[39m
+    [33mclass[39m=[32m"theme-switch"[39m
+    [33mrole[39m=[32m"switch"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  status:
+
+  Name "":
+  [36m<div[39m
+    [33mclass[39m=[32m"theme-selection"[39m
+    [33mrole[39m=[32m"status"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33mclass[39m=[32m"theme-settings"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"page-heading"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"eyebrow"[39m
+          [36m>[39m
+            [0mYOUR PERSONAL MEMORY[0m
+          [36m</div>[39m
+          [36m<h1>[39m
+            [0m테마 설정[0m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"page-description"[39m
+          [36m>[39m
+            [0m계절과 다크모드를 조합해 나만의 분위기를 골라 보세요.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"panel theme-panel"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33maria-label[39m=[32m"계절"[39m
+          [33mclass[39m=[32m"season-options"[39m
+          [33mrole[39m=[32m"radiogroup"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33maria-checked[39m=[32m"false"[39m
+            [33maria-label[39m=[32m"봄"[39m
+            [33mrole[39m=[32m"radio"[39m
+            [33mtabindex[39m=[32m"-1"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-symbol season-spring"[39m
+            [36m/>[39m
+            [36m<strong>[39m
+              [0m봄[0m
+            [36m</strong>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-check"[39m
+            [36m>[39m
+              [0m선택[0m
+            [36m</span>[39m
+          [36m</button>[39m
+          [36m<button[39m
+            [33maria-checked[39m=[32m"true"[39m
+            [33maria-label[39m=[32m"여름"[39m
+            [33mrole[39m=[32m"radio"[39m
+            [33mtabindex[39m=[32m"0"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-symbol season-summer"[39m
+            [36m/>[39m
+            [36m<strong>[39m
+              [0m여름[0m
+            [36m</strong>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-check"[39m
+            [36m>[39m
+              [0m선택됨[0m
+            [36m</span>[39m
+          [36m</button>[39m
+          [36m<button[39m
+            [33maria-checked[39m=[32m"false"[39m
+            [33maria-label[39m=[32m"가을"[39m
+            [33mrole[39m=[32m"radio"[39m
+            [33mtabindex[39m=[32m"-1"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-symbol season-autumn"[39m
+            [36m/>[39m
+            [36m<strong>[39m
+              [0m가을[0m
+            [36m</strong>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-check"[39m
+            [36m>[39m
+              [0m선택[0m
+            [36m</span>[39m
+          [36m</button>[39m
+          [36m<button[39m
+            [33maria-checked[39m=[32m"false"[39m
+            [33maria-label[39m=[32m"겨울"[39m
+            [33mrole[39m=[32m"radio"[39m
+            [33mtabindex[39m=[32m"-1"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-symbol season-winter"[39m
+            [36m/>[39m
+            [36m<strong>[39m
+              [0m겨울[0m
+            [36m</strong>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-check"[39m
+            [36m>[39m
+              [0m선택[0m
+            [36m</span>[39m
+          [36m</button>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"theme-mode-row"[39m
+        [36m>[39m
+          [36m<div>[39m
+            [36m<h2>[39m
+              [0m다크모드[0m
+            [36m</h2>[39m
+            [36m<p>[39m
+              [0m선택한 계절의 밤 색상으로 바꿉니다.[0m
+            [36m</p>[39m
+          [36m</div>[39m
+          [36m<button[39m
+            [33maria-checked[39m=[32m"true"[39m
+            [33maria-label[39m=[32m"다크모드"[39m
+            [33mclass[39m=[32m"theme-switch"[39m
+            [33mrole[39m=[32m"switch"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+            [36m/>[39m
+            [36m<span>[39m
+              [0m켜짐[0m
+            [36m</span>[39m
+          [36m</button>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"theme-selection"[39m
+          [33mrole[39m=[32m"status"[39m
+        [36m>[39m
+          [0m현재 테마: [0m
+          [0m여름[0m
+          [0m ·[0m
+          [0m [0m
+          [0m다크모드[0m
+          [36m<span>[39m
+            [0m씨글라스[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"muted"[39m
+        [36m>[39m
+          [0m이 브라우저에 저장되며 다음에 접속해도 유지됩니다.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</section>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/features/theme/automatic.test.tsx:30:25
+     28|  render(<ThemeSettings/>);
+     29|  expect(screen.getByRole('radio',{name:'여름'}).getAttribute('aria-check…
+     30|  fireEvent.click(screen.getByRole('radio',{name:'자동'}));
+       |                         ^
+     31|  expect(readTheme()).toMatchObject({mode:'auto',season:'winter',dark:f…
+     32|  expect((screen.getByRole('switch',{name:'다크모드'}) as HTMLButtonElement…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/16]⎯
+
+ FAIL  src/features/theme/automatic.test.tsx > 계속 열린 화면과 캐릭터 구독에 07시·19시 경계를 전달한다
+AssertionError: expected "spy" to return with: ObjectContaining {"id": "winter-day"} at least once
+
+Number of calls: 0
+
+ ❯ src/features/theme/automatic.test.tsx:44:19
+     42|  act(()=>vi.advanceTimersByTime(1000));
+     43|  expect(readTheme().dark).toBe(false);
+     44|  expect(callback).toHaveReturnedWith(expect.objectContaining({id:'wint…
+       |                   ^
+     45|  act(()=>vi.advanceTimersByTime(12*60*60*1000));
+     46|  expect(screen.getByRole('switch',{name:'다크모드'}).getAttribute('aria-ch…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/16]⎯
+
+ FAIL  src/features/theme/automatic.test.tsx > 계절 경계의 자정과 절전 후 창 복귀에도 현재 날짜로 갱신한다
+AssertionError: expected '현재 테마: 봄 · 밝은 모드피치 크림' to contain '여름'
+
+Expected: "여름"
+Received: "현재 테마: 봄 · 밝은 모드피치 크림"
+
+ ❯ src/features/theme/automatic.test.tsx:55:49
+     53|  expect(screen.getByRole('status').textContent).toContain('봄');
+     54|  act(()=>{vi.setSystemTime(new Date(2027,5,1,8));fireEvent(window,new …
+     55|  expect(screen.getByRole('status').textContent).toContain('여름');
+       |                                                 ^
+     56|  expect(screen.getByRole('switch',{name:'다크모드'}).getAttribute('aria-ch…
+     57| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/16]⎯
+
+ FAIL  src/features/theme/automatic.test.tsx > 자동 저장 실패는 기존 수동 선택을 유지한다
+TestingLibraryElementError: Unable to find an accessible element with the role "radio" and name "자동"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "테마 설정":
+  [36m<h1 />[39m
+
+  Name "다크모드":
+  [36m<h2 />[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"page-description"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"muted"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  radiogroup:
+
+  Name "계절":
+  [36m<div[39m
+    [33maria-label[39m=[32m"계절"[39m
+    [33mclass[39m=[32m"season-options"[39m
+    [33mrole[39m=[32m"radiogroup"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  radio:
+
+  Name "봄":
+  [36m<button[39m
+    [33maria-checked[39m=[32m"true"[39m
+    [33maria-label[39m=[32m"봄"[39m
+    [33mrole[39m=[32m"radio"[39m
+    [33mtabindex[39m=[32m"0"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "여름":
+  [36m<button[39m
+    [33maria-checked[39m=[32m"false"[39m
+    [33maria-label[39m=[32m"여름"[39m
+    [33mrole[39m=[32m"radio"[39m
+    [33mtabindex[39m=[32m"-1"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "가을":
+  [36m<button[39m
+    [33maria-checked[39m=[32m"false"[39m
+    [33maria-label[39m=[32m"가을"[39m
+    [33mrole[39m=[32m"radio"[39m
+    [33mtabindex[39m=[32m"-1"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "겨울":
+  [36m<button[39m
+    [33maria-checked[39m=[32m"false"[39m
+    [33maria-label[39m=[32m"겨울"[39m
+    [33mrole[39m=[32m"radio"[39m
+    [33mtabindex[39m=[32m"-1"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  strong:
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  --------------------------------------------------
+  switch:
+
+  Name "다크모드":
+  [36m<button[39m
+    [33maria-checked[39m=[32m"false"[39m
+    [33maria-label[39m=[32m"다크모드"[39m
+    [33mclass[39m=[32m"theme-switch"[39m
+    [33mrole[39m=[32m"switch"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  status:
+
+  Name "":
+  [36m<div[39m
+    [33mclass[39m=[32m"theme-selection"[39m
+    [33mrole[39m=[32m"status"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33mclass[39m=[32m"theme-settings"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"page-heading"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"eyebrow"[39m
+          [36m>[39m
+            [0mYOUR PERSONAL MEMORY[0m
+          [36m</div>[39m
+          [36m<h1>[39m
+            [0m테마 설정[0m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"page-description"[39m
+          [36m>[39m
+            [0m계절과 다크모드를 조합해 나만의 분위기를 골라 보세요.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"panel theme-panel"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33maria-label[39m=[32m"계절"[39m
+          [33mclass[39m=[32m"season-options"[39m
+          [33mrole[39m=[32m"radiogroup"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33maria-checked[39m=[32m"true"[39m
+            [33maria-label[39m=[32m"봄"[39m
+            [33mrole[39m=[32m"radio"[39m
+            [33mtabindex[39m=[32m"0"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-symbol season-spring"[39m
+            [36m/>[39m
+            [36m<strong>[39m
+              [0m봄[0m
+            [36m</strong>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-check"[39m
+            [36m>[39m
+              [0m선택됨[0m
+            [36m</span>[39m
+          [36m</button>[39m
+          [36m<button[39m
+            [33maria-checked[39m=[32m"false"[39m
+            [33maria-label[39m=[32m"여름"[39m
+            [33mrole[39m=[32m"radio"[39m
+            [33mtabindex[39m=[32m"-1"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-symbol season-summer"[39m
+            [36m/>[39m
+            [36m<strong>[39m
+              [0m여름[0m
+            [36m</strong>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-check"[39m
+            [36m>[39m
+              [0m선택[0m
+            [36m</span>[39m
+          [36m</button>[39m
+          [36m<button[39m
+            [33maria-checked[39m=[32m"false"[39m
+            [33maria-label[39m=[32m"가을"[39m
+            [33mrole[39m=[32m"radio"[39m
+            [33mtabindex[39m=[32m"-1"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-symbol season-autumn"[39m
+            [36m/>[39m
+            [36m<strong>[39m
+              [0m가을[0m
+            [36m</strong>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-check"[39m
+            [36m>[39m
+              [0m선택[0m
+            [36m</span>[39m
+          [36m</button>[39m
+          [36m<button[39m
+            [33maria-checked[39m=[32m"false"[39m
+            [33maria-label[39m=[32m"겨울"[39m
+            [33mrole[39m=[32m"radio"[39m
+            [33mtabindex[39m=[32m"-1"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-symbol season-winter"[39m
+            [36m/>[39m
+            [36m<strong>[39m
+              [0m겨울[0m
+            [36m</strong>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"season-check"[39m
+            [36m>[39m
+              [0m선택[0m
+            [36m</span>[39m
+          [36m</button>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"theme-mode-row"[39m
+        [36m>[39m
+          [36m<div>[39m
+            [36m<h2>[39m
+              [0m다크모드[0m
+            [36m</h2>[39m
+            [36m<p>[39m
+              [0m선택한 계절의 밤 색상으로 바꿉니다.[0m
+            [36m</p>[39m
+          [36m</div>[39m
+          [36m<button[39m
+            [33maria-checked[39m=[32m"false"[39m
+            [33maria-label[39m=[32m"다크모드"[39m
+            [33mclass[39m=[32m"theme-switch"[39m
+            [33mrole[39m=[32m"switch"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+            [36m/>[39m
+            [36m<span>[39m
+              [0m꺼짐[0m
+            [36m</span>[39m
+          [36m</button>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"theme-selection"[39m
+          [33mrole[39m=[32m"status"[39m
+        [36m>[39m
+          [0m현재 테마: [0m
+          [0m봄[0m
+          [0m ·[0m
+          [0m [0m
+          [0m밝은 모드[0m
+          [36m<span>[39m
+            [0m피치 크림[0m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"muted"[39m
+        [36m>[39m
+          [0m이 브라우저에 저장되며 다음에 접속해도 유지됩니다.[0m
+        [36m</p>[39m
+      [36m</div>[39m
+    [36m</section>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/features/theme/automatic.test.tsx:60:25
+     58| it('자동 저장 실패는 기존 수동 선택을 유지한다',()=>{
+     59|  render(<ThemeSettings/>);vi.spyOn(localStorage,'setItem').mockImpleme…
+     60|  fireEvent.click(screen.getByRole('radio',{name:'자동'}));
+       |                         ^
+     61|  expect(screen.getByRole('alert').textContent).toContain('저장하지 못했어요');
+     62|  expect(screen.getByRole('radio',{name:'봄'}).getAttribute('aria-checke…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/16]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  16 failed | 5 passed (21)
+   Start at  10:48:53
+   Duration  591ms (transform 42ms, setup 0ms, collect 130ms, tests 76ms, environment 217ms, prepare 43ms)
+

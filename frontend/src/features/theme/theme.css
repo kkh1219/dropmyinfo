@@ -82,6 +82,17 @@ body[data-season] :is(button, a, input, textarea, select):focus-visible {
   border: 2px solid var(--accent);
   background: var(--soft);
 }
+.season-options button.season-automatic {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 68px;
+  padding: 16px 18px;
+}
+.season-auto {
+  background: linear-gradient(135deg, #efc4af, #85cecd, #e6d0ac, #b9c8ce);
+}
 .season-symbol {
   width: 32px;
   height: 32px;

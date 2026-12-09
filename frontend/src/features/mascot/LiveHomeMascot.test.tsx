@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { cleanup, render, waitFor } from '@testing-library/react';
+import { cleanup, render, waitFor, screen } from '@testing-library/react';
 import { afterEach, expect, it, vi } from 'vitest';
 import { initialFeedback } from './home-feedback';
 import LiveHomeMascot from './LiveHomeMascot';
@@ -7,13 +7,14 @@ const mock = vi.hoisted(() => ({
   ready: undefined as undefined | (() => void),
   mood: vi.fn(),
   capture: vi.fn(),
+  paused: vi.fn(),
 }));
 vi.mock('./home-viewer', () => ({
   createHomeViewer: (_h: unknown, _url: unknown, ready: () => void) => {
     mock.ready = ready;
     return {
       setMood: mock.mood,
-      setPaused: vi.fn(),
+      setPaused: mock.paused,
       setCapture: mock.capture,
       dispose: vi.fn(),
     };
@@ -23,6 +24,22 @@ afterEach(() => {
   cleanup();
   vi.clearAllMocks();
   mock.ready = undefined;
+  vi.unstubAllGlobals();
+});
+
+it('운영 홈에는 동작 버튼을 두지 않고 저장된 정지 설정을 모델 준비 후 적용한다', async () => {
+  vi.stubGlobal('localStorage', {
+    getItem: () => JSON.stringify({ version: 1, enabled: false }),
+  });
+  render(
+    <LiveHomeMascot url="/model.glb" feedback={initialFeedback} production />,
+  );
+  expect(
+    screen.queryByRole('button', { name: '캐릭터 동작 멈추기' }),
+  ).toBeNull();
+  await waitFor(() => expect(mock.ready).toBeTypeOf('function'));
+  mock.ready!();
+  expect(mock.paused).toHaveBeenLastCalledWith(true);
 });
 
 it.each(['saved', 'error', 'canceled'] as const)(

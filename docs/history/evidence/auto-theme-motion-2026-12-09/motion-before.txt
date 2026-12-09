@@ -1,0 +1,47 @@
+
+> dropmyinfo-web@0.1.0 test
+> vitest run --run src/features/mascot/LiveHomeMascot.test.tsx
+
+
+ RUN  v3.2.7 /Users/kimkyunghan/Documents/ChatGPT/class dropmyinfo/frontend
+
+ ❯ src/features/mascot/LiveHomeMascot.test.tsx (6 tests | 1 failed) 312ms
+   × 운영 홈에는 동작 버튼을 두지 않고 저장된 정지 설정을 모델 준비 후 적용한다 35ms
+     → expected <button aria-pressed="false"></button> to be null
+   ✓ 재진입 때 이어받은 대기 수거에는 이전에 시작한 작업의 saved 응답도 전달한다 58ms
+   ✓ 재진입 때 이어받은 대기 수거에는 이전에 시작한 작업의 error 응답도 전달한다 56ms
+   ✓ 재진입 때 이어받은 대기 수거에는 이전에 시작한 작업의 canceled 응답도 전달한다 55ms
+   ✓ 새로 표시할 때 이미 끝난 과거 수거를 다시 시작하지 않는다 53ms
+   ✓ 홈에 다시 올 때 이전 완료는 재생하지 않고 이후 완료만 반응한다 55ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/mascot/LiveHomeMascot.test.tsx > 운영 홈에는 동작 버튼을 두지 않고 저장된 정지 설정을 모델 준비 후 적용한다
+AssertionError: expected <button aria-pressed="false"></button> to be null
+
+- Expected: 
+null
+
++ Received: 
+<button
+  aria-pressed="false"
+>
+  캐릭터 동작 멈추기
+</button>
+
+ ❯ src/features/mascot/LiveHomeMascot.test.tsx:33:60
+     31|   vi.stubGlobal('localStorage',{getItem:()=>JSON.stringify({version:1,…
+     32|   render(<LiveHomeMascot url="/model.glb" feedback={initialFeedback} p…
+     33|   expect(screen.queryByRole('button',{name:'캐릭터 동작 멈추기'})).toBeNull();
+       |                                                            ^
+     34|   await waitFor(()=>expect(mock.ready).toBeTypeOf('function'));mock.re…
+     35|   expect(mock.paused).toHaveBeenLastCalledWith(true);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 5 passed (6)
+   Start at  10:51:42
+   Duration  798ms (transform 29ms, setup 0ms, collect 86ms, tests 312ms, environment 208ms, prepare 45ms)
+

@@ -6,11 +6,20 @@ import {
   writeTheme,
   type ThemeSettingsValue,
 } from './settings';
-import { seasons } from './palettes';
+import { seasons, type Season } from './palettes';
 export default function ThemeSettings() {
   const theme = useThemeSettings(),
     palette = paletteFor(theme);
   const [error, setError] = useState('');
+  const automatic = theme.mode === 'auto';
+  const choices = [{ id: 'auto', name: '자동' }, ...seasons];
+  const select = (id: string) =>
+    update({
+      version: 2,
+      mode: id === 'auto' ? 'auto' : 'manual',
+      season: id === 'auto' ? theme.season : (id as Season),
+      dark: theme.dark,
+    });
   const update = (next: ThemeSettingsValue) => {
     try {
       writeTheme(next);
@@ -29,15 +38,18 @@ export default function ThemeSettings() {
       />
       <div className="panel theme-panel">
         <div role="radiogroup" aria-label="계절" className="season-options">
-          {seasons.map((s, i) => (
+          {choices.map((s, i) => (
             <button
               type="button"
               role="radio"
               aria-label={s.name}
-              aria-checked={theme.season === s.id}
-              tabIndex={theme.season === s.id ? 0 : -1}
+              className={s.id === 'auto' ? 'season-automatic' : undefined}
+              aria-checked={automatic ? s.id === 'auto' : theme.season === s.id}
+              tabIndex={
+                (automatic ? s.id === 'auto' : theme.season === s.id) ? 0 : -1
+              }
               key={s.id}
-              onClick={() => update({ ...theme, season: s.id })}
+              onClick={() => select(s.id)}
               onKeyDown={(e) => {
                 const step = ['ArrowRight', 'ArrowDown'].includes(e.key)
                   ? 1
@@ -50,9 +62,9 @@ export default function ThemeSettings() {
                   e.key === 'Home'
                     ? 0
                     : e.key === 'End'
-                      ? 3
-                      : (i + step + 4) % 4;
-                update({ ...theme, season: seasons[next].id });
+                      ? choices.length - 1
+                      : (i + step + choices.length) % choices.length;
+                select(choices[next].id);
                 e.currentTarget.parentElement
                   ?.querySelectorAll<HTMLButtonElement>('button')
                   [next].focus();
@@ -64,7 +76,9 @@ export default function ThemeSettings() {
               />
               <strong>{s.name}</strong>
               <span className="season-check" aria-hidden="true">
-                {theme.season === s.id ? '선택됨' : '선택'}
+                {(automatic ? s.id === 'auto' : theme.season === s.id)
+                  ? '선택됨'
+                  : '선택'}
               </span>
             </button>
           ))}
@@ -72,7 +86,11 @@ export default function ThemeSettings() {
         <div className="theme-mode-row">
           <div>
             <h2>다크모드</h2>
-            <p>선택한 계절의 밤 색상으로 바꿉니다.</p>
+            <p>
+              {automatic
+                ? '자동에서는 오전 7시~오후 7시는 밝게, 그 외 시간은 어둡게 바뀝니다.'
+                : '선택한 계절의 밤 색상으로 바꿉니다.'}
+            </p>
           </div>
           <button
             type="button"
@@ -80,17 +98,30 @@ export default function ThemeSettings() {
             role="switch"
             aria-label="다크모드"
             aria-checked={theme.dark}
-            onClick={() => update({ ...theme, dark: !theme.dark })}
+            disabled={automatic}
+            onClick={() =>
+              update({
+                version: 2,
+                mode: 'manual',
+                season: theme.season,
+                dark: !theme.dark,
+              })
+            }
           >
             <span aria-hidden="true" />
             <span>{theme.dark ? '켜짐' : '꺼짐'}</span>
           </button>
         </div>
         <div className="theme-selection" role="status">
-          현재 테마: {seasons.find((s) => s.id === theme.season)!.name} ·{' '}
+          현재 테마: {automatic ? '자동 · ' : ''}
+          {seasons.find((s) => s.id === theme.season)!.name} ·{' '}
           {theme.dark ? '다크모드' : '밝은 모드'}
           <span>{palette.label}</span>
         </div>
+        <p className="muted">
+          자동은 이 기기의 날짜·시간을 기준으로 계절과 밝기를 맞춥니다. 계절을
+          직접 선택하면 수동 설정으로 바뀝니다.
+        </p>
         <p className="muted">
           이 브라우저에 저장되며 다음에 접속해도 유지됩니다.
         </p>
