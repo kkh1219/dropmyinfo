@@ -1,17 +1,17 @@
 # 실행·시연·제출 안내
 
-2026-12-09 기준. 계절·다크모드 8종까지 포함한 본인 전용 맥북 웹사이트의 실행·시연·제출 안내다. 과제의 별도 지정 서식과 제출 용량/열람 권한은 최종 제출 시 대조한다.
+2026-12-13 제출 조건 반영. 구현·시연 기록은2026-12-09 기준.  계절·다크모드 8종까지 포함한 본인 전용 맥북 웹사이트의 실행·시연·제출 안내다. 과제의 별도 지정 서식과 제출 용량/열람 권한은 최종 제출 시 대조한다.
 
 빠른 문서: [사용 안내](user-guide.md) · [구현 결과 보고서](final-report.md) · [추가 기능 중심 발표 준비](presentation-guide.md) · [5분 시연 대본](demo-script.md) · [큐카드](presentation-cue-card.md).
 
 ## 제출할 것
 
-1. 비공개 [GitHub 저장소](https://github.com/kkh1219/dropmyinfo)와 제출 기준 커밋 번호. 교수/조교가 링크를 열 수 있는지는 본인이 확인한다. 열람 권한 추가나 공개 전환은 자동으로 하지 않는다.
+1. **기말 프로젝트 GitHub 링크:** https://github.com/kkh1219/dropmyinfo . 이번 과제는 교수자가 로그인 없이 평가할 수 있도록 공개(Public) 저장소를 요구한다. 사용자의2026-12-13 명시 요청에 따라 공개 전 전체 이력을 점검하고 공개 전환한다. 커밋 이력은 저장소의 Commits에서 확인한다. [공개 전 점검](reviews/2026-12-13/public-submission.md).
 2. 실제 Git 이력: `git-log.txt`와 `git-log-stat.txt`. 첫 실제 커밋은2026-12-06이며 그 전 활동은 [개발 이력](history/README.md)의 회고로 구분한다. 커밋 날짜/횟수를 꾸미지 않는다.
 3. 소스 ZIP과 Git bundle. ZIP은 코드/설계/검토 자료 사본이며 Git 이력은 bundle에 들어 있다. 로컬 제출 묶음의 manifest는 포함 커밋·파일 크기·SHA256을 기록한다.
 4. [최신 구현·검증](implementation-status.md), [성능 측정](reviews/2026-12-08/performance-submission.md), [구현 결과 보고서](final-report.md), [사용 안내](user-guide.md), [시연 대본](demo-script.md)과 필요하면 본인 기기의 화면 녹화/시연. 시험 표본과 실제 모든 환경의 보장을 구분한다.
 
-운영 DB·개인 강의/계정/일정 자료·자료함 백업 ZIP·비밀번호·OAuth 인증·`.env`·`.runtime`는 제출 소스에 포함하지 않는다. Git/소스 묶음은 현재 개인 자료함의 데이터 백업을 대체하지 않는다. GitHub가 비공개이므로 제출 ZIP/bundle도 과제의 지정된 경로에만 전달한다.
+운영 DB·개인 강의/계정/일정 자료·자료함 백업 ZIP·비밀번호·OAuth 인증·`.env`·`.runtime`는 제출 소스에 포함하지 않는다. Git/소스 묶음은 현재 개인 자료함의 데이터 백업을 대체하지 않는다. 학교 안내에서 요구한 GitHub 링크를 우선 제출한다. ZIP/bundle은 별도로 요구할 때만 지정된 경로로 전달하며, 개인 운영 데이터나 로컬 인증 자료를 추가하지 않는다.
 
 ## 현재 맥북에서 시연 준비
 
@@ -85,7 +85,7 @@ python3 scripts/prepare_submission.py --out .runtime/submission-20261209-final
 - `manifest.json`의 commit은 GitHub main과 동일한 최종 포함 버전이다. ZIP 주석의 Git 커밋과 bundle을 별도 복제한 HEAD도 대조한다.
 - `verification.json`은 ZIP 무결성/경로, 파일 해시, 오프라인 bundle 복제·Git 객체 검사 결과를 기록한다. `SHA256SUMS.txt`로 파일 전송 후 무결성을 확인할 수 있다.
 - ZIP에는 `.git`이 없고 bundle에는 Git 이력이 있다. 둘을 서로 대체했다고 설명하지 않는다. `git-log.txt`는 커밋별 기록, `git-log-stat.txt`는 파일 변경 집계다.
-- 최신 폴더의 `START-HERE.txt`를 먼저 읽는다. 원본 ZIP과 bundle은 용량이 크므로 지정된 학교 제출 경로/용량 조건에 맞춰 전달한다. GitHub 저장소는 현재 비공개 상태를 유지한다. 교수/조교가 열람 가능한지는 제출자가 확인한다.
+- 최신 폴더의 `START-HERE.txt`를 먼저 읽는다. 원본 ZIP과 bundle은 용량이 크므로 지정된 학교 제출 경로/용량 조건에 맞춰 전달한다. 이번 기말 제출은 공개 GitHub 저장소 링크를 사용한다. 로그아웃 상태에서 파일과 Commits가 보이는지 확인한다.
 
 
 2026-12-09 발표 우선 요청에 따라 대본·큐카드·가상 시연 파일을 별도로 보완했다. 기존 제출 폴더는 manifest의34f5537 시점 스냅샷으로 보존하며, 이후 발표 문서 변경을 자동으로 포함하지 않는다. 최종 과제 제출 시 필요하면 위 내보내기 명령으로 새 폴더를 지정해 다시 만든다.

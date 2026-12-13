@@ -1,4 +1,10 @@
-# dropmyinfo
+# 꿀꺽 — 개인 자료 저장·검색 웹서비스
+
+파일과 메모를 도마뱀이 “꿀꺽” 삼키듯 모으고, 분류·검색·출처 확인으로 다시 찾는 개인용 웹서비스입니다.
+
+**기말 프로젝트 제출:** [GitHub 저장소](https://github.com/kkh1219/dropmyinfo) · [실제 Git 개발 이력](https://github.com/kkh1219/dropmyinfo/commits/main/) · [공개 전 점검 기록](docs/reviews/2026-12-13/public-submission.md)
+
+소스 저장소를 과제 평가용으로 공개합니다. 실제 자료함은 개인 맥북에서 실행되며, 운영 자료·인증 정보·Tailscale 접근 권한은 제공하지 않습니다. 내부 패키지/폴더 이름 `dropmyinfo`는 호환성을 위해 유지합니다. 아래 구현·시험 수치는 각 기록의 실행일 기준입니다.
 
 ## 현재 구현·제출 준비 — 2026-12-09
 
