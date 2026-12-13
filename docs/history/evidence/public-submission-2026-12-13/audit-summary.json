@@ -1,0 +1,21 @@
+{
+  "scanner": "Gitleaks 8.30.1",
+  "reviewed_history_base": "641662c13215264367a52fb1d29f5083facc2ee0",
+  "reviewed_original_commits": 54,
+  "unique_historical_blobs": 1947,
+  "archive_texts_checked": 5,
+  "media_objects_checked": 231,
+  "video_frames_checked": 15,
+  "media_processing_errors": 0,
+  "history_candidates": 34,
+  "confirmed_credentials_found": 0,
+  "candidate_review": {
+    "synthetic_recovery_request_UUIDs": 30,
+    "credential_file_SHA256_fingerprint_only": 1,
+    "docker_image_tags_and_recovery_instructions": 3
+  },
+  "public_final_scan_head": "4f18a5dc3641727e3266eadbb1fdbc615921e4ff",
+  "final_scan_candidates_unchanged": true,
+  "ignored_local_audit_raw_output_not_published": true,
+  "limitations": "Pattern scans and media OCR are not guarantees of complete detection."
+}

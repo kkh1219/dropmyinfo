@@ -23,3 +23,10 @@ README의 서비스 이름을 꿀꺽으로 정리하고 기말 저장소·Commit
 제품 코드·화면·메뉴·스키마 변경0. 새 RWD 대상이 없으며 이전 제품 반응형 검증은 유지한다. 운영 컨테이너·DB·자료·인증·AI 사용 상태를 변경하지 않는다. 중단한 유튜브 관련 미커밋 작업은 포함하지 않는다. 기존54개 커밋의 날짜·작성자·내용을 재작성하거나 소급 생성하지 않는다.
 
 공개 전환 후 GitHub 메타데이터의 Public 상태와 인증 없는 저장소/README/Commits 접근을 별도로 확인한다. 학교 제출 페이지에 직접 업로드한 것으로 보고하지 않는다.
+
+
+## 별도 확인 — 공개 전환과 비로그인 접속 완료
+
+2026-12-13 14:12(KST)에 GitHub의 공개 전환을 완료했다. GitHub 메타데이터에서 `visibility=public`, `private=false`를 확인했다. 인증 헤더·쿠키 없이 저장소, Commits, README, 저장소 메타데이터를 각각 요청해 모두HTTP200과 실제 내용을 확인했다. 문서 준비 커밋4f18a5d가 원격 main 및 공개 Commits에 있는 것도 대조했다. 이후 이 확인 증거를 별도 문서 커밋으로 보관한다.
+
+근거: [비로그인 접속 결과](../../history/evidence/public-submission-2026-12-13/anonymous-access.json), [값을 제외한 검사 요약](../../history/evidence/public-submission-2026-12-13/audit-summary.json). 제출할 주소는 **https://github.com/kkh1219/dropmyinfo** 이며 학교 제출란 입력은 사용자가 한다.
